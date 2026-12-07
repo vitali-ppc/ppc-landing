@@ -596,7 +596,7 @@ export default function ArticleContent() {
                 .
               </p>
               <p style={pStyle}>
-                <strong>Phase 3 (Weeks 5-6): Migrate bidding and reallocate budget.</strong> Move newly consolidated campaigns to Maximize Conversions (or Target CPA if you have at least 30 conversions per month per campaign). Reallocate budget away from underperformers using trailing 28-day data, not last-week panic data. Expect a 5 to 10 day learning dip. Do not roll back on day 3.
+                <strong>Phase 3 (Weeks 5-6): Migrate bidding and reallocate budget.</strong> Move newly consolidated campaigns to Maximize Conversions (or <a href="/blog/target-cpa" style={linkStyle}>Target CPA</a> if you have at least 30 conversions per month per campaign). Reallocate budget away from underperformers using trailing 28-day data, not last-week panic data. Expect a 5 to 10 day learning dip. Do not roll back on day 3.
               </p>
 
               <MascotQuote mascot="vox">

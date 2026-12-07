@@ -379,7 +379,7 @@ export default function ArticleContent() {
                 <strong>Advisor tools</strong> surface recommendations and leave the doing to you. Google Recommendations is the native example: it scores your account 0 to 100 percent and lists changes, which you apply by hand or opt into auto-apply for select types. Optmyzr&apos;s suggestion engine sits here too, layering its own audits and one-click fixes on top.
               </p>
               <p style={paragraphStyle}>
-                <strong>Rule engines</strong> execute the logic you configure. You write rules (if CPA exceeds target for 7 days, lower bids 10 percent), and the tool runs them on schedule. TheOptimizer is built around this model, automating Google Ads strategies without scripts. Google Ads scripts and Optmyzr&apos;s automation layer belong here as well.
+                <strong>Rule engines</strong> execute the logic you configure. You write rules (if CPA exceeds target for 7 days, lower bids 10 percent), and the tool runs them on schedule. TheOptimizer is built around this model, automating Google Ads strategies without <a href="/blog/google-ads-scripts" style={{ color: '#764ba2', textDecoration: 'underline' }}>scripts</a>. Google Ads scripts and Optmyzr&apos;s automation layer belong here as well.
               </p>
               <p style={paragraphStyle}>
                 <strong>AI-native operators</strong> decide and execute on their own. Instead of waiting for your rules, they read the account, choose the action, and make the change, ideally showing every step so you can audit it. This is the category Kampaio is building toward: separate agents for bids, budgets, creative, and reporting are in development and do not run on live accounts yet.

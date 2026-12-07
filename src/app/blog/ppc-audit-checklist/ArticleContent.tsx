@@ -822,7 +822,7 @@ flowchart TD
               </div>
 
               <p style={pStyle}>
-                Implementation options range from native Google Ads automated rules (spend anomalies, IS breach) and free Google Ads scripts (search-terms-waste, daily anomaly) to third-party tools like Optmyzr or Adalysis for the rolling 18-check rhythm. The 7 strategic checks stay manual because their answers depend on context that a tool cannot infer: client tolerance for risk, season-specific budget shifts, sales-team feedback loops. The{' '}
+                Implementation options range from native Google Ads automated rules (spend anomalies, IS breach) and free Google Ads <a href="/blog/google-ads-scripts" style={linkStyle}>scripts</a> (search-terms-waste, daily anomaly) to third-party tools like Optmyzr or Adalysis for the rolling 18-check rhythm. The 7 strategic checks stay manual because their answers depend on context that a tool cannot infer: client tolerance for risk, season-specific budget shifts, sales-team feedback loops. The{' '}
                 <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={linkStyle}>
                   Quality Score deep guide
                 </a>{' '}

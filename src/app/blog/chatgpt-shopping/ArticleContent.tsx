@@ -281,7 +281,7 @@ export default function ArticleContent() {
             {/* Intro */}
             <section id="intro">
               <p style={paragraphStyle}>
-                ChatGPT shopping shows products inside answers and sends shoppers to the store&apos;s own checkout. Shopify stores selling to U.S. customers are included through Shopify Catalog if conditions are met (<Ext href={SHOPIFY_HELP}>Shopify Help, 2026</Ext>). Other stores apply with a feed. Fix the feed, then re-run the same buyer prompts.
+                <a href="/blog/chatgpt-google-ads" style={{ color: '#764ba2', textDecoration: 'underline' }}>ChatGPT</a> shopping shows products inside answers and sends shoppers to the store&apos;s own checkout. Shopify stores selling to U.S. customers are included through Shopify Catalog if conditions are met (<Ext href={SHOPIFY_HELP}>Shopify Help, 2026</Ext>). Other stores apply with a feed. Fix the feed, then re-run the same buyer prompts.
               </p>
             </section>
 

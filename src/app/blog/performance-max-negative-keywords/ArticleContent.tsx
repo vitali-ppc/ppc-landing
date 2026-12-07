@@ -510,7 +510,7 @@ export default function ArticleContent() {
                 (@The_Last_Hurdle, X, 2026-07-30). Three practical paths: the Insights tab, the &quot;Estimate the impact&quot; feature built
                 for evaluating a negative before adding it ({ext(googleHelpUrl, 'support.google.com/answer/15726455')}), and the account-level{' '}
                 <a href="/blog/google-ads-search-terms-report" style={linkStyle}>search terms report</a>. For a recurring PPC audit across
-                many accounts, negative keywords scripts can bulk-review and sync lists rather than editing each account by hand.
+                many accounts, negative keywords <a href="/blog/google-ads-scripts" style={{ color: '#764ba2', textDecoration: 'underline' }}>scripts</a> can bulk-review and sync lists rather than editing each account by hand.
               </p>
             </section>
 

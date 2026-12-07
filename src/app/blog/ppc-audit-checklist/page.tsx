@@ -4,7 +4,7 @@ import ArticleContent from './ArticleContent';
 export const metadata: Metadata = {
   title: 'PPC Audit Checklist: 25 Senior-Level Checks (2026)',
   description:
-    'A senior PPC audit checklist organized in 6 pillars with thresholds, a 3x3 decision matrix, and the 18 checks you can automate. Built for agency owners auditing 4+ accounts a quarter.',
+    'A PPC audit and review checklist: 25 checks in 6 pillars with thresholds, a 3x3 decision matrix, and the 18 checks you can automate across client accounts.',
   alternates: {
     canonical: 'https://www.kampaio.com/blog/ppc-audit-checklist',
   },

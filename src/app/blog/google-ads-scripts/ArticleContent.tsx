@@ -504,7 +504,7 @@ export default function ArticleContent() {
                 Watch scripts only look and tell you: no-conversions and spend-spike alerts, a broken landing-page check. Nils Rooijmans, a script practitioner, calls the Google-published Broken Link Checker &quot;the script I install the first day when taking over a new account&quot; (<Ext href={ROOIJMANS}>Nils Rooijmans, 2024</Ext>).
               </p>
               <p style={paragraphStyle}>
-                In <Ext href={REDDIT}>one r/googleads thread (Nov 2025)</Ext>, a commenter described a no-conversions-in-the-last-two-days email alert built with ChatGPT&apos;s help that had &quot;been solid really reliable&quot;. One commenter is not a survey. For the full alerting stack, see <Int href="/blog/google-ads-anomaly-detection">the anomaly-alert guide</Int>.
+                In <Ext href={REDDIT}>one r/googleads thread (Nov 2025)</Ext>, a commenter described a no-conversions-in-the-last-two-days email alert built with <a href="/blog/chatgpt-google-ads" style={{ color: '#764ba2', textDecoration: 'underline' }}>ChatGPT</a>&apos;s help that had &quot;been solid really reliable&quot;. One commenter is not a survey. For the full alerting stack, see <Int href="/blog/google-ads-anomaly-detection">the anomaly-alert guide</Int>.
               </p>
 
               <h3 id="report" style={h3Style}>Report: search-term and conflict reports to a Sheet</h3>
