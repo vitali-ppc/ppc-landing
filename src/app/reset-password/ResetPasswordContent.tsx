@@ -157,7 +157,7 @@ function ResetPasswordInner() {
                   <span style={{
                     fontSize: '20px',
                     fontWeight: '800',
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     WebkitBackgroundClip: 'text',
                     WebkitTextFillColor: 'transparent',
                     backgroundClip: 'text',
@@ -211,7 +211,7 @@ function ResetPasswordInner() {
 
           <Link href="/reset" style={{
             display: 'inline-block',
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+            background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
             color: 'white',
             textDecoration: 'none',
             padding: '14px 32px',
@@ -222,7 +222,7 @@ function ResetPasswordInner() {
           }}
           onMouseEnter={(e) => {
             (e.target as HTMLElement).style.transform = 'translateY(-1px)';
-            (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.3)';
+            (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.3)';
           }}
           onMouseLeave={(e) => {
             (e.target as HTMLElement).style.transform = 'translateY(0)';
@@ -325,7 +325,7 @@ function ResetPasswordInner() {
                   <span style={{
                     fontSize: '20px',
                     fontWeight: '800',
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     WebkitBackgroundClip: 'text',
                     WebkitTextFillColor: 'transparent',
                     backgroundClip: 'text',
@@ -345,7 +345,7 @@ function ResetPasswordInner() {
           <div style={{
             width: '64px',
             height: '64px',
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+            background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
             borderRadius: '50%',
             display: 'flex',
             alignItems: 'center',
@@ -377,7 +377,7 @@ function ResetPasswordInner() {
 
           <Link href="/login" style={{
             display: 'inline-block',
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+            background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
             color: 'white',
             textDecoration: 'none',
             padding: '14px 32px',
@@ -388,7 +388,7 @@ function ResetPasswordInner() {
           }}
           onMouseEnter={(e) => {
             (e.target as HTMLElement).style.transform = 'translateY(-1px)';
-            (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.3)';
+            (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.3)';
           }}
           onMouseLeave={(e) => {
             (e.target as HTMLElement).style.transform = 'translateY(0)';
@@ -501,7 +501,7 @@ function ResetPasswordInner() {
                 <span style={{
                   fontSize: '20px',
                   fontWeight: '800',
-                  background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                  background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                   backgroundClip: 'text',
@@ -605,7 +605,7 @@ function ResetPasswordInner() {
                   color: '#64748b',
                   transition: 'color 0.2s ease'
                 }}
-                onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#764ba2'}
+                onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#0A8294'}
                 onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#64748b'}
               >
                 {showPassword ? (
@@ -670,7 +670,7 @@ function ResetPasswordInner() {
                   color: '#64748b',
                   transition: 'color 0.2s ease'
                 }}
-                onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#764ba2'}
+                onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#0A8294'}
                 onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#64748b'}
               >
                 {showConfirmPassword ? (
@@ -697,7 +697,7 @@ function ResetPasswordInner() {
               padding: '14px 24px',
               background: isLoading 
                 ? 'linear-gradient(135deg, #94a3b8 0%, #64748b 100%)'
-                : 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                : 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
               color: 'white',
               border: 'none',
               borderRadius: '8px',
@@ -712,7 +712,7 @@ function ResetPasswordInner() {
             onMouseEnter={(e) => {
               if (!isLoading) {
                 (e.target as HTMLElement).style.transform = 'translateY(-1px)';
-                (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.3)';
+                (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.3)';
               }
             }}
             onMouseLeave={(e) => {
@@ -745,13 +745,13 @@ function ResetPasswordInner() {
         }}>
           <Link href="/login" style={{
             fontSize: '14px',
-            color: '#764ba2',
+            color: '#0A8294',
             textDecoration: 'none',
             fontWeight: '500',
             transition: 'color 0.2s ease'
           }}
-          onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#764ba2'}
-          onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#667eea'}
+          onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#0A8294'}
+          onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#0A7C8C'}
           >
             Return to sign in
           </Link>
@@ -804,8 +804,8 @@ function ResetPasswordInner() {
         /* Специфичные стили для полей ввода на странице reset-password */
         .reset-password-input:focus {
           outline: none !important;
-          border-color: #764ba2 !important;
-          box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.1) !important;
+          border-color: #0A8294 !important;
+          box-shadow: 0 0 0 3px rgba(10, 130, 148, 0.1) !important;
         }
         
         .reset-password-input:focus::placeholder {

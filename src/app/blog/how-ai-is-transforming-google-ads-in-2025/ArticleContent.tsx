@@ -110,7 +110,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               AI & Google Ads
             </div>
             {/* Title */}
@@ -124,7 +124,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -151,8 +151,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -173,7 +173,7 @@ export default function ArticleContent() {
             {/* Introduction */}
             <section id="introduction">
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Artificial intelligence is no longer a buzzword in Google Ads: it's the new reality. In 2025, every part of your PPC workflow is touched by AI: from campaign setup to bidding, targeting, and even creative. <strong>Google Ads automation</strong> is now essential for staying competitive. But what does this mean for advertisers, and how can you stay ahead with <strong><a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#764ba2', textDecoration: 'underline' }}>AI PPC strategies</a></strong>?
+                Artificial intelligence is no longer a buzzword in Google Ads: it's the new reality. In 2025, every part of your PPC workflow is touched by AI: from campaign setup to bidding, targeting, and even creative. <strong>Google Ads automation</strong> is now essential for staying competitive. But what does this mean for advertisers, and how can you stay ahead with <strong><a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI PPC strategies</a></strong>?
                 <br /><br />
                 In this article, we'll break down the 5 biggest ways AI is transforming Google Ads, give you practical tips to win in the new era of automation, and share <strong>Performance Max examples</strong> to illustrate what's working now.
               </p>
@@ -184,11 +184,11 @@ export default function ArticleContent() {
                 5 Ways AI is Changing Google Ads in 2026
               </h2>
               <ol style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '40px' }}>
-                <li id="change-1" style={{ marginBottom: '24px' }}><strong>Performance Max: The AI-First Campaign:</strong> Google's flagship campaign type is now fully AI-driven, combining search, display, video, and more, all optimized by machine learning. <strong>Performance Max examples</strong> show how automation can drive results, but only with the right data and strategy. If yours isn't, our deep-dive on <a href="/blog/performance-max-not-converting" style={{ color: '#764ba2', textDecoration: 'underline' }}>why Performance Max stops converting</a> walks through the most common failure modes.</li>
+                <li id="change-1" style={{ marginBottom: '24px' }}><strong>Performance Max: The AI-First Campaign:</strong> Google's flagship campaign type is now fully AI-driven, combining search, display, video, and more, all optimized by machine learning. <strong>Performance Max examples</strong> show how automation can drive results, but only with the right data and strategy. If yours isn't, our deep-dive on <a href="/blog/performance-max-not-converting" style={{ color: '#0A8294', textDecoration: 'underline' }}>why Performance Max stops converting</a> walks through the most common failure modes.</li>
                 <li id="change-2" style={{ marginBottom: '24px' }}><strong>Smart Bidding Gets Smarter:</strong> Automated bidding strategies now use more signals than ever, adapting in real time to maximize conversions or value.</li>
                 <li id="change-3" style={{ marginBottom: '24px' }}><strong>Responsive Search Ads & Automated Creativity:</strong> AI now writes, tests, and optimizes your ad copy and assets, freeing you to focus on strategy.</li>
                 <li id="change-4" style={{ marginBottom: '24px' }}><strong>Audience Signals & Predictive Targeting:</strong> Google's AI predicts who's most likely to convert, using your data and its own vast signals to target the right users at the right time.</li>
-                <li id="change-5" style={{ marginBottom: '24px' }}><strong>Automated Insights & Recommendations:</strong> From budget suggestions to creative tweaks, Google's AI now surfaces actionable insights, and even auto-applies changes if you let it. When ROAS suddenly drops, those auto-applied changes are often the prime suspect; see our diagnostic on <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#764ba2', textDecoration: 'underline' }}>why Google Ads ROAS drops suddenly</a> for the full audit framework.</li>
+                <li id="change-5" style={{ marginBottom: '24px' }}><strong>Automated Insights & Recommendations:</strong> From budget suggestions to creative tweaks, Google's AI now surfaces actionable insights, and even auto-applies changes if you let it. When ROAS suddenly drops, those auto-applied changes are often the prime suspect; see our diagnostic on <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#0A8294', textDecoration: 'underline' }}>why Google Ads ROAS drops suddenly</a> for the full audit framework.</li>
               </ol>
             </section>
             {/* Practical Tips */}
@@ -242,7 +242,7 @@ export default function ArticleContent() {
                   href="https://dashboard.kampaio.com/"
                   className="btn"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -252,15 +252,15 @@ export default function ArticleContent() {
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >
@@ -274,17 +274,17 @@ export default function ArticleContent() {
       <div style={{ maxWidth: '800px', margin: '2.5rem auto 0', paddingTop: '1.5rem', borderTop: '1px solid #e5e7eb' }}>
         <p style={{ fontWeight: 600, marginBottom: '0.75rem' }}>Related in this cluster</p>
         <ul style={{ listStyle: 'disc', paddingLeft: '1.25rem', margin: 0 }}>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Using AI for PPC: 5 Tips for Better Campaigns</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/incrementality-testing-google-ads" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Incrementality Testing in Google Ads: Causal Lift, Not Last-Click</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/ai-powered-ppc-optimization-complete-guide" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>AI-Powered PPC Optimization: The Complete Guide</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-ai-vs-manual-bidding" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads AI vs Manual Bidding: How to Decide (with Real Data)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/chatgpt-google-ads" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>ChatGPT for Google Ads: What It Does Well, Where It Falls Short (Honest 2026 Guide)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ai-ads" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google AI Ads: What Google Turned On, and What to Keep vs Kill</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-ai-max" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads AI Max: Should You Turn It On? (2026 Decision Guide)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/ai-powered-ppc-platform" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>AI-Powered PPC Platform: How to Evaluate One Before You Buy (2026)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-ai-content-labels" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads AI Content Labels: What to Do Now</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/opteo-alternative" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Opteo Alternatives 2026: Verified Pricing & Picks</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/madgicx-alternative" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Madgicx Alternatives 2026: Meta vs Google Ads</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Using AI for PPC: 5 Tips for Better Campaigns</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/incrementality-testing-google-ads" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Incrementality Testing in Google Ads: Causal Lift, Not Last-Click</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/ai-powered-ppc-optimization-complete-guide" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>AI-Powered PPC Optimization: The Complete Guide</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-ai-vs-manual-bidding" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads AI vs Manual Bidding: How to Decide (with Real Data)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/chatgpt-google-ads" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>ChatGPT for Google Ads: What It Does Well, Where It Falls Short (Honest 2026 Guide)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ai-ads" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google AI Ads: What Google Turned On, and What to Keep vs Kill</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-ai-max" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads AI Max: Should You Turn It On? (2026 Decision Guide)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/ai-powered-ppc-platform" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>AI-Powered PPC Platform: How to Evaluate One Before You Buy (2026)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-ai-content-labels" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads AI Content Labels: What to Do Now</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/opteo-alternative" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Opteo Alternatives 2026: Verified Pricing & Picks</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/madgicx-alternative" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Madgicx Alternatives 2026: Meta vs Google Ads</a></li>
         </ul>
       </div>
       {/* cluster-downlinks:END */}

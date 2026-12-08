@@ -149,7 +149,7 @@ export default function ArticleContent() {
 
   const h2Style = { fontSize: '32px', fontWeight: 700 as const, color: '#1e293b', marginBottom: '24px', marginTop: '48px', lineHeight: '1.3' };
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' };
   const olStyle = { fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '32px' };
   const liStyle = { marginBottom: '12px' };
 
@@ -195,7 +195,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Strategy · Scaling
             </div>
             {/* Title */}
@@ -209,7 +209,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -236,8 +236,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -333,7 +333,7 @@ export default function ArticleContent() {
 
               {/* VISUAL 1: Budget ramp ladder - paced 20% steps from $250 to $1,000/day */}
               <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '24px', marginBottom: '32px' }}>
-                <div style={{ fontSize: '14px', fontWeight: 700, color: '#764ba2', textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '18px' }}>
+                <div style={{ fontSize: '14px', fontWeight: 700, color: '#0A8294', textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '18px' }}>
                   The 20% ramp ladder · 250 to 1,000 dollars per day in 8 steps
                 </div>
                 <div className="ramp-grid">
@@ -350,7 +350,7 @@ export default function ArticleContent() {
                     <div key={s.step} style={{
                       background: 'white',
                       border: '1px solid #e5e7eb',
-                      borderLeft: `4px solid ${i === 7 ? '#10b981' : '#667eea'}`,
+                      borderLeft: `4px solid ${i === 7 ? '#10b981' : '#0A7C8C'}`,
                       borderRadius: '8px',
                       padding: '14px 16px',
                     }}>
@@ -402,7 +402,7 @@ export default function ArticleContent() {
               <div style={{ overflowX: 'auto', marginBottom: '32px', border: '1px solid #e5e7eb', borderRadius: '12px' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '15px', minWidth: '640px' }}>
                   <thead>
-                    <tr style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)' }}>
+                    <tr style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)' }}>
                       <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>Move</th>
                       <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>Learning-phase risk</th>
                       <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>Safe when</th>
@@ -445,7 +445,7 @@ export default function ArticleContent() {
 
               {/* VISUAL 4: Inline SVG - demand saturation (CPC rising, conversions flat) */}
               <figure style={{ margin: '0 0 32px', background: '#f8fafc', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '24px' }}>
-                <div style={{ fontSize: '14px', fontWeight: 700, color: '#764ba2', textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '14px' }}>
+                <div style={{ fontSize: '14px', fontWeight: 700, color: '#0A8294', textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '14px' }}>
                   The saturation signal · 6 weeks
                 </div>
                 <svg viewBox={`0 0 ${chartW} ${chartH}`} width="100%" role="img" aria-label="Line chart showing CPC rising steadily over six weeks while conversions stay flat, the signal that demand has saturated">
@@ -596,7 +596,7 @@ export default function ArticleContent() {
                   href="https://dashboard.kampaio.com/"
                   className="btn"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -606,15 +606,15 @@ export default function ArticleContent() {
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

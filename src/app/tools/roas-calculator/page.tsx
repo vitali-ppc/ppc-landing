@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import RoasCalculator from './RoasCalculator';
+import Header from '../../../components/Header';
+import Footer from '../../../components/Footer';
 
 export const metadata: Metadata = {
   title: 'Break-even & Target ROAS Calculator (with POAS)',
@@ -92,7 +94,9 @@ export default function Page() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <Header />
       <RoasCalculator />
+      <Footer compact />
     </>
   );
 }

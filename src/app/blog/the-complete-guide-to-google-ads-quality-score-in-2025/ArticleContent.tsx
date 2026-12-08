@@ -109,7 +109,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Google Ads
             </div>
             {/* Title */}
@@ -122,7 +122,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e2e8f0' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -149,8 +149,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -171,7 +171,7 @@ export default function ArticleContent() {
             {/* Introduction */}
             <section id="introduction">
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Quality Score is one of the most important (and most misunderstood) factors in Google Ads. In this comprehensive guide, you'll learn what Quality Score really is, how it's calculated, and the proven strategies top advertisers use to boost their scores and lower costs in 2026. If your CPCs have been creeping up despite stable bids, our 9-cause breakdown on <a href="/blog/google-ads-cost-per-click-too-high" style={{ color: '#764ba2', textDecoration: 'underline' }}>why Google Ads CPC gets too high</a> is the first thing to check before tweaking ad copy.
+                Quality Score is one of the most important (and most misunderstood) factors in Google Ads. In this comprehensive guide, you'll learn what Quality Score really is, how it's calculated, and the proven strategies top advertisers use to boost their scores and lower costs in 2026. If your CPCs have been creeping up despite stable bids, our 9-cause breakdown on <a href="/blog/google-ads-cost-per-click-too-high" style={{ color: '#0A8294', textDecoration: 'underline' }}>why Google Ads CPC gets too high</a> is the first thing to check before tweaking ad copy.
               </p>
             </section>
             {/* What is Quality Score */}
@@ -187,8 +187,8 @@ export default function ArticleContent() {
                 <svg width="400" height="180" viewBox="0 0 400 180" style={{ maxWidth: '100%' }}>
                   <defs>
                     <linearGradient id="qscore-bg" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stopColor="#667eea"/>
-                      <stop offset="100%" stopColor="#764ba2"/>
+                      <stop offset="0%" stopColor="#0A7C8C"/>
+                      <stop offset="100%" stopColor="#0A8294"/>
                     </linearGradient>
                   </defs>
                   <ellipse cx="200" cy="80" rx="90" ry="40" fill="url(#qscore-bg)" />
@@ -196,26 +196,26 @@ export default function ArticleContent() {
                   {/* CTR */}
                   <g>
                     <rect x="40" y="140" width="80" height="32" rx="10" fill="#f8fafc" />
-                    <text x="80" y="162" textAnchor="middle" fontSize="15" fill="#3730a3">CTR</text>
-                    <circle cx="80" cy="135" r="12" fill="#764ba2" />
+                    <text x="80" y="162" textAnchor="middle" fontSize="15" fill="#075E6A">CTR</text>
+                    <circle cx="80" cy="135" r="12" fill="#0A8294" />
                     <text x="80" y="140" textAnchor="middle" fontSize="13" fill="white" fontWeight="bold">%</text>
-                    <polyline points="80,135 80,120 200,120 200,120" fill="none" stroke="#764ba2" strokeWidth="2"/>
+                    <polyline points="80,135 80,120 200,120 200,120" fill="none" stroke="#0A8294" strokeWidth="2"/>
                   </g>
                   {/* Ad Relevance */}
                   <g>
                     <rect x="160" y="140" width="80" height="32" rx="10" fill="#f8fafc" />
-                    <text x="200" y="162" textAnchor="middle" fontSize="15" fill="#3730a3">Ad Relevance</text>
-                    <rect x="200" y="135" width="16" height="16" rx="3" fill="#764ba2" />
+                    <text x="200" y="162" textAnchor="middle" fontSize="15" fill="#075E6A">Ad Relevance</text>
+                    <rect x="200" y="135" width="16" height="16" rx="3" fill="#0A8294" />
                     <text x="208" y="147" textAnchor="middle" fontSize="13" fill="white" fontWeight="bold">Ad</text>
-                    <polyline points="200,135 200,120" fill="none" stroke="#764ba2" strokeWidth="2"/>
+                    <polyline points="200,135 200,120" fill="none" stroke="#0A8294" strokeWidth="2"/>
                   </g>
                   {/* Landing Page */}
                   <g>
                     <rect x="280" y="140" width="80" height="32" rx="10" fill="#f8fafc" />
-                    <text x="320" y="162" textAnchor="middle" fontSize="15" fill="#3730a3">Landing Page</text>
-                    <rect x="320" y="135" width="18" height="12" rx="2" fill="#764ba2" />
+                    <text x="320" y="162" textAnchor="middle" fontSize="15" fill="#075E6A">Landing Page</text>
+                    <rect x="320" y="135" width="18" height="12" rx="2" fill="#0A8294" />
                     <rect x="322" y="137" width="14" height="8" rx="1" fill="white" />
-                    <polyline points="320,135 320,120 200,120" fill="none" stroke="#764ba2" strokeWidth="2"/>
+                    <polyline points="320,135 320,120 200,120" fill="none" stroke="#0A8294" strokeWidth="2"/>
                   </g>
                 </svg>
                 <div style={{ fontSize: '14px', color: '#64748b', marginTop: '8px' }}>
@@ -280,7 +280,7 @@ export default function ArticleContent() {
                 Advanced Techniques for 2026
               </h2>
               <ul style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '32px' }}>
-                <li style={{ marginBottom: '16px' }}><strong>Leverage AI for ad copy and landing page <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization</a>:</strong> Use machine learning tools to personalize and test at scale.</li>
+                <li style={{ marginBottom: '16px' }}><strong>Leverage AI for ad copy and landing page <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization</a>:</strong> Use machine learning tools to personalize and test at scale.</li>
                 <li style={{ marginBottom: '16px' }}><strong>Automate negative keyword management:</strong> Prevent irrelevant clicks and wasted spend.</li>
                 <li style={{ marginBottom: '16px' }}><strong>Analyze competitor Quality Scores:</strong> Benchmark and find new opportunities.</li>
                 <li style={{ marginBottom: '16px' }}><strong>Integrate offline conversion data:</strong> Give Google more signals for smarter bidding and relevance.</li>
@@ -294,7 +294,7 @@ export default function ArticleContent() {
               <ul style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '40px' }}>
                 <li style={{ marginBottom: '16px' }}><strong>Don’t chase 10/10 for every keyword:</strong> Focus on high-value terms and business impact.</li>
                 <li style={{ marginBottom: '16px' }}><strong>Don’t ignore landing page experience:</strong> It’s often the biggest lever for improvement.</li>
-                <li style={{ marginBottom: '16px' }}><strong>Don’t set and forget:</strong> Quality Score is dynamic, so keep optimizing. For a wider lens on account health, our walkthrough on <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#764ba2', textDecoration: 'underline' }}>why ROAS suddenly drops</a> shows how Quality Score interacts with bidding, tracking, and auction pressure.</li>
+                <li style={{ marginBottom: '16px' }}><strong>Don’t set and forget:</strong> Quality Score is dynamic, so keep optimizing. For a wider lens on account health, our walkthrough on <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#0A8294', textDecoration: 'underline' }}>why ROAS suddenly drops</a> shows how Quality Score interacts with bidding, tracking, and auction pressure.</li>
               </ul>
             </section>
             {/* Conclusion */}
@@ -336,7 +336,7 @@ export default function ArticleContent() {
                   href="https://dashboard.kampaio.com/"
                   className="btn"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -346,15 +346,15 @@ export default function ArticleContent() {
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

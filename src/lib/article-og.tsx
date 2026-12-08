@@ -13,12 +13,12 @@ export const OG_SIZE = { width: 1200, height: 630 };
 export const OG_CONTENT_TYPE = 'image/png';
 
 const INK = '#0B0D10';
-const ACCENT = '#667eea';
+const ACCENT = '#2BB3C2'; // 09.12: homepage teal, lightened for the dark cover
 const TEXT = '#E8EAED';
 const MUTED = '#9AA2AE';
 const BORDER = '#262B33';
 
-const tint = (a: number) => `rgba(102, 126, 234, ${a})`;
+const tint = (a: number) => `rgba(43, 179, 194, ${a})`;
 
 // Cluster -> motif. Default rings for anything unknown.
 function pickMotif(category: string): 'bars' | 'versus' | 'grid' | 'ladder' | 'rings' {
@@ -168,7 +168,7 @@ export function articleOgImageFrom(o: { title: string; subtitle: string; categor
           justifyContent: 'space-between',
           padding: '64px 70px',
           background:
-            'radial-gradient(660px 520px at 86% 20%, rgba(102,126,234,0.18), rgba(11,13,16,0) 60%), linear-gradient(135deg, #0E1218, #0B0D10 60%, #090B0F)',
+            'radial-gradient(660px 520px at 86% 20%, rgba(43,179,194,0.16), rgba(11,13,16,0) 60%), linear-gradient(135deg, #0E1218, #0B0D10 60%, #090B0F)',
           backgroundColor: INK,
           fontFamily: 'sans-serif',
         }}

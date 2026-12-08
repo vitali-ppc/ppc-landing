@@ -16,7 +16,7 @@
  *
  *   <InlineSVG
  *     svg={`<svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
- *       <rect x="10" y="50" width="60" height="100" fill="#667eea" />
+ *       <rect x="10" y="50" width="60" height="100" fill="#0A7C8C" />
  *       <text x="40" y="180" text-anchor="middle">Buzz</text>
  *     </svg>`}
  *     caption="Buzz reduces CPC by 12% on average"

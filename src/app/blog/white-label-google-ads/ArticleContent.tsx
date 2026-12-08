@@ -172,7 +172,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Google Ads · Strategy
             </div>
             {/* Title */}
@@ -186,7 +186,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -213,8 +213,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -258,10 +258,10 @@ export default function ArticleContent() {
                 White label Google Ads is a fulfillment model where a third-party agency runs and optimizes your clients&apos; Google Ads campaigns under your brand name. Your client sees your logo on reports. The provider stays invisible.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                White-label is not the same as referral or reselling. In referral, you hand the client off to another agency and take a commission, and the client knows who manages their account. In white-label, you remain the named service provider and take full responsibility for results. White-label also differs from a freelance contractor, who works under your direct supervision: a white-label provider sets <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> and manages execution independently. That distinction matters when something goes wrong.
+                White-label is not the same as referral or reselling. In referral, you hand the client off to another agency and take a commission, and the client knows who manages their account. In white-label, you remain the named service provider and take full responsibility for results. White-label also differs from a freelance contractor, who works under your direct supervision: a white-label provider sets <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> and manages execution independently. That distinction matters when something goes wrong.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Category examples include 51Blocks, Clicks Geek, White Shark Media, and ALM Corp. None is ranked here, they are examples of the category. Reputable providers often hold Google Premier Partner status, which is independently verifiable via the <a href="https://ads.google.com/intl/en_us/home/partners/find-a-partner/" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Partners directory</a> and requires meeting Google&apos;s performance and spend thresholds. The model exists because hiring senior PPC talent is genuinely hard. US market salaries for a senior PPC specialist run $65,000 to $95,000 per year (vendor-advertised, from ALM Corp and Clicks Geek content). That salary cost is the opening white-label providers sell against. Whether their model actually beats the alternatives is what this guide works through.
+                Category examples include 51Blocks, Clicks Geek, White Shark Media, and ALM Corp. None is ranked here, they are examples of the category. Reputable providers often hold Google Premier Partner status, which is independently verifiable via the <a href="https://ads.google.com/intl/en_us/home/partners/find-a-partner/" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Partners directory</a> and requires meeting Google&apos;s performance and spend thresholds. The model exists because hiring senior PPC talent is genuinely hard. US market salaries for a senior PPC specialist run $65,000 to $95,000 per year (vendor-advertised, from ALM Corp and Clicks Geek content). That salary cost is the opening white-label providers sell against. Whether their model actually beats the alternatives is what this guide works through.
               </p>
             </section>
 
@@ -289,7 +289,7 @@ export default function ArticleContent() {
               />
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                For the full in-house vs software comparison, see our <a href="/blog/google-ads-agency-vs-in-house-vs-software" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Ads agency vs in-house vs software breakdown</a>.
+                For the full in-house vs software comparison, see our <a href="/blog/google-ads-agency-vs-in-house-vs-software" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads agency vs in-house vs software breakdown</a>.
               </p>
 
               <MascotQuote mascot="vox">
@@ -336,7 +336,7 @@ export default function ArticleContent() {
                 <strong>Margin compresses on small retainers.</strong> Sub-$1,000 management fees with percentage-of-spend pricing often net near-zero margin after account oversight and reporting overhead. There is no version of this math that works at low retainers on a spend-percentage model.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                For cost benchmarks across fulfillment models, see our <a href="/blog/ppc-management-cost" style={{ color: '#764ba2', textDecoration: 'underline' }}>PPC management cost breakdown</a>.
+                For cost benchmarks across fulfillment models, see our <a href="/blog/ppc-management-cost" style={{ color: '#0A8294', textDecoration: 'underline' }}>PPC management cost breakdown</a>.
               </p>
             </section>
 
@@ -365,7 +365,7 @@ export default function ArticleContent() {
 
               <Callout variant="tip" title="Green flags: reliable partner">
                 <ul style={{ margin: 0, paddingLeft: 22, lineHeight: 1.7 }}>
-                  <li style={{ marginBottom: 10 }}><strong>Google Premier Partner status</strong>, independently verifiable via the <a href="https://ads.google.com/intl/en_us/home/partners/find-a-partner/" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Partners directory</a>. Not self-reported, not purchased.</li>
+                  <li style={{ marginBottom: 10 }}><strong>Google Premier Partner status</strong>, independently verifiable via the <a href="https://ads.google.com/intl/en_us/home/partners/find-a-partner/" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Partners directory</a>. Not self-reported, not purchased.</li>
                   <li style={{ marginBottom: 10 }}><strong>24-hour standard / 4-hour urgent SLA in writing.</strong></li>
                   <li style={{ marginBottom: 10 }}><strong>Non-branded reporting</strong> under your logo and domain. Client never sees the provider&apos;s name.</li>
                   <li style={{ marginBottom: 10 }}><strong>Month-to-month contract available</strong>, a provider confident in results does not need lock-in.</li>
@@ -379,7 +379,7 @@ export default function ArticleContent() {
                 Notice that the same evasiveness flagged as a red flag above is exactly what makes vendor <em>content</em> untrustworthy on this topic. That is the underlying reason a neutral guide like this one exists.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                For how to evaluate any external PPC partner, see our guide on <a href="/blog/how-to-choose-a-ppc-agency" style={{ color: '#764ba2', textDecoration: 'underline' }}>how to choose a PPC agency</a>.
+                For how to evaluate any external PPC partner, see our guide on <a href="/blog/how-to-choose-a-ppc-agency" style={{ color: '#0A8294', textDecoration: 'underline' }}>how to choose a PPC agency</a>.
               </p>
             </section>
 
@@ -432,13 +432,13 @@ export default function ArticleContent() {
                 <strong>White-label wins when</strong> PPC is a secondary service alongside your core capability (web design, social, PR) and the margin at your retainer level survives the provider&apos;s cut; when you need to launch fast (days, versus 6 to 12 months to build in-house capability); when retainers are large enough that the provider&apos;s per-account fee is a small fraction of your fee (a $10,000/mo management fee with a $1,500/account provider cost is 85 percent gross margin before overhead); and when you need a human on client strategy calls, because software does not take calls.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>White-label loses when</strong> PPC is your core positioning (outsourcing your differentiator to an invisible third party creates a fragile dependency, and if the provider underperforms, your brand takes the hit, not theirs); when accounts are small (sub-$1,000 management fees on percentage-of-spend compress margin to near zero); when clients are high-touch (a hidden third party adds communication latency and limits strategy depth); and when quality control is retention-critical (provider underperformance is often invisible until the client churns). For the warning signs, see <a href="/blog/signs-you-need-to-fire-your-ppc-agency" style={{ color: '#764ba2', textDecoration: 'underline' }}>8 signs it&apos;s time to fire your PPC agency</a>. And if you do need to exit a white-label arrangement, <a href="/blog/how-to-switch-google-ads-agencies" style={{ color: '#764ba2', textDecoration: 'underline' }}>how to switch Google Ads agencies</a> covers account ownership and the MCC transfer process.
+                <strong>White-label loses when</strong> PPC is your core positioning (outsourcing your differentiator to an invisible third party creates a fragile dependency, and if the provider underperforms, your brand takes the hit, not theirs); when accounts are small (sub-$1,000 management fees on percentage-of-spend compress margin to near zero); when clients are high-touch (a hidden third party adds communication latency and limits strategy depth); and when quality control is retention-critical (provider underperformance is often invisible until the client churns). For the warning signs, see <a href="/blog/signs-you-need-to-fire-your-ppc-agency" style={{ color: '#0A8294', textDecoration: 'underline' }}>8 signs it&apos;s time to fire your PPC agency</a>. And if you do need to exit a white-label arrangement, <a href="/blog/how-to-switch-google-ads-agencies" style={{ color: '#0A8294', textDecoration: 'underline' }}>how to switch Google Ads agencies</a> covers account ownership and the MCC transfer process.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 <strong>Hire in-house when</strong> PPC is core to your positioning, you have steady volume (4+ accounts at $1,500+ retainer), and a 6 to 12 month horizon to amortize the ramp cost.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Use software when</strong> PPC skill exists in-house, you want full strategic control and margin, and you need to scale delivery without headcount. The software path means your agency runs the campaigns directly, with automation handling bid management, <a href="/blog/google-ads-not-spending-full-budget" style={{ color: '#764ba2', textDecoration: 'underline' }}>budget pacing</a>, and reporting. Kampaio is built for this model. Today that is the <a href="https://dashboard.kampaio.com/" style={{ color: '#764ba2', textDecoration: 'underline' }}>Kampaio dashboard</a>: every client account on one screen, 14 automatic campaign checks, and changes you make with a preview and a rollback, free during early access. Its agents for bid management and reporting are in development. If you are evaluating this path for the first time, <a href="/blog/google-ads-without-agency" style={{ color: '#764ba2', textDecoration: 'underline' }}>running Google Ads without an agency</a> covers the real tradeoffs of going direct.
+                <strong>Use software when</strong> PPC skill exists in-house, you want full strategic control and margin, and you need to scale delivery without headcount. The software path means your agency runs the campaigns directly, with automation handling bid management, <a href="/blog/google-ads-not-spending-full-budget" style={{ color: '#0A8294', textDecoration: 'underline' }}>budget pacing</a>, and reporting. Kampaio is built for this model. Today that is the <a href="https://dashboard.kampaio.com/" style={{ color: '#0A8294', textDecoration: 'underline' }}>Kampaio dashboard</a>: every client account on one screen, 14 automatic campaign checks, and changes you make with a preview and a rollback, free during early access. Its agents for bid management and reporting are in development. If you are evaluating this path for the first time, <a href="/blog/google-ads-without-agency" style={{ color: '#0A8294', textDecoration: 'underline' }}>running Google Ads without an agency</a> covers the real tradeoffs of going direct.
               </p>
             </section>
 
@@ -451,7 +451,7 @@ export default function ArticleContent() {
                 The number-one organic Google result for &quot;white label google ads&quot; as of 2026 is not a vendor page. It is a Reddit thread: an agency owner with roughly 10 Google Ads clients asking r/googleads for honest feedback on white-label services (r/googleads, Nov 2024). That is worth sitting with for a moment. The top-ranking result for a commercial query is a practitioner asking for help, not a vendor answering it. Vendor content has failed to earn trust on this topic.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                The same pattern shows up in r/PPC, where the thread <a href="https://www.reddit.com/r/PPC/comments/1gc7pdy/white_label_fee_for_google_ads/" style={{ color: '#764ba2', textDecoration: 'underline' }}>&quot;White label fee for Google Ads?&quot;</a> centers on fair pricing, a topic no vendor page addresses without self-serving framing. Additional practitioner discussion runs in r/agency.
+                The same pattern shows up in r/PPC, where the thread <a href="https://www.reddit.com/r/PPC/comments/1gc7pdy/white_label_fee_for_google_ads/" style={{ color: '#0A8294', textDecoration: 'underline' }}>&quot;White label fee for Google Ads?&quot;</a> centers on fair pricing, a topic no vendor page addresses without self-serving framing. Additional practitioner discussion runs in r/agency.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 The recurring concerns across these threads are consistent: margin squeeze as accounts scale, quality control when you cannot see inside the provider&apos;s work, communication latency between your client and the actual campaign manager, and the standing anxiety about whether the client will discover the white-label arrangement.
@@ -476,7 +476,7 @@ export default function ArticleContent() {
                 What is a fair white label fee for Google Ads?
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Percentage-of-spend arrangements typically run 10 to 20 percent of monthly ad spend (vendor-advertised, ALM Corp). At 15 percent on $3,000 ad spend, that is $450/mo per account to the provider. Flat per-account fees vary by vendor. The r/PPC community discusses these ranges in the <a href="https://www.reddit.com/r/PPC/comments/1gc7pdy/white_label_fee_for_google_ads/" style={{ color: '#764ba2', textDecoration: 'underline' }}>&quot;White label fee for Google Ads?&quot;</a> thread.
+                Percentage-of-spend arrangements typically run 10 to 20 percent of monthly ad spend (vendor-advertised, ALM Corp). At 15 percent on $3,000 ad spend, that is $450/mo per account to the provider. Flat per-account fees vary by vendor. The r/PPC community discusses these ranges in the <a href="https://www.reddit.com/r/PPC/comments/1gc7pdy/white_label_fee_for_google_ads/" style={{ color: '#0A8294', textDecoration: 'underline' }}>&quot;White label fee for Google Ads?&quot;</a> thread.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '16px', fontWeight: '600' }}>
                 Will my clients know I am using a white-label provider?
@@ -494,7 +494,7 @@ export default function ArticleContent() {
                 How do I verify a white-label provider&apos;s Google Premier Partner status?
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Google Premier Partner status is independently verifiable through the <a href="https://ads.google.com/intl/en_us/home/partners/find-a-partner/" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Partners directory</a>. Search the provider&apos;s company name directly. Premier status requires meeting Google&apos;s performance thresholds and spend requirements, it is not self-reported or purchasable.
+                Google Premier Partner status is independently verifiable through the <a href="https://ads.google.com/intl/en_us/home/partners/find-a-partner/" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Partners directory</a>. Search the provider&apos;s company name directly. Premier status requires meeting Google&apos;s performance thresholds and spend requirements, it is not self-reported or purchasable.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '16px', fontWeight: '600' }}>
                 How do I vet a white-label Google Ads provider?
@@ -541,13 +541,13 @@ export default function ArticleContent() {
                   fontWeight: '500',
                   opacity: 0.9
                 }}>
-                  If you have PPC skill in-house and want to stop handing 30 to 60 percent of your fee to an invisible provider, the software path lets you run the campaigns directly while you keep the account and the client. For agencies weighing the software path before signing a white-label contract, see the <a href="/blog/google-ads-agency-vs-in-house-vs-software" style={{ color: '#764ba2', textDecoration: 'underline' }}>full agency vs in-house vs software comparison</a>, or open the <a href="https://dashboard.kampaio.com/" style={{ color: '#764ba2', textDecoration: 'underline' }}>Kampaio dashboard</a>, free during early access.
+                  If you have PPC skill in-house and want to stop handing 30 to 60 percent of your fee to an invisible provider, the software path lets you run the campaigns directly while you keep the account and the client. For agencies weighing the software path before signing a white-label contract, see the <a href="/blog/google-ads-agency-vs-in-house-vs-software" style={{ color: '#0A8294', textDecoration: 'underline' }}>full agency vs in-house vs software comparison</a>, or open the <a href="https://dashboard.kampaio.com/" style={{ color: '#0A8294', textDecoration: 'underline' }}>Kampaio dashboard</a>, free during early access.
                 </p>
                 <a
                   href="https://dashboard.kampaio.com/"
                   className="btn"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -557,15 +557,15 @@ export default function ArticleContent() {
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

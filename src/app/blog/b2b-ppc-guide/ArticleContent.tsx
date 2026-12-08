@@ -182,8 +182,8 @@ export default function ArticleContent() {
     marginTop: '28px',
     marginBottom: '12px',
   };
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
-  const internalLink: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
+  const internalLink: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const listStyle: React.CSSProperties = {
     fontSize: '18px',
     color: '#1e293b',
@@ -218,7 +218,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               B2B Marketing · Paid Search
             </div>
             {/* Title */}
@@ -232,7 +232,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -259,8 +259,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -348,7 +348,7 @@ export default function ArticleContent() {
             <section id="what-is-b2b-ppc">
               <h2 style={h2}>What is B2B PPC?</h2>
               <p style={para}>
-                B2B PPC is pay-per-click advertising, paid search plus paid social, that targets business decision-makers and is measured on lead quality and pipeline contribution rather than raw clicks or transactions. A single click from a business buyer routinely costs $5-25 depending on vertical and competition, and an illustrative CPL for a mid-market <a href="/blog/google-ads-for-b2b-saas" style={{ color: '#764ba2', textDecoration: 'underline' }}>B2B SaaS</a> campaign can land anywhere from $50 to $400 (results vary widely by ACV and category).
+                B2B PPC is pay-per-click advertising, paid search plus paid social, that targets business decision-makers and is measured on lead quality and pipeline contribution rather than raw clicks or transactions. A single click from a business buyer routinely costs $5-25 depending on vertical and competition, and an illustrative CPL for a mid-market <a href="/blog/google-ads-for-b2b-saas" style={{ color: '#0A8294', textDecoration: 'underline' }}>B2B SaaS</a> campaign can land anywhere from $50 to $400 (results vary widely by ACV and category).
               </p>
               <p style={para}>
                 Three channels carry almost all B2B PPC spend today: Google Ads, LinkedIn Ads, and Microsoft Advertising. Each captures a different buyer signal, and the channel section below turns that difference into a decision, not a menu.
@@ -415,7 +415,7 @@ export default function ArticleContent() {
             <section id="channels">
               <h2 style={h2}>Which channels to run: Google Ads vs LinkedIn vs Microsoft Advertising</h2>
               <p style={para}>
-                Pick the channel by where your buyer sits in the intent curve, not by hype. Google Ads captures active demand from people already searching, LinkedIn Ads targets by firmographic and job-title data when demand is still latent, and Microsoft Advertising reaches an older, higher-income B2B desktop audience at a lower <a href="/blog/google-ads-cost-per-click-too-high" style={{ color: '#764ba2', textDecoration: 'underline' }}>cost per click</a>.
+                Pick the channel by where your buyer sits in the intent curve, not by hype. Google Ads captures active demand from people already searching, LinkedIn Ads targets by firmographic and job-title data when demand is still latent, and Microsoft Advertising reaches an older, higher-income B2B desktop audience at a lower <a href="/blog/google-ads-cost-per-click-too-high" style={{ color: '#0A8294', textDecoration: 'underline' }}>cost per click</a>.
               </p>
 
               {/* VISUAL 3: ResponsiveTable - channel-selection decision grid */}
@@ -493,7 +493,7 @@ export default function ArticleContent() {
             <section id="keywords">
               <h2 style={h2}>Keyword and match-type strategy for B2B</h2>
               <p style={para}>
-                The winning keyword strategy in B2B is narrow and defensive: mostly phrase and exact match, aggressive <a href="/blog/google-ads-negative-keywords" style={{ color: '#764ba2', textDecoration: 'underline' }}>negative keywords</a>, and daily search-term review to stop consumer traffic from bleeding into business campaigns. Broad match on thin B2B signal starves Smart Bidding of clean data before it ever gets a chance to learn.
+                The winning keyword strategy in B2B is narrow and defensive: mostly phrase and exact match, aggressive <a href="/blog/google-ads-negative-keywords" style={{ color: '#0A8294', textDecoration: 'underline' }}>negative keywords</a>, and daily search-term review to stop consumer traffic from bleeding into business campaigns. Broad match on thin B2B signal starves Smart Bidding of clean data before it ever gets a chance to learn.
               </p>
               <p style={para}>
                 The single most-named practitioner problem in the mined dataset is B2C bleed: consumer search terms that happen to match a B2B keyword. One commenter&apos;s example is a vacuum-sealer company whose B2B keywords kept pulling in home cooks shopping for a $30 kitchen gadget, not a warehouse buyer (
@@ -528,7 +528,7 @@ export default function ArticleContent() {
                 The highest-impact move in B2B PPC is feeding Google a revenue-weighted conversion signal from your CRM, so bidding optimizes for pipeline instead of raw form-fills. Without that signal, the account cannot tell a closed-won deal from a form-fill that went nowhere.
               </p>
               <p style={para}>
-                The clearest fully-verified description of this move in the mined dataset: &quot;If you have a good amount of lead volume (30+ leads per campaign) then use max conversion value. Collect <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#764ba2', textDecoration: 'underline' }}>GCLID</a> and assign values for leads as they go through the sales process. When the lead closes as won, assign the actual revenue generated to that lead&quot; (
+                The clearest fully-verified description of this move in the mined dataset: &quot;If you have a good amount of lead volume (30+ leads per campaign) then use max conversion value. Collect <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#0A8294', textDecoration: 'underline' }}>GCLID</a> and assign values for leads as they go through the sales process. When the lead closes as won, assign the actual revenue generated to that lead&quot; (
                 <a href="https://www.reddit.com/r/PPC/comments/qakzui/b2b_ppc_strategy/" style={linkStyle} target="_blank" rel="noopener noreferrer">r/PPC, 2026</a>
                 ). That recipe describes the older manual-upload method. The modern first-party path is{' '}
                 <a href="https://support.google.com/google-ads/answer/15713840" style={linkStyle} target="_blank" rel="noopener noreferrer">Enhanced Conversions for Leads</a>, Google&apos;s dedicated mechanism for matching CRM outcomes back to the original ad click (
@@ -692,13 +692,13 @@ export default function ArticleContent() {
                   <a
                     href="https://dashboard.kampaio.com/"
                     className="btn"
-                    style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
+                    style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
                     onMouseEnter={(e) => {
-                      (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                      (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                       (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                     }}
                     onMouseLeave={(e) => {
-                      (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                      (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                       (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                     }}
                   >
@@ -706,7 +706,7 @@ export default function ArticleContent() {
                   </a>
                   <a
                     href="/pricing"
-                    style={{ background: 'white', color: '#764ba2', border: '1px solid #667eea', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', textDecoration: 'none' }}
+                    style={{ background: 'white', color: '#0A8294', border: '1px solid #0A7C8C', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', textDecoration: 'none' }}
                   >
                     See Plans
                   </a>
@@ -740,10 +740,10 @@ export default function ArticleContent() {
       <div style={{ maxWidth: '800px', margin: '2.5rem auto 0', paddingTop: '1.5rem', borderTop: '1px solid #e5e7eb' }}>
         <p style={{ fontWeight: 600, marginBottom: '0.75rem' }}>Related in this cluster</p>
         <ul style={{ listStyle: 'disc', paddingLeft: '1.25rem', margin: 0 }}>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/performance-max-problems-b2b-marketing" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Why Performance Max Fails in B2B Marketing</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-lead-quality-guide" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>How to Improve Lead Quality in Google Ads (Complete 2026 Guide)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/b2b-saas-google-ads-benchmarks-2026" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>B2B SaaS Google Ads Benchmarks 2026: CPC, CPA vs LinkedIn</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/b2b-paid-search-agency" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>B2B Paid Search Agency: How to Tell If Yours Is Actually Working</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/performance-max-problems-b2b-marketing" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Why Performance Max Fails in B2B Marketing</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-lead-quality-guide" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>How to Improve Lead Quality in Google Ads (Complete 2026 Guide)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/b2b-saas-google-ads-benchmarks-2026" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>B2B SaaS Google Ads Benchmarks 2026: CPC, CPA vs LinkedIn</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/b2b-paid-search-agency" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>B2B Paid Search Agency: How to Tell If Yours Is Actually Working</a></li>
         </ul>
       </div>
       {/* cluster-downlinks:END */}

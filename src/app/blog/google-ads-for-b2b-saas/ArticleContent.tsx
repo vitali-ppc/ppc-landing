@@ -163,7 +163,7 @@ export default function ArticleContent() {
     marginBottom: '24px',
     marginTop: '56px',
   };
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
 
   return (
     <>
@@ -191,7 +191,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               B2B Marketing · Google Ads
             </div>
             {/* Title */}
@@ -205,7 +205,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -232,8 +232,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -267,13 +267,13 @@ export default function ArticleContent() {
 
               {/* VISUAL 1: StatBlock-style four-constraint cards (HTML/CSS grid, 4 items, 2x2 collapse) */}
               <div className="b2b-constraint-grid">
-                <div className="b2b-constraint-card" style={{ borderTopColor: '#667eea' }}>
-                  <div className="b2b-constraint-tag" style={{ color: '#764ba2' }}>Constraint 1</div>
+                <div className="b2b-constraint-card" style={{ borderTopColor: '#0A7C8C' }}>
+                  <div className="b2b-constraint-tag" style={{ color: '#0A8294' }}>Constraint 1</div>
                   <div className="b2b-constraint-title">Low category search volume</div>
                   <div className="b2b-constraint-body">Build a 4-tier keyword architecture (brand, category, competitor, problem-aware). Google captures existing demand; it cannot create it. Set volume expectations before the CFO does.</div>
                 </div>
-                <div className="b2b-constraint-card" style={{ borderTopColor: '#764ba2' }}>
-                  <div className="b2b-constraint-tag" style={{ color: '#764ba2' }}>Constraint 2</div>
+                <div className="b2b-constraint-card" style={{ borderTopColor: '#0A8294' }}>
+                  <div className="b2b-constraint-tag" style={{ color: '#0A8294' }}>Constraint 2</div>
                   <div className="b2b-constraint-title">Long sales cycles (60-180+ days)</div>
                   <div className="b2b-constraint-body">Wire offline conversion imports keyed to pipeline stages so Smart Bidding gets qualified signal months before closed-won data arrives.</div>
                 </div>
@@ -315,7 +315,7 @@ export default function ArticleContent() {
             <section id="account-setup">
               <h2 style={h2}>Set Up the Account Before You Touch Campaigns</h2>
               <p style={para}>
-                The most expensive B2B SaaS Google Ads mistakes happen before the first campaign launches: bad <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#764ba2', textDecoration: 'underline' }}>conversion tracking</a> and no CRM feedback loop. Fix the foundation first.
+                The most expensive B2B SaaS Google Ads mistakes happen before the first campaign launches: bad <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#0A8294', textDecoration: 'underline' }}>conversion tracking</a> and no CRM feedback loop. Fix the foundation first.
               </p>
 
               {/* VISUAL 2: Warning callout box - the June 15 2026 migration deadline */}
@@ -443,7 +443,7 @@ export default function ArticleContent() {
               <figure style={{ margin: '8px 0 32px' }}>
                 <svg viewBox="0 0 720 250" width="100%" role="img" aria-label="Closed-loop offline conversion feedback diagram: ad click flows through CRM pipeline stages MQL, SQL, Opportunity, Closed-Won, each with a revenue value, then GCLID plus stage is pushed back to Google to retrain Smart Bidding." style={{ maxWidth: '720px', display: 'block', margin: '0 auto', background: '#f8fafc', borderRadius: '12px', border: '1px solid #e5e7eb' }}>
                   {/* Ad click node */}
-                  <rect x="20" y="100" width="120" height="50" rx="8" fill="#667eea" />
+                  <rect x="20" y="100" width="120" height="50" rx="8" fill="#0A7C8C" />
                   <text x="80" y="130" textAnchor="middle" fill="white" fontSize="15" fontWeight="600">Ad click (GCLID)</text>
                   {/* arrow to pipeline */}
                   <line x1="140" y1="125" x2="180" y2="125" stroke="#94a3b8" strokeWidth="2" />
@@ -469,19 +469,19 @@ export default function ArticleContent() {
                   <line x1="250" y1="100" x2="250" y2="86" stroke="#94a3b8" strokeWidth="2" />
                   <polygon points="245,90 250,80 255,90" fill="#94a3b8" />
                   {/* feedback loop back to Google */}
-                  <rect x="280" y="185" width="180" height="48" rx="8" fill="#764ba2" />
+                  <rect x="280" y="185" width="180" height="48" rx="8" fill="#0A8294" />
                   <text x="370" y="205" textAnchor="middle" fill="white" fontSize="14" fontWeight="600">Push GCLID + stage</text>
-                  <text x="370" y="222" textAnchor="middle" fill="#ede9fe" fontSize="12">back to Google (OCI)</text>
+                  <text x="370" y="222" textAnchor="middle" fill="#ECF5F6" fontSize="12">back to Google (OCI)</text>
                   {/* down arrow from pipeline to feedback */}
                   <line x1="630" y1="82" x2="630" y2="160" stroke="#94a3b8" strokeWidth="2" />
                   <line x1="630" y1="160" x2="460" y2="160" stroke="#94a3b8" strokeWidth="2" />
                   <line x1="460" y1="160" x2="460" y2="185" stroke="#94a3b8" strokeWidth="2" />
                   <polygon points="455,180 460,190 465,180" fill="#94a3b8" />
                   {/* loop arrow from feedback back to ad click (Smart Bidding retrains) */}
-                  <line x1="280" y1="209" x2="80" y2="209" stroke="#764ba2" strokeWidth="2" strokeDasharray="5,4" />
-                  <line x1="80" y1="209" x2="80" y2="150" stroke="#764ba2" strokeWidth="2" strokeDasharray="5,4" />
-                  <polygon points="75,156 80,146 85,156" fill="#764ba2" />
-                  <text x="180" y="203" textAnchor="middle" fill="#764ba2" fontSize="11" fontWeight="600">Smart Bidding relearns</text>
+                  <line x1="280" y1="209" x2="80" y2="209" stroke="#0A8294" strokeWidth="2" strokeDasharray="5,4" />
+                  <line x1="80" y1="209" x2="80" y2="150" stroke="#0A8294" strokeWidth="2" strokeDasharray="5,4" />
+                  <polygon points="75,156 80,146 85,156" fill="#0A8294" />
+                  <text x="180" y="203" textAnchor="middle" fill="#0A8294" fontSize="11" fontWeight="600">Smart Bidding relearns</text>
                 </svg>
                 <figcaption style={{ textAlign: 'center', color: '#64748b', fontSize: '14px', marginTop: '12px' }}>
                   The closed loop: every ad click carries a GCLID that follows the deal through CRM stages. Pushing GCLID plus stage value back to Google lets Smart Bidding see which clicks became pipeline 90 days later.
@@ -489,7 +489,7 @@ export default function ArticleContent() {
               </figure>
 
               <p style={para}>
-                <strong>The closed loop, concretely.</strong> Push GCLID plus CRM stage back to Google as <a href="https://developers.google.com/google-ads/api/docs/conversions/overview" style={linkStyle} target="_blank" rel="noopener noreferrer">offline conversions</a> at each milestone: MQL, SQL, Opportunity, Closed-Won, each with a revenue value. Google&apos;s algorithm then sees which ad clicks became pipeline 90 days later and adjusts bids accordingly. Without it, you are paying a sophisticated <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization</a> engine to optimize for the wrong signal.
+                <strong>The closed loop, concretely.</strong> Push GCLID plus CRM stage back to Google as <a href="https://developers.google.com/google-ads/api/docs/conversions/overview" style={linkStyle} target="_blank" rel="noopener noreferrer">offline conversions</a> at each milestone: MQL, SQL, Opportunity, Closed-Won, each with a revenue value. Google&apos;s algorithm then sees which ad clicks became pipeline 90 days later and adjusts bids accordingly. Without it, you are paying a sophisticated <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization</a> engine to optimize for the wrong signal.
               </p>
               <p style={para}>
                 <strong>Report on unit economics.</strong> Pipeline-CAC by tier, blended CAC, LTV:CAC by keyword theme. A CPL dashboard reads as noise when the sales cycle runs 120 days. A pipeline-CAC report by tier, updated monthly, becomes the decision framework the CFO will actually trust.
@@ -539,10 +539,10 @@ export default function ArticleContent() {
               <p style={para}>Yes, when your category has real bottom-funnel search demand and your LTV justifies CPCs of $8-30+ on category terms. It underdelivers for genuinely new categories where nobody searches the problem in your words yet, where demand-creation channels carry more weight early.</p>
 
               <h3 style={{ fontSize: '20px', fontWeight: 700, color: '#1e293b', marginTop: '28px', marginBottom: '12px' }}>What is the best bidding strategy for B2B SaaS Google Ads?</h3>
-              <p style={para}>Start with Maximize Conversions while volume is low. Move to <a href="/blog/maximize-conversion-value" style={{ color: '#764ba2', textDecoration: 'underline' }}>Maximize Conversion Value</a> once OCI is wired and producing reliable pipeline values. Graduate to Target ROAS or Target CPA only after hitting Google&apos;s documented conversion minimums: 30 per month for Target CPA, 50 for Target ROAS (<a href="https://support.google.com/google-ads/answer/7065882" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help</a>). Starting on tROAS with thin or junk signal optimizes for cheap junk faster.</p>
+              <p style={para}>Start with Maximize Conversions while volume is low. Move to <a href="/blog/maximize-conversion-value" style={{ color: '#0A8294', textDecoration: 'underline' }}>Maximize Conversion Value</a> once OCI is wired and producing reliable pipeline values. Graduate to Target ROAS or Target CPA only after hitting Google&apos;s documented conversion minimums: 30 per month for Target CPA, 50 for Target ROAS (<a href="https://support.google.com/google-ads/answer/7065882" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help</a>). Starting on tROAS with thin or junk signal optimizes for cheap junk faster.</p>
 
               <h3 style={{ fontSize: '20px', fontWeight: 700, color: '#1e293b', marginTop: '28px', marginBottom: '12px' }}>How do I structure Google Ads campaigns for B2B SaaS?</h3>
-              <p style={para}>Use four intent tiers (brand, category/non-brand, competitor/conquest, and problem-aware) plus a remarketing layer. Keep each tier in its own campaign so budget and bidding match the very different intent, CPC range, and funnel job. Mixing tiers forces one bid <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> to serve incompatible intent signals.</p>
+              <p style={para}>Use four intent tiers (brand, category/non-brand, competitor/conquest, and problem-aware) plus a remarketing layer. Keep each tier in its own campaign so budget and bidding match the very different intent, CPC range, and funnel job. Mixing tiers forces one bid <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> to serve incompatible intent signals.</p>
 
               <h3 style={{ fontSize: '20px', fontWeight: 700, color: '#1e293b', marginTop: '28px', marginBottom: '12px' }}>Why are my B2B SaaS Google Ads leads low quality?</h3>
               <p style={para}>Usually because Smart Bidding is optimizing for form-fills it cannot distinguish from junk, and the buying committee researcher fills the form instead of the economic buyer. Wire offline conversion imports so the algorithm optimizes on SQL/pipeline signal. See the full fix in Why B2B Google Ads Produces Low-Quality Leads.</p>
@@ -551,14 +551,14 @@ export default function ArticleContent() {
               <p style={para}>Plan for the sales cycle. On a 90-180 day cycle, expect 60-90 days before pipeline-attributed performance is readable. Offline conversion import compresses the feedback lag from 90+ days to the latency of your MQL or SQL stage.</p>
 
               <h3 style={{ fontSize: '20px', fontWeight: 700, color: '#1e293b', marginTop: '28px', marginBottom: '12px' }}>Should I use Performance Max for B2B SaaS?</h3>
-              <p style={para}>Only after your offline-conversion feedback loop is confirmed with SQL-weighted values. Without that signal, pMax scales junk at full speed. See <a href="/blog/performance-max-not-converting" style={{ color: '#764ba2', textDecoration: 'underline' }}>Performance Max Problems</a> in B2B Marketing for the failure modes and correct sequencing.</p>
+              <p style={para}>Only after your offline-conversion feedback loop is confirmed with SQL-weighted values. Without that signal, pMax scales junk at full speed. See <a href="/blog/performance-max-not-converting" style={{ color: '#0A8294', textDecoration: 'underline' }}>Performance Max Problems</a> in B2B Marketing for the failure modes and correct sequencing.</p>
             </section>
 
             {/* Autopilot + CTA */}
             <section id="autopilot">
               <h2 style={h2}>Keep Watching Once the Loop Is Wired</h2>
               <p style={para}>
-                The hard part of B2B SaaS Google Ads is not the launch. It is the ongoing discipline: catching when Smart Bidding learning stalls on thin volume, when a tier&apos;s pipeline-CAC drifts over six weeks, when a budget change resets learning in a campaign you assumed was stable. The Kampaio dashboard helps with part of that today: spend, CPA and budget per campaign across your accounts, and automatic checks such as CPA above target, conversions stopped, spend spiked, and impressions lost to budget. Buzz, Kampaio&apos;s bid-strategy <a href="/blog/google-ads-ai-agent" style={{ color: '#764ba2', textDecoration: 'underline' }}>agent</a>, is in development and not live yet; it will flag learning stalls and budget-triggered resets before they compound into quarterly surprises.
+                The hard part of B2B SaaS Google Ads is not the launch. It is the ongoing discipline: catching when Smart Bidding learning stalls on thin volume, when a tier&apos;s pipeline-CAC drifts over six weeks, when a budget change resets learning in a campaign you assumed was stable. The Kampaio dashboard helps with part of that today: spend, CPA and budget per campaign across your accounts, and automatic checks such as CPA above target, conversions stopped, spend spiked, and impressions lost to budget. Buzz, Kampaio&apos;s bid-strategy <a href="/blog/google-ads-ai-agent" style={{ color: '#0A8294', textDecoration: 'underline' }}>agent</a>, is in development and not live yet; it will flag learning stalls and budget-triggered resets before they compound into quarterly surprises.
               </p>
               <p style={para}>
                 This does not replace the structural decisions in this playbook. It keeps them on track. Every change in the dashboard is one you make yourself, with a preview first and a rollback after. The dashboard is free during early access.
@@ -574,13 +574,13 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   className="btn"
-                  style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
+                  style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >
@@ -624,7 +624,7 @@ export default function ArticleContent() {
         .b2b-constraint-card {
           background: #f8fafc;
           border: 1px solid #e5e7eb;
-          border-top: 4px solid #667eea;
+          border-top: 4px solid #0A7C8C;
           border-radius: 10px;
           padding: 20px;
         }

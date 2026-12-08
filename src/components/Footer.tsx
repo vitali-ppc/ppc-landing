@@ -7,48 +7,44 @@ interface FooterProps {
   compact?: boolean
 }
 
-export default function Footer({ showTitle = false, compact = false }: FooterProps) {
+// 09.12.2026 (owner: one style with the homepage): same look as the homepage footer:
+// dot logo, muted links, light background. Props kept so existing callers still compile.
+export default function Footer(_props: FooterProps) {
   const currentYear = useMemo(() => new Date().getFullYear(), [])
-
-  if (compact) {
-    return (
-      <footer style={{
-        background: '#374151',
-        borderTop: '1px solid #23272f',
-        padding: '32px 0 24px',
-        textAlign: 'center',
-        fontSize: '15px',
-        color: 'white',
-        lineHeight: '1.6'
-      }}>
-        <div style={{ marginBottom: 4 }}>
-          © Kampaio, 2025. All rights reserved | vitalii@kampaio.com
-        </div>
-        <div>
-          <a href="/privacy-policy" style={{ color: 'white', textDecoration: 'underline', marginRight: 12 }}>Privacy Policy</a>
-          |
-          <a href="/terms-of-service" style={{ color: 'white', textDecoration: 'underline', marginLeft: 12 }}>Terms of Service</a>
-        </div>
-      </footer>
-    );
-  }
+  const link = { color: '#5B6979', textDecoration: 'none' } as const
 
   return (
     <footer style={{
-      background: '#374151',
-      padding: '24px 0',
-      color: 'white'
+      background: '#F6F8FB',
+      borderTop: '1px solid #E7ECF3',
+      padding: '40px 24px',
+      color: '#5B6979',
+      fontSize: '13px',
     }}>
-      <div className="container">
-        {showTitle && (
-          <h2 style={{ fontSize: '1.05rem', color: 'rgba(255,255,255,0.9)', fontWeight: '500', textAlign: 'center', margin: '0 0 12px 0', letterSpacing: '0.1px' }}>
-            Comprehensive Digital Services for Business Growth
-          </h2>
-        )}
-        <div>
-          © Kampaio, 2025. All rights reserved | vitalii@kampaio.com | Privacy Policy | Terms of Service
+      <div style={{
+        maxWidth: '1140px',
+        margin: '0 auto',
+        display: 'flex',
+        flexWrap: 'wrap',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        gap: '16px',
+      }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '9px', fontWeight: 700, fontSize: '15px', color: '#0D1320' }}>
+          <span className="kp-dot" aria-hidden />
+          kampaio · Google Ads dashboard
+        </div>
+        <nav aria-label="Footer" style={{ display: 'flex', flexWrap: 'wrap', gap: '20px' }}>
+          <a href="https://dashboard.kampaio.com/" style={link}>Dashboard</a>
+          <a href="/blog" style={link}>Blog</a>
+          <a href="/news" style={link}>News</a>
+          <a href="/privacy-policy" style={link}>Privacy</a>
+          <a href="/terms-of-service" style={link}>Terms</a>
+        </nav>
+        <div style={{ width: '100%', fontSize: '12px', color: '#8A96A6' }}>
+          © Kampaio, {currentYear} · vitalii@kampaio.com
         </div>
       </div>
     </footer>
   )
-} 
+}

@@ -134,7 +134,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' };
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' } as const;
   const h2Style = { fontSize: '32px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', lineHeight: '1.3' } as const;
   const liStyle = { marginBottom: '14px' } as const;
@@ -157,7 +157,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Strategy · PPC Buying
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: '800', color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -168,7 +168,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -195,7 +195,7 @@ export default function ArticleContent() {
                       key={item.id}
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
-                      onMouseEnter={(e) => { e.currentTarget.style.color = '#764ba2'; e.currentTarget.style.borderBottomColor = '#764ba2'; }}
+                      onMouseEnter={(e) => { e.currentTarget.style.color = '#0A8294'; e.currentTarget.style.borderBottomColor = '#0A8294'; }}
                       onMouseLeave={(e) => { e.currentTarget.style.color = '#64748b'; e.currentTarget.style.borderBottomColor = 'transparent'; }}
                     >
                       {item.title}
@@ -235,7 +235,7 @@ export default function ArticleContent() {
                   <div className="ds-band">$15K&ndash;$50K/mo</div>
                   <p className="ds-text">Or multi-channel: a strong agency or advanced AI tooling. Either can work depending on your internal capacity.</p>
                 </div>
-                <div className="ds-card" style={{ borderTop: '4px solid #667eea' }}>
+                <div className="ds-card" style={{ borderTop: '4px solid #0A7C8C' }}>
                   <div className="ds-band">$50K+ / multi-market</div>
                   <p className="ds-text">An agency typically earns its fee at this scale and complexity.</p>
                 </div>
@@ -276,8 +276,8 @@ export default function ArticleContent() {
               </p>
 
               {/* VISUAL 2: self-test checklist card */}
-              <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderLeft: '4px solid #667eea', borderRadius: '12px', padding: '28px 32px', margin: '32px 0' }}>
-                <div style={{ fontSize: '14px', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#764ba2', marginBottom: '16px' }}>
+              <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderLeft: '4px solid #0A7C8C', borderRadius: '12px', padding: '28px 32px', margin: '32px 0' }}>
+                <div style={{ fontSize: '14px', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#0A8294', marginBottom: '16px' }}>
                   Quick self-test
                 </div>
                 <ol style={{ fontSize: '17px', lineHeight: '1.7', color: '#1e293b', paddingLeft: '22px', margin: 0 }}>
@@ -465,7 +465,7 @@ export default function ArticleContent() {
               {/* VISUAL 6: three-path decision cards (3 items, explicit repeat(3,1fr)) */}
               <div className="path-grid">
                 <div className="path-card">
-                  <div className="path-num" style={{ background: '#667eea' }}>1</div>
+                  <div className="path-num" style={{ background: '#0A7C8C' }}>1</div>
                   <div className="path-head">Hire an agency</div>
                   <p className="path-body">
                     Spend is $15K+/month, multi-channel structure, or zero hours available. Use the red-flag and question checklist above before signing. If warning signs appear later, the <a href="/blog/signs-you-need-to-fire-your-ppc-agency" style={linkStyle}>signs it&apos;s time to fire your PPC agency</a> guide covers when and how to act.
@@ -544,9 +544,9 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   className="btn"
-                  style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: '600', cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
-                  onMouseEnter={e => { (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)'; (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)'; }}
-                  onMouseLeave={e => { (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)'; (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)'; }}
+                  style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: '600', cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
+                  onMouseEnter={e => { (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)'; (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)'; }}
+                  onMouseLeave={e => { (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)'; (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)'; }}
                 >
                   Open the dashboard
                 </a>

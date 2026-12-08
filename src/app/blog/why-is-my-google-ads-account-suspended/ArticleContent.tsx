@@ -157,7 +157,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
   const listStyle: React.CSSProperties = { fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '24px' };
@@ -175,7 +175,7 @@ export default function ArticleContent() {
         </div>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Google Ads · Suspension · Appeal
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: 1.2 }}>
@@ -186,7 +186,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -212,7 +212,7 @@ export default function ArticleContent() {
                       key={item.id}
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: 1.4 }}
-                      onMouseEnter={(e) => { e.currentTarget.style.color = '#764ba2'; }}
+                      onMouseEnter={(e) => { e.currentTarget.style.color = '#0A8294'; }}
                       onMouseLeave={(e) => { e.currentTarget.style.color = '#64748b'; }}
                     >
                       {item.title}
@@ -228,7 +228,7 @@ export default function ArticleContent() {
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
 
             {/* Featured-snippet intro */}
-            <p style={{ ...paragraphStyle, fontSize: '20px', fontWeight: 500, background: '#f8fafc', borderLeft: '4px solid #764ba2', padding: '20px 24px', borderRadius: '8px' }}>
+            <p style={{ ...paragraphStyle, fontSize: '20px', fontWeight: 500, background: '#f8fafc', borderLeft: '4px solid #0A8294', padding: '20px 24px', borderRadius: '8px' }}>
               Your Google Ads account is suspended for one of seven reasons: a policy violation, an egregious policy violation, billing or payment failure, suspicious payment activity, unauthorized account activity, a related Merchant Center suspension, or age/Ads Grant requirements. Across 104 public discussions on this query, circumventing systems (13%), payment issues (11%), and Merchant Center cascades (10%) dominate the complaints.
             </p>
 
@@ -298,7 +298,7 @@ export default function ArticleContent() {
                 In 2025, Google blocked or removed 8.3 billion ads and suspended 24.9 million advertiser accounts, according to Google&apos;s own <a href="https://blog.google/products/ads-commerce/2025-ads-safety-report/" target="_blank" rel="noopener noreferrer" style={linkStyle}>2025 Ads Safety Report</a> (published April 2026), up from 5.5 billion ads in 2023. Suspensions are common. They are also often fixable, and the odds are improving: Google says its Gemini models cut <em>incorrect</em> advertiser suspensions by roughly 80% last year, and account suspensions overall fell about 36% year over year. If you believe your suspension was a mistake, that is now a more winnable appeal than it was a year ago.
               </p>
               <p style={paragraphStyle}>
-                If your account is running but your <a href="/blog/google-ads-roas-dropped-suddenly" style={linkStyle}>ROAS dropped suddenly</a>, a billing flag or policy hold may be the hidden cause, not bid <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a>.
+                If your account is running but your <a href="/blog/google-ads-roas-dropped-suddenly" style={linkStyle}>ROAS dropped suddenly</a>, a billing flag or policy hold may be the hidden cause, not bid <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a>.
               </p>
             </section>
 
@@ -543,7 +543,7 @@ export default function ArticleContent() {
                 The difficulty with prevention is that most issues only surface after Google has already started enforcement. By the time the banner appears, the strike count may already be at two or three.
               </p>
               <p style={paragraphStyle}>
-                This is where continuous monitoring changes the math. Aegis, the risk <a href="/blog/google-ads-ai-agent" style={{ color: '#764ba2', textDecoration: 'underline' }}>agent</a> Kampaio is building (in development, not running on live accounts), is designed to watch billing health and policy compliance signals the way <a href="/blog/google-ads-anomaly-detection" style={linkStyle}>Google Ads anomaly detection</a> watches spend spikes and conversion drops, and to raise a flag before the strike system starts. What exists today is the <a href="https://dashboard.kampaio.com/" style={linkStyle}>Kampaio dashboard</a>: it does not read billing or policy status, but its automatic checks flag a campaign that has stopped, ads that are all paused, and conversions that have stopped, across all your accounts on one screen.
+                This is where continuous monitoring changes the math. Aegis, the risk <a href="/blog/google-ads-ai-agent" style={{ color: '#0A8294', textDecoration: 'underline' }}>agent</a> Kampaio is building (in development, not running on live accounts), is designed to watch billing health and policy compliance signals the way <a href="/blog/google-ads-anomaly-detection" style={linkStyle}>Google Ads anomaly detection</a> watches spend spikes and conversion drops, and to raise a flag before the strike system starts. What exists today is the <a href="https://dashboard.kampaio.com/" style={linkStyle}>Kampaio dashboard</a>: it does not read billing or policy status, but its automatic checks flag a campaign that has stopped, ads that are all paused, and conversions that have stopped, across all your accounts on one screen.
               </p>
             </section>
 
@@ -599,13 +599,13 @@ export default function ArticleContent() {
                 The dashboard is free during early access, versus competitors from $499+.
               </p>
 
-              <div style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', borderRadius: '16px', padding: '32px', color: 'white', textAlign: 'center', marginTop: '40px' }}>
+              <div style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', borderRadius: '16px', padding: '32px', color: 'white', textAlign: 'center', marginTop: '40px' }}>
                 <h3 style={{ fontSize: '24px', fontWeight: 700, marginBottom: '12px' }}>See every account on one screen</h3>
                 <p style={{ fontSize: '16px', opacity: 0.95, marginBottom: '24px', lineHeight: 1.6 }}>
                   See all your Google Ads accounts on one screen, with stopped campaigns, paused ads and stopped conversions flagged by automatic checks. Free during early access.
                 </p>
                 <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
-                  <a href="https://dashboard.kampaio.com/" style={{ display: 'inline-block', background: 'white', color: '#764ba2', padding: '14px 28px', borderRadius: '8px', fontWeight: 700, textDecoration: 'none', fontSize: '16px' }}>
+                  <a href="https://dashboard.kampaio.com/" style={{ display: 'inline-block', background: 'white', color: '#0A8294', padding: '14px 28px', borderRadius: '8px', fontWeight: 700, textDecoration: 'none', fontSize: '16px' }}>
                     Open the dashboard
                   </a>
                 </div>
@@ -639,15 +639,15 @@ export default function ArticleContent() {
 
             <style jsx>{`
               .b6-tldr {
-                background: #f5f3ff;
-                border: 1px solid #ddd6fe;
+                background: #ECF5F6;
+                border: 1px solid #CFE3E6;
                 border-radius: 12px;
                 padding: 24px 28px;
                 margin: 32px 0;
               }
               .b6-tldr-label {
                 display: inline-block;
-                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                background: linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%);
                 color: white;
                 font-weight: 700;
                 font-size: 13px;
@@ -671,7 +671,7 @@ export default function ArticleContent() {
               .b6-bucket {
                 background: #ffffff;
                 border: 1px solid #e5e7eb;
-                border-top: 4px solid #764ba2;
+                border-top: 4px solid #0A8294;
                 border-radius: 12px;
                 padding: 18px;
                 display: flex;

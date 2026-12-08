@@ -169,7 +169,7 @@ export default function LoginContent() {
                 <span style={{
                   fontSize: '20px',
                   fontWeight: '800',
-                  background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                  background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                   backgroundClip: 'text',
@@ -257,7 +257,7 @@ export default function LoginContent() {
                    style={{
                      background: 'none',
                      border: 'none',
-                     color: '#764ba2',
+                     color: '#0A8294',
                      cursor: 'pointer',
                      fontSize: '12px',
                      fontWeight: '500',
@@ -269,12 +269,12 @@ export default function LoginContent() {
                      gap: '4px'
                    }}
                    onMouseEnter={(e) => {
-                     (e.target as HTMLElement).style.background = 'rgba(102, 126, 234, 0.1)';
-                     (e.target as HTMLElement).style.color = '#764ba2';
+                     (e.target as HTMLElement).style.background = 'rgba(10, 124, 140, 0.1)';
+                     (e.target as HTMLElement).style.color = '#0A8294';
                    }}
                    onMouseLeave={(e) => {
                      (e.target as HTMLElement).style.background = 'none';
-                     (e.target as HTMLElement).style.color = '#667eea';
+                     (e.target as HTMLElement).style.color = '#0A7C8C';
                    }}
                  >
                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -284,13 +284,13 @@ export default function LoginContent() {
                  </button>
                  <Link href="/reset" style={{
                    fontSize: '14px',
-                   color: '#764ba2',
+                   color: '#0A8294',
                    textDecoration: 'none',
                    fontWeight: '500',
                    transition: 'color 0.2s ease'
                  }}
-                 onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#764ba2'}
-                 onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#667eea'}
+                 onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#0A8294'}
+                 onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#0A7C8C'}
                  >
                    Forgot your password?
                  </Link>
@@ -331,7 +331,7 @@ export default function LoginContent() {
                   color: '#64748b',
                   transition: 'color 0.2s ease'
                 }}
-                                 onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#764ba2'}
+                                 onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#0A8294'}
                  onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#64748b'}
               >
                 {showPassword ? (
@@ -369,7 +369,7 @@ export default function LoginContent() {
                    style={{
                      background: 'none',
                      border: 'none',
-                     color: '#764ba2',
+                     color: '#0A8294',
                      cursor: 'pointer',
                      fontSize: '12px',
                      fontWeight: '500',
@@ -377,7 +377,7 @@ export default function LoginContent() {
                      borderRadius: '4px',
                      transition: 'background 0.2s ease'
                    }}
-                   onMouseEnter={(e) => (e.target as HTMLElement).style.background = 'rgba(102, 126, 234, 0.1)'}
+                   onMouseEnter={(e) => (e.target as HTMLElement).style.background = 'rgba(10, 124, 140, 0.1)'}
                    onMouseLeave={(e) => (e.target as HTMLElement).style.background = 'none'}
                  >
                    Generate new
@@ -401,7 +401,7 @@ export default function LoginContent() {
                 width: '16px',
                 height: '16px',
                 marginRight: '8px',
-                accentColor: '#667eea'
+                accentColor: '#0A7C8C'
               }}
             />
             <label htmlFor="remember" style={{
@@ -419,7 +419,7 @@ export default function LoginContent() {
             style={{
               width: '100%',
               padding: '12px 20px',
-              background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+              background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
               color: 'white',
               border: 'none',
               borderRadius: '8px',
@@ -431,7 +431,7 @@ export default function LoginContent() {
             }}
                          onMouseEnter={(e) => {
                (e.target as HTMLElement).style.transform = 'translateY(-1px)';
-               (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.3)';
+               (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.3)';
              }}
              onMouseLeave={(e) => {
                (e.target as HTMLElement).style.transform = 'translateY(0)';
@@ -494,7 +494,7 @@ export default function LoginContent() {
                gap: '8px'
              }}
              onMouseEnter={(e) => {
-               (e.target as HTMLElement).style.borderColor = '#667eea';
+               (e.target as HTMLElement).style.borderColor = '#0A7C8C';
                (e.target as HTMLElement).style.background = '#f8fafc';
              }}
              onMouseLeave={(e) => {
@@ -520,13 +520,13 @@ export default function LoginContent() {
         }}>
           New to Kampaio?{' '}
           <Link href="/register" style={{
-            color: '#764ba2',
+            color: '#0A8294',
             textDecoration: 'none',
             fontWeight: '500',
             transition: 'color 0.2s ease'
           }}
-          onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#764ba2'}
-          onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#667eea'}
+          onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#0A8294'}
+          onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#0A7C8C'}
           >
             Create an account
           </Link>
@@ -579,8 +579,8 @@ export default function LoginContent() {
          /* Специфичные стили для полей ввода на странице login */
          .login-input:focus {
            outline: none !important;
-           border-color: #764ba2 !important;
-           box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.1) !important;
+           border-color: #0A8294 !important;
+           box-shadow: 0 0 0 3px rgba(10, 130, 148, 0.1) !important;
          }
          
          .login-input:focus::placeholder {

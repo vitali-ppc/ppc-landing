@@ -139,7 +139,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
 
@@ -251,13 +251,13 @@ export default function ArticleContent() {
       n: '1',
       title: 'Verify conversion tracking first',
       body: 'A misconfigured conversion action corrupts the experiment. Check for duplicate tracking and value consistency before touching bid strategy.',
-      accent: '#667eea',
+      accent: '#0A7C8C',
     },
     {
       n: '2',
       title: 'Set up the campaign experiment',
       body: 'Split traffic 50/50 between control and treatment inside Google Ads. Do not run the test on your entire spend.',
-      accent: '#764ba2',
+      accent: '#0A8294',
     },
     {
       n: '3',
@@ -294,7 +294,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Google Ads · AI &amp; Bidding
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -305,7 +305,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -333,8 +333,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -375,7 +375,7 @@ export default function ArticleContent() {
                   { n: 'Brand', label: 'or budget-capped campaigns', verdict: 'Manual CPC frequently holds or beats Smart Bidding on cost control.' },
                 ].map((s) => (
                   <div key={s.label} style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '24px 20px', textAlign: 'center' }}>
-                    <div style={{ fontSize: '36px', fontWeight: 800, lineHeight: 1, background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', marginBottom: '8px' }}>
+                    <div style={{ fontSize: '36px', fontWeight: 800, lineHeight: 1, background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', marginBottom: '8px' }}>
                       {s.n}
                     </div>
                     <div style={{ fontSize: '13px', fontWeight: 600, color: '#64748b', textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '12px' }}>{s.label}</div>
@@ -397,7 +397,7 @@ export default function ArticleContent() {
             <section id="what-changes">
               <h2 style={h2Style}>What Actually Changes Between Manual and AI Bidding</h2>
               <p style={paragraphStyle}>
-                Manual CPC bidding is a <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> where you set a fixed maximum bid per click and Google serves your ad based on that ceiling. Smart Bidding is Google&apos;s family of automated bid strategies that sets a unique bid at every auction based on real-time signals: device, location, time of day, audience membership, and query context (<a href="https://support.google.com/google-ads/answer/2979071" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help</a>).
+                Manual CPC bidding is a <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> where you set a fixed maximum bid per click and Google serves your ad based on that ceiling. Smart Bidding is Google&apos;s family of automated bid strategies that sets a unique bid at every auction based on real-time signals: device, location, time of day, audience membership, and query context (<a href="https://support.google.com/google-ads/answer/2979071" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help</a>).
               </p>
               <p style={paragraphStyle}>
                 The real difference is who sets the bid and on what signal volume. With manual CPC, you set one aggregate bid using whatever data you have in front of you. Smart Bidding reads dozens of per-auction signals you cannot observe and acts in milliseconds.
@@ -406,7 +406,7 @@ export default function ArticleContent() {
                 That tradeoff is direct: manual CPC trades data richness for full control; Smart Bidding trades control for per-auction signal access. One is not universally better, one is a better fit depending on what your account can supply.
               </p>
               <p style={paragraphStyle}>
-                For a full breakdown of the six Smart Bidding strategy options (Target CPA, Target ROAS, Maximize Conversions, <a href="/blog/maximize-conversion-value" style={{ color: '#764ba2', textDecoration: 'underline' }}>Maximize Conversion Value</a>, Enhanced CPC, and Target Impression Share), see <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>choosing the right Smart Bidding strategy</a>. For what <a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#764ba2', textDecoration: 'underline' }}>AI optimization</a> covers beyond bids, see <a href="/blog/ai-powered-ppc-optimization-complete-guide" style={linkStyle}>what AI optimization covers beyond bids</a>. This article focuses on the layer above: AI bidding or manual at all?
+                For a full breakdown of the six Smart Bidding strategy options (Target CPA, Target ROAS, Maximize Conversions, <a href="/blog/maximize-conversion-value" style={{ color: '#0A8294', textDecoration: 'underline' }}>Maximize Conversion Value</a>, Enhanced CPC, and Target Impression Share), see <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>choosing the right Smart Bidding strategy</a>. For what <a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI optimization</a> covers beyond bids, see <a href="/blog/ai-powered-ppc-optimization-complete-guide" style={linkStyle}>what AI optimization covers beyond bids</a>. This article focuses on the layer above: AI bidding or manual at all?
               </p>
             </section>
 
@@ -581,7 +581,7 @@ export default function ArticleContent() {
             <section id="how-to-test">
               <h2 style={h2Style}>How to Test One Against the Other Without Guessing</h2>
               <p style={paragraphStyle}>
-                Run a bid-strategy experiment so the data decides, not the vendor. Google Ads campaign <a href="/blog/google-ads-experiments" style={{ color: '#764ba2', textDecoration: 'underline' }}>experiments</a> split live traffic between a control (current strategy) and a treatment (the strategy you are testing), using the same campaign settings otherwise.
+                Run a bid-strategy experiment so the data decides, not the vendor. Google Ads campaign <a href="/blog/google-ads-experiments" style={{ color: '#0A8294', textDecoration: 'underline' }}>experiments</a> split live traffic between a control (current strategy) and a treatment (the strategy you are testing), using the same campaign settings otherwise.
               </p>
 
               {/* VISUAL 5: Five-step experiment card grid (2x2+1, explicit columns, no auto-fit) */}
@@ -641,7 +641,7 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -650,15 +650,15 @@ export default function ArticleContent() {
                     fontWeight: 600,
                     cursor: 'pointer',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

@@ -3,7 +3,6 @@
 import React, { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import GoogleAdsStatus from './GoogleAdsStatus'
 
 interface HeaderProps {
   variant?: 'home' | 'full'
@@ -86,41 +85,12 @@ export default function Header({ variant = 'full' }: HeaderProps) {
               textDecoration: 'none',
               color: 'inherit'
             }}>
-              <div style={{
-                position: 'relative',
-                width: '32px',
-                height: '32px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center'
-              }}>
-                <div style={{
-                  position: 'absolute',
-                  width: '100%',
-                  height: '100%',
-                  background: 'linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%) !important',
-                  borderRadius: '4px',
-                  transform: 'rotate(-5deg)',
-                  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.3)'
-                }}></div>
-                <span style={{
-                  fontSize: '20px',
-                  fontWeight: '800',
-                  background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent',
-                  backgroundClip: 'text',
-                  zIndex: 1,
-                  position: 'relative'
-                }}>K</span>
-              </div>
-              <span style={{ color: '#1e293b', fontWeight: 'bold', fontSize: '20px' }}>Kampaio</span>
+              <span className="kp-dot" aria-hidden />
+              <span className="kp-logo-text">kampaio</span>
             </Link>
           <div className="header__right">
-            <a href="https://dashboard.kampaio.com/" className="header-btn header-btn-login">Login</a>
-            <a href="https://dashboard.kampaio.com/" className="header-btn header-btn-demo">
-              Get Free
-            </a>
+            <a href="https://dashboard.kampaio.com/" className="header-btn header-btn-login">Sign in</a>
+            <a href="https://dashboard.kampaio.com/" className="header-btn header-btn-demo">Start free</a>
           </div>
         </div>
       </header>
@@ -140,35 +110,8 @@ export default function Header({ variant = 'full' }: HeaderProps) {
               color: 'inherit',
               marginRight: '40px'
             }}>
-              <div style={{
-                position: 'relative',
-                width: '32px',
-                height: '32px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center'
-              }}>
-                <div style={{
-                  position: 'absolute',
-                  width: '100%',
-                  height: '100%',
-                  background: 'linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%) !important',
-                  borderRadius: '4px',
-                  transform: 'rotate(-5deg)',
-                  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.3)'
-                }}></div>
-                <span style={{
-                  fontSize: '20px',
-                  fontWeight: '800',
-                  background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent',
-                  backgroundClip: 'text',
-                  zIndex: 1,
-                  position: 'relative'
-                }}>K</span>
-              </div>
-              <span style={{ color: '#1e293b', fontWeight: 'bold', fontSize: '20px' }}>Kampaio</span>
+              <span className="kp-dot" aria-hidden />
+              <span className="kp-logo-text">kampaio</span>
             </Link>
             <nav className="header__nav">
               <div className="industries-dropdown">
@@ -246,11 +189,8 @@ export default function Header({ variant = 'full' }: HeaderProps) {
             </nav>
           </div>
           <div className="header__right">
-            <GoogleAdsStatus className="header-google-ads-status" />
-            <a href="https://dashboard.kampaio.com/" className="header-btn header-btn-login">Login</a>
-            <a href="https://dashboard.kampaio.com/" className="header-btn header-btn-demo">
-              Get Free
-            </a>
+            <a href="https://dashboard.kampaio.com/" className="header-btn header-btn-login">Sign in</a>
+            <a href="https://dashboard.kampaio.com/" className="header-btn header-btn-demo">Start free</a>
           </div>
         </div>
         <div className="burger" id="burger" aria-label="Open menu">
@@ -272,11 +212,8 @@ export default function Header({ variant = 'full' }: HeaderProps) {
           </svg>
         </button>
         <div className="mobile-menu-buttons">
-          <GoogleAdsStatus className="mobile-google-ads-status" />
-          <a href="https://dashboard.kampaio.com/" className="mobile-btn mobile-btn-login">Login</a>
-          <a href="https://dashboard.kampaio.com/" className="mobile-btn mobile-btn-demo">
-            Get Free
-          </a>
+          <a href="https://dashboard.kampaio.com/" className="mobile-btn mobile-btn-login">Sign in</a>
+          <a href="https://dashboard.kampaio.com/" className="mobile-btn mobile-btn-demo">Start free</a>
         </div>
                           <ul className="mobile-menu-list">
            <li>

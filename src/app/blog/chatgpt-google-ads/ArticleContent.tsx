@@ -177,7 +177,7 @@ export default function ArticleContent() {
     marginBottom: '24px',
     marginTop: '56px',
   };
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const thStyle: React.CSSProperties = {
     padding: '12px 14px',
     borderBottom: '2px solid #e5e7eb',
@@ -218,7 +218,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               AI &amp; Automation
             </div>
             {/* Title */}
@@ -232,7 +232,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -259,8 +259,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -541,7 +541,7 @@ export default function ArticleContent() {
               />
 
               <p style={para}>
-                ChatGPT is free or ChatGPT Plus; purpose-built tools typically run $99 to $499+/month depending on the tool. For a DTC owner running $3-50K/month with no <a href="/blog/google-ads-without-agency" style={{ color: '#764ba2', textDecoration: 'underline' }}>in-house PPC</a> hire, this is where Kampaio fits. The Kampaio dashboard reads the live account, runs 14 automatic campaign checks, and lets you make account-safe changes yourself (turning a campaign off, changing a budget or target, adding negative keywords from the search terms report), each with a preview first and a rollback after. Not a ChatGPT replacement. The next layer, for what ChatGPT can&apos;t reach from a chat window. If you want the fuller picture of what an <a href="/blog/google-ads-ai-agent" style={linkStyle}>autonomous AI agent</a> does versus a copilot you&apos;re still driving by hand, that&apos;s a separate, deeper read.
+                ChatGPT is free or ChatGPT Plus; purpose-built tools typically run $99 to $499+/month depending on the tool. For a DTC owner running $3-50K/month with no <a href="/blog/google-ads-without-agency" style={{ color: '#0A8294', textDecoration: 'underline' }}>in-house PPC</a> hire, this is where Kampaio fits. The Kampaio dashboard reads the live account, runs 14 automatic campaign checks, and lets you make account-safe changes yourself (turning a campaign off, changing a budget or target, adding negative keywords from the search terms report), each with a preview first and a rollback after. Not a ChatGPT replacement. The next layer, for what ChatGPT can&apos;t reach from a chat window. If you want the fuller picture of what an <a href="/blog/google-ads-ai-agent" style={linkStyle}>autonomous AI agent</a> does versus a copilot you&apos;re still driving by hand, that&apos;s a separate, deeper read.
               </p>
               <p style={para}>
                 Optmyzr and Madgicx are recommendation engines starting around $499/month; they surface suggestions for a human to apply. In the Kampaio dashboard you make the change yourself, with a preview before it applies and a log entry after it, across every account you manage. ChatGPT does neither with your live data. See the full <a href="/pricing" style={linkStyle}>pricing breakdown</a> if you want the plan detail.
@@ -557,13 +557,13 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   className="btn"
-                  style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
+                  style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >
@@ -580,7 +580,7 @@ export default function ArticleContent() {
               <p style={para}>It can draft pieces (copy, keyword lists, ad-group structure), but can&apos;t safely assemble and launch a live campaign without account data or conversion history.</p>
 
               <h3 style={{ fontSize: '20px', fontWeight: 700, color: '#1e293b', marginTop: '28px', marginBottom: '12px' }}>Which AI is best for Google Ads?</h3>
-              <p style={para}>Depends on the task. ChatGPT is strong for copy and ideation; purpose-built <a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: '#764ba2', textDecoration: 'underline' }}>PPC tools</a> connected to your account are better for bid and structural decisions needing live data.</p>
+              <p style={para}>Depends on the task. ChatGPT is strong for copy and ideation; purpose-built <a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: '#0A8294', textDecoration: 'underline' }}>PPC tools</a> connected to your account are better for bid and structural decisions needing live data.</p>
 
               <h3 style={{ fontSize: '20px', fontWeight: 700, color: '#1e293b', marginTop: '28px', marginBottom: '12px' }}>Is it safe to use ChatGPT to manage my Google Ads account?</h3>
               <p style={para}>Not on its own. No default account connection means no real performance visibility and no safe way to make a change. Draft with it, apply changes yourself.</p>

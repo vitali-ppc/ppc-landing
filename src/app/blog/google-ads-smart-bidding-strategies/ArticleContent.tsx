@@ -139,7 +139,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
 
@@ -226,7 +226,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Google Ads · Bid Strategy
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -237,7 +237,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -265,8 +265,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -288,7 +288,7 @@ export default function ArticleContent() {
             {/* Intro */}
             <section id="intro">
               <p style={paragraphStyle}>
-                Smart Bidding is Google's auction-time AI that adjusts bids for every individual query using conversion signals. Four official strategies qualify as Smart Bidding: Target CPA, Target ROAS, Maximize Conversions, Maximize Conversion Value. The right choice depends on your campaign goal and conversion volume, not on which <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> sounds most advanced.
+                Smart Bidding is Google's auction-time AI that adjusts bids for every individual query using conversion signals. Four official strategies qualify as Smart Bidding: Target CPA, Target ROAS, Maximize Conversions, Maximize Conversion Value. The right choice depends on your campaign goal and conversion volume, not on which <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> sounds most advanced.
               </p>
             </section>
 
@@ -307,7 +307,7 @@ export default function ArticleContent() {
                   { n: '50', label: 'Conversions / 30 days: the floor Target ROAS specifically needs' },
                 ].map((s) => (
                   <div key={s.label} style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '24px 20px', textAlign: 'center' }}>
-                    <div style={{ fontSize: '40px', fontWeight: 800, lineHeight: 1, background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', marginBottom: '12px' }}>
+                    <div style={{ fontSize: '40px', fontWeight: 800, lineHeight: 1, background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', marginBottom: '12px' }}>
                       {s.n}
                     </div>
                     <div style={{ fontSize: '14px', color: '#64748b', lineHeight: 1.5 }}>{s.label}</div>
@@ -422,7 +422,7 @@ export default function ArticleContent() {
   <line x1="70" y1="200" x2="600" y2="200" stroke="#cbd5e1" stroke-width="1.5"/>
   <text x="70" y="232" fill="#64748b" font-size="14" font-weight="600">tROAS 350%</text>
   <text x="430" y="232" fill="#64748b" font-size="14" font-weight="600">tROAS 500%</text>
-  <rect x="90" y="40" width="120" height="160" rx="6" fill="#667eea"/>
+  <rect x="90" y="40" width="120" height="160" rx="6" fill="#0A7C8C"/>
   <text x="150" y="30" fill="#1e293b" font-size="15" font-weight="700" text-anchor="middle">47 conv</text>
   <text x="150" y="125" fill="#ffffff" font-size="13" font-weight="600" text-anchor="middle">Monthly</text>
   <text x="150" y="143" fill="#ffffff" font-size="13" font-weight="600" text-anchor="middle">conversions</text>
@@ -513,13 +513,13 @@ export default function ArticleContent() {
                     q: 'Q1',
                     title: 'What does success look like?',
                     body: 'More conversions at any cost = Maximize Conversions. Conversions at a defined cost = Target CPA. More revenue at any efficiency = Maximize Conversion Value. Revenue at a defined ROAS = Target ROAS. Traffic / data gathering = Maximize Clicks. Brand visibility = Target Impression Share.',
-                    accent: '#667eea',
+                    accent: '#0A7C8C',
                   },
                   {
                     q: 'Q2',
                     title: 'Reliable conversion values?',
                     body: 'If no, Target ROAS and Maximize Conversion Value are out. Value strategies on bad input produce bad output. Fix value tracking before considering either one.',
-                    accent: '#764ba2',
+                    accent: '#0A8294',
                   },
                   {
                     q: 'Q3',
@@ -537,7 +537,7 @@ export default function ArticleContent() {
               </div>
 
               <p style={paragraphStyle}>
-                Automation does not replace a clear objective. The algorithm optimizes toward whatever target you give it, literally. Fix the input before touching the strategy. For a broader view of how bidding fits into account-level <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization</a>, the <a href="/blog/ai-powered-ppc-optimization-complete-guide" style={linkStyle}>complete guide to Google Ads optimization</a> covers the full diagnostic chain.
+                Automation does not replace a clear objective. The algorithm optimizes toward whatever target you give it, literally. Fix the input before touching the strategy. For a broader view of how bidding fits into account-level <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization</a>, the <a href="/blog/ai-powered-ppc-optimization-complete-guide" style={linkStyle}>complete guide to Google Ads optimization</a> covers the full diagnostic chain.
               </p>
             </section>
 
@@ -586,7 +586,7 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -595,15 +595,15 @@ export default function ArticleContent() {
                     fontWeight: 600,
                     cursor: 'pointer',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

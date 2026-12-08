@@ -65,7 +65,7 @@ export default function BlogPage() {
   return (
     <div style={{
       minHeight: '100vh',
-      background: 'linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%)'
+      background: '#F6F8FB'
     }}>
       <script
         type="application/ld+json"
@@ -75,30 +75,40 @@ export default function BlogPage() {
       
       {/* Hero Section */}
       <div style={{
-        background: 'white',
-        padding: '80px 0 60px',
-        textAlign: 'center'
+        background: 'transparent',
+        padding: '128px 0 40px',
+        textAlign: 'left',
+        borderBottom: '1px solid #E7ECF3'
       }}>
         <div style={{
-          maxWidth: '1200px',
+          maxWidth: '1140px',
           margin: '0 auto',
           padding: '0 24px'
         }}>
+          <div style={{
+            fontFamily: 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace',
+            fontSize: '13px',
+            letterSpacing: '.08em',
+            textTransform: 'uppercase',
+            color: '#0A7C8C',
+            marginBottom: '16px'
+          }}>Kampaio blog</div>
           <h1 style={{
-            fontSize: 'clamp(36px, 5vw, 56px)',
+            fontSize: 'clamp(34px, 4.4vw, 52px)',
             fontWeight: '800',
-            color: '#1e293b',
-            marginBottom: '20px',
-            lineHeight: '1.2'
+            color: '#0D1320',
+            marginBottom: '16px',
+            lineHeight: '1.08',
+            letterSpacing: '-0.03em',
+            maxWidth: '820px'
           }}>
             Expert Insights from PPC Professionals
           </h1>
           <p style={{
-            fontSize: '20px',
-            color: '#64748b',
-            marginBottom: '40px',
-            maxWidth: '600px',
-            margin: '0 auto 40px',
+            fontSize: '18px',
+            color: '#5B6979',
+            maxWidth: '620px',
+            margin: '0 0 32px',
             lineHeight: '1.6'
           }}>
             Stay ahead with proven strategies, AI-powered insights, and industry best practices
@@ -106,30 +116,33 @@ export default function BlogPage() {
           
           {/* Search Bar */}
           <div style={{
-            maxWidth: '500px',
-            margin: '0 auto 40px',
+            maxWidth: '460px',
+            margin: '0 0 24px',
             position: 'relative'
           }}>
             <input
               type="text"
+              className="kp-search"
+              aria-label="Search articles"
               placeholder="Search articles..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               style={{
                 width: '100%',
-                padding: '16px 20px',
-                borderRadius: '12px',
-                border: '1px solid #e2e8f0',
-                fontSize: '16px',
+                padding: '13px 16px',
+                borderRadius: '10px',
+                border: '1px solid #DCE3ED',
+                background: '#FFFFFF',
+                fontSize: '15px',
                 outline: 'none',
                 transition: 'all 0.3s ease'
               }}
               onFocus={(e) => {
-                e.target.style.borderColor = '#667eea';
-                e.target.style.boxShadow = '0 0 0 3px rgba(102, 126, 234, 0.1)';
+                e.target.style.borderColor = '#0A7C8C';
+                e.target.style.boxShadow = '0 0 0 3px rgba(10, 124, 140, 0.1)';
               }}
               onBlur={(e) => {
-                e.target.style.borderColor = '#e2e8f0';
+                e.target.style.borderColor = '#DCE3ED';
                 e.target.style.boxShadow = 'none';
               }}
             />
@@ -138,8 +151,8 @@ export default function BlogPage() {
           {/* Category Filters */}
           <div style={{
             display: 'flex',
-            gap: '12px',
-            justifyContent: 'center',
+            gap: '8px',
+            justifyContent: 'flex-start',
             flexWrap: 'wrap'
           }}>
             {categories.map((category) => (
@@ -147,31 +160,26 @@ export default function BlogPage() {
                 key={category.id}
                 onClick={() => setSelectedCategory(category.id)}
                 style={{
-                  padding: '10px 20px',
-                  borderRadius: '20px',
-                  border: 'none',
-                  background: selectedCategory === category.id 
-                    ? 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)'
-                    : 'white',
-                  color: selectedCategory === category.id ? 'white' : '#64748b',
+                  padding: '8px 14px',
+                  borderRadius: '999px',
+                  border: selectedCategory === category.id ? '1px solid #0A7C8C' : '1px solid #DCE3ED',
+                  background: selectedCategory === category.id ? '#0A7C8C' : '#FFFFFF',
+                  color: selectedCategory === category.id ? '#FFFFFF' : '#37445A',
                   fontSize: '14px',
                   fontWeight: '600',
                   cursor: 'pointer',
-                  transition: 'all 0.3s ease',
-                  boxShadow: selectedCategory === category.id 
-                    ? '0 4px 12px rgba(102, 126, 234, 0.3)'
-                    : '0 2px 8px rgba(0,0,0,0.1)'
+                  transition: 'border-color .15s, color .15s'
                 }}
                 onMouseEnter={(e) => {
                   if (selectedCategory !== category.id) {
-                    e.currentTarget.style.transform = 'translateY(-2px)';
-                    e.currentTarget.style.boxShadow = '0 4px 12px rgba(0,0,0,0.15)';
+                    e.currentTarget.style.borderColor = '#0A7C8C';
+                    e.currentTarget.style.color = '#0A7C8C';
                   }
                 }}
                 onMouseLeave={(e) => {
                   if (selectedCategory !== category.id) {
-                    e.currentTarget.style.transform = 'translateY(0)';
-                    e.currentTarget.style.boxShadow = '0 2px 8px rgba(0,0,0,0.1)';
+                    e.currentTarget.style.borderColor = '#DCE3ED';
+                    e.currentTarget.style.color = '#37445A';
                   }
                 }}
               >
@@ -186,17 +194,18 @@ export default function BlogPage() {
       <div
         className="blog-grid"
         style={{
-          maxWidth: '1200px',
+          maxWidth: '1140px',
           margin: '0 auto',
-          padding: '0 24px 80px'
+          padding: '40px 24px 80px'
         }}
       >
         <h2 style={{
-          fontSize: '24px',
+          fontSize: '20px',
           fontWeight: '700',
-          color: '#1e293b',
-          marginBottom: '32px',
-          textAlign: 'center'
+          color: '#0D1320',
+          marginBottom: '24px',
+          textAlign: 'left',
+          letterSpacing: '-0.01em'
         }}>
           Latest Articles
         </h2>
@@ -204,19 +213,19 @@ export default function BlogPage() {
           <div style={{
             textAlign: 'center',
             padding: '60px 0',
-            color: '#64748b'
+            color: '#5B6979'
           }}>
             <p style={{ fontSize: '18px', marginBottom: '16px' }}>No articles found</p>
             <p>Try adjusting your search or filter criteria</p>
           </div>
         ) : (
           <div
-            className="blog-grid"
+            className="blog-grid kp-blog-cards"
             style={{
               display: 'grid',
               gridTemplateColumns: 'repeat(3, 1fr)',
-              gap: '32px',
-              justifyItems: 'center'
+              gap: '24px',
+              justifyItems: 'stretch'
             }}
           >
             {filteredPosts.map((post) => (
@@ -224,21 +233,23 @@ export default function BlogPage() {
                 key={post.id}
                 style={{
                   width: '100%',
-                  maxWidth: '370px',
-                  background: 'white',
-                  borderRadius: '16px',
+                  background: '#FFFFFF',
+                  borderRadius: '14px',
                   overflow: 'hidden',
-                  boxShadow: '0 10px 30px rgba(0,0,0,0.1)',
-                  transition: 'all 0.3s ease',
+                  border: '1px solid #E7ECF3',
+                  boxShadow: '0 1px 2px rgba(13, 19, 32, 0.04)',
+                  transition: 'transform .15s, border-color .15s, box-shadow .15s',
                   cursor: 'pointer'
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.transform = 'translateY(-8px)';
-                  e.currentTarget.style.boxShadow = '0 20px 40px rgba(0,0,0,0.15)';
+                  e.currentTarget.style.transform = 'translateY(-2px)';
+                  e.currentTarget.style.borderColor = '#9FCFD6';
+                  e.currentTarget.style.boxShadow = '0 12px 28px -16px rgba(13, 19, 32, 0.25)';
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.transform = 'translateY(0)';
-                  e.currentTarget.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
+                  e.currentTarget.style.borderColor = '#E7ECF3';
+                  e.currentTarget.style.boxShadow = '0 1px 2px rgba(13, 19, 32, 0.04)';
                 }}
                 onClick={() => {
                   if (post.slug) {
@@ -257,7 +268,7 @@ export default function BlogPage() {
                     width: '100%',
                     height: 'auto',
                     aspectRatio: '1200 / 630',
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                   }}
                 />
                 <div style={{ padding: '24px' }}>
@@ -268,35 +279,38 @@ export default function BlogPage() {
                     marginBottom: '12px'
                   }}>
                     <span style={{
-                      background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-                      color: 'white',
-                      padding: '4px 8px',
-                      borderRadius: '8px',
+                      background: '#ECF5F6',
+                      color: '#075E6A',
+                      padding: '3px 8px',
+                      borderRadius: '6px',
+                      fontFamily: 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace',
                       fontSize: '11px',
                       fontWeight: '600',
+                      letterSpacing: '.04em',
                       textTransform: 'uppercase'
                     }}>
                       {categories.find(c => c.id === post.category)?.name}
                     </span>
                     <span style={{
-                      color: '#64748b',
+                      color: '#5B6979',
                       fontSize: '12px'
                     }}>
                       {post.readTime}
                     </span>
                   </div>
                   <h3 style={{
-                    fontSize: '20px',
+                    fontSize: '19px',
                     fontWeight: '700',
-                    color: '#1e293b',
-                    marginBottom: '12px',
-                    lineHeight: '1.4'
+                    color: '#0D1320',
+                    marginBottom: '10px',
+                    lineHeight: '1.35',
+                    letterSpacing: '-0.01em'
                   }}>
                     {post.title}
                   </h3>
                   <p style={{
                     fontSize: '14px',
-                    color: '#64748b',
+                    color: '#5B6979',
                     lineHeight: '1.6',
                     marginBottom: '16px'
                   }}>
@@ -307,7 +321,7 @@ export default function BlogPage() {
                     alignItems: 'center',
                     justifyContent: 'space-between',
                     fontSize: '12px',
-                    color: '#64748b'
+                    color: '#5B6979'
                   }}>
                     <span>{post.author}</span>
                     <span>

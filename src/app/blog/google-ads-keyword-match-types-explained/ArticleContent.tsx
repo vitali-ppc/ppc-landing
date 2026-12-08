@@ -155,14 +155,14 @@ export default function ArticleContent() {
   const h2Style = { fontSize: '32px', fontWeight: 700 as const, color: '#1e293b', marginBottom: '24px', marginTop: '48px', lineHeight: '1.3' };
   const h3Style = { fontSize: '24px', fontWeight: 700 as const, color: '#1e293b', marginBottom: '16px', marginTop: '40px', lineHeight: '1.3' };
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' };
 
   // VISUAL 1: Inline SVG horizontal timeline of 2019-2022 match-type changes
   const timelineSvg = `
 <svg viewBox="0 0 880 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Timeline of Google Ads match type changes 2014 to 2022">
   <defs>
     <linearGradient id="trackGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#667eea"/>
+      <stop offset="0%" stop-color="#0A7C8C"/>
       <stop offset="100%" stop-color="#a855f7"/>
     </linearGradient>
   </defs>
@@ -172,7 +172,7 @@ export default function ArticleContent() {
   <line x1="60" y1="150" x2="820" y2="150" stroke="url(#trackGrad)" stroke-width="6" stroke-linecap="round"/>
 
   <g>
-    <circle cx="100" cy="150" r="14" fill="#667eea" stroke="white" stroke-width="3"/>
+    <circle cx="100" cy="150" r="14" fill="#0A7C8C" stroke="white" stroke-width="3"/>
     <text x="100" y="110" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="14" font-weight="700" fill="#1e293b">2014</text>
     <text x="100" y="195" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="13" fill="#475569">Misspellings</text>
     <text x="100" y="212" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="13" fill="#475569">and plurals</text>
@@ -188,7 +188,7 @@ export default function ArticleContent() {
   </g>
 
   <g>
-    <circle cx="500" cy="150" r="14" fill="#8b5cf6" stroke="white" stroke-width="3"/>
+    <circle cx="500" cy="150" r="14" fill="#0A7C8C" stroke="white" stroke-width="3"/>
     <text x="500" y="110" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="14" font-weight="700" fill="#1e293b">Feb 2021</text>
     <text x="500" y="195" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="13" fill="#475569">BMM deprecated</text>
     <text x="500" y="212" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="13" fill="#475569">Phrase absorbs</text>
@@ -289,7 +289,7 @@ export default function ArticleContent() {
         </div>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Google Ads &middot; Keyword Match Types
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: '800', color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -300,7 +300,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>

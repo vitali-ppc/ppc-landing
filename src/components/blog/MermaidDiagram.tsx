@@ -62,15 +62,15 @@ export default function MermaidDiagram({ chart, caption }: MermaidDiagramProps) 
             theme: 'base',
             themeVariables: {
               // B6 brand colors
-              primaryColor: '#667eea',
+              primaryColor: '#0A7C8C',
               primaryTextColor: '#1e293b',
-              primaryBorderColor: '#764ba2',
+              primaryBorderColor: '#0A8294',
               lineColor: '#64748b',
               secondaryColor: '#f8fafc',
               tertiaryColor: '#e2e8f0',
               background: '#ffffff',
-              mainBkg: '#eef2ff',
-              secondBkg: '#f5f3ff',
+              mainBkg: '#ECF5F6',
+              secondBkg: '#ECF5F6',
               fontFamily: 'system-ui, -apple-system, sans-serif',
               fontSize: '15px',
             },
@@ -189,7 +189,7 @@ export default function MermaidDiagram({ chart, caption }: MermaidDiagramProps) 
         onMouseEnter={(e) => {
           if (svg) {
             (e.currentTarget as HTMLElement).style.boxShadow =
-              '0 6px 20px rgba(102, 126, 234, 0.12)';
+              '0 6px 20px rgba(10, 124, 140, 0.12)';
             (e.currentTarget as HTMLElement).style.borderColor = '#cbd5e1';
           }
         }}

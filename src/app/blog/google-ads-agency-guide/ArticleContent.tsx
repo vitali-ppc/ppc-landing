@@ -165,7 +165,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
   const listStyle: React.CSSProperties = { fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '32px' };
@@ -243,7 +243,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Strategy &middot; Google Ads Agencies
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -254,7 +254,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -282,8 +282,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -386,7 +386,7 @@ export default function ArticleContent() {
                 One structural reality: a single account manager often oversees 10-20 client accounts, so a small account rarely gets the senior strategist. Fit matters more than the headline rate.
               </p>
               <p style={paragraphStyle}>
-                For the full numbers, read <a href="/blog/google-ads-agency-pricing" style={linkStyle}>the full breakdown of Google Ads agency pricing</a> and what <a href="/blog/ppc-management" style={{ color: '#764ba2', textDecoration: 'underline' }}>PPC management</a> actually costs.
+                For the full numbers, read <a href="/blog/google-ads-agency-pricing" style={linkStyle}>the full breakdown of Google Ads agency pricing</a> and what <a href="/blog/ppc-management" style={{ color: '#0A8294', textDecoration: 'underline' }}>PPC management</a> actually costs.
               </p>
             </section>
 
@@ -476,7 +476,7 @@ export default function ArticleContent() {
                 <strong>DIY</strong> is good under roughly $3,000/month with time to learn Smart Bidding and Target ROAS; bad with zero spare hours or real compliance risk.
               </p>
               <p style={paragraphStyle}>
-                <strong>Software</strong> splits into recommendation tools (Optmyzr, WordStream, Adzooma) that surface suggestions you still execute by hand, and self-serve <a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: '#764ba2', textDecoration: 'underline' }}>AI tools</a> that execute changes directly. The Kampaio dashboard sits between the two: it flags problems with 14 automatic campaign checks, and you make each change from it with a preview first and a rollback after. Good for the $3-20K/mo band if you want agency-level optimization without the retainer; bad if you want zero involvement whatsoever.
+                <strong>Software</strong> splits into recommendation tools (Optmyzr, WordStream, Adzooma) that surface suggestions you still execute by hand, and self-serve <a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI tools</a> that execute changes directly. The Kampaio dashboard sits between the two: it flags problems with 14 automatic campaign checks, and you make each change from it with a preview first and a rollback after. Good for the $3-20K/mo band if you want agency-level optimization without the retainer; bad if you want zero involvement whatsoever.
               </p>
               <p style={paragraphStyle}>
                 <strong>Consultant</strong> is good for senior, part-time or project-based expertise, typically $75-200/hour; bad if you need bench depth across channels or after-hours coverage.
@@ -564,7 +564,7 @@ export default function ArticleContent() {
             <section id="software-alternative">
               <h2 style={h2Style}>The Software Alternative: Running Google Ads Without an Agency</h2>
               <p style={paragraphStyle}>
-                Self-serve PPC software now does much of what an agency does, bid and budget optimization, <a href="/blog/google-ads-negative-keywords" style={{ color: '#764ba2', textDecoration: 'underline' }}>negative keywords</a>, creative, alerts, at a fraction of the cost, while you keep full control and account ownership. It is the fastest-growing path for the $3-20K/mo band.
+                Self-serve PPC software now does much of what an agency does, bid and budget optimization, <a href="/blog/google-ads-negative-keywords" style={{ color: '#0A8294', textDecoration: 'underline' }}>negative keywords</a>, creative, alerts, at a fraction of the cost, while you keep full control and account ownership. It is the fastest-growing path for the $3-20K/mo band.
               </p>
               <p style={paragraphStyle}>
                 The Kampaio dashboard is free during early access, against an agency retainer of $1,000-5,000/month. It puts every account you manage on one screen, runs 14 automatic campaign checks (spend with no conversions, impressions lost to budget, ROAS below target and more), and lets you make each change yourself with a preview first and a rollback after. Real limit worth naming: it does not run the account for you, so it still assumes you spend a little time each week acting on what it flags, and it does not replace strategy for very large or multi-channel accounts. For the strategy layer, read <a href="/blog/google-ads-optimization" style={linkStyle}>how Google Ads optimization actually works</a>.
@@ -612,7 +612,7 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -621,15 +621,15 @@ export default function ArticleContent() {
                     fontWeight: 600,
                     cursor: 'pointer',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

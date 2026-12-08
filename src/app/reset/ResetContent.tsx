@@ -135,7 +135,7 @@ export default function ResetContent() {
                 <span style={{
                   fontSize: '20px',
                   fontWeight: '800',
-                  background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                  background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                   backgroundClip: 'text',
@@ -220,7 +220,7 @@ export default function ResetContent() {
                 padding: '12px 20px',
                 background: isLoading 
                   ? 'linear-gradient(135deg, #94a3b8 0%, #64748b 100%)'
-                  : 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                  : 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                 color: 'white',
                 border: 'none',
                 borderRadius: '8px',
@@ -235,7 +235,7 @@ export default function ResetContent() {
               onMouseEnter={(e) => {
                 if (!isLoading) {
                   (e.target as HTMLElement).style.transform = 'translateY(-1px)';
-                  (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.3)';
+                  (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.3)';
                 }
               }}
               onMouseLeave={(e) => {
@@ -269,7 +269,7 @@ export default function ResetContent() {
             <div style={{
               width: '64px',
               height: '64px',
-              background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+              background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
               borderRadius: '50%',
               display: 'flex',
               alignItems: 'center',
@@ -294,7 +294,7 @@ export default function ResetContent() {
               lineHeight: '1.5',
               marginBottom: '24px'
             }}>
-              We've sent a password reset link to <strong style={{ color: '#764ba2' }}>{email}</strong>
+              We've sent a password reset link to <strong style={{ color: '#0A8294' }}>{email}</strong>
             </p>
             <p style={{
               fontSize: '14px',
@@ -311,7 +311,7 @@ export default function ResetContent() {
               style={{
                 width: '100%',
                 padding: '12px 20px',
-                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                 color: 'white',
                 border: 'none',
                 borderRadius: '8px',
@@ -323,7 +323,7 @@ export default function ResetContent() {
               }}
               onMouseEnter={(e) => {
                 (e.target as HTMLElement).style.transform = 'translateY(-1px)';
-                (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.3)';
+                (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.3)';
               }}
               onMouseLeave={(e) => {
                 (e.target as HTMLElement).style.transform = 'translateY(0)';
@@ -342,13 +342,13 @@ export default function ResetContent() {
         }}>
           <Link href="/login" style={{
             fontSize: '14px',
-            color: '#764ba2',
+            color: '#0A8294',
             textDecoration: 'none',
             fontWeight: '500',
             transition: 'color 0.2s ease'
           }}
-          onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#764ba2'}
-          onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#667eea'}
+          onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#0A8294'}
+          onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#0A7C8C'}
           >
             Return to sign in
           </Link>
@@ -362,13 +362,13 @@ export default function ResetContent() {
         }}>
           New to Kampaio?{' '}
           <Link href="/chat" style={{
-            color: '#764ba2',
+            color: '#0A8294',
             textDecoration: 'none',
             fontWeight: '500',
             transition: 'color 0.2s ease'
           }}
-          onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#764ba2'}
-          onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#667eea'}
+          onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#0A8294'}
+          onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#0A7C8C'}
           >
             Create account
           </Link>
@@ -421,8 +421,8 @@ export default function ResetContent() {
         /* Специфичные стили для полей ввода на странице reset */
         .reset-input:focus {
           outline: none !important;
-          border-color: #764ba2 !important;
-          box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.1) !important;
+          border-color: #0A8294 !important;
+          box-shadow: 0 0 0 3px rgba(10, 130, 148, 0.1) !important;
         }
         
         .reset-input:focus::placeholder {

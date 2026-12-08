@@ -165,7 +165,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Google Ads · Strategy
             </div>
             {/* Title */}
@@ -179,7 +179,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -206,8 +206,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -253,7 +253,7 @@ export default function ArticleContent() {
                 <strong>Cost.</strong> Agencies charge $1-3K/month or 10-20% of ad spend. For an SMB spending $5K/month on ads, a $1.5K agency fee means 30% of your total budget goes to management instead of advertising. You&apos;re spending $6,500 to deploy $5,000. That math stops working fast.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Attention.</strong> Small accounts with $3-10K monthly spend are the agency&apos;s lowest priority. You get assigned to a junior account manager handling 15 other accounts. They apply templated strategies and check in once a month. When your <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#764ba2', textDecoration: 'underline' }}>ROAS drops</a> 40% in week two, you find out in week four via PDF report. By then you&apos;ve burned through a week&apos;s budget on broken campaigns.
+                <strong>Attention.</strong> Small accounts with $3-10K monthly spend are the agency&apos;s lowest priority. You get assigned to a junior account manager handling 15 other accounts. They apply templated strategies and check in once a month. When your <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#0A8294', textDecoration: 'underline' }}>ROAS drops</a> 40% in week two, you find out in week four via PDF report. By then you&apos;ve burned through a week&apos;s budget on broken campaigns.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 <strong>Opacity.</strong> Many SMB owners can&apos;t explain what their agency actually does between monthly reports. The deck shows graphs and percentages, but you can&apos;t act on it. You don&apos;t see the search terms report, the bid changes, or the budget allocation decisions. You&apos;re paying for a black box with a dashboard on top.
@@ -262,7 +262,7 @@ export default function ArticleContent() {
                 This is structural economics, not agency malice. Agency minimums of $2-5K exist to cover labor costs. A skilled PPC specialist billing $75/hour internally needs to generate at least $2K/month to break even after overhead. Small accounts simply don&apos;t get the attention their budgets deserve. The unit economics don&apos;t work.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                If you&apos;re reading this because something feels off but you can&apos;t put a number on it, run the structured audit in <a href="/blog/signs-you-need-to-fire-your-ppc-agency" style={{ color: '#764ba2', textDecoration: 'underline' }}>signs you need to fire your PPC agency</a> first. It scores the relationship across reporting, response time, and search-term hygiene so you decide based on evidence, not vibes.
+                If you&apos;re reading this because something feels off but you can&apos;t put a number on it, run the structured audit in <a href="/blog/signs-you-need-to-fire-your-ppc-agency" style={{ color: '#0A8294', textDecoration: 'underline' }}>signs you need to fire your PPC agency</a> first. It scores the relationship across reporting, response time, and search-term hygiene so you decide based on evidence, not vibes.
               </p>
             </section>
 
@@ -275,10 +275,10 @@ export default function ArticleContent() {
                 If you&apos;re going solo, you need to own all six of these tasks or automate the hard ones.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>1. Keyword research and <a href="/blog/google-ads-negative-keywords" style={{ color: '#764ba2', textDecoration: 'underline' }}>negative keywords</a>.</strong> Initial setup plus ongoing refinement. An agency starts with 200-500 seed keywords, structures them into ad groups, then reviews search terms weekly to add 10-30 negatives per campaign. Difficulty: medium. Time: 2-3 hours/week for a $10K account.
+                <strong>1. Keyword research and <a href="/blog/google-ads-negative-keywords" style={{ color: '#0A8294', textDecoration: 'underline' }}>negative keywords</a>.</strong> Initial setup plus ongoing refinement. An agency starts with 200-500 seed keywords, structures them into ad groups, then reviews search terms weekly to add 10-30 negatives per campaign. Difficulty: medium. Time: 2-3 hours/week for a $10K account.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>2. Bid management and budget allocation.</strong> The hardest and most time-consuming task. For a campaign with 8 ad groups and 150 keywords, you&apos;re adjusting bids 2-3 times per week based on CPC changes, conversion rate shifts, and impression share. Difficulty: high. Time: 5-8 hours/week manually, or 20 minutes/week if you trust Smart Bidding with proper conversion volume (<a href="https://support.google.com/google-ads/answer/10724817" style={{ color: '#764ba2', textDecoration: 'underline' }}>you need 30+ conversions/month for the algorithm to work</a>).
+                <strong>2. Bid management and budget allocation.</strong> The hardest and most time-consuming task. For a campaign with 8 ad groups and 150 keywords, you&apos;re adjusting bids 2-3 times per week based on CPC changes, conversion rate shifts, and impression share. Difficulty: high. Time: 5-8 hours/week manually, or 20 minutes/week if you trust Smart Bidding with proper conversion volume (<a href="https://support.google.com/google-ads/answer/10724817" style={{ color: '#0A8294', textDecoration: 'underline' }}>you need 30+ conversions/month for the algorithm to work</a>).
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 <strong>3. Ad copy testing.</strong> RSAs need 10-15 headline and description variants rotating. Agencies test 2-3 new variants monthly, pause underperformers, scale winners. Difficulty: low to medium. Time: 1-2 hours/month.
@@ -290,7 +290,7 @@ export default function ArticleContent() {
                 <strong>5. Campaign structure and audience targeting.</strong> Separating Brand, Competitor, Generic, and Long-tail campaigns. Layering audiences for bid adjustments. Setting up Performance Max with proper audience signals. Difficulty: medium at setup, low maintenance. Time: 4-8 hours initial, 1 hour/month ongoing.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>6. Reporting and performance tracking.</strong> Weekly dashboard updates, monthly deep dives, <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#764ba2', textDecoration: 'underline' }}>conversion tracking</a> audits. Difficulty: easy with tools. Time: 2-3 hours/month.
+                <strong>6. Reporting and performance tracking.</strong> Weekly dashboard updates, monthly deep dives, <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#0A8294', textDecoration: 'underline' }}>conversion tracking</a> audits. Difficulty: easy with tools. Time: 2-3 hours/month.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 Add it up: manual DIY at $10K spend takes 8-12 hours per week. That&apos;s 35-50 hours per month. If your time is worth $50/hour, you&apos;re paying yourself $1,750-2,500/month in opportunity cost. Suddenly agencies start to look reasonable. Or you automate the grunt work and keep only the strategic decisions.
@@ -321,28 +321,28 @@ flowchart TD
   Q3 -->|No| Sc3[Scenario 3: Tool-assisted<br/>Smart Bidding + tool + 3-5h/week review]
   Q2 -->|No - over 20K| Agency[Keep or hire agency<br/>Complexity justifies cost]
 
-  style Sc1 fill:#eef2ff,stroke:#667eea,stroke-width:2px
-  style Sc2 fill:#eef2ff,stroke:#667eea,stroke-width:2px
-  style Sc3 fill:#f5f3ff,stroke:#764ba2,stroke-width:3px
+  style Sc1 fill:#ECF5F6,stroke:#0A7C8C,stroke-width:2px
+  style Sc2 fill:#ECF5F6,stroke:#0A7C8C,stroke-width:2px
+  style Sc3 fill:#ECF5F6,stroke:#0A8294,stroke-width:3px
   style Agency fill:#fef3c7,stroke:#f59e0b,stroke-width:2px
                 `}
                 caption="When DIY works: pick your scenario by monthly spend and PPC experience"
               />
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Scenario 1: Low spend, simple structure.</strong> You&apos;re running 1-3 campaigns, spending under $5K/month, targeting local customers or a narrow niche. Campaign structure is straightforward (one Brand campaign, one Generic Search campaign). You can learn the fundamentals in 2-3 weeks using <a href="https://skillshop.withgoogle.com/" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Skillshop certifications</a> and YouTube tutorials. Maintenance is 3-5 hours/week. At this scale, the agency minimum ($1-1.5K/month) costs 20-30% of your ad budget. DIY saves real money.
+                <strong>Scenario 1: Low spend, simple structure.</strong> You&apos;re running 1-3 campaigns, spending under $5K/month, targeting local customers or a narrow niche. Campaign structure is straightforward (one Brand campaign, one Generic Search campaign). You can learn the fundamentals in 2-3 weeks using <a href="https://skillshop.withgoogle.com/" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Skillshop certifications</a> and YouTube tutorials. Maintenance is 3-5 hours/week. At this scale, the agency minimum ($1-1.5K/month) costs 20-30% of your ad budget. DIY saves real money.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Scenario 2: You have PPC experience.</strong> You ran campaigns at a previous company, understand <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={{ color: '#764ba2', textDecoration: 'underline' }}>Quality Score</a>, know the difference between Target CPA and Target ROAS, and can read the auction insights report. You don&apos;t need training. You need efficiency. A tool handles bid updates and negative keyword mining while you make strategic decisions: budget allocation, new campaign launches, landing page tests.
+                <strong>Scenario 2: You have PPC experience.</strong> You ran campaigns at a previous company, understand <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={{ color: '#0A8294', textDecoration: 'underline' }}>Quality Score</a>, know the difference between Target CPA and Target ROAS, and can read the auction insights report. You don&apos;t need training. You need efficiency. A tool handles bid updates and negative keyword mining while you make strategic decisions: budget allocation, new campaign launches, landing page tests.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Scenario 3: You use automation tools.</strong> Smart Bidding handles bids (if you have 30+ conversions/month), and a management tool handles <a href="/blog/google-ads-not-spending-full-budget" style={{ color: '#764ba2', textDecoration: 'underline' }}>budget pacing</a>, negative keyword suggestions, and <a href="/blog/google-ads-anomaly-detection" style={{ color: '#764ba2', textDecoration: 'underline' }}>anomaly detection</a>. You spend 3-5 hours/week reviewing what the tools flag and deciding on changes. You&apos;re not doing every check manually. You&apos;re reviewing tool output instead of managing a human team.
+                <strong>Scenario 3: You use automation tools.</strong> Smart Bidding handles bids (if you have 30+ conversions/month), and a management tool handles <a href="/blog/google-ads-not-spending-full-budget" style={{ color: '#0A8294', textDecoration: 'underline' }}>budget pacing</a>, negative keyword suggestions, and <a href="/blog/google-ads-anomaly-detection" style={{ color: '#0A8294', textDecoration: 'underline' }}>anomaly detection</a>. You spend 3-5 hours/week reviewing what the tools flag and deciding on changes. You&apos;re not doing every check manually. You&apos;re reviewing tool output instead of managing a human team.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Be clear on this: DIY does not mean set and forget. Even with automation, you need minimum 3-5 hours/week for review, <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> adjustments, and creative testing. If you can&apos;t commit that time consistently, you&apos;ll underperform and waste budget through neglect. Google Ads punishes inattention.
+                Be clear on this: DIY does not mean set and forget. Even with automation, you need minimum 3-5 hours/week for review, <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> adjustments, and creative testing. If you can&apos;t commit that time consistently, you&apos;ll underperform and waste budget through neglect. Google Ads punishes inattention.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                One concrete skill the agency was probably hiding from you: diagnosing CPC inflation. When your average cost-per-click creeps up 30 percent in a quarter and nobody notices, ROAS erodes silently. The <a href="/blog/google-ads-cost-per-click-too-high" style={{ color: '#764ba2', textDecoration: 'underline' }}>9-cause CPC framework</a> is the first DIY skill worth investing two hours to learn.
+                One concrete skill the agency was probably hiding from you: diagnosing CPC inflation. When your average cost-per-click creeps up 30 percent in a quarter and nobody notices, ROAS erodes silently. The <a href="/blog/google-ads-cost-per-click-too-high" style={{ color: '#0A8294', textDecoration: 'underline' }}>9-cause CPC framework</a> is the first DIY skill worth investing two hours to learn.
               </p>
             </section>
 
@@ -358,7 +358,7 @@ flowchart TD
                 <strong>Case 1: High spend with complex structure.</strong> You&apos;re spending $50K+/month across multiple markets, languages, or product lines. You&apos;re running Search, Shopping, Display, YouTube, and Performance Max simultaneously. You have 15-25 campaigns, 200+ ad groups, custom landing pages for each segment. The coordination overhead justifies agency fees. One person cannot manage this structure part-time without breaking things. At this scale you need a team, and agencies provide that.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Case 2: You need creative production.</strong> Custom landing pages, video ads for YouTube, display creative in six sizes, A/B testing frameworks. Agencies bundle creative production with media buying. <a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: '#764ba2', textDecoration: 'underline' }}>PPC tools</a> (including Kampaio) work with what you give them, but they don&apos;t make ads for you yet. If you lack design resources, an agency provides the full stack.
+                <strong>Case 2: You need creative production.</strong> Custom landing pages, video ads for YouTube, display creative in six sizes, A/B testing frameworks. Agencies bundle creative production with media buying. <a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: '#0A8294', textDecoration: 'underline' }}>PPC tools</a> (including Kampaio) work with what you give them, but they don&apos;t make ads for you yet. If you lack design resources, an agency provides the full stack.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 <strong>Case 3: You have zero time.</strong> Not 5 hours/week, not even 1 hour. You genuinely cannot look at the account for weeks at a time. An agency is better than complete neglect. Unmonitored campaigns with Smart Bidding and no human oversight will burn budget on low-quality traffic and never course-correct. The algorithm optimizes for whatever signal you give it. If you&apos;re not watching, it finds the cheapest conversions, not the best ones.
@@ -398,7 +398,7 @@ flowchart TD
                 Today Kampaio is a dashboard. You connect the Google Ads accounts you manage and see them on one screen, and it runs 14 automatic campaign checks: spend with no conversions, CPA above target, ROAS below target, impressions lost to budget or rank, conversions that stopped, and more. Every change you make from it (budget, target ROAS or CPA, campaign on/off, geo, keywords) shows a preview first and can be rolled back, and the change log records the numbers before each edit. Free during early access.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Seven specialized AI <a href="/blog/google-ads-ai-agent" style={{ color: '#764ba2', textDecoration: 'underline' }}>agents</a> are in development on top of it: Buzz for bid management, Aegis for risk detection, Echo for reporting, Vox for strategy, Maximus for orchestration, Mira for creative analysis, and Sage for competitive research. None of them runs on a live account yet. The dashboard flags problems and lets you make the change; it never changes anything by itself.
+                Seven specialized AI <a href="/blog/google-ads-ai-agent" style={{ color: '#0A8294', textDecoration: 'underline' }}>agents</a> are in development on top of it: Buzz for bid management, Aegis for risk detection, Echo for reporting, Vox for strategy, Maximus for orchestration, Mira for creative analysis, and Sage for competitive research. None of them runs on a live account yet. The dashboard flags problems and lets you make the change; it never changes anything by itself.
               </p>
 
               <MascotQuote mascot="aegis">
@@ -439,7 +439,7 @@ flowchart TD
                 <strong>Step 5: Start with one campaign.</strong> Apply changes to your smallest campaign first (your Brand campaign is usually safest). Adjust one thing (add 5 negative keywords, or lower max CPC by 10%), wait 5-7 days, measure impact. Once you&apos;re comfortable, scale the approach to larger campaigns. Don&apos;t touch Performance Max until you&apos;ve mastered Search.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Step 6: Connect a management tool for ongoing <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization</a>.</strong> Whether it&apos;s Kampaio, Optmyzr, or another platform, hand the repetitive checks to a tool (budget pacing, negative keyword mining, anomaly alerts). This keeps your time commitment to 3-5 hours/week instead of 10-15 hours. Tools catch mistakes you&apos;d miss when reviewing manually.
+                <strong>Step 6: Connect a management tool for ongoing <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization</a>.</strong> Whether it&apos;s Kampaio, Optmyzr, or another platform, hand the repetitive checks to a tool (budget pacing, negative keyword mining, anomaly alerts). This keeps your time commitment to 3-5 hours/week instead of 10-15 hours. Tools catch mistakes you&apos;d miss when reviewing manually.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 Most transitions take 4-6 weeks. Expect a 10-20% performance dip in weeks 2-3 as campaigns adjust to new management patterns. If you&apos;re using Smart Bidding, the algorithm needs time to recalibrate. Don&apos;t panic and revert to the agency in week three. Give it six weeks minimum before deciding if it&apos;s working.
@@ -479,7 +479,7 @@ flowchart TD
                 Stop Paying Agency Fees for Checks a Dashboard Can Run
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Connect your Google Ads account to the Kampaio dashboard. It runs 14 automatic checks on every campaign, shows the search terms report with negatives you can add after a preview, and every change you make can be rolled back. No contracts, no minimums, no $2K/month retainer: free during early access, no card. <a href="/pricing" style={{ color: '#764ba2', textDecoration: 'underline' }}>See what the Free plan includes</a> or <a href="https://dashboard.kampaio.com/" style={{ color: '#764ba2', textDecoration: 'underline' }}>open the dashboard</a>. Buzz, our bidding agent, is in development and will propose bid changes for your approval once it ships.
+                Connect your Google Ads account to the Kampaio dashboard. It runs 14 automatic checks on every campaign, shows the search terms report with negatives you can add after a preview, and every change you make can be rolled back. No contracts, no minimums, no $2K/month retainer: free during early access, no card. <a href="/pricing" style={{ color: '#0A8294', textDecoration: 'underline' }}>See what the Free plan includes</a> or <a href="https://dashboard.kampaio.com/" style={{ color: '#0A8294', textDecoration: 'underline' }}>open the dashboard</a>. Buzz, our bidding agent, is in development and will propose bid changes for your approval once it ships.
               </p>
 
               <div style={{
@@ -513,7 +513,7 @@ flowchart TD
                   href="https://dashboard.kampaio.com/"
                   className="btn"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -523,15 +523,15 @@ flowchart TD
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >
@@ -546,17 +546,17 @@ flowchart TD
       <div style={{ maxWidth: '800px', margin: '2.5rem auto 0', paddingTop: '1.5rem', borderTop: '1px solid #e5e7eb' }}>
         <p style={{ fontWeight: 600, marginBottom: '0.75rem' }}>Related in this cluster</p>
         <ul style={{ listStyle: 'disc', paddingLeft: '1.25rem', margin: 0 }}>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/what-ceos-want-google-ads-reports" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>What CEOs Want to See in Google Ads Reports</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/why-google-ads-strategy-fails-at-scale" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Why Google Ads Strategy Fails at Scale: 8 Patterns</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/how-to-scale-google-ads-without-losing-roas" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>How to Scale Google Ads Without Losing ROAS (2026 Playbook)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/how-to-choose-a-ppc-agency" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>How to Choose a PPC Agency (and How to Know When You Don't Need One)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/white-label-google-ads" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>White Label Google Ads: When to Outsource, Hire, or Use Software</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-consultant" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Consultant: What They Do, Cost, and When to Hire One</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-consultant-cost" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Hire a Google Ads Consultant: Cost, Rates and Salary</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-agency-pricing" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Agency Pricing: What Agencies Charge and Which Model Fits You (2026)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-agency-guide" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Agency Guide: Do You Need One, What It Costs, and Your Alternatives</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-agency-account-ownership" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Agency Account Ownership: Who Owns What, and How Exposed Are You</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-certification-worth-it" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Is Google Ads Certification Worth It?</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/what-ceos-want-google-ads-reports" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>What CEOs Want to See in Google Ads Reports</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/why-google-ads-strategy-fails-at-scale" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Why Google Ads Strategy Fails at Scale: 8 Patterns</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/how-to-scale-google-ads-without-losing-roas" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>How to Scale Google Ads Without Losing ROAS (2026 Playbook)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/how-to-choose-a-ppc-agency" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>How to Choose a PPC Agency (and How to Know When You Don't Need One)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/white-label-google-ads" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>White Label Google Ads: When to Outsource, Hire, or Use Software</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-consultant" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads Consultant: What They Do, Cost, and When to Hire One</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-consultant-cost" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Hire a Google Ads Consultant: Cost, Rates and Salary</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-agency-pricing" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads Agency Pricing: What Agencies Charge and Which Model Fits You (2026)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-agency-guide" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads Agency Guide: Do You Need One, What It Costs, and Your Alternatives</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-agency-account-ownership" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads Agency Account Ownership: Who Owns What, and How Exposed Are You</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-certification-worth-it" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Is Google Ads Certification Worth It?</a></li>
         </ul>
       </div>
       {/* cluster-downlinks:END */}

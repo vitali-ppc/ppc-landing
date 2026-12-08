@@ -110,7 +110,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Google Ads · B2B
             </div>
             {/* Title */}
@@ -124,7 +124,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -151,8 +151,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -173,7 +173,7 @@ export default function ArticleContent() {
             {/* Introduction */}
             <section id="introduction">
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Performance Max (PMax) is Google's most automated campaign type, and it's revolutionized e-commerce and lead gen for many businesses. But for B2B marketers, it's often a source of frustration: poor lead quality, wasted budget, and a black box that's hard to control. If you're already seeing those symptoms, our diagnostic on <a href="/blog/performance-max-not-converting" style={{ color: '#764ba2', textDecoration: 'underline' }}>why Performance Max stops converting</a> covers the most common technical fixes.<br /><br />
+                Performance Max (PMax) is Google's most automated campaign type, and it's revolutionized e-commerce and lead gen for many businesses. But for B2B marketers, it's often a source of frustration: poor lead quality, wasted budget, and a black box that's hard to control. If you're already seeing those symptoms, our diagnostic on <a href="/blog/performance-max-not-converting" style={{ color: '#0A8294', textDecoration: 'underline' }}>why Performance Max stops converting</a> covers the most common technical fixes.<br /><br />
                 In this article, we'll break down the 5 biggest reasons why Performance Max fails for B2B, and show you how to fix them (or when to avoid PMax entirely).
               </p>
             </section>
@@ -185,7 +185,7 @@ export default function ArticleContent() {
               <ol style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '40px' }}>
                 <li id="problem-1" style={{ marginBottom: '24px' }}><strong>Poor Lead Quality:</strong> PMax optimizes for volume, not quality. In B2B, this means lots of irrelevant demo requests, job seekers, or spam, not real buyers.</li>
                 <li id="problem-2" style={{ marginBottom: '24px' }}><strong>Long & Complex Sales Cycles:</strong> PMax can't see your true sales funnel. It optimizes for quick conversions, not the months-long journeys typical in B2B.</li>
-                <li id="problem-3" style={{ marginBottom: '24px' }}><strong>Broken Conversion Tracking:</strong> If your tracking isn't perfect, PMax will optimize for the wrong actions (or nothing at all). B2B tracking is notoriously tricky: think phone calls, offline sales, or multi-touch journeys. Our guide on <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#764ba2', textDecoration: 'underline' }}>why Google Ads conversion tracking breaks</a> covers the failure modes specific to long sales cycles.</li>
+                <li id="problem-3" style={{ marginBottom: '24px' }}><strong>Broken Conversion Tracking:</strong> If your tracking isn't perfect, PMax will optimize for the wrong actions (or nothing at all). B2B tracking is notoriously tricky: think phone calls, offline sales, or multi-touch journeys. Our guide on <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#0A8294', textDecoration: 'underline' }}>why Google Ads conversion tracking breaks</a> covers the failure modes specific to long sales cycles.</li>
                 <li id="problem-4" style={{ marginBottom: '24px' }}><strong>Weak Audience Signals:</strong> PMax relies on strong audience signals (lists, custom segments, CRM data). Most B2B accounts don't have enough data, so Google's AI guesses, and often gets it wrong.</li>
                 <li id="problem-5" style={{ marginBottom: '24px' }}><strong>Budget Waste & Lack of Control:</strong> PMax spends aggressively and gives you little control over placements, search terms, or creative. In B2B, this means wasted spend on irrelevant clicks and channels.</li>
               </ol>
@@ -209,7 +209,7 @@ export default function ArticleContent() {
                 Conclusion
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Performance Max is powerful, but it's not a magic bullet for B2B. If you want real pipeline, not just conversions, you need to control your data, signals, and <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a>. Use PMax as a tool, not a default, and always optimize for quality over quantity.
+                Performance Max is powerful, but it's not a magic bullet for B2B. If you want real pipeline, not just conversions, you need to control your data, signals, and <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a>. Use PMax as a tool, not a default, and always optimize for quality over quantity.
               </p>
               <div style={{
                 background: 'linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%)',
@@ -242,7 +242,7 @@ export default function ArticleContent() {
                   href="https://dashboard.kampaio.com/"
                   className="btn"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -252,15 +252,15 @@ export default function ArticleContent() {
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

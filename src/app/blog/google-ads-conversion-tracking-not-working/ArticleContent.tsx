@@ -149,7 +149,7 @@ export default function ArticleContent() {
   const h2Style = { fontSize: '32px', fontWeight: 700 as const, color: '#1e293b', marginBottom: '24px', marginTop: '48px', lineHeight: '1.3' };
   const h3Style = { fontSize: '24px', fontWeight: 700 as const, color: '#1e293b', marginBottom: '16px', marginTop: '40px', lineHeight: '1.3' };
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' };
 
   // The four triage steps for the TL;DR custom triage card.
   const triageSteps = [
@@ -204,7 +204,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Google Ads · Conversion Tracking
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: '800', color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -215,7 +215,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -282,13 +282,13 @@ export default function ArticleContent() {
                       background: 'white',
                       borderRadius: '10px',
                       border: '1px solid #e2e8f0',
-                      borderLeft: '4px solid #667eea',
+                      borderLeft: '4px solid #0A7C8C',
                     }}>
                       <div style={{
                         width: '36px',
                         height: '36px',
                         borderRadius: '50%',
-                        background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                        background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                         color: 'white',
                         display: 'flex',
                         alignItems: 'center',
@@ -298,7 +298,7 @@ export default function ArticleContent() {
                       }}>{s.n}</div>
                       <div>
                         <div style={{ fontSize: '17px', fontWeight: 700, color: '#1e293b', marginBottom: '4px' }}>{s.title}</div>
-                        <div style={{ fontSize: '13px', color: '#764ba2', fontWeight: 600, marginBottom: '6px', fontFamily: 'ui-monospace, SFMono-Regular, monospace' }}>{s.where}</div>
+                        <div style={{ fontSize: '13px', color: '#0A8294', fontWeight: 600, marginBottom: '6px', fontFamily: 'ui-monospace, SFMono-Regular, monospace' }}>{s.where}</div>
                         <div style={{ fontSize: '14px', color: '#475569', lineHeight: '1.55' }}>{s.check}</div>
                       </div>
                     </div>
@@ -329,7 +329,7 @@ export default function ArticleContent() {
                     name: 'Tag layer',
                     desc: 'The gtag.js snippet or GTM tag itself. Missing on the right page, blocked, or firing on the wrong event.',
                     fixes: 'Fixes 1, 2, 3',
-                    bg: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    bg: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     icon: '</> ',
                   },
                   {
@@ -337,7 +337,7 @@ export default function ArticleContent() {
                     name: 'Data layer',
                     desc: 'What the tag is sending. Enhanced-conversion fields missing, duplicate fires from GA4 + direct gtag, gclid stripped.',
                     fixes: 'Fixes 4, 5',
-                    bg: 'linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%)',
+                    bg: 'linear-gradient(135deg, #0A7C8C 0%, #0A7C8C 100%)',
                     icon: '{ }',
                   },
                   {
@@ -357,7 +357,7 @@ export default function ArticleContent() {
                     marginBottom: '12px',
                     marginLeft: `${i * 16}px`,
                     marginRight: `${i * 16}px`,
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.15)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.15)',
                   }}>
                     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap' as const, gap: '12px' }}>
                       <div>

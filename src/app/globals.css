@@ -13,7 +13,7 @@
   --color-surface: #23272F;
   --color-primary: #00FFE7;
   --color-primary-saturated: #00BFAE;
-  --color-secondary: #7F9CF5;
+  --color-secondary: #0A7C8C;
   --color-accent: #FF6B6B;
   --color-text-primary: #FFFFFF;
   --color-text-secondary: #A0A0A0;
@@ -32,7 +32,7 @@
 
   /* Градиенты */
   --gradient-primary: linear-gradient(135deg, #00FFE7, #00BFAE);
-  --gradient-secondary: linear-gradient(135deg, #7F9CF5, #4A5BB8);
+  --gradient-secondary: linear-gradient(135deg, #0A7C8C, #4A5BB8);
   --gradient-accent: linear-gradient(135deg, #FF6B6B, #FF8E8E);
   --gradient-dark: linear-gradient(135deg, #1A1A1A, #23272F);
   --gradient-surface: linear-gradient(135deg, #23272F, #2D3748);
@@ -61,8 +61,8 @@
    carry no raw hex (keeps brand + future theming in one place).
    Values mirror the kampaio blog palette in publisher-adapter.md. */
 :root {
-  --blog-primary: #667eea;
-  --blog-secondary: #764ba2;
+  --blog-primary: #0A7C8C;
+  --blog-secondary: #0A8294;
   --blog-on-primary: #ffffff;
   --blog-ink: #1e293b;
   --blog-muted: #64748b;
@@ -312,7 +312,7 @@ body {
 
 .wow-tab-btn.active {
   background: #fff;
-  border: 1.5px solid #7f9cf5;
+  border: 1.5px solid #0A7C8C;
   color: #23272f;
   box-shadow: 0 4px 20px rgba(127,156,245,0.2);
 }
@@ -370,7 +370,7 @@ body {
   scroll-snap-align: start;
   border-radius: 16px;
   padding: 40px 32px;
-  background: linear-gradient(135deg,#23272f 60%,#7f9cf5 100%);
+  background: linear-gradient(135deg,#23272f 60%,#0A7C8C 100%);
   border: 1px solid rgba(255,255,255,0.1);
   box-shadow: 0 2px 24px rgba(127,156,245,0.10);
   display: flex;
@@ -622,7 +622,7 @@ body {
 
 .linkedin-link:hover {
   color: #fff;
-  border-color: #7f9cf5;
+  border-color: #0A7C8C;
   background: rgba(127, 156, 245, 0.1);
   transform: translateY(-1px);
 }
@@ -748,7 +748,7 @@ body {
 
 .mobile-linkedin:hover {
   color: #fff;
-  border-color: #7f9cf5;
+  border-color: #0A7C8C;
   background: rgba(127, 156, 245, 0.1);
 }
 
@@ -988,7 +988,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #7f9cf5;
+  color: #0A7C8C;
 }
 
 .professional-contact-item h3 {
@@ -1050,7 +1050,7 @@ body {
 .professional-input:focus,
 .professional-textarea:focus {
   outline: none;
-  border-color: #7f9cf5;
+  border-color: #0A7C8C;
   background: rgba(255, 255, 255, 0.08);
 }
 
@@ -1060,7 +1060,7 @@ body {
 }
 
 .professional-submit {
-  background: linear-gradient(135deg, #7f9cf5 0%, #667eea 100%);
+  background: linear-gradient(135deg, #0A7C8C 0%, #0A7C8C 100%);
   color: #fff;
   border: none;
   padding: 16px 32px;
@@ -1304,11 +1304,11 @@ body {
 @keyframes hubPulse {
   0%, 100% {
     transform: translate(-50%, -50%) scale(1);
-    box-shadow: 0 0 60px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 0 60px rgba(10, 124, 140, 0.3);
   }
   50% {
     transform: translate(-50%, -50%) scale(1.05);
-    box-shadow: 0 0 80px rgba(102, 126, 234, 0.5);
+    box-shadow: 0 0 80px rgba(10, 124, 140, 0.5);
   }
 }
 
@@ -1478,3 +1478,4 @@ body {
     cursor: pointer;
   }
 }
+

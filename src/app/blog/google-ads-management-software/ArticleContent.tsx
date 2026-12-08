@@ -141,7 +141,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
   const h3Style: React.CSSProperties = { fontSize: '22px', fontWeight: 700, color: '#1e293b', marginBottom: '14px', marginTop: '36px' };
@@ -161,7 +161,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Google Ads &middot; Buyer&apos;s Guide
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -172,7 +172,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -200,8 +200,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -278,7 +278,7 @@ export default function ArticleContent() {
 
               <h3 style={h3Style}>Native Google Tools (Free)</h3>
               <p style={paragraphStyle}>
-                Native Google tools are the free, first-party utilities Google ships inside the Ads platform: <a href="https://support.google.com/google-ads/topic/3121763" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Editor</a> for bulk offline edits, Google Ads <a href="/blog/google-ads-scripts" style={{ color: '#764ba2', textDecoration: 'underline' }}>scripts</a> for custom automation, the Recommendations tab, and the mobile app. Cost: $0. Fit: teams with dev capacity, or single-account advertisers. Tradeoff: no proactive alerting, no cross-account dashboard, and scripts need someone who can maintain JavaScript. The free layer also covers more ground than it did when this guide first ran: <a href="https://support.google.com/google-ads/editor/answer/17136249?hl=en" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Editor version 2.13</a> (July 2026) added channel performance reports, AI Max for Shopping, and a customer retention goal for Performance Max. For accounts under $5K/month, that strengthens the case for starting native before paying for a tool.
+                Native Google tools are the free, first-party utilities Google ships inside the Ads platform: <a href="https://support.google.com/google-ads/topic/3121763" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Editor</a> for bulk offline edits, Google Ads <a href="/blog/google-ads-scripts" style={{ color: '#0A8294', textDecoration: 'underline' }}>scripts</a> for custom automation, the Recommendations tab, and the mobile app. Cost: $0. Fit: teams with dev capacity, or single-account advertisers. Tradeoff: no proactive alerting, no cross-account dashboard, and scripts need someone who can maintain JavaScript. The free layer also covers more ground than it did when this guide first ran: <a href="https://support.google.com/google-ads/editor/answer/17136249?hl=en" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Editor version 2.13</a> (July 2026) added channel performance reports, AI Max for Shopping, and a customer retention goal for Performance Max. For accounts under $5K/month, that strengthens the case for starting native before paying for a tool.
               </p>
 
               <h3 style={h3Style}>Rules-and-Automation Layers</h3>
@@ -424,7 +424,7 @@ export default function ArticleContent() {
             <section id="kampaio-fits">
               <h2 style={h2Style}>Where Kampaio Fits Today</h2>
               <p style={paragraphStyle}>
-                Today Kampaio is the <a href="https://dashboard.kampaio.com/" style={linkStyle}>Kampaio dashboard</a>: every Google Ads account you manage on one screen, spend, ROAS and CPA per campaign, and 14 automatic campaign checks such as spend with no conversions, impressions lost to budget or rank, and ROAS below target. It does not act on the account by itself. Its agents for bids, budgets, creative, and <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> are in development and do not run on live accounts, so it does not belong in the agentic category yet.
+                Today Kampaio is the <a href="https://dashboard.kampaio.com/" style={linkStyle}>Kampaio dashboard</a>: every Google Ads account you manage on one screen, spend, ROAS and CPA per campaign, and 14 automatic campaign checks such as spend with no conversions, impressions lost to budget or rank, and ROAS below target. It does not act on the account by itself. Its agents for bids, budgets, creative, and <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> are in development and do not run on live accounts, so it does not belong in the agentic category yet.
               </p>
 
               {/* VISUAL 8 (bold-viz): suggest vs act control model */}
@@ -518,7 +518,7 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -527,15 +527,15 @@ export default function ArticleContent() {
                     fontWeight: 600,
                     cursor: 'pointer',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

@@ -168,7 +168,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
   const liStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '14px' };
@@ -186,7 +186,7 @@ export default function ArticleContent() {
         </div>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Google Ads · Pillar · Operator
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: 1.2 }}>
@@ -197,7 +197,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -223,7 +223,7 @@ export default function ArticleContent() {
                       key={item.id}
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: 1.4 }}
-                      onMouseEnter={(e) => { e.currentTarget.style.color = '#764ba2'; }}
+                      onMouseEnter={(e) => { e.currentTarget.style.color = '#0A8294'; }}
                       onMouseLeave={(e) => { e.currentTarget.style.color = '#64748b'; }}
                     >
                       {item.title}
@@ -239,8 +239,8 @@ export default function ArticleContent() {
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
 
             {/* Featured snippet intro */}
-            <p style={{ ...paragraphStyle, fontSize: '20px', fontWeight: 500, background: '#f8fafc', borderLeft: '4px solid #764ba2', padding: '20px 24px', borderRadius: '8px' }}>
-              Google Ads optimization is a diagnostic process, not a checklist. At any moment, one constraint is holding your account back: dirty measurement, a mismatched bid <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a>, keyword leakage, or wasted spend on irrelevant placements. Find that constraint, apply the highest-leverage lever against it, measure the lift, then repeat.
+            <p style={{ ...paragraphStyle, fontSize: '20px', fontWeight: 500, background: '#f8fafc', borderLeft: '4px solid #0A8294', padding: '20px 24px', borderRadius: '8px' }}>
+              Google Ads optimization is a diagnostic process, not a checklist. At any moment, one constraint is holding your account back: dirty measurement, a mismatched bid <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a>, keyword leakage, or wasted spend on irrelevant placements. Find that constraint, apply the highest-leverage lever against it, measure the lift, then repeat.
             </p>
 
             <section id="quick-answer">
@@ -554,7 +554,7 @@ export default function ArticleContent() {
                 <p style={paragraphStyle}>Fix tracking first, Smart Bidding cannot optimize for conversions it cannot measure. Once tracking is clean, choose a bid strategy matched to conversion volume (the commonly cited threshold is roughly 15 conversions per 30 days for Target CPA to learn reliably). Then run Search Terms hygiene: negative keyword gaps are typically the fastest direct lift in conversion efficiency.</p>
               </div>
               <div style={{ marginBottom: '24px' }}>
-                <p style={{ ...paragraphStyle, marginBottom: '12px' }}><strong>What is the Google Ads <a href="/blog/google-ads-optimization-score" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization score</a>, and should I follow it?</strong></p>
+                <p style={{ ...paragraphStyle, marginBottom: '12px' }}><strong>What is the Google Ads <a href="/blog/google-ads-optimization-score" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization score</a>, and should I follow it?</strong></p>
                 <p style={paragraphStyle}>The Optimization Score measures recommendation acceptance rate, not account health. Review each recommendation before accepting. Act on tracking issues, disapproved ads, and policy warnings. Treat match type expansions to broad, budget increases, and new keyword additions as requiring your own review first. Per <a href="https://business.google.com/us/ad-tools/campaign-recommendations/" target="_blank" rel="noopener noreferrer" style={linkStyle}>Google&apos;s own campaign recommendations</a>, the score reflects alignment with Google&apos;s suggested settings, not an independent performance audit.</p>
               </div>
               <div style={{ marginBottom: '24px' }}>
@@ -585,12 +585,12 @@ export default function ArticleContent() {
                 Connect Google Ads and the Kampaio dashboard runs 14 automatic checks on every campaign, from spend with no conversions to impressions lost to budget, so you can see where each campaign is stuck. You decide what to change.
               </p>
 
-              <div style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', borderRadius: '16px', padding: '32px', color: 'white', textAlign: 'center', marginTop: '40px' }}>
+              <div style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', borderRadius: '16px', padding: '32px', color: 'white', textAlign: 'center', marginTop: '40px' }}>
                 <h3 style={{ fontSize: '24px', fontWeight: 700, marginBottom: '12px' }}>See every campaign&apos;s checks on one screen</h3>
                 <p style={{ fontSize: '16px', opacity: 0.95, marginBottom: '24px', lineHeight: 1.6 }}>
                   Connect your account and the dashboard flags campaigns with spend and no conversions, CPA above target, or impressions lost to budget. You decide what to change. Free during early access.
                 </p>
-                <a href="https://dashboard.kampaio.com/" style={{ display: 'inline-block', background: 'white', color: '#764ba2', padding: '14px 28px', borderRadius: '8px', fontWeight: 700, textDecoration: 'none', fontSize: '16px' }}>
+                <a href="https://dashboard.kampaio.com/" style={{ display: 'inline-block', background: 'white', color: '#0A8294', padding: '14px 28px', borderRadius: '8px', fontWeight: 700, textDecoration: 'none', fontSize: '16px' }}>
                   Open the dashboard
                 </a>
               </div>
@@ -602,28 +602,28 @@ export default function ArticleContent() {
       <div style={{ maxWidth: '800px', margin: '2.5rem auto 0', paddingTop: '1.5rem', borderTop: '1px solid #e5e7eb' }}>
         <p style={{ fontWeight: 600, marginBottom: '0.75rem' }}>Related in this cluster</p>
         <ul style={{ listStyle: 'disc', paddingLeft: '1.25rem', margin: 0 }}>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-shopping-feed-optimization" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Shopping Feed Optimization: The Attribute Build Order (2026)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-shopping-optimization" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Shopping Optimization: Diagnose First, Fix Second</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-optimizer-software-compared" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Optimization Software Compared: Do You Need It?</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/why-is-my-google-ads-account-suspended" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Why Is My Google Ads Account Suspended? Causes, Fixes, and How to Appeal</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-ai-agent" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads AI Agent: What They Actually Do, Where They Break, and How to Choose (2026)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/landing-page-optimization-for-google-ads" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Landing Page Optimization for Google Ads (Quality Score Fix)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/performance-max-optimization" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Performance Max Optimization: The 7-Lever Playbook (In the Right Order)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-agency-vs-in-house-vs-software" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Agency vs In-House vs Software: Which Is Right for You?</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-management-software" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Management Software: A Neutral Buyer's Guide (2026)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/ad-hijacking-google-ads" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Ad Hijacking in Google Ads: How to Detect and Stop It</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-account-structure" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Account Structure: The 2026 Setup Guide (Plus the 5-Minute Audit That Shows If Yours Is Quietly Burning Budget)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-search-terms-report" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Search Terms Report: What It Shows, What It Hides, and How to Act On It</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/performance-max-negative-keywords" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Performance Max Negative Keywords: Levels & Limits</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-experiments" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Experiments: A/B Tests You Can Trust</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-shopping-agency" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Shopping Agency: Should You Hire One, or Run Shopping Yourself?</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/performance-max-single-conversion-signal-steering" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Performance Max Single-Conversion-Signal Steering: Why the 2026 LSA Migration Makes It Worse (and How to Fix It)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/target-roas-underperforming-after-google-update" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Target ROAS Underperforming After a Google Update? The Test</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-remarketing" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Remarketing: Lists, Exclusions and PMax</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/maximize-conversion-value" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Maximize Conversion Value: Which Client Accounts Should Use It</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/chatgpt-shopping" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>ChatGPT Shopping: Get Your Products Listed and Measure It</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-scripts" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Scripts: Which Ones to Run, and When a Script Is the Wrong Tool</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/target-cpa" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Target CPA in Google Ads: How to Set It, When to Loosen It, When to Drop It</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-shopping-feed-optimization" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Shopping Feed Optimization: The Attribute Build Order (2026)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-shopping-optimization" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Shopping Optimization: Diagnose First, Fix Second</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-optimizer-software-compared" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads Optimization Software Compared: Do You Need It?</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/why-is-my-google-ads-account-suspended" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Why Is My Google Ads Account Suspended? Causes, Fixes, and How to Appeal</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-ai-agent" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads AI Agent: What They Actually Do, Where They Break, and How to Choose (2026)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/landing-page-optimization-for-google-ads" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Landing Page Optimization for Google Ads (Quality Score Fix)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/performance-max-optimization" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Performance Max Optimization: The 7-Lever Playbook (In the Right Order)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-agency-vs-in-house-vs-software" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads Agency vs In-House vs Software: Which Is Right for You?</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-management-software" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads Management Software: A Neutral Buyer's Guide (2026)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/ad-hijacking-google-ads" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Ad Hijacking in Google Ads: How to Detect and Stop It</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-account-structure" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads Account Structure: The 2026 Setup Guide (Plus the 5-Minute Audit That Shows If Yours Is Quietly Burning Budget)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-search-terms-report" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads Search Terms Report: What It Shows, What It Hides, and How to Act On It</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/performance-max-negative-keywords" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Performance Max Negative Keywords: Levels & Limits</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-experiments" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads Experiments: A/B Tests You Can Trust</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-shopping-agency" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Shopping Agency: Should You Hire One, or Run Shopping Yourself?</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/performance-max-single-conversion-signal-steering" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Performance Max Single-Conversion-Signal Steering: Why the 2026 LSA Migration Makes It Worse (and How to Fix It)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/target-roas-underperforming-after-google-update" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Target ROAS Underperforming After a Google Update? The Test</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-remarketing" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads Remarketing: Lists, Exclusions and PMax</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/maximize-conversion-value" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Maximize Conversion Value: Which Client Accounts Should Use It</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/chatgpt-shopping" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>ChatGPT Shopping: Get Your Products Listed and Measure It</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-scripts" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads Scripts: Which Ones to Run, and When a Script Is the Wrong Tool</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/target-cpa" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Target CPA in Google Ads: How to Set It, When to Loosen It, When to Drop It</a></li>
         </ul>
       </div>
       {/* cluster-downlinks:END */}

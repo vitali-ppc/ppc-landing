@@ -9,7 +9,7 @@ const NichePromoBlock: React.FC<NichePromoBlockProps> = ({ niche }) => {
   const formattedNiche = formatNiche(niche);
   return (
     <section style={{
-      background: 'linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%)',
+      background: 'linear-gradient(135deg, rgba(10, 124, 140, 0.05) 0%, rgba(10, 130, 148, 0.05) 100%)',
       borderRadius: '16px',
       padding: '40px',
       textAlign: 'center',
@@ -43,7 +43,7 @@ const NichePromoBlock: React.FC<NichePromoBlockProps> = ({ niche }) => {
         href="/auth/register"
         className="btn"
         style={{
-          background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+          background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
           color: 'white',
           border: 'none',
           padding: '16px 32px',
@@ -53,15 +53,15 @@ const NichePromoBlock: React.FC<NichePromoBlockProps> = ({ niche }) => {
           cursor: 'pointer',
           transition: 'all 0.3s ease',
           display: 'inline-block',
-          boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+          boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
           textDecoration: 'none',
         }}
         onMouseEnter={e => {
-          (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+          (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
           (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
         }}
         onMouseLeave={e => {
-          (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+          (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
           (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
         }}
       >

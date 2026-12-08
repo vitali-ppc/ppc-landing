@@ -171,7 +171,7 @@ export default function ArticleContent() {
     marginBottom: '24px',
     marginTop: '56px',
   };
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const thStyle: React.CSSProperties = {
     padding: '12px 14px',
     borderBottom: '2px solid #e5e7eb',
@@ -212,7 +212,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               B2B Marketing · Strategy
             </div>
             {/* Title */}
@@ -221,12 +221,12 @@ export default function ArticleContent() {
             </h1>
             {/* Subtitle */}
             <p style={{ fontSize: '20px', color: '#64748b', marginBottom: '32px', lineHeight: '1.6', fontWeight: 500 }}>
-              A B2B PPC <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> that scales is not &quot;more of what worked small.&quot; Four structural traps break it, and each has a specific fix, ordered as a framework we call the Scale Ladder.
+              A B2B PPC <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> that scales is not &quot;more of what worked small.&quot; Four structural traps break it, and each has a specific fix, ordered as a framework we call the Scale Ladder.
             </p>
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -253,8 +253,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -302,7 +302,7 @@ export default function ArticleContent() {
             <section id="why-not-b2c">
               <h2 style={h2}>Why B2B PPC does not scale like B2C</h2>
               <p style={para}>
-                B2B PPC breaks at scale because the platform&apos;s automation and defaults are built for high-volume, short-cycle B2C, and B2B is the opposite. Google Ads bidding algorithms need conversion volume to learn. B2B accounts rarely produce it fast enough, and <a href="https://searchengineland.com/library/google/google-ads" style={linkStyle} target="_blank" rel="noopener noreferrer">Search Engine Land&apos;s Google Ads coverage</a> has tracked the same pattern: platform defaults keep shifting toward high-volume accounts, leaving thin-signal <a href="/blog/performance-max-problems-b2b-marketing" style={{ color: '#764ba2', textDecoration: 'underline' }}>B2B advertisers</a> further behind.
+                B2B PPC breaks at scale because the platform&apos;s automation and defaults are built for high-volume, short-cycle B2C, and B2B is the opposite. Google Ads bidding algorithms need conversion volume to learn. B2B accounts rarely produce it fast enough, and <a href="https://searchengineland.com/library/google/google-ads" style={linkStyle} target="_blank" rel="noopener noreferrer">Search Engine Land&apos;s Google Ads coverage</a> has tracked the same pattern: platform defaults keep shifting toward high-volume accounts, leaving thin-signal <a href="/blog/performance-max-problems-b2b-marketing" style={{ color: '#0A8294', textDecoration: 'underline' }}>B2B advertisers</a> further behind.
               </p>
               <p style={para}>
                 The sales cycle is the root cause. B2B deals routinely run 60-180+ days from click to closed-won, and practitioners are blunt about what that does to the data: &quot;sales cycles of B2B are much longer and conversion data accrues much more slowly. It takes patience&quot; (<a href="https://www.reddit.com/r/PPC/comments/1eyqv9u/" style={linkStyle} target="_blank" rel="noopener noreferrer">r/PPC, 2026</a>). A B2C account can hit statistical significance in a week. A B2B account may need a full quarter, and that gap alone explains why so many scaling attempts stall out.
@@ -394,7 +394,7 @@ export default function ArticleContent() {
                 At scale, the single most impactful move is feeding Google a revenue-weighted conversion signal from your CRM, not raw form-fills. This is the rung most B2B accounts skip, and it is the one that unlocks every rung above it.
               </p>
               <p style={para}>
-                The strongest practitioner answer in our dataset is a complete recipe, not a platitude. The top-voted comment (7 upvotes) in the &quot;B2B PPC Strategy&quot; thread lays it out end to end: &quot;If you have a good amount of lead volume (30+ leads per campaign) then use max conversion value. Collect <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#764ba2', textDecoration: 'underline' }}>GCLID</a> and assign values for leads as they go through the sales process. When the lead closes as won, assign the actual revenue generated to that lead&quot; (<a href="https://www.reddit.com/r/PPC/comments/qakzui/b2b_ppc_strategy/" style={linkStyle} target="_blank" rel="noopener noreferrer">r/PPC, 2026</a>). Generic strategy guides skip this exact mechanic. We lead with it because it is the piece that actually moves the needle at scale.
+                The strongest practitioner answer in our dataset is a complete recipe, not a platitude. The top-voted comment (7 upvotes) in the &quot;B2B PPC Strategy&quot; thread lays it out end to end: &quot;If you have a good amount of lead volume (30+ leads per campaign) then use max conversion value. Collect <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#0A8294', textDecoration: 'underline' }}>GCLID</a> and assign values for leads as they go through the sales process. When the lead closes as won, assign the actual revenue generated to that lead&quot; (<a href="https://www.reddit.com/r/PPC/comments/qakzui/b2b_ppc_strategy/" style={linkStyle} target="_blank" rel="noopener noreferrer">r/PPC, 2026</a>). Generic strategy guides skip this exact mechanic. We lead with it because it is the piece that actually moves the needle at scale.
               </p>
               <p style={para}>
                 The implementation path has modernized since that comment was written. Google now recommends Enhanced Conversions for Leads as the current first-party route for lead-based accounts (<a href="https://support.google.com/google-ads/answer/15713840" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, 2026</a>). The outcome is what matters, not the specific upload method: a hashed, first-party lead signal reaching Smart Bidding.
@@ -444,7 +444,7 @@ export default function ArticleContent() {
                 The practitioner-cited threshold is 30+ conversions per campaign before switching to Max Conversion Value or Target ROAS on lead value (<a href="https://www.reddit.com/r/PPC/comments/qakzui/b2b_ppc_strategy/" style={linkStyle} target="_blank" rel="noopener noreferrer">r/PPC, 2026</a>). Below that volume, the algorithm has too little data to distinguish a good lead from a bad one, so it chases whatever converts most easily. An X operator scan in our dataset confirms the same pattern from the other direction: &quot;Smart Bidding isn&apos;t the problem. Using it too early is&quot; (X/PPC operator, 2026), and &quot;most accounts are running Smart Bidding on campaigns that convert 4 or 5 times a month&quot; (X/PPC operator, 2026). Four or five conversions a month is nowhere near the threshold the top-voted r/PPC answer names, which is exactly why so many accounts feel like Smart Bidding &quot;doesn&apos;t work&quot; for B2B.
               </p>
               <p style={para}>
-                The progression is manual or maximize-clicks, then <a href="/blog/target-cpa" style={{ color: '#764ba2', textDecoration: 'underline' }}>Target CPA</a> once volume is real, then <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>value-based bidding</a> once the revenue signal from Rung 2 is flowing. Skipping straight to value-based bidding before the CRM values exist just means the algorithm optimizes on placeholder numbers, which defeats the entire point of wiring the signal in the first place.
+                The progression is manual or maximize-clicks, then <a href="/blog/target-cpa" style={{ color: '#0A8294', textDecoration: 'underline' }}>Target CPA</a> once volume is real, then <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>value-based bidding</a> once the revenue signal from Rung 2 is flowing. Skipping straight to value-based bidding before the CRM values exist just means the algorithm optimizes on placeholder numbers, which defeats the entire point of wiring the signal in the first place.
               </p>
 
               {/* VISUAL 5: MascotQuote - Buzz */}
@@ -500,7 +500,7 @@ export default function ArticleContent() {
               <p style={para}>B2B sales cycles run 60-180+ days versus days for most B2C purchases, so conversion data accrues far more slowly and the buying decision involves a committee, not one form-filler. This means Smart Bidding needs more patience and a revenue-weighted signal, not raw form-fill volume, to work correctly.</p>
 
               <h3 style={{ fontSize: '20px', fontWeight: 700, color: '#1e293b', marginTop: '28px', marginBottom: '12px' }}>How do I stop B2C searches from bleeding into my B2B campaigns?</h3>
-              <p style={para}>Keep campaigns narrow with mostly phrase and exact match types, and review the <a href="/blog/google-ads-search-terms-report" style={{ color: '#764ba2', textDecoration: 'underline' }}>search terms report</a> daily rather than weekly (<a href="https://www.reddit.com/r/PPC/comments/1eyqv9u/" style={linkStyle} target="_blank" rel="noopener noreferrer">r/PPC, 2026</a>). Pre-qualifying the click in ad copy (naming your target company size or industry directly) also filters out mismatched B2C intent before the click happens.</p>
+              <p style={para}>Keep campaigns narrow with mostly phrase and exact match types, and review the <a href="/blog/google-ads-search-terms-report" style={{ color: '#0A8294', textDecoration: 'underline' }}>search terms report</a> daily rather than weekly (<a href="https://www.reddit.com/r/PPC/comments/1eyqv9u/" style={linkStyle} target="_blank" rel="noopener noreferrer">r/PPC, 2026</a>). Pre-qualifying the click in ad copy (naming your target company size or industry directly) also filters out mismatched B2C intent before the click happens.</p>
 
               <h3 style={{ fontSize: '20px', fontWeight: 700, color: '#1e293b', marginTop: '28px', marginBottom: '12px' }}>When should I switch B2B campaigns to Smart Bidding?</h3>
               <p style={para}>Practitioner consensus points to roughly 30+ conversions per campaign in a trailing window before switching to value-based bidding (<a href="https://www.reddit.com/r/PPC/comments/qakzui/b2b_ppc_strategy/" style={linkStyle} target="_blank" rel="noopener noreferrer">r/PPC, 2026</a>). Below that, the algorithm lacks enough data to separate real leads from junk, which is why accounts converting 4-5 times a month commonly underperform on Smart Bidding (X/PPC operator, 2026).</p>
@@ -535,13 +535,13 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   className="btn"
-                  style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
+                  style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

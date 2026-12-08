@@ -1,6 +1,6 @@
 import type { Rich } from '../../lib/news';
 
-const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
 
 /** Renders a paragraph made of plain strings and links. Internal links stay in the tab. */
 export default function NewsRich({ parts }: { parts: Rich }) {

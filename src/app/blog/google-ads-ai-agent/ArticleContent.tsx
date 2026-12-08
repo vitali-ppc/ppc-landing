@@ -147,7 +147,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
 
@@ -181,8 +181,8 @@ export default function ArticleContent() {
 
   // Six core workflow areas a full-account agent covers.
   const workflows = [
-    { n: '1', title: 'Search-term mining and negatives', body: 'Scans search term reports continuously, identifies waste patterns, adds negatives without a weekly manual audit.', accent: '#667eea' },
-    { n: '2', title: 'Bid and budget reallocation', body: 'Moves budget between campaigns and ad groups based on ROAS, conversion rate, and margin signals, not just bid-level Smart Bidding.', accent: '#764ba2' },
+    { n: '1', title: 'Search-term mining and negatives', body: 'Scans search term reports continuously, identifies waste patterns, adds negatives without a weekly manual audit.', accent: '#0A7C8C' },
+    { n: '2', title: 'Bid and budget reallocation', body: 'Moves budget between campaigns and ad groups based on ROAS, conversion rate, and margin signals, not just bid-level Smart Bidding.', accent: '#0A8294' },
     { n: '3', title: 'Ad copy testing', body: 'Generates RSA headline and description variants, runs split logic, pauses underperformers. Works alongside pMax asset groups.', accent: '#10b981' },
     { n: '4', title: 'Anomaly detection', body: 'Flags CPA spikes, CTR drops, impression share collapse, or conversion tracking breaks before the day\'s budget is gone.', accent: '#f59e0b' },
     { n: '5', title: 'Landing page correlation', body: 'Ties page-level metrics (bounce rate, scroll depth) to ad performance and surfaces mismatches.', accent: '#ef4444' },
@@ -193,7 +193,7 @@ export default function ArticleContent() {
   const failures = [
     { n: '1', title: 'Hallucinated reasoning', body: 'AI agents can act with high confidence on wrong inferences. An agent reading "CPA rose 30%" may blame bidding when the real cause is a broken conversion tag. The action (lower bids) is logical given the wrong premise, but makes performance worse.', accent: '#ef4444' },
     { n: '2', title: 'No business context', body: 'An agent knows your Google Ads data. It does not know you are running a flash sale, that your top SKU is out of stock, or that your margins dropped 15% last month. Reallocations that look smart in isolation get costly when they ignore context the agent cannot see.', accent: '#f59e0b' },
-    { n: '3', title: 'The accountability gap', body: 'When an agent makes a wrong call, the budget loss is real and the audit trail matters. "The AI did it" is not a useful explanation. Agents that log every action with reasoning (timestamped, reversible) close this gap. Agents that act silently do not.', accent: '#764ba2' },
+    { n: '3', title: 'The accountability gap', body: 'When an agent makes a wrong call, the budget loss is real and the audit trail matters. "The AI did it" is not a useful explanation. Agents that log every action with reasoning (timestamped, reversible) close this gap. Agents that act silently do not.', accent: '#0A8294' },
   ];
 
   // AI Agent vs Smart Bidding vs recommendation tools.
@@ -219,7 +219,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               AI &amp; Automation
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -230,7 +230,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -258,8 +258,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -305,7 +305,7 @@ export default function ArticleContent() {
                   </thead>
                   <tbody>
                     {tldrRows.map((row) => (
-                      <tr key={row.type} style={row.highlight ? { background: 'rgba(102, 126, 234, 0.06)' } : undefined}>
+                      <tr key={row.type} style={row.highlight ? { background: 'rgba(10, 124, 140, 0.06)' } : undefined}>
                         <td style={{ ...tdStyle, fontWeight: 600 }}>
                           {row.type === 'Kampaio' ? <a href="https://dashboard.kampaio.com/" style={linkStyle}>Kampaio</a> : row.type}
                         </td>
@@ -381,13 +381,13 @@ export default function ArticleContent() {
               </div>
 
               <p style={paragraphStyle}>
-                Those workflows connect across the account, which is the part Smart Bidding cannot do. Search-term mining feeds <a href="/blog/google-ads-negative-keywords" style={linkStyle}>negative keyword</a> management; <a href="/blog/google-ads-anomaly-detection" style={{ color: '#764ba2', textDecoration: 'underline' }}>anomaly detection</a> catches <a href="/blog/google-ads-conversion-tracking-not-working" style={linkStyle}>conversion tracking breaks</a> before the day&apos;s budget is gone; landing page correlation is where landing page <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization</a> starts.
+                Those workflows connect across the account, which is the part Smart Bidding cannot do. Search-term mining feeds <a href="/blog/google-ads-negative-keywords" style={linkStyle}>negative keyword</a> management; <a href="/blog/google-ads-anomaly-detection" style={{ color: '#0A8294', textDecoration: 'underline' }}>anomaly detection</a> catches <a href="/blog/google-ads-conversion-tracking-not-working" style={linkStyle}>conversion tracking breaks</a> before the day&apos;s budget is gone; landing page correlation is where landing page <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization</a> starts.
               </p>
               <p style={paragraphStyle}>
-                In Kampaio, these workflows are planned for specific agents, all in development and not running on live accounts: Buzz for bids and budget, Aegis for risk review and guardrails, Echo for reporting, Mira for creative, Sage for research, Vox for <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a>, and Maximus to orchestrate them. What works today is the Kampaio dashboard: 14 automatic campaign checks across all your accounts, a search terms report with negatives added after a preview, and a Shopping / Performance Max product audit.
+                In Kampaio, these workflows are planned for specific agents, all in development and not running on live accounts: Buzz for bids and budget, Aegis for risk review and guardrails, Echo for reporting, Mira for creative, Sage for research, Vox for <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a>, and Maximus to orchestrate them. What works today is the Kampaio dashboard: 14 automatic campaign checks across all your accounts, a search terms report with negatives added after a preview, and a Shopping / Performance Max product audit.
               </p>
               <p style={paragraphStyle}>
-                Generic vendors like AdSpyder and Adsroid position around workflow 3 (build campaigns 5x faster, generate copy). That is a useful capability. But building a campaign once is the easy part. Managing it week after week, reallocating budget as search intent shifts, killing waste before it compounds: that is the harder, higher-value job. The full breakdown of <a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#764ba2', textDecoration: 'underline' }}>AI-powered PPC</a> optimization workflows is in our <a href="/blog/ai-powered-ppc-optimization-complete-guide" style={linkStyle}>complete guide to AI PPC optimization</a>.
+                Generic vendors like AdSpyder and Adsroid position around workflow 3 (build campaigns 5x faster, generate copy). That is a useful capability. But building a campaign once is the easy part. Managing it week after week, reallocating budget as search intent shifts, killing waste before it compounds: that is the harder, higher-value job. The full breakdown of <a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI-powered PPC</a> optimization workflows is in our <a href="/blog/ai-powered-ppc-optimization-complete-guide" style={linkStyle}>complete guide to AI PPC optimization</a>.
               </p>
             </section>
 
@@ -476,7 +476,7 @@ export default function ArticleContent() {
                   </thead>
                   <tbody>
                     {compareRows.map((row) => (
-                      <tr key={row.tool} style={row.highlight ? { background: 'rgba(102, 126, 234, 0.06)' } : undefined}>
+                      <tr key={row.tool} style={row.highlight ? { background: 'rgba(10, 124, 140, 0.06)' } : undefined}>
                         <td style={{ ...tdStyle, fontWeight: 600 }}>{row.tool}</td>
                         <td style={tdStyle}>{row.scope}</td>
                         <td style={tdStyle}>{row.auto}</td>
@@ -553,7 +553,7 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -562,15 +562,15 @@ export default function ArticleContent() {
                     fontWeight: 600,
                     cursor: 'pointer',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

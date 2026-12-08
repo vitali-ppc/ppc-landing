@@ -68,8 +68,8 @@ export const RunVoxButton: React.FC<{
           background: showStop
             ? "linear-gradient(135deg, #DC2626, #B91C1C)"
             : busy
-              ? "#7C3AED"
-              : "linear-gradient(135deg, #7C3AED, #6D28D9)",
+              ? "#0A7C8C"
+              : "linear-gradient(135deg, #0A7C8C, #075E6A)",
           color: "#EEF2F8",
           fontSize: "14px",
           fontWeight: 700,

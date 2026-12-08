@@ -163,7 +163,7 @@ export default function ArticleContent() {
     marginBottom: '24px',
     marginTop: '56px',
   };
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const thStyle: React.CSSProperties = {
     padding: '12px 14px',
     borderBottom: '2px solid #e5e7eb',
@@ -204,7 +204,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Google Ads
             </div>
             {/* Title */}
@@ -218,7 +218,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -245,8 +245,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -320,7 +320,7 @@ export default function ArticleContent() {
                 <li style={{ marginBottom: 0 }}><strong>Measurement</strong> (conversion tracking and tag-coverage fixes)</li>
               </ol>
               <p style={para}>
-                Optimization score is shown only for active Search, Display, Video Action, App, Performance Max, Demand Gen, and Shopping campaigns, not for paused or ended ones (<a href="https://support.google.com/google-ads/answer/9061546?hl=en" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, 2026</a>). That&apos;s a different scope entirely from <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={{ color: '#764ba2', textDecoration: 'underline' }}>Quality Score</a>, which we&apos;ll separate cleanly in the FAQ below.
+                Optimization score is shown only for active Search, Display, Video Action, App, Performance Max, Demand Gen, and Shopping campaigns, not for paused or ended ones (<a href="https://support.google.com/google-ads/answer/9061546?hl=en" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, 2026</a>). That&apos;s a different scope entirely from <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={{ color: '#0A8294', textDecoration: 'underline' }}>Quality Score</a>, which we&apos;ll separate cleanly in the FAQ below.
               </p>
             </section>
 
@@ -552,7 +552,7 @@ export default function ArticleContent() {
               </Steps>
 
               <p style={para}>
-                The most consequential habit in this process is turning off blanket auto-apply. Leave auto-apply enabled, if at all, only for repair-type recommendations and improvements to existing <a href="/blog/responsive-search-ads-best-practices" style={{ color: '#764ba2', textDecoration: 'underline' }}>responsive search ads</a>. Never for bidding, budgets, or keyword/targeting categories, where an unreviewed change can move real spend before anyone notices.
+                The most consequential habit in this process is turning off blanket auto-apply. Leave auto-apply enabled, if at all, only for repair-type recommendations and improvements to existing <a href="/blog/responsive-search-ads-best-practices" style={{ color: '#0A8294', textDecoration: 'underline' }}>responsive search ads</a>. Never for bidding, budgets, or keyword/targeting categories, where an unreviewed change can move real spend before anyone notices.
               </p>
               <p style={para}>
                 Google has already narrowed the ad-copy side of that list. Its auto-apply documentation states: &quot;Starting January 26, 2026, the &quot;Add responsive search ads&quot; recommendation will no longer automatically suggest&quot; new RSAs, and &quot;This recommendation is removed from the Auto Apply settings page&quot; (<a href="https://support.google.com/google-ads/answer/10279006?hl=en" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, 2026</a>). What remains auto-appliable under ads and assets is improving your existing responsive search ads, adding dynamic search ads, and optimized ad rotation. Brand-new ad variants are no longer something auto-apply writes for you.
@@ -561,7 +561,7 @@ export default function ArticleContent() {
                 This lines up with where the practitioner debate already lands. Threads on r/PPC and in Google&apos;s own Ads Community keep asking versions of the same question: is the score &quot;a legit and relevant metric in driving higher ROI?&quot; The consensus that surfaces is consistent with the process above. Use the score as a checklist, review manually, and judge the account by ROAS and CPA instead. For a deeper walkthrough of manual review across a full account, see Kampaio&apos;s <a href="/blog/ppc-audit-checklist" style={linkStyle}>Google Ads audit checklist</a>, the wider system in our <a href="/blog/google-ads-optimization" style={linkStyle}>complete guide to Google Ads optimization</a>, and the breakdown of <a href="/blog/google-ads-ai-vs-manual-bidding" style={linkStyle}>AI vs. manual bidding control</a>.
               </p>
               <p style={para}>
-                If your account already leans on Smart Bidding, it&apos;s worth reading how bid <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> choice interacts with this same recommendation stream in Kampaio&apos;s guide to <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>Smart Bidding strategies</a>, since several of the highest-risk recommendations in the table above are bid-strategy opt-ins.
+                If your account already leans on Smart Bidding, it&apos;s worth reading how bid <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> choice interacts with this same recommendation stream in Kampaio&apos;s guide to <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>Smart Bidding strategies</a>, since several of the highest-risk recommendations in the table above are bid-strategy opt-ins.
               </p>
             </section>
 
@@ -660,13 +660,13 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   className="btn"
-                  style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
+                  style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

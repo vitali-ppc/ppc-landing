@@ -94,8 +94,8 @@ export default function FixAccountContent() {
                 display: 'inline-block',
                 padding: '14px 20px',
                 borderRadius: '12px',
-                background: 'rgba(102, 126, 234, 0.08)',
-                border: '1px solid rgba(102, 126, 234, 0.25)',
+                background: 'rgba(10, 124, 140, 0.08)',
+                border: '1px solid rgba(10, 124, 140, 0.25)',
                 color: '#374151',
                 fontSize: '15px',
                 lineHeight: 1.55,
@@ -137,7 +137,7 @@ export default function FixAccountContent() {
                 <p style={{ fontSize: '15px', lineHeight: 1.6, color: '#475569', margin: '0 0 10px' }}>
                   {s.reads}
                 </p>
-                <span style={{ fontSize: '14px', color: '#764ba2', fontWeight: 600 }}>{s.title}</span>
+                <span style={{ fontSize: '14px', color: '#0A8294', fontWeight: 600 }}>{s.title}</span>
               </Link>
             ))}
           </div>
@@ -158,7 +158,7 @@ export default function FixAccountContent() {
             Kampaio is being built to connect to your own Google Ads account through OAuth: Buzz to
             propose bidding changes, Aegis to review every proposal for risk before you approve it.
             It is in development and not yet running on live accounts. Join early access.{' '}
-            <Link href="/pricing" style={{ color: '#764ba2', textDecoration: 'underline' }}>
+            <Link href="/pricing" style={{ color: '#0A8294', textDecoration: 'underline' }}>
               See what each tier covers
             </Link>
             .
@@ -181,7 +181,7 @@ export default function FixAccountContent() {
               display: 'inline-block',
               padding: '16px 32px',
               borderRadius: '10px',
-              background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+              background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
               color: 'white',
               fontSize: '17px',
               fontWeight: 700,

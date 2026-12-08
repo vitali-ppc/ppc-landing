@@ -143,7 +143,7 @@ export default function ArticleContent() {
 
   const h2Style = { fontSize: '32px', fontWeight: 700 as const, color: '#1e293b', marginBottom: '24px', marginTop: '48px', lineHeight: '1.3' };
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' };
 
   // Comparison table: 6 attribution models x dimensions
   const modelRows = [
@@ -215,7 +215,7 @@ export default function ArticleContent() {
   <text x="530" y="108" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="12" fill="#475569">Generic Search</text>
   <text x="530" y="124" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="11" font-weight="700" fill="#475569">0%</text>
 
-  <rect x="600" y="80" width="140" height="46" fill="#667eea" stroke="#5568d3"/>
+  <rect x="600" y="80" width="140" height="46" fill="#0A7C8C" stroke="#5568d3"/>
   <text x="670" y="108" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="12" fill="white">Brand Search</text>
   <text x="670" y="124" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="11" font-weight="700" fill="white">100%</text>
 
@@ -236,7 +236,7 @@ export default function ArticleContent() {
   <text x="530" y="208" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="12" fill="white">Generic Search</text>
   <text x="530" y="224" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="11" font-weight="700" fill="white">25%</text>
 
-  <rect x="600" y="180" width="140" height="46" fill="#667eea" stroke="#5568d3"/>
+  <rect x="600" y="180" width="140" height="46" fill="#0A7C8C" stroke="#5568d3"/>
   <text x="670" y="208" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="12" fill="white">Brand Search</text>
   <text x="670" y="224" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="11" font-weight="700" fill="white">35%</text>
 
@@ -273,7 +273,7 @@ export default function ArticleContent() {
     {
       title: 'Legacy CRM reconciliation',
       body: 'Some CRMs and most affiliate platforms only understand last-click. Switching to DDA without aligning the downstream tool creates a phantom mismatch.',
-      tone: '#8b5cf6',
+      tone: '#0A7C8C',
     },
     {
       title: 'Decisive last-click verticals',
@@ -304,7 +304,7 @@ export default function ArticleContent() {
         </div>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Google Ads &middot; Measurement
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: '800', color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -315,7 +315,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>

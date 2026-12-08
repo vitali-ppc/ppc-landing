@@ -125,7 +125,7 @@ function VerifyEmailInner() {
                   <span style={{
                     fontSize: '20px',
                     fontWeight: '800',
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     WebkitBackgroundClip: 'text',
                     WebkitTextFillColor: 'transparent',
                     backgroundClip: 'text',
@@ -145,7 +145,7 @@ function VerifyEmailInner() {
           <div style={{
             width: '64px',
             height: '64px',
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+            background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
             borderRadius: '50%',
             display: 'flex',
             alignItems: 'center',
@@ -277,7 +277,7 @@ function VerifyEmailInner() {
                   <span style={{
                     fontSize: '20px',
                     fontWeight: '800',
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     WebkitBackgroundClip: 'text',
                     WebkitTextFillColor: 'transparent',
                     backgroundClip: 'text',
@@ -357,7 +357,7 @@ function VerifyEmailInner() {
 
           <Link href="/login" style={{
             display: 'inline-block',
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+            background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
             color: 'white',
             textDecoration: 'none',
             padding: '14px 32px',
@@ -369,7 +369,7 @@ function VerifyEmailInner() {
           }}
           onMouseEnter={(e) => {
             (e.target as HTMLElement).style.transform = 'translateY(-1px)';
-            (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.3)';
+            (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.3)';
           }}
           onMouseLeave={(e) => {
             (e.target as HTMLElement).style.transform = 'translateY(0)';
@@ -384,7 +384,7 @@ function VerifyEmailInner() {
             color: '#64748b'
           }}>
             Need help? <Link href="mailto:vitalii@kampaio.com" style={{
-              color: '#764ba2',
+              color: '#0A8294',
               textDecoration: 'none',
               fontWeight: '500'
             }}>Contact support</Link>
@@ -484,7 +484,7 @@ function VerifyEmailInner() {
                 <span style={{
                   fontSize: '20px',
                   fontWeight: '800',
-                  background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                  background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                   backgroundClip: 'text',
@@ -531,7 +531,7 @@ function VerifyEmailInner() {
           lineHeight: '1.5',
           marginBottom: '24px'
         }}>
-          Your email <strong style={{ color: '#764ba2' }}>{email}</strong> has been verified. Your account is now active and ready to use.
+          Your email <strong style={{ color: '#0A8294' }}>{email}</strong> has been verified. Your account is now active and ready to use.
         </p>
 
         <div style={{
@@ -560,7 +560,7 @@ function VerifyEmailInner() {
 
         <Link href="/login" style={{
           display: 'inline-block',
-          background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+          background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
           color: 'white',
           textDecoration: 'none',
           padding: '14px 32px',
@@ -577,7 +577,7 @@ function VerifyEmailInner() {
         }}
         onMouseEnter={(e) => {
           (e.target as HTMLElement).style.transform = 'translateY(-1px)';
-          (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.3)';
+          (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.3)';
         }}
         onMouseLeave={(e) => {
           (e.target as HTMLElement).style.transform = 'translateY(0)';

@@ -158,7 +158,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' };
   const paraStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' };
   const h2Style = { fontSize: '28px', fontWeight: 700 as const, color: '#1e293b', marginBottom: '20px', marginTop: '48px' };
 
@@ -185,7 +185,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               AI Search · B2B SaaS
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -196,7 +196,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -243,8 +243,8 @@ export default function ArticleContent() {
                 ChatGPT does not rank brands. It reconstructs an answer from sources it already trusts, then names a handful of them. If the open web has not taught it that your brand is a clear, well-described entity in your category, you are not in that answer set, even when you rank first on Google.
               </p>
               {/* TL;DR callout */}
-              <div style={{ background: '#f5f3ff', borderLeft: '4px solid #8b5cf6', borderRadius: '8px', padding: '20px 24px', marginBottom: '24px' }}>
-                <div style={{ fontSize: '15px', fontWeight: 700, color: '#6d28d9', marginBottom: '10px', textTransform: 'uppercase', letterSpacing: '0.04em' }}>TL;DR</div>
+              <div style={{ background: '#ECF5F6', borderLeft: '4px solid #0A7C8C', borderRadius: '8px', padding: '20px 24px', marginBottom: '24px' }}>
+                <div style={{ fontSize: '15px', fontWeight: 700, color: '#075E6A', marginBottom: '10px', textTransform: 'uppercase', letterSpacing: '0.04em' }}>TL;DR</div>
                 <p style={{ fontSize: '17px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}>
                   AI search selects sources differently than Google. The fix is not a trick. It is entity clarity, consistent machine-readable data, and earned mentions on the places AI leans on. This piece shows you the root causes and a step-by-step way to find which one is yours.
                 </p>
@@ -506,7 +506,7 @@ export default function ArticleContent() {
                 <a
                   href="/pricing"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -515,7 +515,7 @@ export default function ArticleContent() {
                     fontWeight: 600,
                     cursor: 'pointer',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                 >

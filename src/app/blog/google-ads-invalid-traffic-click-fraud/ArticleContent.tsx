@@ -146,7 +146,7 @@ export default function ArticleContent() {
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' } as const;
   const h2Style = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px' } as const;
   const h3Style = { fontSize: '22px', fontWeight: 700, color: '#1e293b', marginBottom: '16px', marginTop: '36px' } as const;
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' } as const;
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' } as const;
 
   // VISUAL: Google's three-layer defense (real-time filter -> manual review -> post-billing credit), InlineSVG
   const defenseSvg = `
@@ -157,11 +157,11 @@ export default function ArticleContent() {
   <text x="56" y="70" font-size="14" font-weight="700" fill="#ffffff">1. Real-time filters (pre-billing)</text>
   <text x="56" y="88" font-size="12" fill="#ecfdf5">Remove obvious invalid clicks before you are ever charged</text>
 
-  <rect x="40" y="112" width="580" height="52" rx="8" fill="#667eea"/>
+  <rect x="40" y="112" width="580" height="52" rx="8" fill="#0A7C8C"/>
   <text x="56" y="138" font-size="14" font-weight="700" fill="#ffffff">2. Manual Ad Traffic Quality review</text>
-  <text x="56" y="156" font-size="12" fill="#eef2ff">Botnet researchers investigate patterns filters flag or miss</text>
+  <text x="56" y="156" font-size="12" fill="#ECF5F6">Botnet researchers investigate patterns filters flag or miss</text>
 
-  <rect x="40" y="180" width="580" height="52" rx="8" fill="#764ba2"/>
+  <rect x="40" y="180" width="580" height="52" rx="8" fill="#0A8294"/>
   <text x="56" y="206" font-size="14" font-weight="700" fill="#ffffff">3. Post-billing credits</text>
   <text x="56" y="224" font-size="12" fill="#f3e8ff">Verified invalid activity returns as an Adjustment on future spend</text>
 
@@ -184,7 +184,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Google Ads · Wasted Spend
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -195,7 +195,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -251,16 +251,16 @@ export default function ArticleContent() {
               </p>
               <p style={{ ...pStyle, marginBottom: '20px', fontWeight: 600 }}>3-symptom self-check (in order):</p>
               <div className="symptom-grid">
-                <div style={{ background: 'linear-gradient(135deg, #f5f3ff 0%, #eef2ff 100%)', border: '1px solid #ddd6fe', borderRadius: '14px', padding: '22px 24px' }}>
-                  <div style={{ fontSize: '13px', fontWeight: 700, color: '#764ba2', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '8px' }}>Symptom 1</div>
+                <div style={{ background: 'linear-gradient(135deg, #ECF5F6 0%, #ECF5F6 100%)', border: '1px solid #CFE3E6', borderRadius: '14px', padding: '22px 24px' }}>
+                  <div style={{ fontSize: '13px', fontWeight: 700, color: '#0A8294', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '8px' }}>Symptom 1</div>
                   <p style={{ fontSize: '16px', lineHeight: '1.6', color: '#1e293b', margin: 0 }}><strong>High CTR + near-zero conversions</strong> over a short window (7 days or less).</p>
                 </div>
-                <div style={{ background: 'linear-gradient(135deg, #f5f3ff 0%, #eef2ff 100%)', border: '1px solid #ddd6fe', borderRadius: '14px', padding: '22px 24px' }}>
-                  <div style={{ fontSize: '13px', fontWeight: 700, color: '#764ba2', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '8px' }}>Symptom 2</div>
+                <div style={{ background: 'linear-gradient(135deg, #ECF5F6 0%, #ECF5F6 100%)', border: '1px solid #CFE3E6', borderRadius: '14px', padding: '22px 24px' }}>
+                  <div style={{ fontSize: '13px', fontWeight: 700, color: '#0A8294', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '8px' }}>Symptom 2</div>
                   <p style={{ fontSize: '16px', lineHeight: '1.6', color: '#1e293b', margin: 0 }}><strong>Repeat clicks from the same IP or narrow geo</strong> you do not target.</p>
                 </div>
-                <div style={{ background: 'linear-gradient(135deg, #f5f3ff 0%, #eef2ff 100%)', border: '1px solid #ddd6fe', borderRadius: '14px', padding: '22px 24px' }}>
-                  <div style={{ fontSize: '13px', fontWeight: 700, color: '#764ba2', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '8px' }}>Symptom 3</div>
+                <div style={{ background: 'linear-gradient(135deg, #ECF5F6 0%, #ECF5F6 100%)', border: '1px solid #CFE3E6', borderRadius: '14px', padding: '22px 24px' }}>
+                  <div style={{ fontSize: '13px', fontWeight: 700, color: '#0A8294', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '8px' }}>Symptom 3</div>
                   <p style={{ fontSize: '16px', lineHeight: '1.6', color: '#1e293b', margin: 0 }}><strong>Click spike with no conversion or revenue lift.</strong> Budget burns faster, results stay flat.</p>
                 </div>
               </div>
@@ -528,7 +528,7 @@ export default function ArticleContent() {
                 </p>
                 <a
                   href="https://dashboard.kampaio.com/"
-                  style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
+                  style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
                 >
                   Open the dashboard
                 </a>

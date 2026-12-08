@@ -38,7 +38,7 @@ const MASCOT_META: Record<MascotName, {
   vox:     { emoji: '🦊', name: 'Vox',     role: 'Strategy',     accent: '#f97316', bg: '#fff7ed' },
   maximus: { emoji: '🐻', name: 'Maximus', role: 'Orchestrator', accent: '#78350f', bg: '#fef3c7' },
   mira:    { emoji: '🎨', name: 'Mira',    role: 'Creative',     accent: '#ec4899', bg: '#fdf2f8' },
-  sage:    { emoji: '🦉', name: 'Sage',    role: 'Research',     accent: '#8b5cf6', bg: '#f5f3ff' },
+  sage:    { emoji: '🦉', name: 'Sage',    role: 'Research',     accent: '#0A7C8C', bg: '#ECF5F6' },
 };
 
 interface MascotQuoteProps {

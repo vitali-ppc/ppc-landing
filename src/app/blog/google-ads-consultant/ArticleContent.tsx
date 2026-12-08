@@ -136,7 +136,7 @@ export default function ArticleContent() {
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' } as const;
   const h2Style = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px' } as const;
   const h3Style = { fontSize: '22px', fontWeight: 700, color: '#1e293b', marginBottom: '18px', marginTop: '40px' } as const;
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' } as const;
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' } as const;
 
   // BOLD-VIZ: fee-as-share-of-budget at $5K spend. Consultant retainer eats 30%
   // of the monthly budget; autonomous software is a flat slice at SMB spend.
@@ -184,7 +184,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Strategy · Hiring
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -195,7 +195,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -250,7 +250,7 @@ export default function ArticleContent() {
                 A Google Ads consultant is an independent specialist you hire to audit, plan, and optimize your paid search and shopping campaigns, usually hourly, per project, or on a monthly retainer. A typical engagement looks like this: a two-week rebuild of a Performance Max campaign that's bleeding budget into irrelevant placements, fixing asset groups and audience signals, then handing the account back or moving you onto a lighter retainer.
               </p>
               <p style={pStyle}>Decision shortcut:</p>
-              <div style={{ background: 'linear-gradient(135deg, #f5f3ff 0%, #eef2ff 100%)', border: '1px solid #ddd6fe', borderRadius: '14px', padding: '28px 32px', marginBottom: '32px' }}>
+              <div style={{ background: 'linear-gradient(135deg, #ECF5F6 0%, #ECF5F6 100%)', border: '1px solid #CFE3E6', borderRadius: '14px', padding: '28px 32px', marginBottom: '32px' }}>
                 <ul style={{ fontSize: '17px', color: '#1e293b', lineHeight: '1.7', paddingLeft: '20px', margin: 0 }}>
                   <li style={{ marginBottom: '12px' }}><strong>One-off audit or account rebuild:</strong> hire a consultant or run the audit yourself with software.</li>
                   <li style={{ marginBottom: '12px' }}><strong>Ongoing, hands-off management at higher spend:</strong> an agency or autonomous software fits better than a solo consultant's limited hours.</li>
@@ -481,7 +481,7 @@ export default function ArticleContent() {
                 </p>
                 <a
                   href="https://dashboard.kampaio.com/"
-                  style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
+                  style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
                 >
                   Connect Google Ads to Kampaio
                 </a>

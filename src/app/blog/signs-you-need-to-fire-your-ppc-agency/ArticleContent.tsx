@@ -151,7 +151,7 @@ export default function ArticleContent() {
   const h2Style = { fontSize: '32px', fontWeight: 700 as const, color: '#1e293b', marginBottom: '24px', marginTop: '48px', lineHeight: '1.3' };
   const h3Style = { fontSize: '24px', fontWeight: 700 as const, color: '#1e293b', marginBottom: '16px', marginTop: '40px', lineHeight: '1.3' };
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' };
   const olStyle = { fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '32px' };
 
   // Build the change history SVG illustration (Visual 2): a 30-day grid where only ~6 cells are filled,
@@ -176,8 +176,8 @@ export default function ArticleContent() {
         const x = col * 56;
         const y = row * 28;
         const isFilled = filled.has(i);
-        const fill = isFilled ? '#667eea' : '#e2e8f0';
-        const stroke = isFilled ? '#4f46e5' : '#cbd5e1';
+        const fill = isFilled ? '#0A7C8C' : '#e2e8f0';
+        const stroke = isFilled ? '#0A7C8C' : '#cbd5e1';
         cells.push(
           `<rect x="${x}" y="${y}" width="48" height="22" rx="4" fill="${fill}" stroke="${stroke}" stroke-width="1" />` +
           (isFilled ? `<circle cx="${x + 24}" cy="${y + 11}" r="3" fill="white" />` : '')
@@ -187,7 +187,7 @@ export default function ArticleContent() {
     })()}
   </g>
   <g transform="translate(20, 200)">
-    <rect x="0" y="0" width="14" height="14" rx="3" fill="#667eea" stroke="#4f46e5" />
+    <rect x="0" y="0" width="14" height="14" rx="3" fill="#0A7C8C" stroke="#0A7C8C" />
     <text x="22" y="11" class="legend">Day with at least one human change (6 days)</text>
     <rect x="280" y="0" width="14" height="14" rx="3" fill="#e2e8f0" stroke="#cbd5e1" />
     <text x="302" y="11" class="legend">Day with no human changes (24 days)</text>
@@ -220,7 +220,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Strategy · PPC Agency
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: '800', color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -231,7 +231,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -313,7 +313,7 @@ export default function ArticleContent() {
                         width: '28px',
                         height: '28px',
                         borderRadius: '50%',
-                        background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                        background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                         color: 'white',
                         display: 'flex',
                         alignItems: 'center',
@@ -698,7 +698,7 @@ export default function ArticleContent() {
                   style={{
                     display: 'inline-block',
                     padding: '14px 28px',
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     fontWeight: 600,
                     fontSize: '16px',

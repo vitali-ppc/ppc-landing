@@ -171,7 +171,7 @@ export default function RegisterContent() {
                   <span style={{
                     fontSize: '20px',
                     fontWeight: '800',
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     WebkitBackgroundClip: 'text',
                     WebkitTextFillColor: 'transparent',
                     backgroundClip: 'text',
@@ -191,7 +191,7 @@ export default function RegisterContent() {
           <div style={{
             width: '64px',
             height: '64px',
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+            background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
             borderRadius: '50%',
             display: 'flex',
             alignItems: 'center',
@@ -218,7 +218,7 @@ export default function RegisterContent() {
             lineHeight: '1.5',
             marginBottom: '24px'
           }}>
-            We've sent a verification link to <strong style={{ color: '#764ba2' }}>{email}</strong>. Please check your email and click the link to verify your account.
+            We've sent a verification link to <strong style={{ color: '#0A8294' }}>{email}</strong>. Please check your email and click the link to verify your account.
           </p>
 
           <div style={{
@@ -245,7 +245,7 @@ export default function RegisterContent() {
                   style={{
                     background: 'none',
                     border: 'none',
-                    color: '#764ba2',
+                    color: '#0A8294',
                     cursor: 'pointer',
                     textDecoration: 'underline',
                     fontSize: 'inherit'
@@ -259,7 +259,7 @@ export default function RegisterContent() {
 
           <Link href="/login" style={{
             display: 'inline-block',
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+            background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
             color: 'white',
             textDecoration: 'none',
             padding: '14px 32px',
@@ -270,7 +270,7 @@ export default function RegisterContent() {
           }}
           onMouseEnter={(e) => {
             (e.target as HTMLElement).style.transform = 'translateY(-1px)';
-            (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.3)';
+            (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.3)';
           }}
           onMouseLeave={(e) => {
             (e.target as HTMLElement).style.transform = 'translateY(0)';
@@ -383,7 +383,7 @@ export default function RegisterContent() {
                 <span style={{
                   fontSize: '20px',
                   fontWeight: '800',
-                  background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                  background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                   backgroundClip: 'text',
@@ -434,13 +434,13 @@ export default function RegisterContent() {
               <>
                 An account with this email already exists. You can{' '}
                 <Link href={`/login?email=${encodeURIComponent(email)}`} style={{
-                  color: '#764ba2',
+                  color: '#0A8294',
                   textDecoration: 'none',
                   fontWeight: '500',
                   transition: 'color 0.2s ease'
                 }}
-                onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#764ba2'}
-                onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#667eea'}
+                onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#0A8294'}
+                onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#0A7C8C'}
                 >
                   sign in
                 </Link>
@@ -535,7 +535,7 @@ export default function RegisterContent() {
                   color: '#64748b',
                   transition: 'color 0.2s ease'
                 }}
-                onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#764ba2'}
+                onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#0A8294'}
                 onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#64748b'}
               >
                 {showPassword ? (
@@ -575,7 +575,7 @@ export default function RegisterContent() {
                     style={{
                       background: 'none',
                       border: 'none',
-                      color: '#764ba2',
+                      color: '#0A8294',
                       cursor: 'pointer',
                       fontSize: '14px',
                       fontWeight: '500',
@@ -672,7 +672,7 @@ export default function RegisterContent() {
                   color: '#64748b',
                   transition: 'color 0.2s ease'
                 }}
-                onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#764ba2'}
+                onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#0A8294'}
                 onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#64748b'}
               >
                 {showConfirmPassword ? (
@@ -699,7 +699,7 @@ export default function RegisterContent() {
               padding: '12px 20px',
               background: isLoading 
                 ? 'linear-gradient(135deg, #94a3b8 0%, #64748b 100%)'
-                : 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                : 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
               color: 'white',
               border: 'none',
               borderRadius: '8px',
@@ -714,7 +714,7 @@ export default function RegisterContent() {
             onMouseEnter={(e) => {
               if (!isLoading) {
                 (e.target as HTMLElement).style.transform = 'translateY(-1px)';
-                (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.3)';
+                (e.target as HTMLElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.3)';
               }
             }}
             onMouseLeave={(e) => {
@@ -821,13 +821,13 @@ export default function RegisterContent() {
           </span>
                      <Link href="/login" style={{
              fontSize: '14px',
-             color: '#764ba2',
+             color: '#0A8294',
              textDecoration: 'none',
              fontWeight: '500',
              transition: 'color 0.2s ease'
            }}
-           onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#764ba2'}
-           onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#667eea'}
+           onMouseEnter={(e) => (e.target as HTMLElement).style.color = '#0A8294'}
+           onMouseLeave={(e) => (e.target as HTMLElement).style.color = '#0A7C8C'}
           >
             Sign in
           </Link>
@@ -852,7 +852,7 @@ export default function RegisterContent() {
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
             </svg>
             <div>
-                             By creating an account, you agree to our <Link href="/terms-of-service" style={{ color: '#764ba2', textDecoration: 'none' }}>Terms of Service</Link> and <Link href="/privacy-policy" style={{ color: '#764ba2', textDecoration: 'none' }}>Privacy Policy</Link>.
+                             By creating an account, you agree to our <Link href="/terms-of-service" style={{ color: '#0A8294', textDecoration: 'none' }}>Terms of Service</Link> and <Link href="/privacy-policy" style={{ color: '#0A8294', textDecoration: 'none' }}>Privacy Policy</Link>.
             </div>
           </div>
         </div>
@@ -878,8 +878,8 @@ export default function RegisterContent() {
         /* Специфичные стили для полей ввода на странице register */
         .register-input:focus {
           outline: none !important;
-          border-color: #764ba2 !important;
-          box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.1) !important;
+          border-color: #0A8294 !important;
+          box-shadow: 0 0 0 3px rgba(10, 130, 148, 0.1) !important;
         }
         
         .register-input:focus::placeholder {

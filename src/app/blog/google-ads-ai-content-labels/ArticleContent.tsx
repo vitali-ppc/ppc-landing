@@ -141,7 +141,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
   const captionStyle: React.CSSProperties = { fontSize: '14px', color: '#64748b', fontStyle: 'italic', lineHeight: 1.6, marginTop: '-12px', marginBottom: '32px' };
@@ -209,7 +209,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               AI &amp; Automation &middot; AI Content Labels
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -220,7 +220,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -248,8 +248,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -313,7 +313,7 @@ export default function ArticleContent() {
               </Callout>
 
               <p style={{ ...paragraphStyle, marginTop: '32px' }}>
-                Google auto-labels assets built with its own <a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: '#764ba2', textDecoration: 'underline' }}>AI tools</a>. Anything made with Midjourney, Runway, or a freelancer&apos;s own workflow is on you to label manually.
+                Google auto-labels assets built with its own <a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI tools</a>. Anything made with Midjourney, Runway, or a freelancer&apos;s own workflow is on you to label manually.
               </p>
               <p style={paragraphStyle}>
                 Two more details worth knowing. The latest version of Google Ads Editor now carries an &quot;AI label&quot; column that &quot;indicates whether the labeling has been activated in your account&quot; (<a href="https://ppcnewsfeed.com/ppc-news/2026-07/google-ads-ai-content-labels/" style={linkStyle} target="_blank" rel="noopener noreferrer">ppcnewsfeed.com, July 28, 2026</a>). And separately, Google is already watermarking its own output under the hood: it embeds &quot;non-visible SynthID digital watermarks and C2PA (Coalition for Content Provenance and Authenticity) open-standard markup into all images and videos generated within Google Ads tools&quot; (<a href="https://support.google.com/google-ads/answer/17140115?hl=en" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help</a>). That part is automatic, not something you configure.
@@ -488,8 +488,8 @@ export default function ArticleContent() {
                         height: '22px',
                         marginTop: '2px',
                         borderRadius: '6px',
-                        border: '2px solid #667eea',
-                        color: '#764ba2',
+                        border: '2px solid #0A7C8C',
+                        color: '#0A8294',
                         fontSize: '13px',
                         fontWeight: 700,
                         display: 'flex',
@@ -506,7 +506,7 @@ export default function ArticleContent() {
               </ul>
 
               <p style={paragraphStyle}>
-                <a href="/blog/google-ads-ai-agent" style={linkStyle}>Who owns a policy setting like this</a> matters here, the same way <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#764ba2', textDecoration: 'underline' }}>conversion tracking</a> ownership gets resolved rather than assumed.
+                <a href="/blog/google-ads-ai-agent" style={linkStyle}>Who owns a policy setting like this</a> matters here, the same way <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#0A8294', textDecoration: 'underline' }}>conversion tracking</a> ownership gets resolved rather than assumed.
               </p>
               <p style={paragraphStyle}>
                 Honestly, this is a small change for most small teams: one field on a brief, one audit pass. The anxiety around it is bigger than the actual lift.
@@ -564,7 +564,7 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -573,15 +573,15 @@ export default function ArticleContent() {
                     fontWeight: 600,
                     cursor: 'pointer',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

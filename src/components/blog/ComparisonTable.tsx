@@ -80,7 +80,7 @@ export default function ComparisonTable({ headers, rows, caption }: ComparisonTa
               key={ri}
               style={{
                 background: row.highlight
-                  ? 'linear-gradient(90deg, #eef2ff 0%, #f5f3ff 100%)'
+                  ? 'linear-gradient(90deg, #ECF5F6 0%, #ECF5F6 100%)'
                   : ri % 2 === 0
                   ? 'white'
                   : '#fafafa',
@@ -95,7 +95,7 @@ export default function ComparisonTable({ headers, rows, caption }: ComparisonTa
                     padding: '12px 16px',
                     verticalAlign: 'top',
                     lineHeight: '1.5',
-                    borderLeft: row.highlight && ci === 0 ? '4px solid #764ba2' : 'none',
+                    borderLeft: row.highlight && ci === 0 ? '4px solid #0A8294' : 'none',
                   }}
                 >
                   {cell}

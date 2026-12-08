@@ -142,7 +142,7 @@ export default function ArticleContent() {
 
   const h2Style = { fontSize: '32px', fontWeight: 700 as const, color: '#1e293b', marginBottom: '24px', marginTop: '48px', lineHeight: '1.3' };
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' };
 
   // VISUAL 4 data: detection stack comparison
   // VISUAL 5 data: threshold grid (3 columns explicit, no auto-fit)
@@ -163,7 +163,7 @@ export default function ArticleContent() {
       metric: 'CTR',
       rule: '2σ below rolling 28-day mean, campaign level only',
       severity: 'S3',
-      color: '#8b5cf6',
+      color: '#0A7C8C',
     },
     {
       metric: 'Conversion rate',
@@ -181,7 +181,7 @@ export default function ArticleContent() {
       metric: 'CPC',
       rule: '2σ above 28-day mean, persistent across 6h window',
       severity: 'S3',
-      color: '#8b5cf6',
+      color: '#0A7C8C',
     },
   ];
 
@@ -190,8 +190,8 @@ export default function ArticleContent() {
 <svg viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rolling baseline with anomaly spike">
   <defs>
     <linearGradient id="bandGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0.15"/>
+      <stop offset="0%" stop-color="#9FCFD6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#9FCFD6" stop-opacity="0.15"/>
     </linearGradient>
   </defs>
   <rect x="0" y="0" width="800" height="320" fill="#f8fafc"/>
@@ -212,7 +212,7 @@ export default function ArticleContent() {
   <path d="M 80 168 L 130 165 L 180 170 L 230 167 L 280 172 L 330 168 L 380 170 L 430 166 L 480 171 L 530 169 L 580 173 L 630 170 L 680 168 L 730 172 L 730 138 L 680 142 L 630 140 L 580 143 L 530 139 L 480 141 L 430 136 L 380 140 L 330 138 L 280 142 L 230 137 L 180 140 L 130 135 L 80 138 Z" fill="url(#bandGrad)"/>
 
   <!-- Baseline (mean) line -->
-  <polyline points="80,153 130,150 180,155 230,152 280,157 330,153 380,155 430,151 480,156 530,154 580,158 630,155 680,155 730,155" fill="none" stroke="#6366f1" stroke-width="2" stroke-dasharray="4 4"/>
+  <polyline points="80,153 130,150 180,155 230,152 280,157 330,153 380,155 430,151 480,156 530,154 580,158 630,155 680,155 730,155" fill="none" stroke="#0A7C8C" stroke-width="2" stroke-dasharray="4 4"/>
 
   <!-- Observed data (with spike) -->
   <polyline points="80,158 130,155 180,160 230,155 280,162 330,158 380,160 430,156 480,162 530,160 580,165 630,90 680,75 730,82" fill="none" stroke="#1e293b" stroke-width="2.5"/>
@@ -231,7 +231,7 @@ export default function ArticleContent() {
   <g transform="translate(80, 280)">
     <rect x="0" y="0" width="14" height="14" fill="url(#bandGrad)"/>
     <text x="20" y="12" font-family="-apple-system, system-ui, sans-serif" font-size="11" fill="#475569">Expected range (±2σ)</text>
-    <line x1="180" y1="7" x2="210" y2="7" stroke="#6366f1" stroke-width="2" stroke-dasharray="4 4"/>
+    <line x1="180" y1="7" x2="210" y2="7" stroke="#0A7C8C" stroke-width="2" stroke-dasharray="4 4"/>
     <text x="216" y="12" font-family="-apple-system, system-ui, sans-serif" font-size="11" fill="#475569">14-day rolling mean</text>
     <line x1="360" y1="7" x2="390" y2="7" stroke="#1e293b" stroke-width="2.5"/>
     <text x="396" y="12" font-family="-apple-system, system-ui, sans-serif" font-size="11" fill="#475569">Observed CPA</text>
@@ -264,7 +264,7 @@ export default function ArticleContent() {
         </div>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Google Ads &middot; Anomaly Detection
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: '800', color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -275,7 +275,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>

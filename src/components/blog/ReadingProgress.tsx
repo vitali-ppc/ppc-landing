@@ -35,7 +35,7 @@ export default function ReadingProgress() {
       aria-hidden
       style={{ position: 'fixed', left: 0, right: 0, top, height: 3, zIndex: 1001, background: 'transparent' }}
     >
-      <div style={{ height: '100%', width: `${progress}%`, background: '#764ba2', transition: 'width 75ms ease-out' }} />
+      <div style={{ height: '100%', width: `${progress}%`, background: '#0A8294', transition: 'width 75ms ease-out' }} />
     </div>
   );
 }

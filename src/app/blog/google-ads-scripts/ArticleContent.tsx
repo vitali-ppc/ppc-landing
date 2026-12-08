@@ -268,7 +268,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
   const h3Style: React.CSSProperties = { fontSize: '22px', fontWeight: 700, color: '#1e293b', marginBottom: '16px', marginTop: '40px', scrollMarginTop: '24px' };
@@ -304,7 +304,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Google Ads · Automation
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -315,7 +315,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -343,8 +343,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -415,7 +415,7 @@ export default function ArticleContent() {
                 <div className="gas-limits">
                   {LIMIT_TILES.map((t) => (
                     <div key={t.value} style={{ borderRadius: '12px', border: '1px solid #e5e7eb', background: '#f8fafc', padding: '20px' }}>
-                      <div style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: 'clamp(28px, 4vw, 36px)', fontWeight: 700, lineHeight: 1.1, color: '#764ba2' }}>{t.value}</div>
+                      <div style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: 'clamp(28px, 4vw, 36px)', fontWeight: 700, lineHeight: 1.1, color: '#0A8294' }}>{t.value}</div>
                       <div style={{ marginTop: '8px', fontSize: '15px', lineHeight: 1.45, color: '#475569' }}>{t.label}</div>
                     </div>
                   ))}
@@ -504,7 +504,7 @@ export default function ArticleContent() {
                 Watch scripts only look and tell you: no-conversions and spend-spike alerts, a broken landing-page check. Nils Rooijmans, a script practitioner, calls the Google-published Broken Link Checker &quot;the script I install the first day when taking over a new account&quot; (<Ext href={ROOIJMANS}>Nils Rooijmans, 2024</Ext>).
               </p>
               <p style={paragraphStyle}>
-                In <Ext href={REDDIT}>one r/googleads thread (Nov 2025)</Ext>, a commenter described a no-conversions-in-the-last-two-days email alert built with <a href="/blog/chatgpt-google-ads" style={{ color: '#764ba2', textDecoration: 'underline' }}>ChatGPT</a>&apos;s help that had &quot;been solid really reliable&quot;. One commenter is not a survey. For the full alerting stack, see <Int href="/blog/google-ads-anomaly-detection">the anomaly-alert guide</Int>.
+                In <Ext href={REDDIT}>one r/googleads thread (Nov 2025)</Ext>, a commenter described a no-conversions-in-the-last-two-days email alert built with <a href="/blog/chatgpt-google-ads" style={{ color: '#0A8294', textDecoration: 'underline' }}>ChatGPT</a>&apos;s help that had &quot;been solid really reliable&quot;. One commenter is not a survey. For the full alerting stack, see <Int href="/blog/google-ads-anomaly-detection">the anomaly-alert guide</Int>.
               </p>
 
               <h3 id="report" style={h3Style}>Report: search-term and conflict reports to a Sheet</h3>
@@ -547,8 +547,8 @@ export default function ArticleContent() {
                   {SCRIPT_TEST.map((q, i) => (
                     <div key={q}>
                       <div style={{ display: 'flex', alignItems: 'stretch', gap: '12px', flexWrap: 'wrap' }}>
-                        <div style={{ flex: '1 1 320px', border: '1px solid #c7d2fe', background: '#eef2ff', borderRadius: '12px', padding: '16px 18px', display: 'flex', gap: '14px', alignItems: 'flex-start' }}>
-                          <span style={{ flexShrink: 0, width: '30px', height: '30px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: '#ffffff', fontWeight: 700, fontSize: '15px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{i + 1}</span>
+                        <div style={{ flex: '1 1 320px', border: '1px solid #CFE3E6', background: '#ECF5F6', borderRadius: '12px', padding: '16px 18px', display: 'flex', gap: '14px', alignItems: 'flex-start' }}>
+                          <span style={{ flexShrink: 0, width: '30px', height: '30px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: '#ffffff', fontWeight: 700, fontSize: '15px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{i + 1}</span>
                           <span style={{ fontSize: '17px', fontWeight: 600, color: '#1e293b', lineHeight: 1.45 }}>{q}</span>
                         </div>
                         <div style={{ flex: '0 1 220px', border: '1px dashed #fca5a5', background: '#fef2f2', borderRadius: '12px', padding: '12px 14px', fontSize: '15px', color: '#991b1b', lineHeight: 1.45, display: 'flex', alignItems: 'center' }}>
@@ -668,13 +668,13 @@ export default function ArticleContent() {
                 </p>
                 <a
                   href={DASHBOARD}
-                  style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
+                  style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    e.currentTarget.style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     e.currentTarget.style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    e.currentTarget.style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     e.currentTarget.style.transform = 'translateY(0)';
                   }}
                 >

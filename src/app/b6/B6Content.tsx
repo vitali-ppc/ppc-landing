@@ -269,7 +269,7 @@ function B6Dashboard() {
           <StatBox label="Rejected" value={counts.rejected || 0} color="#DC2626" />
           <StatBox label="Blocks" value={aegisBlocks} color="#DC2626" />
           <StatBox label="High-risk" value={aegisHighRisk} color="#B45309" />
-          <StatBox label="Alerts (24h)" value={vigilAlerts24h} color="#7C3AED" />
+          <StatBox label="Alerts (24h)" value={vigilAlerts24h} color="#0A7C8C" />
           <StatBox label="Tool calls (last)" value={stats.tool_calls || "..."} color="#4F5BC9" />
         </div>
 

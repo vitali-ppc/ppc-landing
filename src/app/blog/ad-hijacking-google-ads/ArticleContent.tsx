@@ -149,7 +149,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
 
@@ -213,7 +213,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Google Ads &middot; Brand Safety
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -224,7 +224,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -252,8 +252,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -279,8 +279,8 @@ export default function ArticleContent() {
               </p>
 
               {/* Quick answer box */}
-              <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderLeft: '4px solid #667eea', borderRadius: '12px', padding: '24px', marginBottom: '40px' }}>
-                <div style={{ fontSize: '13px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em', color: '#764ba2', marginBottom: '14px' }}>Quick answer</div>
+              <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderLeft: '4px solid #0A7C8C', borderRadius: '12px', padding: '24px', marginBottom: '40px' }}>
+                <div style={{ fontSize: '13px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em', color: '#0A8294', marginBottom: '14px' }}>Quick answer</div>
                 <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
                   {[
                     'Someone else, usually an affiliate, is showing an ad that looks like yours under your branded keyword.',
@@ -289,7 +289,7 @@ export default function ArticleContent() {
                     'Free tools (Auction Insights, Ad Preview, Meta Ad Library) catch most cases; continuous monitoring catches the rest.',
                   ].map((t, i) => (
                     <li key={i} style={{ display: 'flex', gap: '10px', fontSize: '16px', color: '#334155', lineHeight: 1.65, marginBottom: i === 3 ? 0 : '10px' }}>
-                      <span aria-hidden="true" style={{ color: '#764ba2', fontWeight: 800, flex: '0 0 auto' }}>&rarr;</span>
+                      <span aria-hidden="true" style={{ color: '#0A8294', fontWeight: 800, flex: '0 0 auto' }}>&rarr;</span>
                       <span>{t}</span>
                     </li>
                   ))}
@@ -341,7 +341,7 @@ export default function ArticleContent() {
                 Affiliates run most hijacked ads. Neil Patel and AdPolice both estimate affiliates account for roughly 75% of ad hijacking, though neither cites a named underlying study, so treat that as a shared industry estimate, not a verified statistic. Competitors run the rest, sometimes by accident. <a href="https://neilpatel.com/blog/ad-hijacking/" style={linkStyle} target="_blank" rel="noopener noreferrer">Neil Patel</a> flags this as unintentional hijacking: a competitor&apos;s DKI (dynamic keyword insertion) template pulls your brand name into their headline without anyone targeting you.
               </p>
               <p style={paragraphStyle}>
-                The hijacker&apos;s <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a>: stay invisible to you, visible to your customers. The playbook: cloaking (clean page for reviewers, redirect for real users), dayparting (late nights, weekends), geo-targeting (regions you don&apos;t monitor), misspelling or typosquatting your brand, secondary-engine cloning (Bing, Yahoo), and redirect chains that obscure the landing page. <a href="https://www.adpolice.com/en/knowledge/ad-hijacking/" style={linkStyle} target="_blank" rel="noopener noreferrer">AdPolice</a>&apos;s sharper detail: affiliates skim small traffic percentages across keywords and times, not big volume at once, so alerts never trip.
+                The hijacker&apos;s <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a>: stay invisible to you, visible to your customers. The playbook: cloaking (clean page for reviewers, redirect for real users), dayparting (late nights, weekends), geo-targeting (regions you don&apos;t monitor), misspelling or typosquatting your brand, secondary-engine cloning (Bing, Yahoo), and redirect chains that obscure the landing page. <a href="https://www.adpolice.com/en/knowledge/ad-hijacking/" style={linkStyle} target="_blank" rel="noopener noreferrer">AdPolice</a>&apos;s sharper detail: affiliates skim small traffic percentages across keywords and times, not big volume at once, so alerts never trip.
               </p>
 
               <MascotQuote mascot="aegis">
@@ -472,7 +472,7 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -481,15 +481,15 @@ export default function ArticleContent() {
                     fontWeight: 600,
                     cursor: 'pointer',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

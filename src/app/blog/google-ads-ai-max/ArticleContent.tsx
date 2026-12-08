@@ -143,7 +143,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
   const captionStyle: React.CSSProperties = { fontSize: '14px', color: '#64748b', fontStyle: 'italic', lineHeight: 1.6, marginTop: '-12px', marginBottom: '32px' };
@@ -205,7 +205,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               AI &amp; Automation &middot; AI Max
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -216,7 +216,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -244,8 +244,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -370,7 +370,7 @@ export default function ArticleContent() {
                 14 percent answers whether to enable AI Max at all. 7 percent answers the question a cautious advertiser actually has: run the full suite, or hold at matching alone. That 7 percent is effectively the measured price of keeping control over ad copy and landing page selection.
               </p>
               <p style={paragraphStyle}>
-                Both are Google&apos;s own internal data: self-reported, not independently audited, and both exclude Retail advertisers. Neither number applies formally to an ecommerce account running Shopping alongside Search (Retail has its own figure, covered later). Treat both as an upper-bound benchmark, not a forecast for one account: run AI Max as a measured test against a documented baseline, using Google&apos;s one-click <a href="/blog/google-ads-experiments" style={{ color: '#764ba2', textDecoration: 'underline' }}>experiments</a>.
+                Both are Google&apos;s own internal data: self-reported, not independently audited, and both exclude Retail advertisers. Neither number applies formally to an ecommerce account running Shopping alongside Search (Retail has its own figure, covered later). Treat both as an upper-bound benchmark, not a forecast for one account: run AI Max as a measured test against a documented baseline, using Google&apos;s one-click <a href="/blog/google-ads-experiments" style={{ color: '#0A8294', textDecoration: 'underline' }}>experiments</a>.
               </p>
 
               <MascotQuote mascot="aegis">
@@ -477,10 +477,10 @@ export default function ArticleContent() {
                 The first 14 days call for a tight audit; after that, a monthly rhythm is enough. Review search terms every two to three days; don&apos;t cut aggressively, since an adjacent-intent query isn&apos;t automatically waste.
               </p>
               <p style={paragraphStyle}>
-                Three surfaces carry the detail: the <a href="/blog/google-ads-search-terms-report" style={{ color: '#764ba2', textDecoration: 'underline' }}>search terms report</a>&apos;s AI Max match type plus Source column, the landing pages report&apos;s Selected by column, and the Assets view&apos;s Added by column marked &quot;Google AI.&quot; Bulk removal requires the API or Editor, not the web UI.
+                Three surfaces carry the detail: the <a href="/blog/google-ads-search-terms-report" style={{ color: '#0A8294', textDecoration: 'underline' }}>search terms report</a>&apos;s AI Max match type plus Source column, the landing pages report&apos;s Selected by column, and the Assets view&apos;s Added by column marked &quot;Google AI.&quot; Bulk removal requires the API or Editor, not the web UI.
               </p>
               <p style={paragraphStyle}>
-                Monthly, check <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={{ color: '#764ba2', textDecoration: 'underline' }}>Quality Score</a> and Landing page experience alongside lead quality from your CRM (see our <a href="/blog/google-ads-optimization" style={linkStyle}>Google Ads optimization</a> guide).
+                Monthly, check <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={{ color: '#0A8294', textDecoration: 'underline' }}>Quality Score</a> and Landing page experience alongside lead quality from your CRM (see our <a href="/blog/google-ads-optimization" style={linkStyle}>Google Ads optimization</a> guide).
               </p>
             </section>
 
@@ -510,7 +510,7 @@ export default function ArticleContent() {
                 AI Max doesn&apos;t remove the PPC manager&apos;s job; it turns it into a weekly rhythm of auditing search terms, keeping negatives current, and watching for brand term bleed.
               </p>
               <p style={paragraphStyle}>
-                The Kampaio dashboard supports that rhythm today: the search terms report for every connected account, negatives you add after a preview, keyword changes with a rollback, and automatic checks such as spend with no conversions and CPA above target. <a href="/blog/google-ads-ai-agent" style={linkStyle}>Kampaio&apos;s agents</a> are in development and not live yet: Aegis will handle risk review and guardrails, Buzz will propose bid <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> changes, and Sage will flag search terms worth excluding before they compound into wasted spend.
+                The Kampaio dashboard supports that rhythm today: the search terms report for every connected account, negatives you add after a preview, keyword changes with a rollback, and automatic checks such as spend with no conversions and CPA above target. <a href="/blog/google-ads-ai-agent" style={linkStyle}>Kampaio&apos;s agents</a> are in development and not live yet: Aegis will handle risk review and guardrails, Buzz will propose bid <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> changes, and Sage will flag search terms worth excluding before they compound into wasted spend.
               </p>
             </section>
 
@@ -531,7 +531,7 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -540,15 +540,15 @@ export default function ArticleContent() {
                     fontWeight: 600,
                     cursor: 'pointer',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

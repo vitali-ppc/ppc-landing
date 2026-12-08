@@ -135,7 +135,7 @@ export default function ArticleContent() {
 
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' } as const;
   const h2Style = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px' } as const;
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' } as const;
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' } as const;
   const thStyle = { padding: '12px 14px', borderBottom: '2px solid #e5e7eb', textAlign: 'left', fontWeight: 700, color: '#1e293b', fontSize: '14px', verticalAlign: 'top' } as const;
   const tdStyle = { padding: '12px 14px', borderBottom: '1px solid #e5e7eb', color: '#1e293b', fontSize: '14px', lineHeight: '1.55', verticalAlign: 'top' } as const;
   const codeBlockStyle = { background: '#0f172a', color: '#e2e8f0', borderRadius: '12px', padding: '20px 24px', fontSize: '14px', lineHeight: '1.7', fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Monaco, monospace', overflowX: 'auto', marginBottom: '32px' } as const;
@@ -155,7 +155,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               B2B Marketing · Account Structure
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -166,7 +166,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -465,7 +465,7 @@ PMax_AllGeo_PipelineValue`}</code></pre>
                 </div>
                 <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '20px 24px' }}>
                   <p style={{ fontSize: '17px', fontWeight: 700, color: '#1e293b', marginBottom: '8px' }}>How should I name Google Ads campaigns for a B2B SaaS account?</p>
-                  <p style={{ fontSize: '16px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}>Use a parseable pattern: <code style={{ background: '#eef2ff', padding: '2px 6px', borderRadius: '4px', fontFamily: 'ui-monospace, monospace', fontSize: '15px' }}>Network_Intent_GEO_Theme</code>. Examples: <code style={{ background: '#eef2ff', padding: '2px 6px', borderRadius: '4px', fontFamily: 'ui-monospace, monospace', fontSize: '15px' }}>Search_NonBrand_US_CategoryTerms</code>, <code style={{ background: '#eef2ff', padding: '2px 6px', borderRadius: '4px', fontFamily: 'ui-monospace, monospace', fontSize: '15px' }}>Search_Brand_US_Core</code>. This keeps reporting filterable, enables automated rules, and makes the account self-describing on handoff.</p>
+                  <p style={{ fontSize: '16px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}>Use a parseable pattern: <code style={{ background: '#ECF5F6', padding: '2px 6px', borderRadius: '4px', fontFamily: 'ui-monospace, monospace', fontSize: '15px' }}>Network_Intent_GEO_Theme</code>. Examples: <code style={{ background: '#ECF5F6', padding: '2px 6px', borderRadius: '4px', fontFamily: 'ui-monospace, monospace', fontSize: '15px' }}>Search_NonBrand_US_CategoryTerms</code>, <code style={{ background: '#ECF5F6', padding: '2px 6px', borderRadius: '4px', fontFamily: 'ui-monospace, monospace', fontSize: '15px' }}>Search_Brand_US_Core</code>. This keeps reporting filterable, enables automated rules, and makes the account self-describing on handoff.</p>
                 </div>
                 <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '20px 24px' }}>
                   <p style={{ fontSize: '17px', fontWeight: 700, color: '#1e293b', marginBottom: '8px' }}>Should trial and demo conversions be in separate campaigns?</p>
@@ -492,7 +492,7 @@ PMax_AllGeo_PipelineValue`}</code></pre>
                 </p>
                 <a
                   href="https://dashboard.kampaio.com/"
-                  style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
+                  style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
                 >
                   Open the dashboard
                 </a>

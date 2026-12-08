@@ -140,7 +140,7 @@ export default function ArticleContent() {
     lineHeight: '1.3',
   };
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '28px' };
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' };
   const ulStyle = {
     fontSize: '18px',
     color: '#1e293b',
@@ -167,8 +167,8 @@ export default function ArticleContent() {
       weeks: 'Weeks 3-4',
       goal: 'Merge or kill campaigns. Drop dead ad groups.',
       risk: 'Renaming live Smart Bidding strategies.',
-      color: '#8b5cf6',
-      bg: '#f5f3ff',
+      color: '#0A7C8C',
+      bg: '#ECF5F6',
     },
     {
       n: 3,
@@ -253,7 +253,7 @@ export default function ArticleContent() {
             <div
               style={{
                 display: 'inline-block',
-                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                 color: 'white',
                 padding: '8px 16px',
                 borderRadius: '20px',
@@ -303,7 +303,7 @@ export default function ArticleContent() {
                     width: '40px',
                     height: '40px',
                     borderRadius: '50%',
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -377,8 +377,8 @@ export default function ArticleContent() {
                         transition: 'all 0.2s ease',
                       }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -399,7 +399,7 @@ export default function ArticleContent() {
                 lineHeight: '1.7',
                 color: '#1e293b',
                 background: '#f8fafc',
-                borderLeft: '4px solid #764ba2',
+                borderLeft: '4px solid #0A8294',
                 padding: '20px 24px',
                 borderRadius: '8px',
                 marginBottom: '40px',
@@ -842,7 +842,7 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -852,17 +852,17 @@ export default function ArticleContent() {
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={(e) => {
                     (e.currentTarget as HTMLAnchorElement).style.boxShadow =
-                      '0 8px 25px rgba(102, 126, 234, 0.4)';
+                      '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
                     (e.currentTarget as HTMLAnchorElement).style.boxShadow =
-                      '0 4px 12px rgba(102, 126, 234, 0.3)';
+                      '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

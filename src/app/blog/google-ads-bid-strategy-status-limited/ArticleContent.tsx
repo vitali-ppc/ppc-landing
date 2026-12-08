@@ -200,18 +200,18 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Google Ads · Troubleshooting
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: '800', color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
               Google Ads &quot;Bid Strategy Limited&quot; Status: What It Means and How to Fix It
             </h1>
             <p style={{ fontSize: '20px', color: '#64748b', marginBottom: '32px', lineHeight: '1.6', fontWeight: '500' }}>
-              What &quot;Limited by bid <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a>&quot; and &quot;Eligible (Limited)&quot; mean, the four real causes, the 5-step fix, and when ignoring the warning is the right call.
+              What &quot;Limited by bid <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a>&quot; and &quot;Eligible (Limited)&quot; mean, the four real causes, the 5-step fix, and when ignoring the warning is the right call.
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -266,8 +266,8 @@ export default function ArticleContent() {
               </p>
 
               {/* TL;DR callout */}
-              <div style={{ background: 'linear-gradient(135deg, #f5f3ff 0%, #eef2ff 100%)', border: '1px solid #c7d2fe', borderLeft: '4px solid #764ba2', borderRadius: '12px', padding: '24px 28px', marginBottom: '32px' }}>
-                <div style={{ fontSize: '13px', fontWeight: 700, color: '#764ba2', letterSpacing: '0.08em', marginBottom: '12px' }}>TL;DR</div>
+              <div style={{ background: 'linear-gradient(135deg, #ECF5F6 0%, #ECF5F6 100%)', border: '1px solid #CFE3E6', borderLeft: '4px solid #0A8294', borderRadius: '12px', padding: '24px 28px', marginBottom: '32px' }}>
+                <div style={{ fontSize: '13px', fontWeight: 700, color: '#0A8294', letterSpacing: '0.08em', marginBottom: '12px' }}>TL;DR</div>
                 <ul style={{ margin: 0, paddingLeft: '20px', fontSize: '17px', lineHeight: '1.7', color: '#1e293b' }}>
                   <li style={{ marginBottom: '8px' }}>The status is active, not broken. Your campaign still serves.</li>
                   <li style={{ marginBottom: '8px' }}>Most common causes: a Max CPC bid limit too low, a Target CPA below your real CPA, or a Target ROAS above what the account can deliver.</li>
@@ -321,7 +321,7 @@ export default function ArticleContent() {
                 <li style={{ marginBottom: '10px' }}><strong>Active</strong>: the strategy is optimizing bids normally. No action needed.</li>
                 <li style={{ marginBottom: '10px' }}><strong>Learning</strong>: a temporary state after a meaningful change (new strategy, new targets, new campaigns added). The system is recalibrating bids.</li>
                 <li style={{ marginBottom: '10px' }}><strong>Limited</strong>: the strategy runs, but a constraint is dampening its reach.</li>
-                <li><strong>Misconfigured</strong>: a setup issue is blocking proper operation. Two flavors: shared budget conflict, or missing conversion setup (<a href="https://support.google.com/google-ads/answer/6263057?hl=en" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Ads Help</a>).</li>
+                <li><strong>Misconfigured</strong>: a setup issue is blocking proper operation. Two flavors: shared budget conflict, or missing conversion setup (<a href="https://support.google.com/google-ads/answer/6263057?hl=en" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads Help</a>).</li>
               </ul>
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
@@ -344,7 +344,7 @@ export default function ArticleContent() {
               />
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Eligible (Limited) is the umbrella. Limited by bid strategy is one of the things that can live under that umbrella, alongside low search volume, low <a href="/blog/responsive-search-ads-best-practices" style={{ color: '#764ba2', textDecoration: 'underline' }}>ad strength</a>, and the budget issue. &quot;Limited by budget&quot; is its own separate label with its own <a href="https://support.google.com/google-ads/answer/2616012?hl=en" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Ads fix guide</a>, and we wrote a deep dive on the budget side in <a href="/blog/google-ads-not-spending-full-budget" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Ads not spending full budget</a>. Mixing the two up is the number one reason advertisers raise budgets when their bid limits were the real problem.
+                Eligible (Limited) is the umbrella. Limited by bid strategy is one of the things that can live under that umbrella, alongside low search volume, low <a href="/blog/responsive-search-ads-best-practices" style={{ color: '#0A8294', textDecoration: 'underline' }}>ad strength</a>, and the budget issue. &quot;Limited by budget&quot; is its own separate label with its own <a href="https://support.google.com/google-ads/answer/2616012?hl=en" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads fix guide</a>, and we wrote a deep dive on the budget side in <a href="/blog/google-ads-not-spending-full-budget" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads not spending full budget</a>. Mixing the two up is the number one reason advertisers raise budgets when their bid limits were the real problem.
               </p>
             </section>
 
@@ -361,7 +361,7 @@ export default function ArticleContent() {
               <div className="b6-cause-grid" style={{ marginBottom: '32px' }}>
                 {causes.map((c) => (
                   <div key={c.n} style={{ background: 'white', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '20px', boxShadow: '0 1px 2px rgba(15,23,42,0.04)' }}>
-                    <div style={{ fontSize: '12px', fontWeight: 700, color: '#764ba2', letterSpacing: '0.08em', marginBottom: '6px' }}>CAUSE {c.n}</div>
+                    <div style={{ fontSize: '12px', fontWeight: 700, color: '#0A8294', letterSpacing: '0.08em', marginBottom: '6px' }}>CAUSE {c.n}</div>
                     <div style={{ fontSize: '17px', fontWeight: 700, color: '#1e293b', marginBottom: '10px', lineHeight: 1.3 }}>{c.title}</div>
                     <div style={{ fontSize: '14px', color: '#334155', lineHeight: 1.55, marginBottom: '10px' }}>{c.gist}</div>
                     <div style={{ fontSize: '13px', color: '#64748b', lineHeight: 1.5, borderTop: '1px dashed #e5e7eb', paddingTop: '10px' }}>
@@ -385,10 +385,10 @@ export default function ArticleContent() {
               `}</style>
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Bid limits set too narrow.</strong> You attached a Max CPC bid limit (or a min) to a portfolio or standard strategy. The algorithm wants to bid above the ceiling to win, the ceiling holds, and a chunk of impressions slips by. Concrete shape: bid limit set at $1.50, the median winning bid in the niche is closer to $2.40, and your impression share lost to rank sits at 90%-plus. The lid, not the demand, is the problem. If raising the ceiling produces runaway CPC instead, the auction is the wrong shape, and the playbook in <a href="/blog/google-ads-cost-per-click-too-high" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Ads cost per click too high</a> covers the nine causes behind that.
+                <strong>Bid limits set too narrow.</strong> You attached a Max CPC bid limit (or a min) to a portfolio or standard strategy. The algorithm wants to bid above the ceiling to win, the ceiling holds, and a chunk of impressions slips by. Concrete shape: bid limit set at $1.50, the median winning bid in the niche is closer to $2.40, and your impression share lost to rank sits at 90%-plus. The lid, not the demand, is the problem. If raising the ceiling produces runaway CPC instead, the auction is the wrong shape, and the playbook in <a href="/blog/google-ads-cost-per-click-too-high" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads cost per click too high</a> covers the nine causes behind that.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Target set too aggressively.</strong> Target CPA below the account&apos;s real CPA, or Target ROAS above what the account has historically achieved. The strategy refuses to buy traffic it predicts will miss the target. The direction matters: for Target CPA the trouble is &quot;too low&quot;; for Target ROAS the trouble is &quot;too high&quot;. Both create the same outcome, which is a strategy that holds back. If your ROAS dropped before the warning appeared, the trigger may be upstream of bidding (see <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Ads ROAS dropped suddenly</a>).
+                <strong>Target set too aggressively.</strong> Target CPA below the account&apos;s real CPA, or Target ROAS above what the account has historically achieved. The strategy refuses to buy traffic it predicts will miss the target. The direction matters: for Target CPA the trouble is &quot;too low&quot;; for Target ROAS the trouble is &quot;too high&quot;. Both create the same outcome, which is a strategy that holds back. If your ROAS dropped before the warning appeared, the trigger may be upstream of bidding (see <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads ROAS dropped suddenly</a>).
               </p>
 
               {/* Visual 4: StatBlock */}
@@ -403,7 +403,7 @@ export default function ArticleContent() {
               </div>
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Conversion volume too low for Smart Bidding.</strong> <a href="/blog/google-ads-smart-bidding-strategies" style={{ color: '#764ba2', textDecoration: 'underline' }}>Smart Bidding strategies</a> (Target CPA, Target ROAS, Maximize Conversions, <a href="/blog/maximize-conversion-value" style={{ color: '#764ba2', textDecoration: 'underline' }}>Maximize Conversion Value</a>) get better with more data. With very few conversions, the algorithm leans defensive and underbids. Google does not publish a hard threshold. The industry rule of thumb is roughly 30 to 50 conversions per month per campaign before Target CPA or Target ROAS settles in, and Google itself only says to measure performance after enough data has accumulated. Volume that low can also be a tracking artifact: if a tag is dropping fires, the algorithm sees a starved campaign that is actually converting fine. <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Ads conversion tracking not working</a> walks through the 90-second triage.
+                <strong>Conversion volume too low for Smart Bidding.</strong> <a href="/blog/google-ads-smart-bidding-strategies" style={{ color: '#0A8294', textDecoration: 'underline' }}>Smart Bidding strategies</a> (Target CPA, Target ROAS, Maximize Conversions, <a href="/blog/maximize-conversion-value" style={{ color: '#0A8294', textDecoration: 'underline' }}>Maximize Conversion Value</a>) get better with more data. With very few conversions, the algorithm leans defensive and underbids. Google does not publish a hard threshold. The industry rule of thumb is roughly 30 to 50 conversions per month per campaign before Target CPA or Target ROAS settles in, and Google itself only says to measure performance after enough data has accumulated. Volume that low can also be a tracking artifact: if a tag is dropping fires, the algorithm sees a starved campaign that is actually converting fine. <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads conversion tracking not working</a> walks through the 90-second triage.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 <strong>Structural conflicts and recent disruption.</strong> Targeting set too narrowly (a single ZIP code, a single device, an exotic language). A shared budget where the strategies don&apos;t match the policy that all campaigns in a shared budget must use identical portfolio strategies. A change you made yesterday that is still inside the learning window. These look like &quot;Limited&quot; too, even though the cause is different.
@@ -420,7 +420,7 @@ export default function ArticleContent() {
                 How to Diagnose Which Cause Is Yours
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Diagnosis takes about two minutes in the interface, before you change anything. A limited bid strategy is one symptom among several that look alike; the <a href="/fix-google-ads-account" style={{ color: '#764ba2', textDecoration: 'underline' }}>account symptom triage</a> separates it from the others.
+                Diagnosis takes about two minutes in the interface, before you change anything. A limited bid strategy is one symptom among several that look alike; the <a href="/fix-google-ads-account" style={{ color: '#0A8294', textDecoration: 'underline' }}>account symptom triage</a> separates it from the others.
               </p>
 
               <ol style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '32px' }}>
@@ -449,7 +449,7 @@ flowchart TD
   style F2 fill:#fef3c7,stroke:#f59e0b,stroke-width:2px
   style F3 fill:#eff6ff,stroke:#3b82f6,stroke-width:2px
   style C3 fill:#fef3c7,stroke:#f59e0b,stroke-width:2px
-  style C4 fill:#f5f3ff,stroke:#764ba2,stroke-width:2px
+  style C4 fill:#ECF5F6,stroke:#0A8294,stroke-width:2px
                 `}
                 caption="2-minute diagnosis: read Google's hover tooltip, then follow the branch to a specific fix."
               />
@@ -502,7 +502,7 @@ flowchart TD
               </div>
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Practitioners on r/PPC reach the same conclusion: review the alert, then generally do not act on it unless results are off. Agency blogs that paint every yellow status as an emergency rely on the panic. Status warnings are signals, not verdicts. If you are also questioning whether to keep paying for that agency in the first place, the framework in <a href="/blog/google-ads-without-agency" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Ads without an agency</a> is built for exactly this stage.
+                Practitioners on r/PPC reach the same conclusion: review the alert, then generally do not act on it unless results are off. Agency blogs that paint every yellow status as an emergency rely on the panic. Status warnings are signals, not verdicts. If you are also questioning whether to keep paying for that agency in the first place, the framework in <a href="/blog/google-ads-without-agency" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads without an agency</a> is built for exactly this stage.
               </p>
             </section>
 
@@ -515,10 +515,10 @@ flowchart TD
                 Bid limits drift. Targets that were correct in March become tight by July as auction prices rise and seasonality shifts. Catching this manually means logging in, reading hover tooltips, comparing 30-day averages, and deciding. Every week. Across every campaign.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                The Kampaio dashboard does the watching part today. It puts every Google Ads account you manage on one screen and runs 14 automatic campaign checks, including impressions lost to budget, impressions lost to rank, CPA above target, and ROAS below target. When you change a target CPA, target ROAS, or budget from the dashboard, you see a preview first, the edit goes into a change log with the numbers before it, and you can roll it back. The dashboard never changes anything by itself. Our <a href="/blog/google-ads-ai-agent" style={{ color: '#764ba2', textDecoration: 'underline' }}>agents</a> are in development: Buzz will propose bid-limit changes, Maximus will keep targets aligned with profitability, Aegis will review risky changes, and Echo will write a weekly digest. None of them runs on a live account yet.
+                The Kampaio dashboard does the watching part today. It puts every Google Ads account you manage on one screen and runs 14 automatic campaign checks, including impressions lost to budget, impressions lost to rank, CPA above target, and ROAS below target. When you change a target CPA, target ROAS, or budget from the dashboard, you see a preview first, the edit goes into a change log with the numbers before it, and you can roll it back. The dashboard never changes anything by itself. Our <a href="/blog/google-ads-ai-agent" style={{ color: '#0A8294', textDecoration: 'underline' }}>agents</a> are in development: Buzz will propose bid-limit changes, Maximus will keep targets aligned with profitability, Aegis will review risky changes, and Echo will write a weekly digest. None of them runs on a live account yet.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                The dashboard is free during early access, no card required. <a href="/pricing" style={{ color: '#764ba2', textDecoration: 'underline' }}>See Kampaio pricing</a>.
+                The dashboard is free during early access, no card required. <a href="/pricing" style={{ color: '#0A8294', textDecoration: 'underline' }}>See Kampaio pricing</a>.
               </p>
 
               <MascotQuote mascot="echo">
@@ -526,7 +526,7 @@ flowchart TD
               </MascotQuote>
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <a href="https://dashboard.kampaio.com/" style={{ color: '#764ba2', textDecoration: 'underline' }}>Open the Kampaio dashboard</a> to see impressions lost to rank and budget across every campaign without hovering tooltips.
+                <a href="https://dashboard.kampaio.com/" style={{ color: '#0A8294', textDecoration: 'underline' }}>Open the Kampaio dashboard</a> to see impressions lost to rank and budget across every campaign without hovering tooltips.
               </p>
             </section>
 
@@ -557,7 +557,7 @@ flowchart TD
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 <strong>How is &quot;Limited by bid strategy&quot; different from &quot;Limited by budget&quot;?</strong><br />
-                &quot;Limited by budget&quot; means the daily budget is too low for the campaign&apos;s bid level and demand (<a href="https://support.google.com/google-ads/answer/2616012?hl=en" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Ads Help</a>). &quot;Limited by bid strategy&quot; means the bid strategy itself, not the budget, is the constraint. Same word, different problem, different fix.
+                &quot;Limited by budget&quot; means the daily budget is too low for the campaign&apos;s bid level and demand (<a href="https://support.google.com/google-ads/answer/2616012?hl=en" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads Help</a>). &quot;Limited by bid strategy&quot; means the bid strategy itself, not the budget, is the constraint. Same word, different problem, different fix.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 <strong>Can I just ignore the &quot;Limited&quot; status?</strong><br />
@@ -571,7 +571,7 @@ flowchart TD
                 Fix It Once, Then Keep an Eye on It
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Connect your <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Ads account</a>. The Kampaio dashboard flags campaigns losing impressions to rank or budget, CPA above target, and ROAS below target, across every account on one screen. You decide the change; the dashboard shows a preview first and keeps a rollback. Buzz, our bidding agent, is in development. The dashboard is <a href="/pricing" style={{ color: '#764ba2', textDecoration: 'underline' }}>free during early access</a>.
+                Connect your <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads account</a>. The Kampaio dashboard flags campaigns losing impressions to rank or budget, CPA above target, and ROAS below target, across every account on one screen. You decide the change; the dashboard shows a preview first and keeps a rollback. Buzz, our bidding agent, is in development. The dashboard is <a href="/pricing" style={{ color: '#0A8294', textDecoration: 'underline' }}>free during early access</a>.
               </p>
 
               <div style={{
@@ -592,7 +592,7 @@ flowchart TD
                   href="https://dashboard.kampaio.com/"
                   className="btn"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -602,7 +602,7 @@ flowchart TD
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                 >

@@ -134,7 +134,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' };
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
   const h2Style = {
     fontSize: '30px',
@@ -166,12 +166,12 @@ export default function ArticleContent() {
       <rect x="336" y="8" width="296" height="304" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
       <text x="484" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">What Sales Sees</text>
       <text x="484" y="60" text-anchor="middle" font-size="12" fill="#64748b">12 accepted, 29 rejected</text>
-      <rect x="368" y="80" width="232" height="36" rx="6" fill="#eef2ff"/>
-      <text x="484" y="103" text-anchor="middle" font-size="12.5" font-weight="600" fill="#4338ca">41 Leads (MQL)</text>
-      <rect x="392" y="132" width="184" height="36" rx="6" fill="#ddd6fe"/>
-      <text x="484" y="155" text-anchor="middle" font-size="12.5" font-weight="600" fill="#5b21b6">22 SQL</text>
-      <rect x="416" y="184" width="136" height="36" rx="6" fill="#c7d2fe"/>
-      <text x="484" y="207" text-anchor="middle" font-size="12.5" font-weight="600" fill="#3730a3">12 Opportunity</text>
+      <rect x="368" y="80" width="232" height="36" rx="6" fill="#ECF5F6"/>
+      <text x="484" y="103" text-anchor="middle" font-size="12.5" font-weight="600" fill="#075E6A">41 Leads (MQL)</text>
+      <rect x="392" y="132" width="184" height="36" rx="6" fill="#CFE3E6"/>
+      <text x="484" y="155" text-anchor="middle" font-size="12.5" font-weight="600" fill="#075E6A">22 SQL</text>
+      <rect x="416" y="184" width="136" height="36" rx="6" fill="#CFE3E6"/>
+      <text x="484" y="207" text-anchor="middle" font-size="12.5" font-weight="600" fill="#075E6A">12 Opportunity</text>
       <rect x="440" y="236" width="88" height="36" rx="6" fill="#10b981"/>
       <text x="484" y="259" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">4 Won</text>
       <text x="320" y="304" text-anchor="middle" font-size="11" fill="#94a3b8">The lead-quality problem lives in the gap between these two scoreboards.</text>
@@ -198,7 +198,7 @@ export default function ArticleContent() {
             <div
               style={{
                 display: 'inline-block',
-                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                 color: 'white',
                 padding: '8px 16px',
                 borderRadius: '20px',
@@ -235,7 +235,7 @@ export default function ArticleContent() {
                     width: '40px',
                     height: '40px',
                     borderRadius: '50%',
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -291,8 +291,8 @@ export default function ArticleContent() {
                         transition: 'all 0.2s ease',
                       }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -655,7 +655,7 @@ export default function ArticleContent() {
 
               {/* VISUAL 5: Custom HTML 2-column channel decision grid */}
               <div className="channel-grid">
-                <div className="channel-card" style={{ borderTop: '4px solid #667eea' }}>
+                <div className="channel-card" style={{ borderTop: '4px solid #0A7C8C' }}>
                   <h3 className="channel-h">Google Ads</h3>
                   <p className="channel-sub">Captures existing demand</p>
                   <ul className="channel-list">
@@ -665,7 +665,7 @@ export default function ArticleContent() {
                     <li>Owns the demand-capture stage</li>
                   </ul>
                 </div>
-                <div className="channel-card" style={{ borderTop: '4px solid #764ba2' }}>
+                <div className="channel-card" style={{ borderTop: '4px solid #0A8294' }}>
                   <h3 className="channel-h">LinkedIn Ads</h3>
                   <p className="channel-sub">Creates demand</p>
                   <ul className="channel-list">
@@ -840,7 +840,7 @@ export default function ArticleContent() {
                   href="https://dashboard.kampaio.com/"
                   className="btn"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -850,15 +850,15 @@ export default function ArticleContent() {
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >
@@ -933,7 +933,7 @@ export default function ArticleContent() {
           width: 34px;
           height: 34px;
           border-radius: 50%;
-          background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+          background: linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%);
           color: white;
           font-weight: 700;
           font-size: 16px;
@@ -963,7 +963,7 @@ export default function ArticleContent() {
         .channel-sub {
           font-size: 14px;
           font-weight: 600;
-          color: #764ba2;
+          color: #0A8294;
           margin: 0 0 16px;
           text-transform: uppercase;
           letter-spacing: 0.04em;

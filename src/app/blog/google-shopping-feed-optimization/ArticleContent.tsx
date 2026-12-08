@@ -185,7 +185,7 @@ export default function ArticleContent() {
     color: '#1e293b',
     marginBottom: '32px',
   };
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' as const };
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' as const };
 
   const tierColors: Record<string, string> = {
     'Tier 1': '#ef4444',
@@ -234,7 +234,7 @@ export default function ArticleContent() {
             <div
               style={{
                 display: 'inline-block',
-                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                 color: 'white',
                 padding: '8px 16px',
                 borderRadius: '20px',
@@ -285,7 +285,7 @@ export default function ArticleContent() {
                     width: '40px',
                     height: '40px',
                     borderRadius: '50%',
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',

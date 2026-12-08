@@ -153,8 +153,8 @@ export default function StickyTOC() {
           color: #1e293b;
         }
         a.active {
-          color: #764ba2;
-          border-left-color: #764ba2;
+          color: #0A8294;
+          border-left-color: #0A8294;
           font-weight: 600;
         }
       `}</style>

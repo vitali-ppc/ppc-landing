@@ -56,13 +56,13 @@ export default function AuthorPage() {
           </nav>
           <header style={{ borderBottom: '1px solid #e5e7eb', paddingBottom: '32px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: '16px' }}>
-              <div style={{ width: '56px', height: '56px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', fontWeight: 600, fontSize: '20px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>VC</div>
-              <span style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: '12px', letterSpacing: '0.18em', textTransform: 'uppercase', color: '#764ba2', fontWeight: 600 }}>Author</span>
+              <div style={{ width: '56px', height: '56px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', fontWeight: 600, fontSize: '20px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>VC</div>
+              <span style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: '12px', letterSpacing: '0.18em', textTransform: 'uppercase', color: '#0A8294', fontWeight: 600 }}>Author</span>
             </div>
             <h1 style={{ fontSize: 'clamp(30px, 4vw, 44px)', fontWeight: 600, letterSpacing: '-0.02em', lineHeight: 1.15, margin: '0 0 8px' }}>{AUTHOR.name}</h1>
-            <p style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: '13px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#764ba2', margin: '0 0 20px' }}>{AUTHOR.jobTitle}</p>
+            <p style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: '13px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#0A8294', margin: '0 0 20px' }}>{AUTHOR.jobTitle}</p>
             <p style={{ fontSize: '18px', lineHeight: 1.7, color: '#475569', margin: '0 0 20px' }}>{AUTHOR.bio}</p>
-            <a href={AUTHOR.linkedin} target="_blank" rel="noopener me" style={{ color: '#764ba2', fontWeight: 600, textDecoration: 'none' }}>LinkedIn profile →</a>
+            <a href={AUTHOR.linkedin} target="_blank" rel="noopener me" style={{ color: '#0A8294', fontWeight: 600, textDecoration: 'none' }}>LinkedIn profile →</a>
           </header>
           <section aria-labelledby="by-author" style={{ marginTop: '40px' }}>
             <h2 id="by-author" style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: '12px', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#64748b', fontWeight: 600, margin: '0 0 8px' }}>
@@ -73,7 +73,7 @@ export default function AuthorPage() {
                 <li key={p.slug} style={{ borderBottom: '1px solid #e5e7eb' }}>
                   <a href={`/blog/${p.slug}`} style={{ display: 'block', padding: '20px 0', textDecoration: 'none' }}>
                     <div style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: '12px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#64748b', marginBottom: '6px' }}>
-                      <span style={{ color: '#764ba2' }}>{CATEGORY_LABEL[p.category] ?? p.category}</span> · {p.readTime} · {fmt(p.date)}
+                      <span style={{ color: '#0A8294' }}>{CATEGORY_LABEL[p.category] ?? p.category}</span> · {p.readTime} · {fmt(p.date)}
                     </div>
                     <div style={{ fontSize: '18px', fontWeight: 600, lineHeight: 1.4, color: '#1e293b' }}>{p.title}</div>
                   </a>

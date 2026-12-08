@@ -132,14 +132,14 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
 
   // VISUAL 1: the four ways a consultant charges (pricing-models cards).
   const pricingModels = [
-    { badge: 'Hourly', range: '$75-250/hr', best: 'Best for a defined project: audit, rebuild, or strategy session.', note: 'You pay for time, not results.', accent: '#667eea' },
-    { badge: 'Monthly retainer', range: '$500-5,000/mo', best: 'Ongoing management, paid regardless of performance.', note: 'Ask what it includes week to week.', accent: '#764ba2' },
+    { badge: 'Hourly', range: '$75-250/hr', best: 'Best for a defined project: audit, rebuild, or strategy session.', note: 'You pay for time, not results.', accent: '#0A7C8C' },
+    { badge: 'Monthly retainer', range: '$500-5,000/mo', best: 'Ongoing management, paid regardless of performance.', note: 'Ask what it includes week to week.', accent: '#0A8294' },
     { badge: 'Percent-of-spend', range: '10-20%+', best: 'The consultant earns more as you spend, not as you profit.', note: 'Always ask for a cap; 10-15% is the realistic norm.', accent: '#f59e0b' },
     { badge: 'One-off / hybrid', range: 'Flat $500-2,500', best: 'A finite, fixed-scope engagement.', note: 'Often the most cost-efficient use of a consultant.', accent: '#10b981' },
   ];
@@ -182,7 +182,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Strategy &middot; Google Ads
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -193,7 +193,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -221,8 +221,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -365,7 +365,7 @@ export default function ArticleContent() {
               </MascotQuote>
 
               <p style={paragraphStyle}>
-                Honest boundary: for a one-time strategic rebuild, an unusual <a href="/blog/google-ads-account-structure" style={{ color: '#764ba2', textDecoration: 'underline' }}>account structure</a>, or a big pivot needing a human strategist&apos;s judgment, a consultant&apos;s fee is worth it even without a continuous-recovery payback. Costs vary by account size and scope, so treat every range here as a starting point, not a quote.
+                Honest boundary: for a one-time strategic rebuild, an unusual <a href="/blog/google-ads-account-structure" style={{ color: '#0A8294', textDecoration: 'underline' }}>account structure</a>, or a big pivot needing a human strategist&apos;s judgment, a consultant&apos;s fee is worth it even without a continuous-recovery payback. Costs vary by account size and scope, so treat every range here as a starting point, not a quote.
               </p>
             </section>
 
@@ -373,7 +373,7 @@ export default function ArticleContent() {
             <section id="which-fits">
               <h2 style={h2Style}>Consultant vs Agency vs Software vs DIY: Which Fits Your Budget?</h2>
               <p style={paragraphStyle}>
-                So which one actually fits your account? Each option earns its cost differently; none is universally &quot;best.&quot; A consultant fits a finite audit/rebuild or a lean $5,000-20,000 account; an agency fits higher spend or multi-channel needs but hands small accounts to juniors; in-house wins on control but loses on fixed cost; software fits continuous SMB / lean-B2B <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization</a>; DIY works under roughly $20,000 with the right tooling and a few hours a week. See <a href="/blog/google-ads-agency-vs-in-house-vs-software" style={linkStyle}>consultant vs agency vs in-house vs software, compared in full</a> for the deeper breakdown of each path.
+                So which one actually fits your account? Each option earns its cost differently; none is universally &quot;best.&quot; A consultant fits a finite audit/rebuild or a lean $5,000-20,000 account; an agency fits higher spend or multi-channel needs but hands small accounts to juniors; in-house wins on control but loses on fixed cost; software fits continuous SMB / lean-B2B <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization</a>; DIY works under roughly $20,000 with the right tooling and a few hours a week. See <a href="/blog/google-ads-agency-vs-in-house-vs-software" style={linkStyle}>consultant vs agency vs in-house vs software, compared in full</a> for the deeper breakdown of each path.
               </p>
               <p style={paragraphStyle}>
                 For the lean B2B founder specifically: map the decision to pipeline goals, not vanity ROAS. One practitioner we track put it plainly: &quot;We want to spend $2,500/month on Google Ads and fill our pipeline&quot; (<a href="https://x.com/MenachemAni/status/2021237229796851956" style={linkStyle} target="_blank" rel="noopener noreferrer">practitioner post on X, 2026</a>). That budget doesn&apos;t support a $1,500 retainer; it supports software or DIY, plus maybe one paid audit. See <a href="/blog/google-ads-consultant" style={linkStyle}>what to look for when you actually hire a Google Ads consultant</a> first. Once spend crosses into agency territory, <a href="/blog/ppc-management-cost" style={linkStyle}>what full PPC management costs at agency scale</a> is the next read.
@@ -497,7 +497,7 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -506,15 +506,15 @@ export default function ArticleContent() {
                     fontWeight: 600,
                     cursor: 'pointer',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

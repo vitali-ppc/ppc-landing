@@ -155,7 +155,7 @@ export default function ArticleContent() {
     lineHeight: '1.3',
   };
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '28px' };
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' };
   const olStyle = {
     fontSize: '18px',
     color: '#1e293b',
@@ -180,8 +180,8 @@ export default function ArticleContent() {
       name: 'Structure',
       sample: 'Objective separation, naming, ad-group themes',
       checks: '5 checks',
-      color: '#8b5cf6',
-      bg: '#f5f3ff',
+      color: '#0A7C8C',
+      bg: '#ECF5F6',
     },
     {
       n: 3,
@@ -240,7 +240,7 @@ export default function ArticleContent() {
             <div
               style={{
                 display: 'inline-block',
-                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                 color: 'white',
                 padding: '8px 16px',
                 borderRadius: '20px',
@@ -290,7 +290,7 @@ export default function ArticleContent() {
                     width: '40px',
                     height: '40px',
                     borderRadius: '50%',
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -366,8 +366,8 @@ export default function ArticleContent() {
                         transition: 'all 0.2s ease',
                       }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -911,7 +911,7 @@ flowchart TD
                   href="https://dashboard.kampaio.com/"
                   className="btn"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -921,15 +921,15 @@ flowchart TD
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >
@@ -944,10 +944,10 @@ flowchart TD
       <div style={{ maxWidth: '800px', margin: '2.5rem auto 0', paddingTop: '1.5rem', borderTop: '1px solid #e5e7eb' }}>
         <p style={{ fontWeight: 600, marginBottom: '0.75rem' }}>Related in this cluster</p>
         <ul style={{ listStyle: 'disc', paddingLeft: '1.25rem', margin: 0 }}>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-account-restructure" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Account Restructure: The 4-Phase Playbook (2026)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/ppc-management" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>PPC Management: How In-House Teams Actually Run Paid Search (2026 Guide)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/ppc-management-cost" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>PPC Management Pricing: What Agencies Actually Charge (2026)</a></li>
-          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/how-to-switch-google-ads-agencies" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>How to Switch Google Ads Agencies Without Losing Your Account</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-account-restructure" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>Google Ads Account Restructure: The 4-Phase Playbook (2026)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/ppc-management" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>PPC Management: How In-House Teams Actually Run Paid Search (2026 Guide)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/ppc-management-cost" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>PPC Management Pricing: What Agencies Actually Charge (2026)</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/how-to-switch-google-ads-agencies" style={{ color: 'var(--primary, #0A8294)', textDecoration: 'underline' }}>How to Switch Google Ads Agencies Without Losing Your Account</a></li>
         </ul>
       </div>
       {/* cluster-downlinks:END */}

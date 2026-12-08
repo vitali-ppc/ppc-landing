@@ -19,7 +19,7 @@ import {
 const P: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
 const H2: React.CSSProperties = { fontSize: '32px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '48px', lineHeight: '1.25' };
 const H3: React.CSSProperties = { fontSize: '24px', fontWeight: 700, color: '#1e293b', marginBottom: '16px', marginTop: '36px', lineHeight: '1.3' };
-const LINK: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+const LINK: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
 const QSTYLE: React.CSSProperties = { fontSize: '19px', fontWeight: 700, color: '#1e293b', marginBottom: '12px', marginTop: '28px' };
 
 export default function ArticleContent() {
@@ -174,7 +174,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Google Ads · Performance Max
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: '800', color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -185,7 +185,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -212,8 +212,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -234,7 +234,7 @@ export default function ArticleContent() {
             {/* Intro */}
             <section id="intro">
               <p style={P}>
-                Performance Max <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization</a> works best when you treat it like a runbook: fix conversion signals first, then asset groups, audience signals, search themes, exclusions, bid targets, and finally the product feed. Touch one lever. Wait for data. Then move to the next. Random tweaking during the learning phase almost always makes results worse.
+                Performance Max <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization</a> works best when you treat it like a runbook: fix conversion signals first, then asset groups, audience signals, search themes, exclusions, bid targets, and finally the product feed. Touch one lever. Wait for data. Then move to the next. Random tweaking during the learning phase almost always makes results worse.
               </p>
             </section>
 
@@ -245,7 +245,7 @@ export default function ArticleContent() {
                 Performance Max is Google's fully automated campaign type that serves ads across Search, Shopping, Display, YouTube, Discover, Gmail, and Maps from a single campaign. When it underperforms, most advertisers pull the wrong lever first.
               </p>
               <p style={P}>
-                Across 52 PMax optimization discussions we analyzed, conversion tracking and landing pages tie as the #1 raised issue (29% each), which is exactly why Lever 1 is signals, not bids. The correct sequence: (1) conversion tracking and values, (2) asset groups, (3) audience signals, (4) search themes, (5) brand and junk exclusions, (6) bid <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> and target, (7) product feed (ecom). This sequenced approach is what we call the <strong>7-Lever Priority Order</strong>.
+                Across 52 PMax optimization discussions we analyzed, conversion tracking and landing pages tie as the #1 raised issue (29% each), which is exactly why Lever 1 is signals, not bids. The correct sequence: (1) conversion tracking and values, (2) asset groups, (3) audience signals, (4) search themes, (5) brand and junk exclusions, (6) bid <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> and target, (7) product feed (ecom). This sequenced approach is what we call the <strong>7-Lever Priority Order</strong>.
               </p>
               <KeyTakeaways
                 items={[
@@ -472,7 +472,7 @@ export default function ArticleContent() {
             <section id="optimize-without-guesswork">
               <h2 style={H2}>Optimize Without the Guesswork</h2>
               <p style={P}>
-                Running this 7-lever cadence manually takes 2-3 hours per campaign per week. Kampaio&apos;s <a href="/blog/google-ads-ai-agent" style={{ color: '#764ba2', textDecoration: 'underline' }}>agents</a> for this playbook are in development and not live yet: Buzz will monitor bid strategy and tROAS targets, Sage will propose audience signals and search themes, Mira will flag underperforming assets, and Aegis will enforce the learning guardrail. What works today is the Kampaio dashboard: a Shopping and Performance Max product audit, checks such as ROAS below target, impressions lost to budget and paused asset groups, and target ROAS changes you make yourself with a preview and a rollback.
+                Running this 7-lever cadence manually takes 2-3 hours per campaign per week. Kampaio&apos;s <a href="/blog/google-ads-ai-agent" style={{ color: '#0A8294', textDecoration: 'underline' }}>agents</a> for this playbook are in development and not live yet: Buzz will monitor bid strategy and tROAS targets, Sage will propose audience signals and search themes, Mira will flag underperforming assets, and Aegis will enforce the learning guardrail. What works today is the Kampaio dashboard: a Shopping and Performance Max product audit, checks such as ROAS below target, impressions lost to budget and paused asset groups, and target ROAS changes you make yourself with a preview and a rollback.
               </p>
               <p style={P}>
                 Optmyzr and Madgicx start at $499+/month for automated oversight at this level. The Kampaio dashboard is free during early access, no card required.
@@ -487,13 +487,13 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   className="btn"
-                  style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: '600', cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
+                  style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: '600', cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

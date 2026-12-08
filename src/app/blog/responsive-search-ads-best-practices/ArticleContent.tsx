@@ -142,14 +142,14 @@ export default function ArticleContent() {
 
   const h2Style = { fontSize: '32px', fontWeight: 700 as const, color: '#1e293b', marginBottom: '24px', marginTop: '48px', lineHeight: '1.3' };
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' };
 
   // VISUAL 1 data: 5-bucket headline diversity (5 keyword-led / 4 benefit-led / 3 CTA-led / 2 social proof / 1 urgency)
   const headlineBuckets = [
-    { count: 5, label: 'Keyword-led', example: '"Leather Laptop Bag 15"', color: '#764ba2', tint: '#eef2ff' },
+    { count: 5, label: 'Keyword-led', example: '"Leather Laptop Bag 15"', color: '#0A8294', tint: '#ECF5F6' },
     { count: 4, label: 'Benefit-led', example: '"Free 30-Day Returns"', color: '#10b981', tint: '#ecfdf5' },
     { count: 3, label: 'CTA-led', example: '"Shop Today"', color: '#f59e0b', tint: '#fffbeb' },
-    { count: 2, label: 'Social proof', example: '"Trusted by 12k Pros"', color: '#764ba2', tint: '#faf5ff' },
+    { count: 2, label: 'Social proof', example: '"Trusted by 12k Pros"', color: '#0A8294', tint: '#faf5ff' },
     { count: 1, label: 'Urgency', example: '"Ends Sunday Midnight"', color: '#ef4444', tint: '#fef2f2' },
   ];
 
@@ -159,8 +159,8 @@ export default function ArticleContent() {
 <svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ML asset combinations: 15 headlines plus 4 descriptions produce roughly 1,800 served combinations per RSA">
   <defs>
     <linearGradient id="rsaBox" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#667eea"/>
-      <stop offset="100%" stop-color="#764ba2"/>
+      <stop offset="0%" stop-color="#0A7C8C"/>
+      <stop offset="100%" stop-color="#0A8294"/>
     </linearGradient>
     <linearGradient id="combo" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#10b981"/>
@@ -177,7 +177,7 @@ export default function ArticleContent() {
 
     <text x="60" y="124" font-family="-apple-system, system-ui, sans-serif" font-size="14" font-weight="700" fill="#1e293b">15 Headlines (30 char each)</text>
     <g font-family="-apple-system, system-ui, sans-serif" font-size="12" fill="#475569">
-      <rect x="60" y="134" width="220" height="22" rx="4" fill="#eef2ff"/>
+      <rect x="60" y="134" width="220" height="22" rx="4" fill="#ECF5F6"/>
       <text x="68" y="150">H1, H2, H3 ... H15</text>
     </g>
 
@@ -262,7 +262,7 @@ export default function ArticleContent() {
         </div>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Google Ads &middot; Responsive Search Ads
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: '800', color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -273,7 +273,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>

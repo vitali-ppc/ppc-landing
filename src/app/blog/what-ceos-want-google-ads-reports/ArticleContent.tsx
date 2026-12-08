@@ -138,7 +138,7 @@ export default function ArticleContent() {
           {/* Category Badge */}
           <div style={{
             display: 'inline-block',
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+            background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
             color: 'white',
             padding: '8px 16px',
             borderRadius: '20px',
@@ -181,7 +181,7 @@ export default function ArticleContent() {
             borderBottom: '1px solid #e5e7eb'
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+              <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                 VC
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -246,8 +246,8 @@ export default function ArticleContent() {
                       transition: 'all 0.2s ease'
                     }}
                     onMouseEnter={(e) => {
-                      e.currentTarget.style.color = '#764ba2';
-                      e.currentTarget.style.borderBottomColor = '#764ba2';
+                      e.currentTarget.style.color = '#0A8294';
+                      e.currentTarget.style.borderBottomColor = '#0A8294';
                     }}
                     onMouseLeave={(e) => {
                       e.currentTarget.style.color = '#64748b';
@@ -291,7 +291,7 @@ export default function ArticleContent() {
               color: '#1e293b',
               marginBottom: '32px'
             }}>
-              In this comprehensive guide, we'll reveal the exact metrics that matter to executives and provide you with a proven reporting template that will help you secure bigger budgets and demonstrate your true value to the organization. If you suspect the data behind your reports is unreliable, start with our guide on <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#764ba2', textDecoration: 'underline' }}>why Google Ads conversion tracking breaks</a>: no executive metric survives bad tracking.
+              In this comprehensive guide, we'll reveal the exact metrics that matter to executives and provide you with a proven reporting template that will help you secure bigger budgets and demonstrate your true value to the organization. If you suspect the data behind your reports is unreliable, start with our guide on <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#0A8294', textDecoration: 'underline' }}>why Google Ads conversion tracking breaks</a>: no executive metric survives bad tracking.
             </p>
 
             <div style={{
@@ -343,14 +343,14 @@ export default function ArticleContent() {
               color: '#1e293b',
               marginBottom: '32px'
             }}>
-              With a clear data-driven <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> and a commitment to business-focused reporting, organizations can achieve results that go beyond traditional marketing metrics:
+              With a clear data-driven <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> and a commitment to business-focused reporting, organizations can achieve results that go beyond traditional marketing metrics:
             </p>
 
             <div className="b6-impact-grid" style={{
               marginBottom: '40px'
             }}>
               <div style={{
-                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                 borderRadius: '16px',
                 padding: '24px',
                 color: 'white'
@@ -372,7 +372,7 @@ export default function ArticleContent() {
               </div>
 
               <div style={{
-                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                 borderRadius: '16px',
                 padding: '24px',
                 color: 'white'
@@ -389,12 +389,12 @@ export default function ArticleContent() {
                   lineHeight: '1.6',
                   opacity: '0.9'
                 }}>
-                  Proper attribution and targeting <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization</a> lead to significantly lower customer acquisition costs while maintaining quality.
+                  Proper attribution and targeting <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization</a> lead to significantly lower customer acquisition costs while maintaining quality.
                 </p>
               </div>
 
               <div style={{
-                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                 borderRadius: '16px',
                 padding: '24px',
                 color: 'white'
@@ -917,7 +917,7 @@ export default function ArticleContent() {
               color: '#1e293b',
               marginBottom: '24px'
             }}>
-              As we look to the future, it's clear that business-focused reporting will continue to reshape PPC strategies. Organizations that thrive in this new era embrace data-driven decision making not as a mere tool, but as a strategic imperative. Experiment, learn, and adapt. Reimagine reporting processes, roles, and possibilities. When the numbers in your CEO dashboard slide unexpectedly, our walkthrough on <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#764ba2', textDecoration: 'underline' }}>why Google Ads ROAS drops suddenly</a> gives you a structured diagnostic to keep in your back pocket.
+              As we look to the future, it's clear that business-focused reporting will continue to reshape PPC strategies. Organizations that thrive in this new era embrace data-driven decision making not as a mere tool, but as a strategic imperative. Experiment, learn, and adapt. Reimagine reporting processes, roles, and possibilities. When the numbers in your CEO dashboard slide unexpectedly, our walkthrough on <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#0A8294', textDecoration: 'underline' }}>why Google Ads ROAS drops suddenly</a> gives you a structured diagnostic to keep in your back pocket.
             </p>
             
             <p style={{
@@ -955,7 +955,7 @@ export default function ArticleContent() {
               color: '#1e293b',
               marginBottom: '32px'
             }}>
-              If you want the numbers a CEO asks about in one place, the Kampaio dashboard puts every Google Ads account you manage on one screen: spend, ROAS, CPA, budget, and a daily chart per campaign, with totals across currencies. Pair it with these <a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#764ba2', textDecoration: 'underline' }}>AI-powered PPC</a> strategies to act on what it shows. It is free during early access.
+              If you want the numbers a CEO asks about in one place, the Kampaio dashboard puts every Google Ads account you manage on one screen: spend, ROAS, CPA, budget, and a daily chart per campaign, with totals across currencies. Pair it with these <a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI-powered PPC</a> strategies to act on what it shows. It is free during early access.
             </p>
             
             <div style={{
@@ -990,7 +990,7 @@ export default function ArticleContent() {
                 href="https://dashboard.kampaio.com/"
                 className="btn"
                 style={{
-                  background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                  background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                   color: 'white',
                   border: 'none',
                   padding: '16px 32px',
@@ -1000,15 +1000,15 @@ export default function ArticleContent() {
                   cursor: 'pointer',
                   transition: 'all 0.3s ease',
                   display: 'inline-block',
-                  boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                  boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                   textDecoration: 'none',
                 }}
                 onMouseEnter={e => {
-                  (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                  (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                   (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                 }}
                 onMouseLeave={e => {
-                  (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                  (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                   (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                 }}
               >

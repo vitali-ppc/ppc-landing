@@ -148,7 +148,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
 
@@ -165,7 +165,7 @@ export default function ArticleContent() {
         </div>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Strategy · Pillar · Operator
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: 1.2 }}>
@@ -176,7 +176,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -202,7 +202,7 @@ export default function ArticleContent() {
                       key={item.id}
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: 1.4 }}
-                      onMouseEnter={(e) => { e.currentTarget.style.color = '#764ba2'; }}
+                      onMouseEnter={(e) => { e.currentTarget.style.color = '#0A8294'; }}
                       onMouseLeave={(e) => { e.currentTarget.style.color = '#64748b'; }}
                     >
                       {item.title}
@@ -218,7 +218,7 @@ export default function ArticleContent() {
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
 
             {/* Featured snippet intro */}
-            <p style={{ ...paragraphStyle, fontSize: '20px', fontWeight: 500, background: '#f8fafc', borderLeft: '4px solid #764ba2', padding: '20px 24px', borderRadius: '8px' }}>
+            <p style={{ ...paragraphStyle, fontSize: '20px', fontWeight: 500, background: '#f8fafc', borderLeft: '4px solid #0A8294', padding: '20px 24px', borderRadius: '8px' }}>
               A Google Ads strategy is the set of upstream decisions that decide what your account is for and how money flows toward it: the objective, the account structure, the budget split, the bidding approach, the measurement model, and who runs the operational layer. Tactics live below all of that. Strategy decides which tactics are even worth running.
             </p>
 
@@ -233,7 +233,7 @@ export default function ArticleContent() {
             <section id="not-tactics">
               <h2 style={h2Style}>Strategy Is Not a List of Tactics</h2>
               <p style={paragraphStyle}>
-                Search &quot;Google Ads strategy&quot; and you get tip lists. Add these <a href="/blog/google-ads-negative-keywords" style={{ color: '#764ba2', textDecoration: 'underline' }}>negative keywords</a>. Try this bid adjustment. Write three more responsive search ads. All useful, all real, and all of it is the execution layer. None of it is strategy.
+                Search &quot;Google Ads strategy&quot; and you get tip lists. Add these <a href="/blog/google-ads-negative-keywords" style={{ color: '#0A8294', textDecoration: 'underline' }}>negative keywords</a>. Try this bid adjustment. Write three more responsive search ads. All useful, all real, and all of it is the execution layer. None of it is strategy.
               </p>
               <p style={paragraphStyle}>
                 Tactics answer &quot;how do I run this campaign.&quot; Strategy answers a harder question: should this campaign exist, what is it for, and how does its budget map to something the business actually cares about. You can execute every tactic flawlessly inside a strategy that points at the wrong objective and still lose money with great efficiency.
@@ -256,7 +256,7 @@ export default function ArticleContent() {
             <section id="layer-1">
               <h2 style={h2Style}>Layer 1, Objective: What Is This Account Actually For</h2>
               <p style={paragraphStyle}>
-                The first strategic decision is the one most accounts skip: what is this account paid to do. Generate leads? Drive revenue at a target margin? Build pipeline for a sales team? Create demand for a category that converts later? Each answer implies a different <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization</a> target and, just as important, a different definition of waste.
+                The first strategic decision is the one most accounts skip: what is this account paid to do. Generate leads? Drive revenue at a target margin? Build pipeline for a sales team? Create demand for a category that converts later? Each answer implies a different <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization</a> target and, just as important, a different definition of waste.
               </p>
               <p style={paragraphStyle}>
                 A lead-gen account that optimizes pure ROAS will starve the campaigns that fill the sales pipeline because their value shows up weeks later in a CRM the bidder cannot see. A margin-constrained ecommerce account that chases conversion volume will scale itself into unprofitable inventory. Same platform, opposite correct moves, and the only thing that tells them apart is the objective.
@@ -292,7 +292,7 @@ export default function ArticleContent() {
                 The logic is marginal return. The last dollar in a campaign almost never earns what the first dollar did, because the first dollar buys your most valuable, highest-intent inventory and each additional dollar reaches a little further down the intent curve. Strategy is reallocating before returns flatten, not after. The operators who win are the ones who treat budget as fluid and move it on a schedule, rather than setting it once and defending it.
               </p>
               <p style={paragraphStyle}>
-                A workable default at most spend levels: protect the proven high-intent campaigns, fund demand expansion as a deliberate line item rather than an afterthought, and ring-fence a test budget (commonly 10 to 20 percent) so <a href="/blog/google-ads-experiments" style={{ color: '#764ba2', textDecoration: 'underline' }}>experiments</a> are not stealing from production whenever someone gets curious. Google&apos;s own <a href="https://support.google.com/google-ads/answer/2476691" target="_blank" rel="noopener noreferrer" style={linkStyle}>guidance on increasing reach and performance</a> sits at the tactic layer; the strategic move is deciding how much of the budget is allowed to chase reach in the first place.
+                A workable default at most spend levels: protect the proven high-intent campaigns, fund demand expansion as a deliberate line item rather than an afterthought, and ring-fence a test budget (commonly 10 to 20 percent) so <a href="/blog/google-ads-experiments" style={{ color: '#0A8294', textDecoration: 'underline' }}>experiments</a> are not stealing from production whenever someone gets curious. Google&apos;s own <a href="https://support.google.com/google-ads/answer/2476691" target="_blank" rel="noopener noreferrer" style={linkStyle}>guidance on increasing reach and performance</a> sits at the tactic layer; the strategic move is deciding how much of the budget is allowed to chase reach in the first place.
               </p>
             </section>
 
@@ -357,7 +357,7 @@ export default function ArticleContent() {
                 There is a modern strategic decision that the tip lists never reach: where the strategist&apos;s time should go. The six layers above are where judgment compounds. The operational layer beneath them (bid checks, anomaly response, pacing adjustments, creative rotation) is necessary, relentless, and largely mechanical. When that operational work starts consuming more hours than the strategy work, the strategist has quietly become a button-presser, and the account loses the one thing only a human can supply: judgment about which layer to change next.
               </p>
               <p style={paragraphStyle}>
-                That is the point to automate. A bounded autonomous <a href="/blog/google-ads-ai-agent" style={{ color: '#764ba2', textDecoration: 'underline' }}>agent</a> can own the operational layer (watching for anomalies, reallocating budget across campaigns, rotating creative) while the operator keeps the strategy stack. That is the role Kampaio is building toward: Vox, our strategy agent, will propose cross-campaign budget moves, and Maximus, our orchestrator, will keep the system inside the limits you set. Both are in development and do not run on live accounts. What works today is the <a href="https://dashboard.kampaio.com/" style={linkStyle}>Kampaio dashboard</a>: automatic checks flag spend spikes, conversions that stopped and impressions lost to budget, and you make each budget or target change yourself, with a preview first and a rollback after.
+                That is the point to automate. A bounded autonomous <a href="/blog/google-ads-ai-agent" style={{ color: '#0A8294', textDecoration: 'underline' }}>agent</a> can own the operational layer (watching for anomalies, reallocating budget across campaigns, rotating creative) while the operator keeps the strategy stack. That is the role Kampaio is building toward: Vox, our strategy agent, will propose cross-campaign budget moves, and Maximus, our orchestrator, will keep the system inside the limits you set. Both are in development and do not run on live accounts. What works today is the <a href="https://dashboard.kampaio.com/" style={linkStyle}>Kampaio dashboard</a>: automatic checks flag spend spikes, conversions that stopped and impressions lost to budget, and you make each budget or target change yourself, with a preview first and a rollback after.
               </p>
             </section>
 
@@ -398,12 +398,12 @@ export default function ArticleContent() {
                 From here the cluster goes deeper on each piece: <a href="/blog/how-to-scale-google-ads-without-losing-roas" style={linkStyle}>scaling without losing ROAS</a>, <a href="/blog/why-google-ads-strategy-fails-at-scale" style={linkStyle}>the failure patterns that show up at scale</a>, <a href="/blog/what-ceos-want-google-ads-reports" style={linkStyle}>reporting that survives the CEO conversation</a>, and <a href="/blog/google-ads-without-agency" style={linkStyle}>running it all without an agency</a>. Own the strategy layer yourself. If the operational layer is eating the hours that should go to strategy, that is exactly the part to shrink.
               </p>
 
-              <div style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', borderRadius: '16px', padding: '32px', color: 'white', textAlign: 'center', marginTop: '40px' }}>
+              <div style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', borderRadius: '16px', padding: '32px', color: 'white', textAlign: 'center', marginTop: '40px' }}>
                 <h3 style={{ fontSize: '24px', fontWeight: 700, marginBottom: '12px' }}>Own the strategy. Watch the operational layer on one screen.</h3>
                 <p style={{ fontSize: '16px', opacity: 0.95, marginBottom: '24px', lineHeight: 1.6 }}>
                   The Kampaio dashboard puts all your Google Ads accounts on one screen and flags what needs attention (spend spikes, conversions that stopped, ROAS below target), so your time goes to the six decisions that move the account. Free during early access.
                 </p>
-                <a href="https://dashboard.kampaio.com/" style={{ display: 'inline-block', background: 'white', color: '#764ba2', padding: '14px 28px', borderRadius: '8px', fontWeight: 700, textDecoration: 'none', fontSize: '16px' }}>
+                <a href="https://dashboard.kampaio.com/" style={{ display: 'inline-block', background: 'white', color: '#0A8294', padding: '14px 28px', borderRadius: '8px', fontWeight: 700, textDecoration: 'none', fontSize: '16px' }}>
                   Open the dashboard
                 </a>
               </div>
@@ -423,7 +423,7 @@ export default function ArticleContent() {
                 gap: 12px;
                 background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
                 border: 1px solid #e5e7eb;
-                border-left: 3px solid #764ba2;
+                border-left: 3px solid #0A8294;
                 border-radius: 8px;
                 padding: 14px 16px;
               }
@@ -440,7 +440,7 @@ export default function ArticleContent() {
                 justify-content: center;
                 width: 32px;
                 height: 32px;
-                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                background: linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%);
                 color: white;
                 font-weight: 700;
                 font-size: 15px;

@@ -170,7 +170,7 @@ export default function PricingContent() {
                 boxShadow: plan.available ? '0 20px 40px rgba(0,0,0,0.1)' : '0 10px 30px rgba(0,0,0,0.1)',
                 transition: 'all 0.3s ease',
                 transform: plan.available ? 'scale(1.05)' : hoveredPlan === plan.id ? 'scale(1.02)' : 'scale(1)',
-                border: plan.available ? '2px solid #667eea' : '1px solid #e2e8f0'
+                border: plan.available ? '2px solid #0A7C8C' : '1px solid #e2e8f0'
               }}
               onMouseEnter={() => setHoveredPlan(plan.id)}
               onMouseLeave={() => setHoveredPlan(null)}
@@ -181,7 +181,7 @@ export default function PricingContent() {
                   top: '-16px',
                   left: '50%',
                   transform: 'translateX(-50%)',
-                  background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                  background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                   color: 'white',
                   padding: '8px 16px',
                   borderRadius: '20px',
@@ -252,7 +252,7 @@ export default function PricingContent() {
                         style={{
                           width: '20px',
                           height: '20px',
-                          color: '#764ba2',
+                          color: '#0A8294',
                           marginRight: '12px',
                           flexShrink: 0
                         }}
@@ -279,7 +279,7 @@ export default function PricingContent() {
                       padding: '16px 24px',
                       borderRadius: '12px',
                       border: 'none',
-                      background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                      background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                       color: 'white',
                       fontSize: '16px',
                       fontWeight: '600',

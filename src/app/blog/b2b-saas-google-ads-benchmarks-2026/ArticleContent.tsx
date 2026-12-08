@@ -145,14 +145,14 @@ export default function ArticleContent() {
   // Uses Framer Motion staggered fade-in. Placed after article intro.
   const KeyStatBlocks = () => (
     <div style={{ margin: '40px 0' }}>
-      <p style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#764ba2', marginBottom: '16px' }}>
-        2026 <a href="/blog/google-ads-for-b2b-saas" style={{ color: '#764ba2', textDecoration: 'underline' }}>B2B SaaS</a> Benchmark Snapshot
+      <p style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#0A8294', marginBottom: '16px' }}>
+        2026 <a href="/blog/google-ads-for-b2b-saas" style={{ color: '#0A8294', textDecoration: 'underline' }}>B2B SaaS</a> Benchmark Snapshot
       </p>
       <div className="stat-grid">
         {[
-          { value: '$5.34', label: 'Avg. non-branded CPC', sub: '+29% YoY (Involve Digital)', color: '#764ba2', bg: '#f0f4ff' },
+          { value: '$5.34', label: 'Avg. non-branded CPC', sub: '+29% YoY (Involve Digital)', color: '#0A8294', bg: '#f0f4ff' },
           { value: '3-5%', label: 'Search CVR (click to demo)', sub: 'vs. 8.18% cross-industry (WordStream)', color: '#10b981', bg: '#ecfdf5' },
-          { value: '$87-$1,500+', label: 'CPL range by segment', sub: 'SMB to Enterprise (42 Agency)', color: '#764ba2', bg: '#f5f0ff' },
+          { value: '$87-$1,500+', label: 'CPL range by segment', sub: 'SMB to Enterprise (42 Agency)', color: '#0A8294', bg: '#f5f0ff' },
           { value: '553%', label: 'Search pipeline ROAS', sub: 'vs. 436% PMax (42 Agency, 2022-2026)', color: '#f59e0b', bg: '#fffbeb' },
         ].map((stat, i) => (
           <motion.div
@@ -198,7 +198,7 @@ export default function ArticleContent() {
   // Shows exact $1,200 / phrase $2,800 / broad $4,000+ CPL from 42 Agency data
   const MatchTypeCPLChart = () => (
     <div style={{ margin: '40px 0', background: '#f8fafc', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '28px 28px 20px' }}>
-      <p style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#764ba2', marginBottom: '8px' }}>
+      <p style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#0A8294', marginBottom: '8px' }}>
         Cost per MQL by Match Type
       </p>
       <p style={{ fontSize: '13px', color: '#64748b', marginBottom: '24px' }}>Source: 42 Agency B2B client accounts, 2022-2026 campaign exports</p>
@@ -251,12 +251,12 @@ export default function ArticleContent() {
   const RoasComparisonBars = () => {
     const roasData = [
       { label: 'Pipeline-attributed Search ROAS', value: 553, maxVal: 700, color: '#10b981', note: '42 Agency, 2022-2026' },
-      { label: 'Performance Max ROAS', value: 436, maxVal: 700, color: '#764ba2', note: '42 Agency, 2022-2026' },
+      { label: 'Performance Max ROAS', value: 436, maxVal: 700, color: '#0A8294', note: '42 Agency, 2022-2026' },
       { label: 'First-touch Search ROAS', value: 78, maxVal: 700, color: '#ef4444', note: 'Involve Digital (30-day window)' },
     ];
     return (
       <div style={{ margin: '40px 0', background: 'white', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '28px' }}>
-        <p style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#764ba2', marginBottom: '6px' }}>
+        <p style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#0A8294', marginBottom: '6px' }}>
           ROAS by Attribution Method and Campaign Type
         </p>
         <p style={{ fontSize: '13px', color: '#64748b', marginBottom: '28px' }}>All three numbers are arithmetically correct for their respective methods. They are not interchangeable.</p>
@@ -288,7 +288,7 @@ export default function ArticleContent() {
   // VISUAL 5: PMax decision framework (2-column card grid: When to use vs. When NOT to use)
   const PMaxDecisionCards = () => (
     <div style={{ margin: '40px 0' }}>
-      <p style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#764ba2', marginBottom: '16px' }}>
+      <p style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#0A8294', marginBottom: '16px' }}>
         Performance Max: Use vs. Skip
       </p>
       <div className="pmax-decision-grid">
@@ -349,7 +349,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               B2B Marketing · Benchmarks 2026
             </div>
             <h1 style={{ fontSize: 'clamp(28px, 4vw, 46px)', fontWeight: '800', color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -360,7 +360,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>VC</div>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>VC</div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitalii Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
@@ -385,7 +385,7 @@ export default function ArticleContent() {
                       key={item.id}
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
-                      onMouseEnter={(e) => { e.currentTarget.style.color = '#764ba2'; e.currentTarget.style.borderBottomColor = '#764ba2'; }}
+                      onMouseEnter={(e) => { e.currentTarget.style.color = '#0A8294'; e.currentTarget.style.borderBottomColor = '#0A8294'; }}
                       onMouseLeave={(e) => { e.currentTarget.style.color = '#64748b'; e.currentTarget.style.borderBottomColor = 'transparent'; }}
                     >
                       {item.title}
@@ -410,8 +410,8 @@ export default function ArticleContent() {
             <KeyStatBlocks />
 
             {/* TL;DR callout */}
-            <div style={{ background: '#f0f4ff', border: '1px solid #c7d2fe', borderLeft: '4px solid #667eea', borderRadius: '10px', padding: '24px 28px', marginBottom: '48px' }}>
-              <p style={{ fontSize: '15px', fontWeight: '700', color: '#764ba2', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '14px' }}>TL;DR</p>
+            <div style={{ background: '#f0f4ff', border: '1px solid #CFE3E6', borderLeft: '4px solid #0A7C8C', borderRadius: '10px', padding: '24px 28px', marginBottom: '48px' }}>
+              <p style={{ fontSize: '15px', fontWeight: '700', color: '#0A8294', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '14px' }}>TL;DR</p>
               <ul style={{ margin: 0, padding: '0 0 0 20px', color: '#1e293b', fontSize: '16px', lineHeight: '1.7' }}>
                 <li style={{ marginBottom: '10px' }}>B2B SaaS average CPC on Search: $5.34 in 2026, up 29% year-over-year (Dreamdata, Aug 2024 to Jul 2025, via Involve Digital).</li>
                 <li style={{ marginBottom: '10px' }}>Average conversion rate (click to demo/trial): 3-5% for Search campaigns; 0.64% for Display.</li>
@@ -420,7 +420,7 @@ export default function ArticleContent() {
                 <li style={{ marginBottom: '10px' }}>AI Overviews reduced paid CTR 68% on informational queries; high-intent transactional keywords are unaffected - shift budget to transactional terms accordingly.</li>
               </ul>
               <p style={{ fontSize: '15px', color: '#475569', marginTop: '14px', marginBottom: 0 }}>
-                If your CPC is above $8 and your CVR is below 2%, the problem is likely match type mix or landing page relevance - not market conditions. See <a href="/blog/google-ads-cost-per-click-too-high" style={{ color: '#764ba2', textDecoration: 'underline' }}>why your Google Ads cost per click is too high</a> for a diagnostic checklist.
+                If your CPC is above $8 and your CVR is below 2%, the problem is likely match type mix or landing page relevance - not market conditions. See <a href="/blog/google-ads-cost-per-click-too-high" style={{ color: '#0A8294', textDecoration: 'underline' }}>why your Google Ads cost per click is too high</a> for a diagnostic checklist.
               </p>
             </div>
 
@@ -435,13 +435,13 @@ export default function ArticleContent() {
                 Why B2B SaaS Benchmarks Are Different From the Industry Average
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
-                B2B SaaS Google Ads benchmarks differ from cross-industry averages because the conversion event is a <a href="/ads/saas" style={{ color: '#764ba2', textDecoration: 'underline' }}>demo request or free trial signup</a> from a buying committee with an 84-day average sales cycle, not a "buy now" click from a single consumer. The table below shows what this structural difference produces in practice.
+                B2B SaaS Google Ads benchmarks differ from cross-industry averages because the conversion event is a <a href="/ads/saas" style={{ color: '#0A8294', textDecoration: 'underline' }}>demo request or free trial signup</a> from a buying committee with an 84-day average sales cycle, not a "buy now" click from a single consumer. The table below shows what this structural difference produces in practice.
               </p>
 
               <div style={{ overflowX: 'auto', marginBottom: '28px' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '15px' }}>
                   <thead>
-                    <tr style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)' }}>
+                    <tr style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)' }}>
                       <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>Metric</th>
                       <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>Industry Avg (WordStream 2026)</th>
                       <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>B2B SaaS Avg (2026)</th>
@@ -486,7 +486,7 @@ export default function ArticleContent() {
               <div style={{ overflowX: 'auto', marginBottom: '28px' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '15px' }}>
                   <thead>
-                    <tr style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)' }}>
+                    <tr style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)' }}>
                       <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>Metric</th>
                       <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>SMB SaaS (&lt;200 employees)</th>
                       <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>Mid-Market SaaS (200-1,000)</th>
@@ -521,7 +521,7 @@ export default function ArticleContent() {
                 <p style={{ fontSize: '15px', fontWeight: '700', color: '#10b981', marginBottom: '10px' }}>What counts as top-quartile?</p>
                 <p style={{ fontSize: '16px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}>
                   Involve Digital cites a 3:1 LTV:CAC ratio as the SaaS industry standard. Top-quartile companies achieve 5:1 or better. CAC payback period for private SaaS in 2026 sits at 23 months median. If your Search ROAS is above 700% and your CPL is below the segment median above, you are in top-quartile territory. If your CPL is on target but your pipeline quality is low, that is a separate problem - our guide to{' '}
-                  <a href="/blog/b2b-google-ads-low-quality-leads" style={{ color: '#764ba2', textDecoration: 'underline' }}>B2B Google Ads low-quality leads</a>{' '}
+                  <a href="/blog/b2b-google-ads-low-quality-leads" style={{ color: '#0A8294', textDecoration: 'underline' }}>B2B Google Ads low-quality leads</a>{' '}
                   covers how to filter and score leads upstream.
                 </p>
               </div>
@@ -550,19 +550,19 @@ export default function ArticleContent() {
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
                 <strong>Updated August 2026:</strong> a dataset published after this article went live reframes the cost story. Pipe Rocket Digital&apos;s{' '}
-                <a href="https://piperocket.digital/research/google-ads-benchmarks/" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">100+ B2B SaaS Google Ads benchmarks</a>{' '}
+                <a href="https://piperocket.digital/research/google-ads-benchmarks/" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">100+ B2B SaaS Google Ads benchmarks</a>{' '}
                 report, built from 65+ B2B SaaS accounts the agency actively manages across 24 months of real performance data (July 2024 through June 2026), puts blended CPC at $6.81 and essentially flat year over year at -1%. Over that same window blended cost per lead fell 44% to $84, because conversion rate rose 48% to 2.57% at a 3.60% CTR. The efficiency B2B SaaS accounts gained in 2026 came from the landing page and the conversion side of the funnel, not from cheaper clicks.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
                 <strong>Updated September 2026:</strong> the $5.34 figure is older than its 2026 label suggests. It comes from{' '}
-                <a href="https://dreamdata.io/blog/benchmark-google-search-non-branded-ads" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">Dreamdata&apos;s B2B non-branded Google Search benchmark</a>, which tracked customer accounts from August 2024 to July 2025: CPC rose from $4.13 to $5.34 (+29%) while CTR fell from 5.47% to 4.04% (-26%). Over the same 12 months, non-branded Search dropped from 38.10% to 32.83% of B2B marketing budgets. So the 29% jump describes the year to July 2025, and Pipe Rocket&apos;s newer window to June 2026 shows blended CPC holding flat since.
+                <a href="https://dreamdata.io/blog/benchmark-google-search-non-branded-ads" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">Dreamdata&apos;s B2B non-branded Google Search benchmark</a>, which tracked customer accounts from August 2024 to July 2025: CPC rose from $4.13 to $5.34 (+29%) while CTR fell from 5.47% to 4.04% (-26%). Over the same 12 months, non-branded Search dropped from 38.10% to 32.83% of B2B marketing budgets. So the 29% jump describes the year to July 2025, and Pipe Rocket&apos;s newer window to June 2026 shows blended CPC holding flat since.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
                 The two figures are not in conflict, and neither one replaces the other. Involve Digital&apos;s $5.34, up 29%, measures non-branded Search keywords: the price of attention from a buyer who has never heard of you. Pipe Rocket&apos;s $6.81, down 1%, is a blended average across every campaign type in a managed portfolio, brand traffic included. Both numbers can describe the same account in the same quarter. If your non-branded CPC is climbing while your blended CPC sits still, that is exactly what the two datasets predict.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
                 The match type split matters more than raw CPC. Understanding{' '}
-                <a href="/blog/google-ads-keyword-match-types-explained" style={{ color: '#764ba2', textDecoration: 'underline' }}>how keyword match types affect your Google Ads spend</a>{' '}
+                <a href="/blog/google-ads-keyword-match-types-explained" style={{ color: '#0A8294', textDecoration: 'underline' }}>how keyword match types affect your Google Ads spend</a>{' '}
                 is the prerequisite for reading this data correctly. Using 42 Agency campaign data, cost per MQL breaks down as follows:
               </p>
 
@@ -603,12 +603,12 @@ export default function ArticleContent() {
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
                 Trial-to-paid conversion benchmarks from Involve Digital: opt-in trials (no card required) convert at 18-25%, with 7-day trials converting higher than 14-day trials in current data. For SaaS teams running free trial campaigns, this is the conversion event to track in Google Ads - not form fills. For the upstream campaign structure that feeds this funnel, our{' '}
-                <a href="/blog/b2b-google-ads-lead-generation" style={{ color: '#764ba2', textDecoration: 'underline' }}>B2B Google Ads lead generation guide</a>{' '}
+                <a href="/blog/b2b-google-ads-lead-generation" style={{ color: '#0A8294', textDecoration: 'underline' }}>B2B Google Ads lead generation guide</a>{' '}
                 covers account setup, targeting, and lead qualification in detail.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 One caveat before you compare your own CPL against any blended figure. In the{' '}
-                <a href="https://piperocket.digital/research/google-ads-benchmarks/" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">Pipe Rocket Digital dataset</a>{' '}
+                <a href="https://piperocket.digital/research/google-ads-benchmarks/" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">Pipe Rocket Digital dataset</a>{' '}
                 covering 65+ managed B2B SaaS accounts from July 2024 to June 2026, non-brand traffic costs $207 per lead at a $13.75 CPC, while brand traffic costs $34 per lead at a $3.12 CPC. Brand CTR runs 22.2% against 3.6% for non-brand. That means the blended $84 CPL is less a measure of media efficiency than a measure of how much brand demand sits in the mix. Two accounts can report an identical blended CPL while one is buying new pipeline and the other is invoicing itself for demand it already had.
               </p>
 
@@ -634,7 +634,7 @@ export default function ArticleContent() {
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
                 Search vs. Performance Max ROAS benchmarks from{' '}
-                <a href="https://intel.42agency.com/b2b-benchmarks/google-ads-benchmarks/" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">42 Agency's B2B Google Ads benchmark dataset</a>:
+                <a href="https://intel.42agency.com/b2b-benchmarks/google-ads-benchmarks/" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">42 Agency's B2B Google Ads benchmark dataset</a>:
               </p>
               <ul style={{ margin: 0, padding: '0 0 24px 22px', color: '#1e293b', fontSize: '18px', lineHeight: '1.9' }}>
                 <li>Search campaigns: 553% ROAS</li>
@@ -644,7 +644,7 @@ export default function ArticleContent() {
                 PMax has a lower ROAS benchmark despite Google's automation claims because PMax inventory in B2B accounts skews toward Display and YouTube when the campaign lacks sufficient conversion data. Display CVR in B2B SaaS is 0.64% vs. 3.82% for Search (DigitalApplied, 2026). The practical implication: do not replace your Search ROAS baseline with PMax until you have 60+ conversions per month feeding the algorithm.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                The preferred SaaS ROAS alternative is LTV:CAC ratio. Industry standard: 3:1. Top-quartile: 5:1. CAC payback period for private SaaS in 2026: 23 months median (<a href="https://www.involvedigital.com/insights/google-ads-b2b-saas" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">Involve Digital's 2026 B2B SaaS Google Ads benchmark data</a>). If your annual contract value is $12,000 and your LTV is $36,000 (3-year retention), your maximum allowable CAC is $12,000. Your Google Ads program's blended CPL target is that CAC divided by your expected close rate.
+                The preferred SaaS ROAS alternative is LTV:CAC ratio. Industry standard: 3:1. Top-quartile: 5:1. CAC payback period for private SaaS in 2026: 23 months median (<a href="https://www.involvedigital.com/insights/google-ads-b2b-saas" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">Involve Digital's 2026 B2B SaaS Google Ads benchmark data</a>). If your annual contract value is $12,000 and your LTV is $36,000 (3-year retention), your maximum allowable CAC is $12,000. Your Google Ads program's blended CPL target is that CAC divided by your expected close rate.
               </p>
             </section>
 
@@ -661,12 +661,12 @@ export default function ArticleContent() {
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '16px' }}>
                 <strong>Conversion data threshold.</strong> PMax needs 50+ conversions in a 30-day period to exit Learning Mode and optimize effectively. Below that threshold, PMax defaults to display-heavy inventory at 0.64% CVR vs. 3.82% for Search in B2B SaaS (DigitalApplied, 2026). Most SMB SaaS accounts run below this threshold - which means most SMB accounts activating PMax are paying display rates for display results while assuming they are getting Search-quality traffic. If PMax is already live and underperforming, the{' '}
-                <a href="/blog/performance-max-not-converting" style={{ color: '#764ba2', textDecoration: 'underline' }}>Performance Max not converting</a>{' '}
+                <a href="/blog/performance-max-not-converting" style={{ color: '#0A8294', textDecoration: 'underline' }}>Performance Max not converting</a>{' '}
                 diagnostic covers the most common root causes and fixes.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '16px' }}>
                 <strong>Search campaign cannibalization.</strong> PMax will bid on brand terms and Search campaign keywords unless you apply account-level negative keyword lists. This inflates PMax's attributed conversions while suppressing Search attribution. Fix: apply a negative keyword list that excludes all Search campaign exact-match terms from PMax. See our{' '}
-                <a href="/blog/google-ads-negative-keywords-best-practices" style={{ color: '#764ba2', textDecoration: 'underline' }}>negative keyword strategy for SaaS</a>{' '}
+                <a href="/blog/google-ads-negative-keywords-best-practices" style={{ color: '#0A8294', textDecoration: 'underline' }}>negative keyword strategy for SaaS</a>{' '}
                 guide for implementation.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '28px' }}>
@@ -681,7 +681,7 @@ export default function ArticleContent() {
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px', marginTop: '12px' }}>
                 See our guide on{' '}
-                <a href="/blog/google-ads-smart-bidding-for-b2b-lead-gen" style={{ color: '#764ba2', textDecoration: 'underline' }}>Smart Bidding for B2B lead gen</a>{' '}
+                <a href="/blog/google-ads-smart-bidding-for-b2b-lead-gen" style={{ color: '#0A8294', textDecoration: 'underline' }}>Smart Bidding for B2B lead gen</a>{' '}
                 for the conversion threshold detail behind this decision.
               </p>
             </section>
@@ -772,7 +772,7 @@ export default function ArticleContent() {
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 The Kampaio dashboard flags deviations from your own targets automatically: its checks cover ROAS below target and CPA above target, across every account on one screen. It does not compare you to these segment benchmarks or adjust bids; you make any target or budget change yourself, with a preview first and a rollback after. Buzz, our bidding agent, is in development. See{' '}
-                <a href="/features" style={{ color: '#764ba2', textDecoration: 'underline' }}>what the Kampaio dashboard does</a>{' '}
+                <a href="/features" style={{ color: '#0A8294', textDecoration: 'underline' }}>what the Kampaio dashboard does</a>{' '}
                 for the full list.
               </p>
 
@@ -788,7 +788,7 @@ export default function ArticleContent() {
                   href="https://dashboard.kampaio.com/"
                   style={{
                     display: 'inline-block',
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     padding: '14px 28px',
                     borderRadius: '8px',
@@ -852,16 +852,16 @@ export default function ArticleContent() {
                 Sources
               </h2>
               <ol style={{ margin: 0, padding: '0 0 0 22px', color: '#475569', fontSize: '16px', lineHeight: '2' }}>
-                <li>Involve Digital. "Google Ads for B2B SaaS: Strategy Guide 2026." <a href="https://www.involvedigital.com/insights/google-ads-b2b-saas" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">involvedigital.com</a></li>
-                <li>42 Agency. "B2B Google Ads Benchmarks 2026." <a href="https://intel.42agency.com/b2b-benchmarks/google-ads-benchmarks/" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">intel.42agency.com</a></li>
-                <li>WordStream. "Google Ads Benchmarks 2026: Competitive Data &amp; Insights for Every Industry." <a href="https://www.wordstream.com/blog/2026-google-ads-benchmarks" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">wordstream.com</a></li>
-                <li>DigitalApplied. "Google Ads Benchmarks 2026: CPC, CTR, CVR by Industry." <a href="https://www.digitalapplied.com/blog/google-ads-benchmarks-2026-cpc-ctr-cvr-industry" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">digitalapplied.com</a></li>
-                <li>Dreamdata. &quot;B2B Google Search Ads Benchmark: Rising CPC, Falling CTRs, and Shrinking Budgets.&quot; Anonymized aggregated data from Dreamdata customers with a Google Ads integration, non-branded Google Search, August 2024 to July 2025. <a href="https://dreamdata.io/blog/benchmark-google-search-non-branded-ads" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">dreamdata.io</a></li>
-                <li>Pipe Rocket Digital. &quot;100+ B2B SaaS Google Ads Benchmarks.&quot; First-party dataset, 65+ actively managed B2B SaaS accounts, July 2024 to June 2026. Updated August 6, 2026. <a href="https://piperocket.digital/research/google-ads-benchmarks/" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">piperocket.digital</a></li>
-                <li>DigitalApplied. &quot;LinkedIn Ads Benchmarks 2026: CPC, CTR, CVR by Industry.&quot; Vendor-stated; aggregated from LinkedIn Marketing Solutions, AdStage, Hootsuite, Demand Gen Report and HubSpot survey data cross-referenced with agency-managed accounts, Q1 2026 vs Q1 2025. <a href="https://www.digitalapplied.com/blog/linkedin-ads-benchmarks-2026-cpc-ctr-cvr-industry" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">digitalapplied.com</a></li>
-                <li>GrowthSpree. &quot;B2B SaaS LinkedIn Ads Benchmarks 2026.&quot; Vendor-stated; from management of $60M+ in ad spend across 300+ B2B SaaS accounts. Period and central-tendency method not published. <a href="https://www.growthspreeofficial.com/blogs/b2b-saas-linkedin-ads-benchmarks-2026-cpc-cpl-ctr-conversion-rate-by-vertical" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">growthspreeofficial.com</a></li>
-                <li>Sopro. B2B buyer research behavior data. 2025. Cited via SalesHive. <a href="https://saleshive.com/blog/b2b-lead-generation-use-google-adwords/" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">saleshive.com</a></li>
-                <li>Google Ads Help. "Smart Bidding: About bidding strategies." 2024. <a href="https://support.google.com/google-ads/answer/7065882" style={{ color: '#764ba2', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">support.google.com</a></li>
+                <li>Involve Digital. "Google Ads for B2B SaaS: Strategy Guide 2026." <a href="https://www.involvedigital.com/insights/google-ads-b2b-saas" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">involvedigital.com</a></li>
+                <li>42 Agency. "B2B Google Ads Benchmarks 2026." <a href="https://intel.42agency.com/b2b-benchmarks/google-ads-benchmarks/" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">intel.42agency.com</a></li>
+                <li>WordStream. "Google Ads Benchmarks 2026: Competitive Data &amp; Insights for Every Industry." <a href="https://www.wordstream.com/blog/2026-google-ads-benchmarks" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">wordstream.com</a></li>
+                <li>DigitalApplied. "Google Ads Benchmarks 2026: CPC, CTR, CVR by Industry." <a href="https://www.digitalapplied.com/blog/google-ads-benchmarks-2026-cpc-ctr-cvr-industry" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">digitalapplied.com</a></li>
+                <li>Dreamdata. &quot;B2B Google Search Ads Benchmark: Rising CPC, Falling CTRs, and Shrinking Budgets.&quot; Anonymized aggregated data from Dreamdata customers with a Google Ads integration, non-branded Google Search, August 2024 to July 2025. <a href="https://dreamdata.io/blog/benchmark-google-search-non-branded-ads" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">dreamdata.io</a></li>
+                <li>Pipe Rocket Digital. &quot;100+ B2B SaaS Google Ads Benchmarks.&quot; First-party dataset, 65+ actively managed B2B SaaS accounts, July 2024 to June 2026. Updated August 6, 2026. <a href="https://piperocket.digital/research/google-ads-benchmarks/" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">piperocket.digital</a></li>
+                <li>DigitalApplied. &quot;LinkedIn Ads Benchmarks 2026: CPC, CTR, CVR by Industry.&quot; Vendor-stated; aggregated from LinkedIn Marketing Solutions, AdStage, Hootsuite, Demand Gen Report and HubSpot survey data cross-referenced with agency-managed accounts, Q1 2026 vs Q1 2025. <a href="https://www.digitalapplied.com/blog/linkedin-ads-benchmarks-2026-cpc-ctr-cvr-industry" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">digitalapplied.com</a></li>
+                <li>GrowthSpree. &quot;B2B SaaS LinkedIn Ads Benchmarks 2026.&quot; Vendor-stated; from management of $60M+ in ad spend across 300+ B2B SaaS accounts. Period and central-tendency method not published. <a href="https://www.growthspreeofficial.com/blogs/b2b-saas-linkedin-ads-benchmarks-2026-cpc-cpl-ctr-conversion-rate-by-vertical" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">growthspreeofficial.com</a></li>
+                <li>Sopro. B2B buyer research behavior data. 2025. Cited via SalesHive. <a href="https://saleshive.com/blog/b2b-lead-generation-use-google-adwords/" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">saleshive.com</a></li>
+                <li>Google Ads Help. "Smart Bidding: About bidding strategies." 2024. <a href="https://support.google.com/google-ads/answer/7065882" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">support.google.com</a></li>
               </ol>
               <p style={{ fontSize: '14px', color: '#64748b', marginTop: '24px', fontStyle: 'italic' }}>
                 Results may vary. This article is informational and does not constitute professional advice. Benchmark figures are sourced from third-party datasets and represent aggregated campaign data, not guarantees of individual account performance.

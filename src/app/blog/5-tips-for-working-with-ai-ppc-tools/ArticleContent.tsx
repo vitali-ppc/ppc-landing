@@ -110,7 +110,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               AI & Automation
             </div>
             {/* Title */}
@@ -124,7 +124,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -151,8 +151,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -173,7 +173,7 @@ export default function ArticleContent() {
             {/* Introduction */}
             <section id="introduction">
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#764ba2', textDecoration: 'underline' }}>AI-powered PPC</a> tools are changing the way marketers manage, optimize, and scale their campaigns. But to get the most out of these platforms, you need more than just access: you need the right approach. Here are five essential tips to help you work smarter (not just harder) with AI in your paid search efforts. If you're weighing the build-vs-buy question, our guide on <a href="/blog/google-ads-without-agency" style={{ color: '#764ba2', textDecoration: 'underline' }}>running Google Ads without an agency</a> covers what changes when AI does the heavy lifting.
+                <a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI-powered PPC</a> tools are changing the way marketers manage, optimize, and scale their campaigns. But to get the most out of these platforms, you need more than just access: you need the right approach. Here are five essential tips to help you work smarter (not just harder) with AI in your paid search efforts. If you're weighing the build-vs-buy question, our guide on <a href="/blog/google-ads-without-agency" style={{ color: '#0A8294', textDecoration: 'underline' }}>running Google Ads without an agency</a> covers what changes when AI does the heavy lifting.
               </p>
             </section>
             {/* 5 Tips */}
@@ -183,7 +183,7 @@ export default function ArticleContent() {
               </h2>
               <ol style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '40px' }}>
                 <li id="tip-1" style={{ marginBottom: '24px' }}><strong>Boost AI Accuracy by Defining Your Campaign Goals:</strong> Define what success looks like (e.g., lower CPA, higher ROAS, more conversions) so your AI platform can optimize toward the right outcomes.</li>
-                <li id="tip-2" style={{ marginBottom: '24px' }}><strong>Garbage In, Garbage Out: Why Your AI Needs Clean Data:</strong> The better your data (conversion tracking, audience signals, negative keywords), the smarter your AI will become. Regularly audit your data sources for accuracy. If your tracking is shaky to begin with, see <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#764ba2', textDecoration: 'underline' }}>why Google Ads conversion tracking breaks</a> before you let AI optimize on bad signals.</li>
+                <li id="tip-2" style={{ marginBottom: '24px' }}><strong>Garbage In, Garbage Out: Why Your AI Needs Clean Data:</strong> The better your data (conversion tracking, audience signals, negative keywords), the smarter your AI will become. Regularly audit your data sources for accuracy. If your tracking is shaky to begin with, see <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#0A8294', textDecoration: 'underline' }}>why Google Ads conversion tracking breaks</a> before you let AI optimize on bad signals.</li>
                 <li id="tip-3" style={{ marginBottom: '24px' }}><strong>Monitor and Validate AI Recommendations:</strong> Don't blindly accept every suggestion. Review changes, test incrementally, and use your expertise to validate what makes sense for your business.</li>
                 <li id="tip-4" style={{ marginBottom: '24px' }}><strong>Combine Human Expertise with AI Insights:</strong> Use AI for scale and speed, but rely on your strategic thinking for creative, messaging, and big-picture decisions.</li>
                 <li id="tip-5" style={{ marginBottom: '24px' }}><strong>Stay Curious and Keep Learning:</strong> AI tools evolve fast. Stay updated on new features, experiment regularly, and share learnings with your team.</li>
@@ -195,7 +195,7 @@ export default function ArticleContent() {
                 Practical Advice for Success
               </h2>
               <ul style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '40px' }}>
-                <li style={{ marginBottom: '16px' }}><strong>Start with one tool:</strong> Don't try to automate everything at once. Master one AI feature or platform before expanding, then see <a href="/ai-google-ads-management" style={{ color: '#764ba2', textDecoration: 'underline' }}>what full AI management runs</a> once you are ready to widen the scope.</li>
+                <li style={{ marginBottom: '16px' }}><strong>Start with one tool:</strong> Don't try to automate everything at once. Master one AI feature or platform before expanding, then see <a href="/ai-google-ads-management" style={{ color: '#0A8294', textDecoration: 'underline' }}>what full AI management runs</a> once you are ready to widen the scope.</li>
                 <li style={{ marginBottom: '16px' }}><strong>Document your results:</strong> Track what works (and what doesn't) so you can refine your approach over time.</li>
                 <li style={{ marginBottom: '16px' }}><strong>Keep communication open:</strong> Align your team on how AI is being used and share best practices regularly.</li>
               </ul>
@@ -239,7 +239,7 @@ export default function ArticleContent() {
                   href="https://dashboard.kampaio.com/"
                   className="btn"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -249,15 +249,15 @@ export default function ArticleContent() {
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

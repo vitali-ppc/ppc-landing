@@ -166,7 +166,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Google Ads · Troubleshooting
             </div>
             {/* Title */}
@@ -180,7 +180,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -207,8 +207,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -271,9 +271,9 @@ flowchart TD
   style Fix3 fill:#fef3c7,stroke:#f59e0b,stroke-width:2px
   style Fix4 fill:#fef3c7,stroke:#f59e0b,stroke-width:2px
   style Fix5 fill:#fef3c7,stroke:#f59e0b,stroke-width:2px
-  style Fix1 fill:#eef2ff,stroke:#667eea,stroke-width:2px
-  style Wait fill:#f5f3ff,stroke:#764ba2,stroke-width:2px
-  style Q7 fill:#f5f3ff,stroke:#764ba2,stroke-width:2px
+  style Fix1 fill:#ECF5F6,stroke:#0A7C8C,stroke-width:2px
+  style Wait fill:#ECF5F6,stroke:#0A8294,stroke-width:2px
+  style Q7 fill:#ECF5F6,stroke:#0A8294,stroke-width:2px
                 `}
                 caption="7-step diagnostic decision tree: follow the branches from top to identify your underspending cause"
               />
@@ -289,7 +289,7 @@ flowchart TD
                 How Google Ads Daily Budgets Actually Work
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Your daily budget is a target, not a guarantee. Google Ads treats it as an average: on busy days it may spend up to twice the amount, on quiet days significantly less. According to <a href="https://support.google.com/google-ads/answer/1704443?hl=en" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Ads overdelivery rules</a>, &quot;Google may spend up to 2 times your average daily budget in a single day, but your costs will not exceed your monthly spending limit.&quot; That monthly cap equals your daily budget multiplied by 30.4 - the average number of days per month.
+                Your daily budget is a target, not a guarantee. Google Ads treats it as an average: on busy days it may spend up to twice the amount, on quiet days significantly less. According to <a href="https://support.google.com/google-ads/answer/1704443?hl=en" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads overdelivery rules</a>, &quot;Google may spend up to 2 times your average daily budget in a single day, but your costs will not exceed your monthly spending limit.&quot; That monthly cap equals your daily budget multiplied by 30.4 - the average number of days per month.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 In practice, a $20 daily budget might produce $15 in spend on Tuesday and $28 on Friday, while the monthly total stays under $608 ($20 x 30.4). Smart pacing algorithms distribute spend throughout the day based on predicted traffic patterns. There is no hard hourly cap.
@@ -308,10 +308,10 @@ flowchart TD
                 Bidding issues are the most common cause category, and three sub-problems account for nearly all of them.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Manual bids set below the competitive range are the bluntest version. Google has an undisclosed minimum threshold to enter any given auction. If your max CPC is simply too low, your ads do not appear at all - not even in low-competition slots. The signal to check: open the Auction Insights report and look at the impression share column in the Campaigns tab. Low impression share combined with a &quot;Lost IS (rank)&quot; figure near 100% confirms a bid problem. The fix is to raise bids incrementally, or to switch to an automated bidding <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> like Maximize Clicks, which lets Google&apos;s system find the right bid level for each auction without you guessing at the number. If raising bids produces a runaway CPC instead of a healthier impression share, the auction itself is the wrong shape: see <a href="/blog/google-ads-cost-per-click-too-high" style={{ color: '#764ba2', textDecoration: 'underline' }}>why CPC is too high</a> for the 9-cause framework before you keep pushing the ceiling up.
+                Manual bids set below the competitive range are the bluntest version. Google has an undisclosed minimum threshold to enter any given auction. If your max CPC is simply too low, your ads do not appear at all - not even in low-competition slots. The signal to check: open the Auction Insights report and look at the impression share column in the Campaigns tab. Low impression share combined with a &quot;Lost IS (rank)&quot; figure near 100% confirms a bid problem. The fix is to raise bids incrementally, or to switch to an automated bidding <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> like Maximize Clicks, which lets Google&apos;s system find the right bid level for each auction without you guessing at the number. If raising bids produces a runaway CPC instead of a healthier impression share, the auction itself is the wrong shape: see <a href="/blog/google-ads-cost-per-click-too-high" style={{ color: '#0A8294', textDecoration: 'underline' }}>why CPC is too high</a> for the 9-cause framework before you keep pushing the ceiling up.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Smart Bidding targets set too aggressively cause a different kind of throttling. Smart Bidding is Google&apos;s suite of auction-time bidding strategies - Target CPA, Target ROAS, Maximize Conversions, and Maximize Conversion Value - that <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimizes</a> bids for conversions in each individual auction. When the target you set is far above what the auction landscape can realistically deliver (Target ROAS at 800% when the account&apos;s 90-day average is 400%, or Target CPA at $5 when the historical average is $15), Google will not spend just to miss the target. The system holds back rather than bid into auctions it predicts will fail. The fix is to relax the target by 20-30% and allow the learning period to recalibrate. According to Google&apos;s own guidance, accurate performance evaluation requires at least 30 conversions over the measurement period (50 for Target ROAS).
+                Smart Bidding targets set too aggressively cause a different kind of throttling. Smart Bidding is Google&apos;s suite of auction-time bidding strategies - Target CPA, Target ROAS, Maximize Conversions, and Maximize Conversion Value - that <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimizes</a> bids for conversions in each individual auction. When the target you set is far above what the auction landscape can realistically deliver (Target ROAS at 800% when the account&apos;s 90-day average is 400%, or Target CPA at $5 when the historical average is $15), Google will not spend just to miss the target. The system holds back rather than bid into auctions it predicts will fail. The fix is to relax the target by 20-30% and allow the learning period to recalibrate. According to Google&apos;s own guidance, accurate performance evaluation requires at least 30 conversions over the measurement period (50 for Target ROAS).
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 New campaigns in the Smart Bidding learning period follow a third pattern. Google&apos;s algorithms need real auction data to calibrate bid adjustments across contextual signals: device type, location, time of day, search query text, and more. During the first 1-2 weeks, spend will be erratic and often well below the daily budget. This is intentional. The mistake most advertisers make here is changing settings mid-learning, which resets the clock entirely. If the campaign was set up at realistic targets, leave it alone.
@@ -353,10 +353,10 @@ flowchart TD
                 Ad disapprovals are the quickest to identify. Open the Ads and Assets tab and check the status column. Any ad flagged &quot;Disapproved&quot; or &quot;Under review&quot; is not running. New ads take 1-2 business days for Google to review. Disapproved ads come with a policy violation note - read it, correct the specific element cited, and resubmit. Common triggers include superlatives (&quot;best,&quot; &quot;#1&quot;), prohibited content categories, or destination URL mismatches where the ad and the landing page describe different offers.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Low Ad Rank due to a poor <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={{ color: '#764ba2', textDecoration: 'underline' }}>Quality Score</a> is a subtler blocker. Ad Rank is a function of your bid, your Quality Score, and the expected impact of ad extensions. Quality Score itself reflects expected click-through rate, ad relevance, and landing page experience. A Quality Score below 5/10 on core keywords raises your effective cost per click and reduces delivery frequency. Check the Quality Score column in the Keywords tab (you may need to enable it via column settings). The fix combines improving headline relevance to the keyword intent and tightening the landing page to match what the ad promises.
+                Low Ad Rank due to a poor <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={{ color: '#0A8294', textDecoration: 'underline' }}>Quality Score</a> is a subtler blocker. Ad Rank is a function of your bid, your Quality Score, and the expected impact of ad extensions. Quality Score itself reflects expected click-through rate, ad relevance, and landing page experience. A Quality Score below 5/10 on core keywords raises your effective cost per click and reduces delivery frequency. Check the Quality Score column in the Keywords tab (you may need to enable it via column settings). The fix combines improving headline relevance to the keyword intent and tightening the landing page to match what the ad promises.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <a href="/blog/responsive-search-ads-best-practices" style={{ color: '#764ba2', textDecoration: 'underline' }}>Responsive Search Ads</a> with weak creative combinations add another layer. Google&apos;s Ad Strength indicator (Excellent, Good, Average, Poor) reflects how many high-quality headline and description combinations the RSA can generate. Poor Ad Strength reduces auction entry. Improving it means adding distinct, specific headlines that cover different keyword angles - not minor rewrites of the same phrase.
+                <a href="/blog/responsive-search-ads-best-practices" style={{ color: '#0A8294', textDecoration: 'underline' }}>Responsive Search Ads</a> with weak creative combinations add another layer. Google&apos;s Ad Strength indicator (Excellent, Good, Average, Poor) reflects how many high-quality headline and description combinations the RSA can generate. Poor Ad Strength reduces auction entry. Improving it means adding distinct, specific headlines that cover different keyword angles - not minor rewrites of the same phrase.
               </p>
             </section>
 
@@ -412,7 +412,7 @@ flowchart TD
                 The real question is not &quot;why am I not spending my full budget?&quot; It is: &quot;am I getting the conversions I need at the cost I can afford?&quot; If yes, underspending is efficient performance.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                One more nuance specific to Performance Max: pMax pacing is bursty, and a low-spend day inside the learning period is not the same problem as a healthy Search campaign that suddenly underspends. If you&apos;re troubleshooting pMax specifically, the playbook in <a href="/blog/performance-max-not-converting" style={{ color: '#764ba2', textDecoration: 'underline' }}>Performance Max not converting</a> covers Target ROAS calibration, Final URL expansion, and audience signals in one place.
+                One more nuance specific to Performance Max: pMax pacing is bursty, and a low-spend day inside the learning period is not the same problem as a healthy Search campaign that suddenly underspends. If you&apos;re troubleshooting pMax specifically, the playbook in <a href="/blog/performance-max-not-converting" style={{ color: '#0A8294', textDecoration: 'underline' }}>Performance Max not converting</a> covers Target ROAS calibration, Final URL expansion, and audience signals in one place.
               </p>
             </section>
 
@@ -428,7 +428,7 @@ flowchart TD
                 Three practical steps work without additional tools. First, set up an automated rule in Google Ads to send an email alert when daily spend falls below 70% of budget for three or more consecutive days. Second, review Auction Insights weekly - a drop in impression share is an early signal that bid competitiveness has eroded, visible before it shows up in spend data. Third, check campaign status and billing once per week as a routine housekeeping step. It takes five minutes and catches billing failures before they idle the account for a full day.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                The <a href="https://dashboard.kampaio.com/" style={{ color: '#764ba2', textDecoration: 'underline' }}>Kampaio dashboard</a> covers part of this today. Its automatic checks flag impressions lost to budget, impressions lost to rank, campaigns that have stopped, campaigns with all ads, ad groups or asset groups paused, and campaigns with no geo targeting, across all your accounts on one screen. Kampaio&apos;s agents are in development: Buzz, the bidding agent, will propose bid and target adjustments, and Echo, the reporting agent, will summarize where spend went.
+                The <a href="https://dashboard.kampaio.com/" style={{ color: '#0A8294', textDecoration: 'underline' }}>Kampaio dashboard</a> covers part of this today. Its automatic checks flag impressions lost to budget, impressions lost to rank, campaigns that have stopped, campaigns with all ads, ad groups or asset groups paused, and campaigns with no geo targeting, across all your accounts on one screen. Kampaio&apos;s agents are in development: Buzz, the bidding agent, will propose bid and target adjustments, and Echo, the reporting agent, will summarize where spend went.
               </p>
 
               <MascotQuote mascot="buzz">
@@ -447,7 +447,7 @@ flowchart TD
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 <strong>How do I fix the &quot;Limited by budget&quot; status in Google Ads?</strong><br />
-                &quot;Limited by budget&quot; specifically means the campaign could spend more if the daily budget ceiling were raised - it is not the same as general underspending. If conversion costs are acceptable, raising the daily budget is the right fix. If conversion costs are already high, fix the underlying efficiency problem before increasing budget. See Google&apos;s step-by-step guide to <a href="https://support.google.com/google-ads/answer/6385220?hl=en" style={{ color: '#764ba2', textDecoration: 'underline' }}>fix &apos;limited by budget&apos; status</a>.
+                &quot;Limited by budget&quot; specifically means the campaign could spend more if the daily budget ceiling were raised - it is not the same as general underspending. If conversion costs are acceptable, raising the daily budget is the right fix. If conversion costs are already high, fix the underlying efficiency problem before increasing budget. See Google&apos;s step-by-step guide to <a href="https://support.google.com/google-ads/answer/6385220?hl=en" style={{ color: '#0A8294', textDecoration: 'underline' }}>fix &apos;limited by budget&apos; status</a>.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 <strong>Why is my ad active but not spending money?</strong><br />
@@ -469,7 +469,7 @@ flowchart TD
                 Stop Guessing, Start Monitoring
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Connect your Google Ads accounts to the Kampaio dashboard and see spend against budget for every campaign on one screen, with impressions lost to budget and to rank flagged by its automatic checks. If the fix is a budget or target change, you can make it from the dashboard with a preview first and a rollback after. Free during early access, no credit card required. <a href="https://dashboard.kampaio.com/" style={{ color: '#764ba2', textDecoration: 'underline' }}>Open the dashboard</a>.
+                Connect your Google Ads accounts to the Kampaio dashboard and see spend against budget for every campaign on one screen, with impressions lost to budget and to rank flagged by its automatic checks. If the fix is a budget or target change, you can make it from the dashboard with a preview first and a rollback after. Free during early access, no credit card required. <a href="https://dashboard.kampaio.com/" style={{ color: '#0A8294', textDecoration: 'underline' }}>Open the dashboard</a>.
               </p>
 
               <div style={{
@@ -503,7 +503,7 @@ flowchart TD
                   href="https://dashboard.kampaio.com/"
                   className="btn"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -513,15 +513,15 @@ flowchart TD
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

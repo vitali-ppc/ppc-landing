@@ -151,7 +151,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
 
@@ -168,18 +168,18 @@ export default function ArticleContent() {
         </div>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Strategy · Diagnose · Agency
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: 1.2 }}>
               Why Google Ads Strategy Fails at Scale: 8 Diagnostic Patterns Agencies See
             </h1>
             <p style={{ fontSize: '20px', color: '#64748b', marginBottom: '32px', lineHeight: 1.6, fontWeight: 500 }}>
-              Across 20+ client accounts an agency owner sees the same 8 patterns when Google Ads <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> stalls between $30K and $100K per month. Here is the diagnostic framework that finds which one is killing yours.
+              Across 20+ client accounts an agency owner sees the same 8 patterns when Google Ads <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> stalls between $30K and $100K per month. Here is the diagnostic framework that finds which one is killing yours.
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -205,7 +205,7 @@ export default function ArticleContent() {
                       key={item.id}
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: 1.4 }}
-                      onMouseEnter={(e) => { e.currentTarget.style.color = '#764ba2'; }}
+                      onMouseEnter={(e) => { e.currentTarget.style.color = '#0A8294'; }}
                       onMouseLeave={(e) => { e.currentTarget.style.color = '#64748b'; }}
                     >
                       {item.title}
@@ -221,7 +221,7 @@ export default function ArticleContent() {
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
 
             {/* Featured snippet intro */}
-            <p style={{ ...paragraphStyle, fontSize: '20px', fontWeight: 500, background: '#f8fafc', borderLeft: '4px solid #764ba2', padding: '20px 24px', borderRadius: '8px' }}>
+            <p style={{ ...paragraphStyle, fontSize: '20px', fontWeight: 500, background: '#f8fafc', borderLeft: '4px solid #0A8294', padding: '20px 24px', borderRadius: '8px' }}>
               Google Ads strategy fails at scale for eight specific reasons that compound between $30K and $100K per month: auction signal exhaustion, Smart Bidding training dilution, attribution decay, audience saturation, creative fatigue, org silos, KPI misalignment, and vendor stack sprawl. Viral 5-step scaling frameworks miss every single one.
             </p>
 
@@ -355,7 +355,7 @@ export default function ArticleContent() {
                 Most agencies maintain 3 to 5 active Responsive Search Ad variants per ad group because human creative-writing capacity is the bottleneck. At scale you need 12 to 20 to keep the Google ML signal hot. More impressions per ad group means faster decay per variant, which means more variants in rotation just to maintain the same freshness curve.
               </p>
               <p style={paragraphStyle}>
-                Threshold: median age of running ad assets. Once that crosses 45 days, CTR typically decays 0.3 to 0.6 percentage points over the following 30 days. <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={{ color: '#764ba2', textDecoration: 'underline' }}>Quality Score</a> drifts down with it. Smart Bidding then bids less aggressively on the same auctions, compounding the effect.
+                Threshold: median age of running ad assets. Once that crosses 45 days, CTR typically decays 0.3 to 0.6 percentage points over the following 30 days. <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={{ color: '#0A8294', textDecoration: 'underline' }}>Quality Score</a> drifts down with it. Smart Bidding then bids less aggressively on the same auctions, compounding the effect.
               </p>
               <p style={paragraphStyle}>
                 Remedy: weekly creative refresh cadence with a structured replacement protocol. At our agency we replace the bottom-performing 20% of variants every Friday, regardless of whether they have hit "statistical significance". The expected value of refreshing a variant approaching fatigue is higher than running one more week of measurement on a tired ad. AI-assisted variant generation is increasingly the only practical way to keep up, which <a href="/blog/ai-powered-ppc-optimization-complete-guide" style={linkStyle}>our pillar on AI-powered PPC optimization</a> covers in depth.
@@ -408,7 +408,7 @@ export default function ArticleContent() {
                 Point tools that just recommend (Optmyzr at ~$499/mo, Madgicx at $499+/mo) each solve one part of the workflow. None of them orchestrate. The analyst still actions recommendations manually, reconciles outputs, and explains conflicting suggestions to the client.
               </p>
               <p style={paragraphStyle}>
-                Remedy: annual stack review with consolidation as default. Prefer <a href="/blog/google-ads-ai-agent" style={{ color: '#764ba2', textDecoration: 'underline' }}>agents</a> that orchestrate (read the account, decide, execute or queue for approval) over point tools that recommend. That is the model Kampaio is building toward with its agents, which are in development and not live yet. If you are stuck in vendor sprawl, <a href="/blog/signs-you-need-to-fire-your-ppc-agency" style={linkStyle}>our piece on the eight signs it is time to fire your PPC agency</a> covers the decision frame.
+                Remedy: annual stack review with consolidation as default. Prefer <a href="/blog/google-ads-ai-agent" style={{ color: '#0A8294', textDecoration: 'underline' }}>agents</a> that orchestrate (read the account, decide, execute or queue for approval) over point tools that recommend. That is the model Kampaio is building toward with its agents, which are in development and not live yet. If you are stuck in vendor sprawl, <a href="/blog/signs-you-need-to-fire-your-ppc-agency" style={linkStyle}>our piece on the eight signs it is time to fire your PPC agency</a> covers the decision frame.
               </p>
             </section>
 
@@ -472,7 +472,7 @@ export default function ArticleContent() {
                 }
                 .b6-diag-num {
                   display: inline-block;
-                  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                  background: linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%);
                   color: white;
                   font-weight: 700;
                   font-size: 14px;
@@ -505,7 +505,7 @@ export default function ArticleContent() {
                 .b6-pm-cell {
                   background: #ffffff;
                   border: 1px solid #e5e7eb;
-                  border-left: 3px solid #764ba2;
+                  border-left: 3px solid #0A8294;
                   border-radius: 8px;
                   padding: 14px 14px;
                   display: flex;
@@ -515,7 +515,7 @@ export default function ArticleContent() {
                 .b6-pm-num {
                   font-size: 12px;
                   font-weight: 700;
-                  color: #764ba2;
+                  color: #0A8294;
                   letter-spacing: 0.5px;
                 }
                 .b6-pm-label {
@@ -546,7 +546,7 @@ export default function ArticleContent() {
                 <p style={paragraphStyle}>Sustainable below 6% of management fee revenue. Anything over 10% suggests the stack is over-built and consolidation is overdue. Tool spend above 12% means your retainer pricing model is no longer matching your cost base.</p>
               </div>
               <div style={{ marginBottom: '24px' }}>
-                <p style={{ ...paragraphStyle, marginBottom: '12px' }}><strong>When should an agency switch from manual to autonomous <a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: '#764ba2', textDecoration: 'underline' }}>PPC tools</a>?</strong></p>
+                <p style={{ ...paragraphStyle, marginBottom: '12px' }}><strong>When should an agency switch from manual to autonomous <a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: '#0A8294', textDecoration: 'underline' }}>PPC tools</a>?</strong></p>
                 <p style={paragraphStyle}>When the operational layer (bid checks, anomaly response, creative rotation, pacing) is consuming more analyst hours than the strategic layer (diagnosis, segmentation, KPI definition). At that point the analyst is acting as a button-presser, and a well-bounded autonomous agent recovers their time for the strategic work that actually moves accounts.</p>
               </div>
               <div style={{ marginBottom: '24px' }}>
@@ -554,7 +554,7 @@ export default function ArticleContent() {
                 <p style={paragraphStyle}>It works, with caveats. Above $50K per month you should layer in incrementality testing because Smart Bidding's optimization target (attributed conversions) increasingly diverges from incremental conversions. Without that cross-check you are flying on a metric that drifts further from cash truth every quarter.</p>
               </div>
               <div style={{ marginBottom: '24px' }}>
-                <p style={{ ...paragraphStyle, marginBottom: '12px' }}><strong>Why does my <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#764ba2', textDecoration: 'underline' }}>ROAS drop</a> when I increase budget?</strong></p>
+                <p style={{ ...paragraphStyle, marginBottom: '12px' }}><strong>Why does my <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#0A8294', textDecoration: 'underline' }}>ROAS drop</a> when I increase budget?</strong></p>
                 <p style={paragraphStyle}>Usually auction signal exhaustion compounded with attribution decay. The bidder runs out of high-correlation signal at higher budget tiers, and the attribution model masks the drop by overcrediting last-touch interactions. Both patterns show up together more often than individually.</p>
               </div>
             </section>
@@ -565,18 +565,18 @@ export default function ArticleContent() {
                 Most agencies notice three or four of these patterns 3 to 6 months too late. By then the client retainer is at risk and the CFO conversation is uncomfortable. The patterns are not avoidable at scale, but the time-to-diagnosis is. Building the diagnostic framework into your monthly account review is roughly four hours of setup per account, and it pays back the first quarter it surfaces a real failure mode before the client sees it.
               </p>
               <p style={paragraphStyle}>
-                If your operational layer is eating analyst hours that should be going to diagnosis, start by putting the routine checks in one place. The Kampaio dashboard shows every connected Google Ads account on one screen and runs 14 automatic campaign checks, such as spend with no conversions, impressions lost to budget or rank, spend spikes and conversions that stopped. Any change is one you make yourself, with a preview first and a rollback after. Agents for <a href="/blog/google-ads-anomaly-detection" style={{ color: '#764ba2', textDecoration: 'underline' }}>anomaly detection</a>, creative and risk review are in development. You can <a href="https://dashboard.kampaio.com/" style={linkStyle}>open the dashboard</a>; it is free during early access.
+                If your operational layer is eating analyst hours that should be going to diagnosis, start by putting the routine checks in one place. The Kampaio dashboard shows every connected Google Ads account on one screen and runs 14 automatic campaign checks, such as spend with no conversions, impressions lost to budget or rank, spend spikes and conversions that stopped. Any change is one you make yourself, with a preview first and a rollback after. Agents for <a href="/blog/google-ads-anomaly-detection" style={{ color: '#0A8294', textDecoration: 'underline' }}>anomaly detection</a>, creative and risk review are in development. You can <a href="https://dashboard.kampaio.com/" style={linkStyle}>open the dashboard</a>; it is free during early access.
               </p>
               <p style={paragraphStyle}>
                 The viral 5-step scaling frameworks will keep generating LinkedIn engagement. They are not wrong, they are scoped to a different problem. When your portfolio crosses $30K accounts compounding into $50K and $100K, the patterns above are what you are actually managing. Name them, measure them, fix them in order.
               </p>
 
-              <div style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', borderRadius: '16px', padding: '32px', color: 'white', textAlign: 'center', marginTop: '40px' }}>
+              <div style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', borderRadius: '16px', padding: '32px', color: 'white', textAlign: 'center', marginTop: '40px' }}>
                 <h3 style={{ fontSize: '24px', fontWeight: 700, marginBottom: '12px' }}>Stop diagnosing patterns after the client sees them</h3>
                 <p style={{ fontSize: '16px', opacity: 0.95, marginBottom: '24px', lineHeight: 1.6 }}>
                   The Kampaio dashboard puts every account in your portfolio on one screen, with 14 automatic campaign checks and multi-currency totals. Free during early access, no card.
                 </p>
-                <a href="https://dashboard.kampaio.com/" style={{ display: 'inline-block', background: 'white', color: '#764ba2', padding: '14px 28px', borderRadius: '8px', fontWeight: 700, textDecoration: 'none', fontSize: '16px' }}>
+                <a href="https://dashboard.kampaio.com/" style={{ display: 'inline-block', background: 'white', color: '#0A8294', padding: '14px 28px', borderRadius: '8px', fontWeight: 700, textDecoration: 'none', fontSize: '16px' }}>
                   See your accounts on one screen
                 </a>
               </div>

@@ -147,7 +147,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
 
@@ -164,7 +164,7 @@ export default function ArticleContent() {
         </div>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               PPC · Account Ownership · Switching
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: 1.2 }}>
@@ -175,7 +175,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -201,7 +201,7 @@ export default function ArticleContent() {
                       key={item.id}
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: 1.4 }}
-                      onMouseEnter={(e) => { e.currentTarget.style.color = '#764ba2'; }}
+                      onMouseEnter={(e) => { e.currentTarget.style.color = '#0A8294'; }}
                       onMouseLeave={(e) => { e.currentTarget.style.color = '#64748b'; }}
                     >
                       {item.title}
@@ -217,7 +217,7 @@ export default function ArticleContent() {
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
 
             {/* Featured snippet intro */}
-            <p style={{ ...paragraphStyle, fontSize: '20px', fontWeight: 500, background: '#f8fafc', borderLeft: '4px solid #764ba2', padding: '20px 24px', borderRadius: '8px' }}>
+            <p style={{ ...paragraphStyle, fontSize: '20px', fontWeight: 500, background: '#f8fafc', borderLeft: '4px solid #0A8294', padding: '20px 24px', borderRadius: '8px' }}>
               The Google Ads account belongs to you, the advertiser, not the agency, as long as it was set up correctly. Switching agencies is a logistics problem, not a legal fight. Run the pre-switch checklist before you give notice, transfer MCC access and billing in order, and the whole thing wraps up in days, not weeks.
             </p>
 
@@ -406,7 +406,7 @@ export default function ArticleContent() {
                 The structural problem is not the specific agency. You never own the day-to-day. Someone else decides what gets checked and what gets changed. Want to know what happened to a campaign last Tuesday? You send an email and wait.
               </p>
               <p style={paragraphStyle}>
-                The Kampaio dashboard connects to your own Google Ads account: you sign in with Google and connect the accounts you manage. The account stays in your name, with no agency MCC and no &quot;they built it in their system&quot; problem. It shows every account on one screen, runs 14 automatic campaign checks, and lets you make changes with a preview first and a rollback after, with every edit recorded in the change log. Our AI agents, Maximus for orchestration, Aegis for risk and Vox for <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a>, are in development; none of them runs on a live account yet.
+                The Kampaio dashboard connects to your own Google Ads account: you sign in with Google and connect the accounts you manage. The account stays in your name, with no agency MCC and no &quot;they built it in their system&quot; problem. It shows every account on one screen, runs 14 automatic campaign checks, and lets you make changes with a preview first and a rollback after, with every edit recorded in the change log. Our AI agents, Maximus for orchestration, Aegis for risk and Vox for <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a>, are in development; none of them runs on a live account yet.
               </p>
               <p style={paragraphStyle}>
                 It is free during early access, against a typical SMB agency retainer of $1,500 to $3,000 per month (the full <a href="/blog/ppc-management-cost" style={linkStyle}>breakdown of what PPC management costs</a> shows where that money goes), or Optmyzr and Madgicx at $499 and up for tools that still need a human to act. If you are looking for a new agency instead, <a href="/blog/how-to-choose-a-ppc-agency" style={linkStyle}>choosing a Google Ads agency</a> covers the selection framework.
@@ -454,12 +454,12 @@ export default function ArticleContent() {
                 If the switch is to a new agency, <a href="/blog/signs-you-need-to-fire-your-ppc-agency" style={linkStyle}>the signs it is time to fire your PPC agency</a> covers the decision side. Considering no agency at all? <a href="/blog/google-ads-without-agency" style={linkStyle}>Running Google Ads without an agency</a> walks through that path.
               </p>
 
-              <div style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', borderRadius: '16px', padding: '32px', color: 'white', textAlign: 'center', marginTop: '40px' }}>
+              <div style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', borderRadius: '16px', padding: '32px', color: 'white', textAlign: 'center', marginTop: '40px' }}>
                 <h3 style={{ fontSize: '24px', fontWeight: 700, marginBottom: '12px' }}>Your account, your data, every change on your terms.</h3>
                 <p style={{ fontSize: '16px', opacity: 0.95, marginBottom: '24px', lineHeight: 1.6 }}>
                   End the switching cycle. The Kampaio dashboard connects to your own Google Ads account, runs 14 automatic checks on every campaign, and lets you make each change with a preview and a rollback. Free during early access.
                 </p>
-                <a href="https://dashboard.kampaio.com/" style={{ display: 'inline-block', background: 'white', color: '#764ba2', padding: '14px 28px', borderRadius: '8px', fontWeight: 700, textDecoration: 'none', fontSize: '16px' }}>
+                <a href="https://dashboard.kampaio.com/" style={{ display: 'inline-block', background: 'white', color: '#0A8294', padding: '14px 28px', borderRadius: '8px', fontWeight: 700, textDecoration: 'none', fontSize: '16px' }}>
                   Open the dashboard
                 </a>
               </div>

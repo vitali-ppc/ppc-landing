@@ -45,7 +45,7 @@ html:has(.blog-shell main .article-hero) .blog-shell main section[id] > h2::befo
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.18em;
-  color: #764ba2;
+  color: #0A8294;
 }
 /* The old slug-based Breadcrumbs ("B2b ppc strategy") rendered under the fixed header on all 81
    articles; ArticleBreadcrumbs replaces it with the real title above the H1. */

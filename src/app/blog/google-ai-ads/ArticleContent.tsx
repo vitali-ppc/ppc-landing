@@ -194,8 +194,8 @@ export default function ArticleContent() {
     marginTop: '28px',
     marginBottom: '12px',
   };
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
-  const internalLink: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
+  const internalLink: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const listStyle: React.CSSProperties = {
     fontSize: '18px',
     color: '#1e293b',
@@ -245,7 +245,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               AI &amp; Automation
             </div>
             {/* Title */}
@@ -259,7 +259,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -286,8 +286,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -404,7 +404,7 @@ export default function ArticleContent() {
                     'Nothing forced, opt-in only',
                     'OFF unless generated',
                     'Asset Studio',
-                    <span style={{ color: '#764ba2', fontWeight: 600 }}>Optional. Try, don&apos;t depend on it.</span>,
+                    <span style={{ color: '#0A8294', fontWeight: 600 }}>Optional. Try, don&apos;t depend on it.</span>,
                   ],
                   [
                     'Ads Advisor (Gemini beta)',
@@ -496,7 +496,7 @@ export default function ArticleContent() {
             <section id="is-it-working">
               <h2 style={h2}>How to tell if Google&apos;s AI is actually working (or quietly burning budget)</h2>
               <p style={para}>
-                Don&apos;t judge AI Max by Google&apos;s <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization</a> score or that &quot;recommended&quot; label sitting in your dashboard. Judge it by your search terms report, your brand-versus-non-brand split, and the CPA or ROAS trend across the two weeks before and after any upgrade.
+                Don&apos;t judge AI Max by Google&apos;s <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization</a> score or that &quot;recommended&quot; label sitting in your dashboard. Judge it by your search terms report, your brand-versus-non-brand split, and the CPA or ROAS trend across the two weeks before and after any upgrade.
               </p>
 
               {/* VISUAL 5: BigStat - the 14% conversions figure (bold-viz) */}
@@ -569,7 +569,7 @@ export default function ArticleContent() {
               <p style={para}>For AI Overviews, no (<a href="https://support.google.com/google-ads/answer/16297775" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, answer/16297775</a>). For AI Mode, not yet documented, treat as unconfirmed.</p>
 
               <h3 style={h3}>How do I tell if AI Max is actually working?</h3>
-              <p style={para}>Check your search terms report, brand-versus-non-brand split, and CPA/ROAS trend 14 days before and after activation, not Google&apos;s <a href="/blog/google-ads-optimization-score" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization score</a>.</p>
+              <p style={para}>Check your search terms report, brand-versus-non-brand split, and CPA/ROAS trend 14 days before and after activation, not Google&apos;s <a href="/blog/google-ads-optimization-score" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization score</a>.</p>
 
               <h3 style={h3}>Did Google automatically upgrade my campaigns to AI Max?</h3>
               <p style={para}>Possibly. Check campaign notifications directly. Confirmed upgrades are scoped to campaigns adopting AI Max, not a blanket account-wide deadline.</p>
@@ -601,13 +601,13 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   className="btn"
-                  style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
+                  style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

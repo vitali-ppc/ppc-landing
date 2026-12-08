@@ -173,7 +173,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: '600', marginBottom: '20px' }}>
               Google Ads · Strategy
             </div>
             {/* Title */}
@@ -187,7 +187,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -214,8 +214,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -240,7 +240,7 @@ export default function ArticleContent() {
                 Agency vs In-House vs Software: The Quick Answer
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Pick by monthly ad spend and how much control you want. Under about $20K a month, self-serve software gives you agency-level <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization</a> without the retainer. Above $20K, an agency or an in-house hire both start to pencil out. In-house buys the most control, an agency buys the least owner effort, and software sits in the middle on cost, control, and effort.
+                Pick by monthly ad spend and how much control you want. Under about $20K a month, self-serve software gives you agency-level <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization</a> without the retainer. Above $20K, an agency or an in-house hire both start to pencil out. In-house buys the most control, an agency buys the least owner effort, and software sits in the middle on cost, control, and effort.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
                 A quick read on where you land:
@@ -272,10 +272,10 @@ export default function ArticleContent() {
                 A <strong>Google Ads agency</strong> is a firm you pay to plan, run, and optimize your campaigns. You hand over the account and get reports back. An <strong>in-house team</strong> means you hire and own a PPC manager, or a small team, who works only on your account. <strong>Software</strong> is a self-serve tool that does the optimization work while you keep control of the account and the final say on changes.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Software splits into two kinds, and the difference matters for this comparison. Recommendation tools like Optmyzr, WordStream, and Adzooma tell you what to do, but you still log in and execute every change by hand. This is the automation ceiling: the tool surfaces the work, you still do it. Self-serve <a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: '#764ba2', textDecoration: 'underline' }}>AI tools</a> are built to run the work and show each step, so you review and approve rather than execute. Agency-side comparisons usually skip this distinction or lump all software into the recommendation bucket, which is where they get the third option wrong.
+                Software splits into two kinds, and the difference matters for this comparison. Recommendation tools like Optmyzr, WordStream, and Adzooma tell you what to do, but you still log in and execute every change by hand. This is the automation ceiling: the tool surfaces the work, you still do it. Self-serve <a href="/blog/5-tips-for-working-with-ai-ppc-tools" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI tools</a> are built to run the work and show each step, so you review and approve rather than execute. Agency-side comparisons usually skip this distinction or lump all software into the recommendation bucket, which is where they get the third option wrong.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Every option trades the same three things differently: <strong>cost</strong> (what you pay), <strong>control</strong> (who has final say, and whether you own the account), and <strong>effort</strong> (the hours a week the budget owner has to put in). There is no universally best choice. The right answer depends on your spend, your <a href="/blog/google-ads-account-structure" style={{ color: '#764ba2', textDecoration: 'underline' }}>account structure</a>, and how much control and time you want to keep.
+                Every option trades the same three things differently: <strong>cost</strong> (what you pay), <strong>control</strong> (who has final say, and whether you own the account), and <strong>effort</strong> (the hours a week the budget owner has to put in). There is no universally best choice. The right answer depends on your spend, your <a href="/blog/google-ads-account-structure" style={{ color: '#0A8294', textDecoration: 'underline' }}>account structure</a>, and how much control and time you want to keep.
               </p>
             </section>
 
@@ -288,7 +288,7 @@ export default function ArticleContent() {
                 Costs only compare fairly in the same currency and on the same loaded basis, so here is each option in US dollars.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Agency.</strong> A mid-market Google Ads agency charges roughly $2,000 to $5,000 a month on a flat retainer, or 10 to 20 percent of ad spend. There is a structural reality worth naming, not as an attack: one account manager often handles 10 to 20 accounts at once, so a smaller account rarely gets the senior strategist&apos;s daily attention. If you are weighing whether the fee is fair, <a href="/blog/ppc-management-cost" style={{ color: '#764ba2', textDecoration: 'underline' }}>what PPC management actually costs</a> breaks the line items down.
+                <strong>Agency.</strong> A mid-market Google Ads agency charges roughly $2,000 to $5,000 a month on a flat retainer, or 10 to 20 percent of ad spend. There is a structural reality worth naming, not as an attack: one account manager often handles 10 to 20 accounts at once, so a smaller account rarely gets the senior strategist&apos;s daily attention. If you are weighing whether the fee is fair, <a href="/blog/ppc-management-cost" style={{ color: '#0A8294', textDecoration: 'underline' }}>what PPC management actually costs</a> breaks the line items down.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 <strong>In-house.</strong> Fully loaded (salary, benefits, and tools), one capable PPC manager runs about $85,000 to $130,000 a year, before recruitment costs and turnover risk. That works out to roughly $7,000 to $11,000 a month, which is why in-house only makes sense at higher spend.
@@ -314,13 +314,13 @@ export default function ArticleContent() {
                 Cost is easy to compare. Control and effort are where the real decision lives, and they are exactly what the agency-side listicles skip.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Control.</strong> In-house gives you the most: your employee, your account, your priorities. Software gives you a lot too, because you own the account and you approve or reject every change in approval mode. An agency gives you the least day-to-day control, and there is one question that decides how much you really have: do they keep your Google Ads account under their own manager (MCC) account, or do you own it? If they own it, leaving means starting from zero, which is exactly the trap covered in <a href="/blog/how-to-switch-google-ads-agencies" style={{ color: '#764ba2', textDecoration: 'underline' }}>switching Google Ads agencies</a> without losing your account.
+                <strong>Control.</strong> In-house gives you the most: your employee, your account, your priorities. Software gives you a lot too, because you own the account and you approve or reject every change in approval mode. An agency gives you the least day-to-day control, and there is one question that decides how much you really have: do they keep your Google Ads account under their own manager (MCC) account, or do you own it? If they own it, leaving means starting from zero, which is exactly the trap covered in <a href="/blog/how-to-switch-google-ads-agencies" style={{ color: '#0A8294', textDecoration: 'underline' }}>switching Google Ads agencies</a> without losing your account.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 <strong>Effort.</strong> An agency asks the least of you: you delegate and you read reports. Software asks for a moderate few hours a week to review and approve. In-house trades money for not doing the work yourself, but now you manage a hire, which is its own kind of effort.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                The single most important control question, whichever path you pick, is whether you own your Google Ads account and data. Software and in-house keep it yours by default. Some agencies do not, so confirm account ownership before you sign. If you want the full vetting checklist, see <a href="/blog/how-to-choose-a-ppc-agency" style={{ color: '#764ba2', textDecoration: 'underline' }}>how to choose a PPC agency</a>.
+                The single most important control question, whichever path you pick, is whether you own your Google Ads account and data. Software and in-house keep it yours by default. Some agencies do not, so confirm account ownership before you sign. If you want the full vetting checklist, see <a href="/blog/how-to-choose-a-ppc-agency" style={{ color: '#0A8294', textDecoration: 'underline' }}>how to choose a PPC agency</a>.
               </p>
 
               <MascotQuote mascot="vox">
@@ -417,10 +417,10 @@ export default function ArticleContent() {
                 Self-serve AI software is for the budget owner who wants the optimization done but keeps the account and the final say. It is strongest in the $3K to $20K a month band, where an agency&apos;s economics do not favor senior attention and a full salary is overkill. That is the gap it fills, and it is worth being precise about both the fit and the limits.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Where Kampaio stands today: the <a href="https://dashboard.kampaio.com/" style={{ color: '#764ba2', textDecoration: 'underline' }}>Kampaio dashboard</a> puts every Google Ads account you manage on one screen, runs 14 automatic campaign checks (spend with no conversions, impressions lost to budget or rank, ROAS below target, CPA above target and more), and lets you change budgets, targets, keywords and geo yourself, each with a preview first and a rollback after. It never changes anything by itself, and it is free during early access, against agencies at $2,000 to $5,000 a month. The specialist agents (Maximus for orchestration, Buzz for bids, Vox for cross-campaign <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a>, Aegis for risk and others) are in development and do not run on live accounts.
+                Where Kampaio stands today: the <a href="https://dashboard.kampaio.com/" style={{ color: '#0A8294', textDecoration: 'underline' }}>Kampaio dashboard</a> puts every Google Ads account you manage on one screen, runs 14 automatic campaign checks (spend with no conversions, impressions lost to budget or rank, ROAS below target, CPA above target and more), and lets you change budgets, targets, keywords and geo yourself, each with a preview first and a rollback after. It never changes anything by itself, and it is free during early access, against agencies at $2,000 to $5,000 a month. The specialist agents (Maximus for orchestration, Buzz for bids, Vox for cross-campaign <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a>, Aegis for risk and others) are in development and do not run on live accounts.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Software is not a full replacement for every path. An agency that does multi-market coordination or heavy creative production does things software does not, and an owner who wants zero involvement is better served by a retainer. If you are leaning toward managing the account yourself with better tooling, the deeper case is in <a href="/blog/google-ads-without-agency" style={{ color: '#764ba2', textDecoration: 'underline' }}>running Google Ads without an agency</a>. That honesty about where software does not fit is the difference between a comparison and a sales pitch.
+                Software is not a full replacement for every path. An agency that does multi-market coordination or heavy creative production does things software does not, and an owner who wants zero involvement is better served by a retainer. If you are leaning toward managing the account yourself with better tooling, the deeper case is in <a href="/blog/google-ads-without-agency" style={{ color: '#0A8294', textDecoration: 'underline' }}>running Google Ads without an agency</a>. That honesty about where software does not fit is the difference between a comparison and a sales pitch.
               </p>
 
               <KeyTakeaways
@@ -472,7 +472,7 @@ export default function ArticleContent() {
                 Do I own my Google Ads account if an agency runs it?
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Not always. Some agencies keep client accounts under their own manager (MCC) account, which means leaving them can mean starting over. Confirm account ownership before signing. The <a href="https://support.google.com/google-ads/answer/7459399" style={{ color: '#764ba2', textDecoration: 'underline' }}>Google Ads Help guide to manager (MCC) accounts</a> explains how account access works.
+                Not always. Some agencies keep client accounts under their own manager (MCC) account, which means leaving them can mean starting over. Confirm account ownership before signing. The <a href="https://support.google.com/google-ads/answer/7459399" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads Help guide to manager (MCC) accounts</a> explains how account access works.
               </p>
             </section>
 
@@ -509,7 +509,7 @@ export default function ArticleContent() {
                   href="https://dashboard.kampaio.com/"
                   className="btn"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -519,15 +519,15 @@ export default function ArticleContent() {
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={e => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

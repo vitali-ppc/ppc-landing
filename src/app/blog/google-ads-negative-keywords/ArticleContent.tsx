@@ -137,7 +137,7 @@ export default function ArticleContent() {
 
   const pStyle = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' } as const;
   const h2Style = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px' } as const;
-  const linkStyle = { color: '#764ba2', textDecoration: 'underline' } as const;
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' } as const;
 
   // VISUAL: hierarchy of where negatives live (account to ad group + shared list), InlineSVG
   const hierarchySvg = `
@@ -152,7 +152,7 @@ export default function ArticleContent() {
   <text x="96" y="125" font-size="14" font-weight="700" fill="#ffffff">Campaign level</text>
   <text x="430" y="125" font-size="12" fill="#64748b">intent nuance, one campaign</text>
 
-  <rect x="120" y="156" width="300" height="40" rx="6" fill="#667eea"/>
+  <rect x="120" y="156" width="300" height="40" rx="6" fill="#0A7C8C"/>
   <text x="136" y="181" font-size="14" font-weight="700" fill="#ffffff">Ad group level</text>
   <text x="430" y="181" font-size="12" fill="#64748b">traffic sculpting, highest upkeep</text>
 
@@ -176,7 +176,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Google Ads · Wasted Spend
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -187,7 +187,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -241,7 +241,7 @@ export default function ArticleContent() {
               <p style={pStyle}>
                 Most guides stop at match types. This one gives a weekly workflow with concrete thresholds, a hierarchy decision rule, Performance Max handling, and an honest treatment of over-negation.
               </p>
-              <div style={{ background: 'linear-gradient(135deg, #f5f3ff 0%, #eef2ff 100%)', border: '1px solid #ddd6fe', borderRadius: '14px', padding: '28px 32px', marginBottom: '32px' }}>
+              <div style={{ background: 'linear-gradient(135deg, #ECF5F6 0%, #ECF5F6 100%)', border: '1px solid #CFE3E6', borderRadius: '14px', padding: '28px 32px', marginBottom: '32px' }}>
                 <p style={{ fontSize: '16px', fontWeight: 700, color: '#1e293b', marginBottom: '16px', textTransform: 'uppercase', letterSpacing: '0.04em' }}>The 6-step method</p>
                 <ol style={{ fontSize: '17px', color: '#1e293b', lineHeight: '1.7', paddingLeft: '22px', margin: 0 }}>
                   <li style={{ marginBottom: '12px' }}>Pull the search terms report (90 days for first pass, 7 to 14 days for ongoing)</li>
@@ -468,7 +468,7 @@ export default function ArticleContent() {
                 </p>
                 <a
                   href="https://dashboard.kampaio.com/"
-                  style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
+                  style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
                 >
                   Open the dashboard
                 </a>

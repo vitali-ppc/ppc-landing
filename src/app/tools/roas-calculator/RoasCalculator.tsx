@@ -16,8 +16,8 @@ import { useEffect, useMemo, useState } from 'react';
  *   max CPA at target     = AOV * (margin - d)
  */
 
-const accent = '#764ba2';
-const gradient = 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)';
+const accent = '#0A8294';
+const gradient = 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)';
 
 function fmtX(v: number | null): string {
   if (v === null || !isFinite(v) || v <= 0) return '—';
@@ -113,7 +113,7 @@ export default function RoasCalculator() {
       : { text: 'Losing money on ad spend', color: '#c0392b' };
 
   return (
-    <div style={{ maxWidth: 820, margin: '0 auto', padding: '2rem 1.25rem 4rem' }}>
+    <div style={{ maxWidth: 820, margin: '0 auto', padding: '120px 1.25rem 4rem' }}>
       <header style={{ marginBottom: '1.75rem' }}>
         <div
           style={{

@@ -149,7 +149,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
 
@@ -166,7 +166,7 @@ export default function ArticleContent() {
         </div>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Google Ads · AI · Pillar Guide
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: 1.2 }}>
@@ -177,7 +177,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -203,7 +203,7 @@ export default function ArticleContent() {
                       key={item.id}
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: 1.4 }}
-                      onMouseEnter={(e) => { e.currentTarget.style.color = '#764ba2'; }}
+                      onMouseEnter={(e) => { e.currentTarget.style.color = '#0A8294'; }}
                       onMouseLeave={(e) => { e.currentTarget.style.color = '#64748b'; }}
                     >
                       {item.title}
@@ -222,7 +222,7 @@ export default function ArticleContent() {
             <section id="what-is">
               <h2 style={h2Style}>What Is AI-Powered PPC Optimization</h2>
               <p style={paragraphStyle}>
-                AI-powered PPC <a href="/blog/google-ads-optimization" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization</a> is software that analyzes Google Ads account data and either recommends or executes bid, budget, keyword, and creative decisions in place of manual rules. It works on auction signals (device, audience, time, query intent) at a rate no human team can match. The distinction that matters is recommendation versus autonomous: who actually pushes the change.
+                AI-powered PPC <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization</a> is software that analyzes Google Ads account data and either recommends or executes bid, budget, keyword, and creative decisions in place of manual rules. It works on auction signals (device, audience, time, query intent) at a rate no human team can match. The distinction that matters is recommendation versus autonomous: who actually pushes the change.
               </p>
               <p style={paragraphStyle}>
                 This guide is written for the senior PPC manager. We skip the basics. We focus on what AI actually controls inside a Google Ads account, where the boundary sits between native Google AI and third-party layers, and how to adopt action-taking tools without losing the audit trail your CFO will eventually ask for.
@@ -235,7 +235,7 @@ export default function ArticleContent() {
             <section id="how-ai-reads">
               <h2 style={h2Style}>How AI Actually Reads Your Google Ads Account</h2>
               <p style={paragraphStyle}>
-                AI-powered PPC optimization reads your account at the auction-signal level. Every search query triggers a probability calculation that uses far more than match type and bid. The model scores predicted conversion rate and value before it picks a max-CPC for that single auction. According to <a href="https://support.google.com/google-ads/answer/6167122" target="_blank" rel="noopener noreferrer" style={linkStyle}>Google's Smart Bidding documentation</a>, the system considers device, location, time of day, language, browser, operating system, audience signals, <a href="/blog/google-ads-remarketing" style={{ color: '#764ba2', textDecoration: 'underline' }}>remarketing</a> list membership, demographics, and day of week as inputs to that calculation.
+                AI-powered PPC optimization reads your account at the auction-signal level. Every search query triggers a probability calculation that uses far more than match type and bid. The model scores predicted conversion rate and value before it picks a max-CPC for that single auction. According to <a href="https://support.google.com/google-ads/answer/6167122" target="_blank" rel="noopener noreferrer" style={linkStyle}>Google's Smart Bidding documentation</a>, the system considers device, location, time of day, language, browser, operating system, audience signals, <a href="/blog/google-ads-remarketing" style={{ color: '#0A8294', textDecoration: 'underline' }}>remarketing</a> list membership, demographics, and day of week as inputs to that calculation.
               </p>
               <p style={paragraphStyle}>
                 A worked example helps. Take the keyword "running shoes". Smart Bidding sees one search on an iPhone in Brooklyn at 8pm from a returning visitor with cart history. It sees another on a desktop in rural Iowa at 9am from a cold prospect. The model predicts a 3.2x higher conversion value on the first auction. Your max-CPC moves accordingly, in real time, without you ever opening the campaign.
@@ -261,7 +261,7 @@ export default function ArticleContent() {
                 Performance Max sits one layer above bidding. PMax is a campaign type that runs Google AI across Search, Display, YouTube, Discover, Maps, and Gmail from a single goal, <a href="https://support.google.com/google-ads/answer/10724817" target="_blank" rel="noopener noreferrer" style={linkStyle}>per Google's PMax overview</a>. Inside PMax, asset-AI handles a separate problem: combinatorial creative testing across headlines, descriptions, images, and videos. Bidding-AI and asset-AI run as distinct models, and confusing them is the most common mistake we see senior teams make when they debug a PMax drop.
               </p>
               <p style={paragraphStyle}>
-                <a href="/blog/google-ads-anomaly-detection" style={{ color: '#764ba2', textDecoration: 'underline' }}>Anomaly detection</a> is the third AI layer most senior managers underweight. Rule-based alerts ("notify if CPA exceeds $25") generate noise. Modern AI anomaly detection compares time-series deltas against a learned baseline that respects seasonality, dayparts, and account-specific volatility. The false-positive rate drops sharply once you replace flat thresholds with baselines, which is the broader pattern we covered in our piece on <a href="/blog/how-ai-is-transforming-google-ads-in-2025" style={linkStyle}>how AI is transforming Google Ads in 2025</a>.
+                <a href="/blog/google-ads-anomaly-detection" style={{ color: '#0A8294', textDecoration: 'underline' }}>Anomaly detection</a> is the third AI layer most senior managers underweight. Rule-based alerts ("notify if CPA exceeds $25") generate noise. Modern AI anomaly detection compares time-series deltas against a learned baseline that respects seasonality, dayparts, and account-specific volatility. The false-positive rate drops sharply once you replace flat thresholds with baselines, which is the broader pattern we covered in our piece on <a href="/blog/how-ai-is-transforming-google-ads-in-2025" style={linkStyle}>how AI is transforming Google Ads in 2025</a>.
               </p>
             </section>
 
@@ -272,8 +272,8 @@ export default function ArticleContent() {
               </p>
 
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(1, 1fr)', gap: '16px', margin: '32px 0' }}>
-                <LeverCard num="1" title="Bidding" range="8-15% efficiency gain" body="Real-time per-auction bid adjustments. Biggest theoretical lever and the one Google's native Smart Bidding handles for free on a calibrated $50K/mo account, after the 14-21 day calibration window." accent="#667eea" />
-                <LeverCard num="2" title="Budget pacing" range="10-20% spend efficiency" body="Reallocation across campaigns, devices, and dayparts. Frequently the highest-impact lever on mature accounts because waste hides in the long tail. Most accounts have never been actively re-paced." accent="#764ba2" />
+                <LeverCard num="1" title="Bidding" range="8-15% efficiency gain" body="Real-time per-auction bid adjustments. Biggest theoretical lever and the one Google's native Smart Bidding handles for free on a calibrated $50K/mo account, after the 14-21 day calibration window." accent="#0A7C8C" />
+                <LeverCard num="2" title="Budget pacing" range="10-20% spend efficiency" body="Reallocation across campaigns, devices, and dayparts. Frequently the highest-impact lever on mature accounts because waste hides in the long tail. Most accounts have never been actively re-paced." accent="#0A8294" />
                 <LeverCard num="3" title="Search-term mining" range="5-12% waste reduction" body="Negative keyword discovery and new opportunity surfacing from the search terms report. AI flags semantically irrelevant queries faster than a human review cadence on accounts running broad match." accent="#10b981" />
                 <LeverCard num="4" title="Creative" range="4-9% CTR lift on RSAs" body="RSA asset combinations and PMax creative variant testing. Asset-AI tests combinations and serves winners, which removes the manual A/B burden. Less lift on PMax where the model already runs." accent="#f97316" />
                 <LeverCard num="5" title="Anomaly detection" range="Loss-prevention, not gain" body="Early warning on CPA drift, ROAS decay, or volume collapse. Hard to attribute revenue directly. Practical value: catching a tracking break or a stockout 48 hours earlier than the weekly review." accent="#ec4899" />
@@ -311,7 +311,7 @@ export default function ArticleContent() {
                 Recommendation tools work for teams with bandwidth to action suggestions daily. The math fails on under-staffed accounts. A $499/mo Optmyzr subscription on a $5K/mo spend is 10% of media budget paying for analysis, with the actual optimization work still on a human calendar.
               </p>
               <p style={paragraphStyle}>
-                Autonomous <a href="/blog/google-ads-ai-agent" style={{ color: '#764ba2', textDecoration: 'underline' }}>agents</a> close that loop by executing within guardrails you set. Kampaio&apos;s agents are in development and do not run on live accounts: Buzz, our bidding agent, will propose changes, Aegis will risk-check each one, and Maximus will orchestrate them. What runs today is the Kampaio dashboard: every Google Ads account on one screen, 14 automatic campaign checks, and changes you make yourself with a preview first and a rollback after. In the agent model, the senior manager keeps <a href="/blog/google-ads-strategy" style={{ color: '#764ba2', textDecoration: 'underline' }}>strategy</a> and oversight. The agent absorbs the high-frequency mechanical work.
+                Autonomous <a href="/blog/google-ads-ai-agent" style={{ color: '#0A8294', textDecoration: 'underline' }}>agents</a> close that loop by executing within guardrails you set. Kampaio&apos;s agents are in development and do not run on live accounts: Buzz, our bidding agent, will propose changes, Aegis will risk-check each one, and Maximus will orchestrate them. What runs today is the Kampaio dashboard: every Google Ads account on one screen, 14 automatic campaign checks, and changes you make yourself with a preview first and a rollback after. In the agent model, the senior manager keeps <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> and oversight. The agent absorbs the high-frequency mechanical work.
               </p>
               <p style={paragraphStyle}>
                 The Kampaio dashboard is <a href="/pricing" style={linkStyle}>free during early access</a>.
@@ -365,10 +365,10 @@ export default function ArticleContent() {
   <text x="280" y="260" text-anchor="middle" font-size="11" fill="#64748b">Wk 3-4</text>
   <text x="475" y="260" text-anchor="middle" font-size="11" fill="#64748b">Month 2-3</text>
   <text x="650" y="260" text-anchor="middle" font-size="11" fill="#64748b">Month 4+</text>
-  <path d="M 60 240 Q 130 220 200 195 Q 280 180 360 150 Q 460 130 560 115 Q 650 110 720 105" fill="none" stroke="#764ba2" stroke-width="3" />
-  <circle cx="200" cy="195" r="5" fill="#667eea" />
-  <circle cx="360" cy="150" r="5" fill="#667eea" />
-  <circle cx="560" cy="115" r="5" fill="#667eea" />
+  <path d="M 60 240 Q 130 220 200 195 Q 280 180 360 150 Q 460 130 560 115 Q 650 110 720 105" fill="none" stroke="#0A8294" stroke-width="3" />
+  <circle cx="200" cy="195" r="5" fill="#0A7C8C" />
+  <circle cx="360" cy="150" r="5" fill="#0A7C8C" />
+  <circle cx="560" cy="115" r="5" fill="#0A7C8C" />
   <circle cx="720" cy="105" r="5" fill="#10b981" />
   <text x="200" y="180" text-anchor="middle" font-size="11" font-weight="600" fill="#1e293b">+5-12%</text>
   <text x="360" y="135" text-anchor="middle" font-size="11" font-weight="600" fill="#1e293b">+10-18%</text>
@@ -471,14 +471,14 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     padding: '16px 32px',
                     borderRadius: '10px',
                     fontSize: '16px',
                     fontWeight: 600,
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                 >
@@ -525,7 +525,7 @@ function LeverCard({ num, title, range, body, accent }: { num: string; title: st
 function StepRow({ n, title, body, last }: { n: string; title: string; body: string; last?: boolean }) {
   return (
     <div style={{ display: 'flex', gap: '20px', padding: '20px 24px', borderBottom: last ? 'none' : '1px solid #e2e8f0', background: 'white' }}>
-      <div style={{ flexShrink: 0, width: '36px', height: '36px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, fontSize: '16px' }}>{n}</div>
+      <div style={{ flexShrink: 0, width: '36px', height: '36px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, fontSize: '16px' }}>{n}</div>
       <div>
         <div style={{ fontSize: '17px', fontWeight: 700, color: '#1e293b', marginBottom: '6px' }}>{title}</div>
         <div style={{ fontSize: '15px', color: '#475569', lineHeight: 1.65 }}>{body}</div>
@@ -546,7 +546,7 @@ function EdgeCard({ title, body }: { title: string; body: string }) {
 function SpokeCard({ label, title, body }: { label: string; title: string; body: string }) {
   return (
     <div style={{ background: 'white', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '20px 24px', transition: 'box-shadow 0.2s ease, border-color 0.2s ease' }}>
-      <div style={{ fontSize: '12px', fontWeight: 700, color: '#764ba2', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '6px' }}>{label}</div>
+      <div style={{ fontSize: '12px', fontWeight: 700, color: '#0A8294', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '6px' }}>{label}</div>
       <div style={{ fontSize: '18px', fontWeight: 700, color: '#1e293b', marginBottom: '6px' }}>{title} →</div>
       <div style={{ fontSize: '15px', color: '#475569', lineHeight: 1.6 }}>{body}</div>
     </div>

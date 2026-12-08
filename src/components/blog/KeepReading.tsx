@@ -83,7 +83,7 @@ export default function KeepReading({
                   fontSize: '11px',
                   textTransform: 'uppercase',
                   letterSpacing: '0.06em',
-                  color: '#764ba2',
+                  color: '#0A8294',
                   marginBottom: '8px',
                 }}
               >
@@ -96,7 +96,7 @@ export default function KeepReading({
       </div>
         {/* Back to the index, as on the sister sites (2026-11-11). */}
         <div style={{ marginTop: '32px', paddingBottom: '56px' }}>
-          <a href={back.href} style={{ color: '#764ba2', fontWeight: 600, textDecoration: 'none', fontSize: '16px' }}>
+          <a href={back.href} style={{ color: '#0A8294', fontWeight: 600, textDecoration: 'none', fontSize: '16px' }}>
             ← {back.label}
           </a>
         </div>

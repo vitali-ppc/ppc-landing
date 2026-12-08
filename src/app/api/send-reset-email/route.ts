@@ -90,7 +90,7 @@ export async function POST(request: NextRequest) {
             }
                          .button {
                display: inline-block;
-               background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+               background: linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%);
                color: white !important;
                text-decoration: none;
                padding: 14px 32px;
@@ -102,7 +102,7 @@ export async function POST(request: NextRequest) {
              }
             .button:hover {
               transform: translateY(-1px);
-              box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+              box-shadow: 0 8px 25px rgba(10, 124, 140, 0.3);
             }
             .warning {
               background: #f8fafc;
@@ -145,7 +145,7 @@ export async function POST(request: NextRequest) {
             
             <p style="font-size: 14px; color: #64748b; text-align: center;">
               If the button doesn't work, copy and paste this link into your browser:<br>
-              <a href="${resetLink}" style="color: #667eea; word-break: break-all;">${resetLink}</a>
+              <a href="${resetLink}" style="color: #0A7C8C; word-break: break-all;">${resetLink}</a>
             </p>
             
             <div class="footer">

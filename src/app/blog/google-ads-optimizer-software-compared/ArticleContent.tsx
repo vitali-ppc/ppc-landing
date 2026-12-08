@@ -147,7 +147,7 @@ export default function ArticleContent() {
     }
   };
 
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const paragraphStyle: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
   const h2Style: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
 
@@ -165,7 +165,7 @@ export default function ArticleContent() {
       title: 'Rule engines',
       examples: 'TheOptimizer, Google Ads scripts, Optmyzr automations',
       removes: 'Running the fix on schedule. You still write the rules.',
-      accent: '#667eea',
+      accent: '#0A7C8C',
     },
     {
       n: '3',
@@ -217,8 +217,8 @@ export default function ArticleContent() {
 
   // Evaluation criteria (Steps before you buy).
   const criteria = [
-    { n: '1', title: 'Transparency of changes', body: 'Can you see exactly what it changed and why? If the tool cannot show its work, you cannot trust it or learn from it.', accent: '#667eea' },
-    { n: '2', title: 'Rollback and safety', body: 'Are there guardrails, spend caps, and an undo? Autonomous changes without a safety net are a liability.', accent: '#764ba2' },
+    { n: '1', title: 'Transparency of changes', body: 'Can you see exactly what it changed and why? If the tool cannot show its work, you cannot trust it or learn from it.', accent: '#0A7C8C' },
+    { n: '2', title: 'Rollback and safety', body: 'Are there guardrails, spend caps, and an undo? Autonomous changes without a safety net are a liability.', accent: '#0A8294' },
     { n: '3', title: 'Autonomy level', body: 'Does it only suggest, only run your rules, or actually decide and act? Match this to how much work you want gone.', accent: '#10b981' },
     { n: '4', title: 'Pricing model fit', body: 'Flat pricing is predictable. Spend-based pricing can scale faster than your results, so model it at your real ad spend before committing.', accent: '#f59e0b' },
     { n: '5', title: 'Integrations and API currency', body: 'Does it cover the networks you run (Search, Shopping, pMax), and how current is the Google Ads API version it targets? A Search-only tool leaves your pMax spend unmanaged, and a tool sitting on an outdated API version breaks as Google retires the entities underneath it.', accent: '#ef4444' },
@@ -257,7 +257,7 @@ export default function ArticleContent() {
         {/* Article Header */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Google Ads · Tool Comparison
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>
@@ -268,7 +268,7 @@ export default function ArticleContent() {
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -296,8 +296,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -331,8 +331,8 @@ export default function ArticleContent() {
               </p>
 
               {/* VISUAL 1: Key takeaways card (the short version) */}
-              <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderLeft: '4px solid #667eea', borderRadius: '12px', padding: '24px 28px', margin: '32px 0' }}>
-                <div style={{ fontSize: '13px', fontWeight: 700, color: '#764ba2', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '14px' }}>The short version</div>
+              <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderLeft: '4px solid #0A7C8C', borderRadius: '12px', padding: '24px 28px', margin: '32px 0' }}>
+                <div style={{ fontSize: '13px', fontWeight: 700, color: '#0A8294', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '14px' }}>The short version</div>
                 <ul style={{ fontSize: '17px', color: '#1e293b', lineHeight: '1.7', paddingLeft: '20px', margin: 0 }}>
                   <li style={{ marginBottom: '10px' }}>Optimizers split into three kinds: advisors that suggest, rule engines that execute your rules, and AI-native operators that decide and act for you.</li>
                   <li style={{ marginBottom: '10px' }}>Pick by how much manual work you want removed, mapped to your account size and time budget.</li>
@@ -341,10 +341,10 @@ export default function ArticleContent() {
               </div>
 
               <p style={paragraphStyle}>
-                This article is about choosing an optimizer, not running optimizations. If you came for the tactics (<a href="/blog/google-ads-negative-keywords" style={{ color: '#764ba2', textDecoration: 'underline' }}>negative keywords</a>, bid adjustments, pMax fixes), the full playbook lives in our <a href="/blog/google-ads-optimization" style={linkStyle}>Google Ads optimization guide</a>. Here we answer a different question: which tool, and do you even need one?
+                This article is about choosing an optimizer, not running optimizations. If you came for the tactics (<a href="/blog/google-ads-negative-keywords" style={{ color: '#0A8294', textDecoration: 'underline' }}>negative keywords</a>, bid adjustments, pMax fixes), the full playbook lives in our <a href="/blog/google-ads-optimization" style={linkStyle}>Google Ads optimization guide</a>. Here we answer a different question: which tool, and do you even need one?
               </p>
               <p style={paragraphStyle}>
-                Worth knowing before you shop: even Google&apos;s free, built-in recommendations help. Advertisers who raised their <a href="/blog/google-ads-optimization-score" style={{ color: '#764ba2', textDecoration: 'underline' }}>optimization score</a> by 10 points saw a median 14 percent lift in conversions, per <a href="https://business.google.com/us/ad-tools/campaign-recommendations/" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads (2026)</a>. That is the baseline any paid tool has to beat. Google is also testing its own <a href="https://searchengineland.com/google-ads-tests-new-website-optimizer-tool-465493" style={linkStyle} target="_blank" rel="noopener noreferrer">Website Optimizer A/B tool</a>, a sign the native layer keeps expanding. And as of mid-2026 that native layer is climbing the autonomy ladder: per <a href="https://blog.google/products/ads-commerce/dsa-upgrade-to-ai-max-2026/" style={linkStyle} target="_blank" rel="noopener noreferrer">Google&apos;s Ads &amp; Commerce blog (June 11, 2026)</a>, Search campaigns using automatically created assets and campaign-level broad match begin auto-upgrading to the more autonomous AI Max from September 2026, with the Dynamic Search Ads sunset and upgrade extended to February 2027. Google reports AI Max campaigns see an average of 7 percent more conversions or conversion value at a similar CPA or ROAS when the full feature suite is on, so even the free native tier is moving toward the AI-native-operator model this article maps.
+                Worth knowing before you shop: even Google&apos;s free, built-in recommendations help. Advertisers who raised their <a href="/blog/google-ads-optimization-score" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimization score</a> by 10 points saw a median 14 percent lift in conversions, per <a href="https://business.google.com/us/ad-tools/campaign-recommendations/" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads (2026)</a>. That is the baseline any paid tool has to beat. Google is also testing its own <a href="https://searchengineland.com/google-ads-tests-new-website-optimizer-tool-465493" style={linkStyle} target="_blank" rel="noopener noreferrer">Website Optimizer A/B tool</a>, a sign the native layer keeps expanding. And as of mid-2026 that native layer is climbing the autonomy ladder: per <a href="https://blog.google/products/ads-commerce/dsa-upgrade-to-ai-max-2026/" style={linkStyle} target="_blank" rel="noopener noreferrer">Google&apos;s Ads &amp; Commerce blog (June 11, 2026)</a>, Search campaigns using automatically created assets and campaign-level broad match begin auto-upgrading to the more autonomous AI Max from September 2026, with the Dynamic Search Ads sunset and upgrade extended to February 2027. Google reports AI Max campaigns see an average of 7 percent more conversions or conversion value at a similar CPA or ROAS when the full feature suite is on, so even the free native tier is moving toward the AI-native-operator model this article maps.
               </p>
 
               {/* VISUAL 2: BigStat (bold-viz), the optimization-score conversion lift */}
@@ -379,13 +379,13 @@ export default function ArticleContent() {
                 <strong>Advisor tools</strong> surface recommendations and leave the doing to you. Google Recommendations is the native example: it scores your account 0 to 100 percent and lists changes, which you apply by hand or opt into auto-apply for select types. Optmyzr&apos;s suggestion engine sits here too, layering its own audits and one-click fixes on top.
               </p>
               <p style={paragraphStyle}>
-                <strong>Rule engines</strong> execute the logic you configure. You write rules (if CPA exceeds target for 7 days, lower bids 10 percent), and the tool runs them on schedule. TheOptimizer is built around this model, automating Google Ads strategies without <a href="/blog/google-ads-scripts" style={{ color: '#764ba2', textDecoration: 'underline' }}>scripts</a>. Google Ads scripts and Optmyzr&apos;s automation layer belong here as well.
+                <strong>Rule engines</strong> execute the logic you configure. You write rules (if CPA exceeds target for 7 days, lower bids 10 percent), and the tool runs them on schedule. TheOptimizer is built around this model, automating Google Ads strategies without <a href="/blog/google-ads-scripts" style={{ color: '#0A8294', textDecoration: 'underline' }}>scripts</a>. Google Ads scripts and Optmyzr&apos;s automation layer belong here as well.
               </p>
               <p style={paragraphStyle}>
                 <strong>AI-native operators</strong> decide and execute on their own. Instead of waiting for your rules, they read the account, choose the action, and make the change, ideally showing every step so you can audit it. This is the category Kampaio is building toward: separate agents for bids, budgets, creative, and reporting are in development and do not run on live accounts yet.
               </p>
               <p style={paragraphStyle}>
-                Here is the trap in most &quot;best tools&quot; roundups: they compare brands without ever naming the level. An advisor and an autonomous operator solve genuinely different problems, even when both stamp &quot;<a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#764ba2', textDecoration: 'underline' }}>AI optimization</a>&quot; across the homepage. Knowing which one you are buying saves you from paying for a category you did not want.
+                Here is the trap in most &quot;best tools&quot; roundups: they compare brands without ever naming the level. An advisor and an autonomous operator solve genuinely different problems, even when both stamp &quot;<a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI optimization</a>&quot; across the homepage. Knowing which one you are buying saves you from paying for a category you did not want.
               </p>
 
               <MascotQuote mascot="maximus">
@@ -579,7 +579,7 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   style={{
-                    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                    background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                     color: 'white',
                     border: 'none',
                     padding: '16px 32px',
@@ -588,15 +588,15 @@ export default function ArticleContent() {
                     fontWeight: 600,
                     cursor: 'pointer',
                     display: 'inline-block',
-                    boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)',
+                    boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)',
                     textDecoration: 'none',
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

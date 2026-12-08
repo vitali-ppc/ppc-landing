@@ -161,7 +161,7 @@ export default function ArticleContent() {
     marginTop: '28px',
     marginBottom: '12px',
   };
-  const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+  const linkStyle: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
   const listStyle: React.CSSProperties = {
     fontSize: '18px',
     color: '#1e293b',
@@ -215,7 +215,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Google Ads · Performance Max
             </div>
             {/* Title */}
@@ -229,7 +229,7 @@ export default function ArticleContent() {
             {/* Meta Info */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
@@ -256,8 +256,8 @@ export default function ArticleContent() {
                       onClick={() => scrollToSection(item.id)}
                       style={{ padding: '8px 0', paddingLeft: `${(item.level - 1) * 20}px`, cursor: 'pointer', color: '#64748b', fontSize: '16px', lineHeight: '1.4', borderBottom: '1px solid transparent', transition: 'all 0.2s ease' }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.color = '#764ba2';
-                        e.currentTarget.style.borderBottomColor = '#764ba2';
+                        e.currentTarget.style.color = '#0A8294';
+                        e.currentTarget.style.borderBottomColor = '#0A8294';
                       }}
                       onMouseLeave={(e) => {
                         e.currentTarget.style.color = '#64748b';
@@ -311,7 +311,7 @@ export default function ArticleContent() {
                 As @everdenepublic put it: &quot;Performance Max has exactly one steering input: the conversion signal you send it&quot; (<a href="https://x.com/everdenepublic/status/2090119096209907859" style={linkStyle} target="_blank" rel="noopener noreferrer">X, Aug 19 2026</a>). Everything sent into that one input counts as equally valuable whether it is or not.
               </p>
               <p style={para}>
-                Google&apos;s own narrowing mechanism seeds the fix later in this article: &quot;To specify which conversions are most valuable to your business, apply conversion values and set value rules&quot; (<a href="https://support.google.com/google-ads/answer/10724817" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help</a>). Most PMax accounts never configure this, which is why blended-signal risk shows up as unexplained <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#764ba2', textDecoration: 'underline' }}>ROAS volatility</a> rather than a visible setting. See <a href="/blog/google-ads-attribution-models-guide" style={linkStyle}>how attribution models train Smart Bidding</a> for the credit-allocation side of the same training data.
+                Google&apos;s own narrowing mechanism seeds the fix later in this article: &quot;To specify which conversions are most valuable to your business, apply conversion values and set value rules&quot; (<a href="https://support.google.com/google-ads/answer/10724817" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help</a>). Most PMax accounts never configure this, which is why blended-signal risk shows up as unexplained <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#0A8294', textDecoration: 'underline' }}>ROAS volatility</a> rather than a visible setting. See <a href="/blog/google-ads-attribution-models-guide" style={linkStyle}>how attribution models train Smart Bidding</a> for the credit-allocation side of the same training data.
               </p>
             </section>
 
@@ -328,7 +328,7 @@ export default function ArticleContent() {
                 The connecting fact, verbatim: &quot;Google Ads doesn&apos;t support vertical-level Target CPA bidding. If you previously managed different Target CPA amounts for separate verticals under a single campaign, a unified campaign-level Target CPA will be calculated and applied to all vertical categories&quot; (<a href="https://support.google.com/google-ads/answer/17213585" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, 2026</a>). An agency running Plumbing and HVAC under separate Target CPAs loses that separation on migration day unless it splits first: &quot;you can achieve this by setting up separate campaigns for each vertical&quot; (same source).
               </p>
               <p style={para}>
-                <a href="/blog/google-ads-ai-vs-manual-bidding" style={{ color: '#764ba2', textDecoration: 'underline' }}>Manual bidding</a> is no longer supported. Weekly budgets convert to a daily average (divided by 7), and the monthly cap equals the daily average times 30.4. BBB callouts are retired; accounts need at least 6 other structured callouts instead (all three, <a href="https://support.google.com/google-ads/answer/17213585" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, 2026</a>). Search Engine Journal sums the impact: &quot;The confirmed changes cluster in the four areas advertisers watch most: budgets, bidding, historical reporting, and day-to-day campaign management&quot; (Katie Morton, <a href="https://www.searchenginejournal.com/google-local-services-ads-performance-max-webinar/586879/" style={linkStyle} target="_blank" rel="noopener noreferrer">Search Engine Journal, Aug 2026</a>).
+                <a href="/blog/google-ads-ai-vs-manual-bidding" style={{ color: '#0A8294', textDecoration: 'underline' }}>Manual bidding</a> is no longer supported. Weekly budgets convert to a daily average (divided by 7), and the monthly cap equals the daily average times 30.4. BBB callouts are retired; accounts need at least 6 other structured callouts instead (all three, <a href="https://support.google.com/google-ads/answer/17213585" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, 2026</a>). Search Engine Journal sums the impact: &quot;The confirmed changes cluster in the four areas advertisers watch most: budgets, bidding, historical reporting, and day-to-day campaign management&quot; (Katie Morton, <a href="https://www.searchenginejournal.com/google-local-services-ads-performance-max-webinar/586879/" style={linkStyle} target="_blank" rel="noopener noreferrer">Search Engine Journal, Aug 2026</a>).
               </p>
 
               {/* VISUAL 2: ResponsiveTable : what changes vs what does not */}
@@ -600,13 +600,13 @@ export default function ArticleContent() {
                 <a
                   href="https://dashboard.kampaio.com/"
                   className="btn"
-                  style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3)', textDecoration: 'none' }}
+                  style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', border: 'none', padding: '16px 32px', borderRadius: '10px', fontSize: '16px', fontWeight: 600, cursor: 'pointer', transition: 'all 0.3s ease', display: 'inline-block', boxShadow: '0 4px 12px rgba(10, 124, 140, 0.3)', textDecoration: 'none' }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(102, 126, 234, 0.4)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 8px 25px rgba(10, 124, 140, 0.4)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.3)';
+                    (e.currentTarget as HTMLAnchorElement).style.boxShadow = '0 4px 12px rgba(10, 124, 140, 0.3)';
                     (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                   }}
                 >

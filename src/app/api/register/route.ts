@@ -89,7 +89,7 @@ export async function POST(request: NextRequest) {
                 box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
               }
               .header {
-                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                background: linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%);
                 padding: 40px 30px;
                 text-align: center;
               }
@@ -118,7 +118,7 @@ export async function POST(request: NextRequest) {
               }
               .button {
                 display: inline-block;
-                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                background: linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%);
                 color: white !important;
                 text-decoration: none;
                 padding: 16px 32px;
@@ -167,7 +167,7 @@ export async function POST(request: NextRequest) {
               </div>
               <div class="footer">
                 <p>© 2024 Kampaio. All rights reserved.</p>
-                <p>If you're having trouble clicking the button, copy and paste this URL into your browser: <a href="${verificationLink}" style="color: #667eea;">${verificationLink}</a></p>
+                <p>If you're having trouble clicking the button, copy and paste this URL into your browser: <a href="${verificationLink}" style="color: #0A7C8C;">${verificationLink}</a></p>
               </div>
             </div>
           </body>

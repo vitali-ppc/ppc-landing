@@ -74,7 +74,7 @@ export default function AnimatedHero() {
         left: 0,
         right: 0,
         bottom: 0,
-        background: `radial-gradient(circle at ${mousePosition.x * 100}% ${mousePosition.y * 100}%, rgba(102, 126, 234, 0.08) 0%, transparent 50%), radial-gradient(circle at ${(1 - mousePosition.x) * 100}% ${(1 - mousePosition.y) * 100}%, rgba(118, 75, 162, 0.05) 0%, transparent 50%)`,
+        background: `radial-gradient(circle at ${mousePosition.x * 100}% ${mousePosition.y * 100}%, rgba(10, 124, 140, 0.08) 0%, transparent 50%), radial-gradient(circle at ${(1 - mousePosition.x) * 100}% ${(1 - mousePosition.y) * 100}%, rgba(10, 130, 148, 0.05) 0%, transparent 50%)`,
         pointerEvents: 'none',
         transition: 'all 0.3s ease'
       }} />
@@ -87,8 +87,8 @@ export default function AnimatedHero() {
         right: 0,
         bottom: 0,
         backgroundImage: `
-          linear-gradient(rgba(102, 126, 234, 0.02) 1px, transparent 1px),
-          linear-gradient(90deg, rgba(102, 126, 234, 0.02) 1px, transparent 1px)
+          linear-gradient(rgba(10, 124, 140, 0.02) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(10, 124, 140, 0.02) 1px, transparent 1px)
         `,
         backgroundSize: '50px 50px',
         pointerEvents: 'none',
@@ -105,7 +105,7 @@ export default function AnimatedHero() {
             top: `${particle.y}%`,
             width: particle.size,
             height: particle.size,
-            background: particle.id % 2 === 0 ? 'rgba(102, 126, 234, 0.2)' : 'rgba(118, 75, 162, 0.2)',
+            background: particle.id % 2 === 0 ? 'rgba(10, 124, 140, 0.2)' : 'rgba(10, 130, 148, 0.2)',
             borderRadius: '50%',
             pointerEvents: 'none'
           }}
@@ -158,7 +158,7 @@ export default function AnimatedHero() {
               transition={{ duration: 0.8, delay: 0.2 }}
             >
               <span style={{
-                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                 WebkitBackgroundClip: 'text',
                 WebkitTextFillColor: 'transparent',
                 backgroundClip: 'text'
@@ -191,7 +191,7 @@ export default function AnimatedHero() {
             >
               <MagneticButton
                 style={{
-                  background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                  background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)',
                   border: 'none',
                   borderRadius: '12px',
                   padding: '18px 36px',
@@ -199,7 +199,7 @@ export default function AnimatedHero() {
                   fontWeight: '700',
                   color: 'white',
                   cursor: 'pointer',
-                  boxShadow: '0 8px 32px rgba(102, 126, 234, 0.3)',
+                  boxShadow: '0 8px 32px rgba(10, 124, 140, 0.3)',
                   letterSpacing: '0.5px',
                   position: 'relative',
                   overflow: 'hidden'
