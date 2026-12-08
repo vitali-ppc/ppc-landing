@@ -40,11 +40,15 @@ export type NewsItem = {
   screenshot: { src: string; alt: string; caption: string; width: number; height: number };
   /** Our take: why it matters, with links to blog guides. */
   take: Rich[];
+  /** Last line: one sentence on how Kampaio Dashboard helps with this news, link to the dashboard,
+   *  "free during early access". Dashboard features only from GUIDELINE.md (seo-agent-team). */
+  cta: Rich;
   /** Set only for a spotted feature or test (not announced by Google). */
   spottedBy?: NewsLink;
   sources: NewsLink[];
 };
 
+const DASHBOARD = 'https://dashboard.kampaio.com/';
 const MC_UPV = 'https://support.google.com/merchants/answer/19029296?hl=en';
 const MC_PRICING = 'https://merchants.google.com/mc/reporting/performance/pricing';
 
@@ -63,12 +67,15 @@ export const newsItems: NewsItem[] = [
     date: '2026-12-08',
     product: 'Merchant Center',
     lead: [
-      'Google Merchant Center added a Unified Pricing View on December 7, 2026, according to ',
+      'Google Merchant Center moved clicks from sale price and price drop badges out of the Promotions report on December 7, 2026, according to ',
       { label: "Google's Merchant Center announcement", href: MC_UPV },
-      '. It is a new scorecard at the top of Analytics > Pricing that shows how your prices bring clicks to your product pages. The side effect matters more for reporting: clicks from sale price and price drop badges no longer count in the Promotions report. That report can show fewer clicks from December 7 even if nothing changed in your account.',
+      '. The Promotions report can now show fewer clicks even if nothing changed in your account. The moved clicks appear in a new Unified Pricing View.',
     ],
     changed: {
       paragraphs: [
+        [
+          'The Unified Pricing View is a new scorecard at the top of Analytics > Pricing. The scorecard shows how your prices bring clicks to your product pages.',
+        ],
         [
           'Before this update, pricing data lived in two places. Sale price suggestions sat under Pricing, while sale price clicks were reported under Promotions. Google now puts the pricing results in one dashboard, titled "How prices affect clicks to your online store". Each number covers organic listings and ads together, when you run ads.',
         ],
@@ -123,7 +130,7 @@ export const newsItems: NewsItem[] = [
     },
     take: [
       [
-        'This is a reporting change, not a performance change. The risk is a wrong decision: a store sees Promotions clicks fall in December, decides promotions stopped working and cuts them before the holiday peak. Compare like with like, and read the Pricing scorecard first.',
+        'The Unified Pricing View is a reporting change, not a performance change. The risk is a wrong decision: a store sees Promotions clicks fall in December, decides promotions stopped working and cuts them before the holiday peak. Compare like with like, and read the Pricing scorecard first.',
       ],
       [
         'The useful part is the split itself. For the first time you can see in one place whether shoppers react to a sale price, a promotion or an automated discount, and put the discount budget where clicks actually come from. If your product data is the weak link, start with our ',
@@ -132,6 +139,11 @@ export const newsItems: NewsItem[] = [
         { label: 'Google Shopping optimization checklist', href: '/blog/google-shopping-optimization' },
         '.',
       ],
+    ],
+    cta: [
+      'Kampaio Dashboard audits Shopping and Performance Max products and flags campaigns with ROAS below target across all your accounts, so a December dip is checked against real numbers. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
     ],
     sources: [
       { label: 'Google Merchant Center Help: Introducing the Unified Pricing View in Merchant Center, December 7, 2026', href: MC_UPV },
@@ -147,7 +159,7 @@ export const newsItems: NewsItem[] = [
     lead: [
       'Google Tag Manager web containers can now read the visitor\'s location without custom code, according to the ',
       { label: 'Google Tag Manager release notes for December 8, 2026', href: GTM_NOTES },
-      '. The release adds two built-in variables, Visitor Country and Visitor Region, and a new user-defined variable, Geographic Match. If you fire tags differently by country today with a third-party geo script or your own code, this is a cleaner way to do it.',
+      '. The release adds two built-in variables, Visitor Country and Visitor Region, and a new user-defined variable, Geographic Match.',
     ],
     changed: {
       paragraphs: [
@@ -159,7 +171,7 @@ export const newsItems: NewsItem[] = [
           '. The release note names web containers only; it does not mention server containers.',
         ],
         [
-          'In practice this covers the most common country rules: firing a market-specific conversion tag only for its own country, sending a different pixel per market, or using a stricter tag setup for visitors in Europe. Until now each of these needed a lookup table fed by an outside geo service or custom code on the site.',
+          'In practice this covers the most common country rules: firing a market-specific conversion tag only for its own country, sending a different pixel per market, or using a stricter tag setup for visitors in Europe. Until now each of these needed a lookup table fed by an outside geo service or custom code on the site. Sites that fire tags by country with a third-party geo script now get a built-in way to do it.',
         ],
       ],
       bullets: [
@@ -219,6 +231,11 @@ export const newsItems: NewsItem[] = [
         ' explains why clean data matters for bidding.',
       ],
     ],
+    cta: [
+      'Kampaio Dashboard flags campaigns where conversions suddenly drop or spend runs without conversions, so a country rule that fires wrong shows up within days, not at month end. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
     sources: [
       { label: 'Google Tag Manager Help: Release notes, December 8, 2026', href: GTM_NOTES },
       { label: 'Google Tag Manager Help: Built-in variables for web containers', href: GTM_BUILTIN },
@@ -233,12 +250,15 @@ export const newsItems: NewsItem[] = [
     date: '2026-12-08',
     product: 'Google Ads',
     lead: [
-      'Google will temporarily remove Shopping ads in Italy by the morning of Wednesday, December 16, 2026, local time, according to a notice on the ',
+      'Google will temporarily remove Shopping ads in Italy by the morning of December 16, 2026, according to a notice on the ',
       { label: 'About Shopping ads page in Google Ads Help', href: GA_SHOPPING },
-      '. The pause covers Merchant Shopping ads, Comparison Shopping Service (CSS) Shopping ads and local inventory ads on Google Search, Google Image Search and Google Lens. On December 8, Google Ads Liaison Ginny Marvin explained what this does to Performance Max, and the answer depends on how your campaigns are built.',
+      '. Feed-only Performance Max campaigns lose the most reach, Google Ads Liaison Ginny Marvin said on December 8. Campaigns with full assets shift spend to other placements.',
     ],
     changed: {
       paragraphs: [
+        [
+          'The Italy pause covers Merchant Shopping ads, Comparison Shopping Service (CSS) Shopping ads and local inventory ads on Google Search, Google Image Search and Google Lens.',
+        ],
         [
           'Google says the removal is a response to an application for an interim injunction on Shopping ads. Free listings on Google Search keep running, and Shopping ads that target other European and global markets are not affected. There is no restart date. Asked about rumours of a January 2 return, Ginny Marvin said Google has not announced a date and expects to launch a new iteration of Shopping ads in the EEA, including Italy, in January 2027 (',
           { label: 'Search Engine Land, December 8, 2026', href: SEL_ITALY_PMAX },
@@ -307,6 +327,11 @@ export const newsItems: NewsItem[] = [
         '.',
       ],
     ],
+    cta: [
+      'Kampaio Dashboard flags spend spikes, ROAS below target and campaigns that stop serving across all your accounts, so the first week after December 16 is easy to watch. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
     sources: [
       { label: 'Google Ads Help: About Shopping ads (Italy notice), December 2026', href: GA_SHOPPING },
       { label: 'Search Engine Land: Google clarifies how Italy\'s Shopping ads suspension will impact PMax, December 8, 2026', href: SEL_ITALY_PMAX },
@@ -327,7 +352,7 @@ export const newsSorted = () =>
 export const richText = (r: Rich) => r.map((p) => (typeof p === 'string' ? p : p.label)).join('');
 
 export const newsWordCount = (n: NewsItem) =>
-  [n.lead, ...n.changed.paragraphs, ...(n.changed.bullets ?? []), ...n.who, ...n.steps.map((s) => [s.title, ...s.body] as Rich), ...n.take]
+  [n.lead, ...n.changed.paragraphs, ...(n.changed.bullets ?? []), ...n.who, ...n.steps.map((s) => [s.title, ...s.body] as Rich), ...n.take, n.cta]
     .map(richText)
     .join(' ')
     .split(/\s+/)

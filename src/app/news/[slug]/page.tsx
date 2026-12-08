@@ -197,6 +197,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
               {n.take.map((r, i) => (
                 <p key={i} style={p}><NewsRich parts={r} /></p>
               ))}
+              <p style={p}><NewsRich parts={n.cta} /></p>
             </section>
 
             <section id="sources">
