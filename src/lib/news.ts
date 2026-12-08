@@ -57,6 +57,9 @@ const SEL_ITALY_PMAX = 'https://searchengineland.com/google-clarifies-how-italys
 const GTM_NOTES = 'https://support.google.com/tagmanager/answer/4620708?hl=en';
 const GTM_BUILTIN = 'https://support.google.com/tagmanager/answer/7182738?hl=en';
 const GTM_USER_VARS = 'https://support.google.com/tagmanager/answer/7683362?hl=en#geographic-match';
+const GA_AI_BRIEF = 'https://support.google.com/google-ads/answer/17092784?hl=en';
+const GA_TEXT_GUIDELINES = 'https://support.google.com/google-ads/answer/16489313?hl=en';
+const PPCT_AI_BRIEF = 'https://ppctimes.com/news/google-ads-ai-brief-text-guidelines-upgrade';
 
 export const newsItems: NewsItem[] = [
   {
@@ -335,6 +338,100 @@ export const newsItems: NewsItem[] = [
     sources: [
       { label: 'Google Ads Help: About Shopping ads (Italy notice), December 2026', href: GA_SHOPPING },
       { label: 'Search Engine Land: Google clarifies how Italy\'s Shopping ads suspension will impact PMax, December 8, 2026', href: SEL_ITALY_PMAX },
+    ],
+  },
+  {
+    slug: 'google-ads-text-guidelines-ai-brief',
+    title: 'Google Ads will move text guidelines into AI Brief in 2027',
+    seoTitle: 'Google Ads Text Guidelines Move to AI Brief',
+    dek: 'Accounts with text guidelines will be upgraded to AI Brief automatically in the first half of 2027, with no way back. Save your rules and check how you manage them first.',
+    date: '2026-12-08',
+    product: 'Google Ads',
+    lead: [
+      'Google Ads will automatically upgrade every account that still uses text guidelines to AI Brief, targeted for the first half of 2027, according to ',
+      { label: "Google's AI Brief help page", href: GA_AI_BRIEF },
+      ' (checked December 8, 2026). After the upgrade you cannot switch back to text guidelines.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'Text guidelines are the beta setting in AI Max for Search and Performance Max where you list words to avoid and messaging restrictions for AI-written ads. AI Brief, powered by Gemini, replaces that setting with one free-text brief that also covers which searches you want to reach.',
+        ],
+        [
+          'Google describes the move in two stages. Stage 1 is a voluntary closed beta: advertisers request the upgrade through their Google account team, for AI Max for Search and Performance Max campaigns without a Merchant Center feed. Stage 2 is the automated open beta in the first half of 2027, with full Google Ads Editor and API support.',
+        ],
+        [
+          'Google also lists what happens to an upgraded account:',
+        ],
+      ],
+      bullets: [
+        ['Your term exclusions and messaging restrictions move into Messaging guidelines inside the AI Brief panel.'],
+        ['The standalone Text guidelines option and Asset preview tool disappear.'],
+        ['Some migrated rules can be flagged as unsupported or ambiguous. Flagged rules do not pause ads, but you must fix or remove them before you can save any edit in the panel.'],
+        ['After an early upgrade, Google Ads Editor and the API reject changes to AI Brief or old text guidelines. Editor and API support is planned for the first half of 2027.'],
+      ],
+    },
+    who: [
+      ['Advertisers running AI Max for Search or Performance Max with text guidelines switched on.'],
+      ['Agencies and teams that bulk-edit campaigns in Google Ads Editor, or push changes through the Ads API and scripts.'],
+      ['Brands with strict wording rules, such as regulated claims, competitor names or price promises.'],
+    ],
+    steps: [
+      {
+        title: 'Export your current rules today',
+        body: [
+          'Open each campaign that uses ',
+          { label: 'text guidelines', href: GA_TEXT_GUIDELINES },
+          ' and copy every term exclusion and messaging restriction into a shared document. The list is your backup if a rule gets flagged or reworded after the upgrade.',
+        ],
+      },
+      {
+        title: 'Decide on an early upgrade by tool',
+        body: [
+          'If you work only in the Google Ads interface, an early upgrade through your account team is possible. If you rely on Editor, the API or scripts, wait for the automatic upgrade, because early accounts lose those tools for AI Brief until 2027.',
+        ],
+      },
+      {
+        title: 'Rewrite vague rules as clear ones',
+        body: [
+          'Google says unsupported guidelines include bidding, reporting, performance goals, time-bound offers and ad format rules. Replace a rule like "mention the spring sale until April 30" with something AI Brief accepts, such as "never use the word deal".',
+        ],
+      },
+      {
+        title: 'Fix flagged rules on the first visit',
+        body: [
+          'After the upgrade, open the AI Brief panel, check every rule against your backup, and edit or remove anything with an inline error before you change other settings.',
+        ],
+      },
+    ],
+    screenshot: {
+      src: '/news/google-ads-text-guidelines-ai-brief/google-help-ai-brief-upgrade.png',
+      alt: 'Google Ads Help page "About AI Brief in Google Ads (beta)", section "Upgrading from text guidelines to AI Brief", listing Stage 1 voluntary closed beta, Stage 2 automated open beta in the first half of 2027, and the behaviors after upgrade',
+      caption: 'Screenshot: Google Ads Help, About AI Brief in Google Ads (beta), December 8, 2026, cropped to the upgrade section.',
+      width: 800,
+      height: 800,
+    },
+    take: [
+      [
+        'AI Brief is a bigger control than text guidelines, because the same brief also steers search matching. The risk sits in the move itself: rules you wrote for one tool get reinterpreted by another, and a flagged rule blocks every edit until you deal with it. Keep a written copy of your rules, so the check after the upgrade takes minutes.',
+      ],
+      [
+        'Teams that live in Editor should not rush. Losing bulk edits in December or January costs more than an early look at a beta. If AI Max is new for you, start with our ',
+        { label: 'Google Ads AI Max guide', href: '/blog/google-ads-ai-max' },
+        ', and for the campaign side see the ',
+        { label: 'Performance Max optimization guide', href: '/blog/performance-max-optimization' },
+        '.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard flags spend spikes, CPA above target and lost conversions across all your accounts, so a shift in AI Max or Performance Max after the upgrade shows up early. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    sources: [
+      { label: 'Google Ads Help: About AI Brief in Google Ads (beta), upgrading from text guidelines', href: GA_AI_BRIEF },
+      { label: 'Google Ads Help: Use text guidelines with Performance Max and Search campaigns (beta)', href: GA_TEXT_GUIDELINES },
+      { label: 'The PPC Times: Google Ads AI Brief text guidelines upgrade, December 8, 2026', href: PPCT_AI_BRIEF },
     ],
   },
 ];
