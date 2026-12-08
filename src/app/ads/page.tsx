@@ -24,7 +24,7 @@ export default function AdsHubPage() {
         <Header />
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '20px 24px 0' }}>
           <div className="article-hero" style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <img src="/ads/opengraph-image" width={1200} height={630} alt="" style={{ display: 'block', width: '100%', height: 'auto', aspectRatio: '1200 / 630', borderRadius: '16px', border: '1px solid #e5e7eb', marginBottom: '32px' }} />
+            <img src="/ads/opengraph-image?v=teal" width={1200} height={630} alt="" style={{ display: 'block', width: '100%', height: 'auto', aspectRatio: '1200 / 630', borderRadius: '16px', border: '1px solid #e5e7eb', marginBottom: '32px' }} />
           </div>
         </div>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>

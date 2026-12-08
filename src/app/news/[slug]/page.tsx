@@ -43,7 +43,7 @@ const li: React.CSSProperties = { marginBottom: '12px' };
 function keepReadingCards(slug: string, guideSlugs: string[]): KeepReadingCard[] {
   const cards: KeepReadingCard[] = newsSorted()
     .filter((x) => x.slug !== slug)
-    .map((x) => ({ href: `/news/${x.slug}`, img: `/news/${x.slug}/opengraph-image`, label: `News · ${x.product}`, title: x.title }));
+    .map((x) => ({ href: `/news/${x.slug}`, img: `/news/${x.slug}/opengraph-image?v=teal`, label: `News · ${x.product}`, title: x.title }));
   const blog = [
     ...guideSlugs.map((g) => postBySlug(g)).filter((x): x is NonNullable<typeof x> => !!x),
     ...relatedPosts('', 'google-ads', 3),
@@ -51,7 +51,7 @@ function keepReadingCards(slug: string, guideSlugs: string[]): KeepReadingCard[]
   for (const b of blog) {
     if (cards.length >= 3) break;
     if (cards.some((c) => c.href === `/blog/${b.slug}`)) continue;
-    cards.push({ href: `/blog/${b.slug}`, img: `/blog/${b.slug}/opengraph-image`, label: CATEGORY_LABEL[b.category] ?? b.category, title: b.title });
+    cards.push({ href: `/blog/${b.slug}`, img: `/blog/${b.slug}/opengraph-image?v=teal`, label: CATEGORY_LABEL[b.category] ?? b.category, title: b.title });
   }
   return cards.slice(0, 3);
 }
@@ -109,7 +109,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
       <div style={{ minHeight: '100vh', background: 'white' }}>
         <Header />
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '20px 24px 0' }}>
-          <ArticleHero slug={n.slug} src={`/news/${n.slug}/opengraph-image`} />
+          <ArticleHero slug={n.slug} src={`/news/${n.slug}/opengraph-image?v=teal`} />
         </div>
 
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
