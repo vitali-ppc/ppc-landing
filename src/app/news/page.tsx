@@ -52,7 +52,7 @@ export default function NewsHubPage() {
               Google Ads news, with what to do next
             </h1>
             <p style={{ fontSize: '20px', color: '#64748b', lineHeight: 1.6, maxWidth: '760px', margin: 0 }}>
-              Three updates a week on Google Ads, Merchant Center and tagging. We only cover changes that need an action in your account, check each one against Google&apos;s own documentation and link to it. For long-form playbooks, see the <a href="/blog" style={{ color: '#764ba2', textDecoration: 'underline' }}>Kampaio blog</a>.
+              Three updates a week on Google Ads and everything around it: Merchant Center, GA4, tagging, Search Console and more. We only cover changes that need an action in your account, check each one against Google&apos;s own documentation and link to it. For long-form playbooks, see the <a href="/blog" style={{ color: '#764ba2', textDecoration: 'underline' }}>Kampaio blog</a>.
             </p>
           </section>
 
