@@ -4,8 +4,29 @@
 
 import { relatedPosts, CATEGORY_LABEL } from '../../lib/posts';
 
-export default function KeepReading({ slug, category }: { slug: string; category: string }) {
-  const posts = relatedPosts(slug, category, 3);
+// Optional `cards` and `back` let /news pages reuse the block (other news first, then blog
+// guides) with their own "All news" link (2026-12-08). Blog articles pass neither.
+export type KeepReadingCard = { href: string; img: string; label: string; title: string };
+
+export default function KeepReading({
+  slug,
+  category,
+  cards,
+  back = { href: '/blog', label: 'All articles' },
+}: {
+  slug: string;
+  category: string;
+  cards?: KeepReadingCard[];
+  back?: { href: string; label: string };
+}) {
+  const posts: KeepReadingCard[] =
+    cards ??
+    relatedPosts(slug, category, 3).map((p) => ({
+      href: `/blog/${p.slug}`,
+      img: `/blog/${p.slug}/opengraph-image`,
+      label: CATEGORY_LABEL[p.category] ?? p.category,
+      title: p.title,
+    }));
   if (posts.length === 0) return null;
 
   return (
@@ -35,8 +56,8 @@ export default function KeepReading({ slug, category }: { slug: string; category
       >
         {posts.map((p) => (
           <a
-            key={p.slug}
-            href={`/blog/${p.slug}`}
+            key={p.href}
+            href={p.href}
             style={{
               display: 'flex',
               flexDirection: 'column',
@@ -48,7 +69,7 @@ export default function KeepReading({ slug, category }: { slug: string; category
             }}
           >
             <img
-              src={`/blog/${p.slug}/opengraph-image`}
+              src={p.img}
               width={1200}
               height={630}
               alt=""
@@ -66,7 +87,7 @@ export default function KeepReading({ slug, category }: { slug: string; category
                   marginBottom: '8px',
                 }}
               >
-                {CATEGORY_LABEL[p.category] ?? p.category}
+                {p.label}
               </div>
               <div style={{ fontSize: '15px', fontWeight: 600, lineHeight: 1.4, color: '#1e293b' }}>{p.title}</div>
             </div>
@@ -75,8 +96,8 @@ export default function KeepReading({ slug, category }: { slug: string; category
       </div>
         {/* Back to the index, as on the sister sites (2026-11-11). */}
         <div style={{ marginTop: '32px', paddingBottom: '56px' }}>
-          <a href="/blog" style={{ color: '#764ba2', fontWeight: 600, textDecoration: 'none', fontSize: '16px' }}>
-            ← All articles
+          <a href={back.href} style={{ color: '#764ba2', fontWeight: 600, textDecoration: 'none', fontSize: '16px' }}>
+            ← {back.label}
           </a>
         </div>
       </div>

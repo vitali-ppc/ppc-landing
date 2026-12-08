@@ -2,6 +2,9 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Header from '../../../components/Header';
 import Footer from '../../../components/Footer';
+import ArticleHero from '../../../components/blog/ArticleHero';
+import KeepReading, { type KeepReadingCard } from '../../../components/blog/KeepReading';
+import { postBySlug, relatedPosts, CATEGORY_LABEL } from '../../../lib/posts';
 import NewsRich from '../../../components/news/NewsRich';
 import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount } from '../../../lib/news';
 
@@ -27,9 +30,31 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
-const p: React.CSSProperties = { fontSize: '18px', lineHeight: 1.8, color: '#1e293b', marginBottom: '28px' };
-const h2: React.CSSProperties = { fontSize: '28px', fontWeight: 700, color: '#1e293b', margin: '48px 0 20px', lineHeight: 1.3 };
-const ul: React.CSSProperties = { fontSize: '18px', lineHeight: 1.8, color: '#1e293b', marginBottom: '28px', paddingLeft: '24px' };
+// Same look as a blog article (owner, 2026-12-08: "как блоговая сделана статья"): reuses the
+// blog shell (news/layout.tsx), ArticleHero, numbered section[id] > h2 blocks the "On this page"
+// rail reads, the author block and KeepReading with an "All news" link.
+const linkStyle: React.CSSProperties = { color: '#764ba2', textDecoration: 'underline' };
+const p: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' };
+const h2: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
+const ul: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px', paddingLeft: '24px' };
+const li: React.CSSProperties = { marginBottom: '12px' };
+
+/** Other news first, then the blog guides this news links to, then recent Google Ads guides: 3 cards. */
+function keepReadingCards(slug: string, guideSlugs: string[]): KeepReadingCard[] {
+  const cards: KeepReadingCard[] = newsSorted()
+    .filter((x) => x.slug !== slug)
+    .map((x) => ({ href: `/news/${x.slug}`, img: `/news/${x.slug}/opengraph-image`, label: `News · ${x.product}`, title: x.title }));
+  const blog = [
+    ...guideSlugs.map((g) => postBySlug(g)).filter((x): x is NonNullable<typeof x> => !!x),
+    ...relatedPosts('', 'google-ads', 3),
+  ];
+  for (const b of blog) {
+    if (cards.length >= 3) break;
+    if (cards.some((c) => c.href === `/blog/${b.slug}`)) continue;
+    cards.push({ href: `/blog/${b.slug}`, img: `/blog/${b.slug}/opengraph-image`, label: CATEGORY_LABEL[b.category] ?? b.category, title: b.title });
+  }
+  return cards.slice(0, 3);
+}
 
 export default async function NewsArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -39,7 +64,10 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
   const url = `${BASE}/news/${n.slug}`;
   const words = newsWordCount(n);
   const minutes = Math.max(1, Math.round(words / 230));
-  const more = newsSorted().filter((x) => x.slug !== n.slug).slice(0, 3);
+  const guideSlugs = n.take
+    .flat()
+    .filter((x): x is { label: string; href: string } => typeof x !== 'string' && x.href.startsWith('/blog/'))
+    .map((x) => x.href.replace('/blog/', ''));
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -80,113 +108,111 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <div style={{ minHeight: '100vh', background: 'white' }}>
         <Header />
-        <main>
-          <article style={{ maxWidth: '800px', margin: '0 auto', padding: '120px 24px 64px' }}>
-            <nav aria-label="Breadcrumb" style={{ fontSize: '14px', color: '#64748b', marginBottom: '24px' }}>
-              <a href="/" style={{ color: '#64748b' }}>Home</a> / <a href="/news" style={{ color: '#64748b' }}>News</a>
-            </nav>
+        <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '20px 24px 0' }}>
+          <ArticleHero slug={n.slug} src={`/news/${n.slug}/opengraph-image`} />
+        </div>
 
-            <img
-              src={`/news/${n.slug}/opengraph-image`}
-              alt={n.title}
-              width={1200}
-              height={630}
-              style={{ width: '100%', height: 'auto', borderRadius: '16px', marginBottom: '32px' }}
-            />
-
+        <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
+          <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               News · {n.product}
             </div>
-            <h1 style={{ fontSize: 'clamp(30px, 4vw, 44px)', fontWeight: 800, color: '#1e293b', marginBottom: '20px', lineHeight: 1.2 }}>{n.title}</h1>
-            <p style={{ fontSize: '20px', color: '#64748b', marginBottom: '24px', lineHeight: 1.6, fontWeight: 500 }}>{n.dek}</p>
-            <div style={{ fontSize: '15px', color: '#64748b', paddingBottom: '24px', marginBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
-              By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitalii Chornyi</a> · <time dateTime={n.date}>{formatNewsDate(n.date)}</time> · {minutes} min read
-              {n.spottedBy && (
-                <>
-                  {' '}· Spotted by{' '}
-                  <a href={n.spottedBy.href} target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline' }}>
-                    {n.spottedBy.label}
-                  </a>
-                </>
-              )}
+            <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>{n.title}</h1>
+            <p style={{ fontSize: '20px', color: '#64748b', marginBottom: '32px', lineHeight: '1.6', fontWeight: 500 }}>{n.dek}</p>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
+                  VC
+                </div>
+                <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
+                  <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitalii Chornyi</a></span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>
+                    <time dateTime={n.date}>{formatNewsDate(n.date)}</time> · {minutes} min read
+                    {n.spottedBy && (
+                      <>
+                        {' '}· Spotted by{' '}
+                        <a href={n.spottedBy.href} target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline' }}>
+                          {n.spottedBy.label}
+                        </a>
+                      </>
+                    )}
+                  </span>
+                </div>
+              </div>
             </div>
 
-            <p style={p}><NewsRich parts={n.lead} /></p>
+            {/* Summary: no H2, so it is not numbered and not in the rail. */}
+            <section id="summary">
+              <p style={p}><NewsRich parts={n.lead} /></p>
+            </section>
 
-            <h2 id="what-changed" style={h2}>What changed?</h2>
-            {n.changed.paragraphs.map((r, i) => (
-              <p key={i} style={p}><NewsRich parts={r} /></p>
-            ))}
-            {n.changed.bullets && (
+            <section id="what-changed">
+              <h2 style={h2}>What changed?</h2>
+              {n.changed.paragraphs.map((r, i) => (
+                <p key={i} style={p}><NewsRich parts={r} /></p>
+              ))}
+              {n.changed.bullets && (
+                <ul style={ul}>
+                  {n.changed.bullets.map((r, i) => (
+                    <li key={i} style={li}><NewsRich parts={r} /></li>
+                  ))}
+                </ul>
+              )}
+              <figure style={{ margin: '0 0 32px' }}>
+                <img
+                  src={n.screenshot.src}
+                  alt={n.screenshot.alt}
+                  width={n.screenshot.width}
+                  height={n.screenshot.height}
+                  loading="lazy"
+                  style={{ display: 'block', width: '100%', height: 'auto', border: '1px solid #e5e7eb', borderRadius: '12px' }}
+                />
+                <figcaption style={{ fontSize: '14px', color: '#64748b', marginTop: '8px' }}>{n.screenshot.caption}</figcaption>
+              </figure>
+            </section>
+
+            <section id="who-it-affects">
+              <h2 style={h2}>Who does it affect?</h2>
               <ul style={ul}>
-                {n.changed.bullets.map((r, i) => (
-                  <li key={i} style={{ marginBottom: '8px' }}><NewsRich parts={r} /></li>
+                {n.who.map((r, i) => (
+                  <li key={i} style={li}><NewsRich parts={r} /></li>
                 ))}
               </ul>
-            )}
+            </section>
 
-            <figure style={{ margin: '0 0 32px' }}>
-              <img
-                src={n.screenshot.src}
-                alt={n.screenshot.alt}
-                width={n.screenshot.width}
-                height={n.screenshot.height}
-                loading="lazy"
-                style={{ width: '100%', height: 'auto', border: '1px solid #e5e7eb', borderRadius: '12px' }}
-              />
-              <figcaption style={{ fontSize: '14px', color: '#64748b', marginTop: '8px' }}>{n.screenshot.caption}</figcaption>
-            </figure>
-
-            <h2 id="who-it-affects" style={h2}>Who does it affect?</h2>
-            <ul style={ul}>
-              {n.who.map((r, i) => (
-                <li key={i} style={{ marginBottom: '8px' }}><NewsRich parts={r} /></li>
-              ))}
-            </ul>
-
-            <h2 id="what-to-do" style={h2}>What to do in your account</h2>
-            <ol style={{ ...ul, paddingLeft: '28px' }}>
-              {n.steps.map((s, i) => (
-                <li key={i} style={{ marginBottom: '16px' }}>
-                  <strong>{s.title}.</strong> <NewsRich parts={s.body} />
-                </li>
-              ))}
-            </ol>
-
-            <h2 id="why-it-matters" style={h2}>Why it matters</h2>
-            {n.take.map((r, i) => (
-              <p key={i} style={p}><NewsRich parts={r} /></p>
-            ))}
-
-            <section id="sources" style={{ marginTop: '40px', paddingTop: '24px', borderTop: '1px solid #e5e7eb' }}>
-              <p style={{ fontSize: '16px', fontWeight: 700, color: '#1e293b', marginBottom: '8px' }}>Sources</p>
-              <ol style={{ fontSize: '15px', color: '#64748b', lineHeight: 1.8, paddingLeft: '24px', overflowWrap: 'anywhere' }}>
-                {n.sources.map((s) => (
-                  <li key={s.href}>
-                    <a href={s.href} target="_blank" rel="noopener noreferrer" style={{ color: '#764ba2', textDecoration: 'underline' }}>{s.label}</a>
+            <section id="what-to-do">
+              <h2 style={h2}>What to do in your account</h2>
+              <ol style={{ ...ul, paddingLeft: '28px' }}>
+                {n.steps.map((s, i) => (
+                  <li key={i} style={{ marginBottom: '16px' }}>
+                    <strong>{s.title}.</strong> <NewsRich parts={s.body} />
                   </li>
                 ))}
               </ol>
             </section>
 
-            {more.length > 0 && (
-              <section style={{ marginTop: '40px' }}>
-                <p style={{ fontSize: '16px', fontWeight: 700, color: '#1e293b', marginBottom: '12px' }}>More news</p>
-                <ul style={{ ...ul, fontSize: '16px' }}>
-                  {more.map((m) => (
-                    <li key={m.slug}><a href={`/news/${m.slug}`} style={{ color: '#764ba2' }}>{m.title}</a></li>
-                  ))}
-                </ul>
-              </section>
-            )}
-            <p style={{ fontSize: '16px', color: '#64748b', marginTop: '24px' }}>
-              <a href="/news" style={{ color: '#764ba2', textDecoration: 'underline' }}>All news</a>
-              {' · '}
-              <span>Guides: </span>
-              <a href="/blog" style={{ color: '#764ba2', textDecoration: 'underline' }}>Kampaio blog</a>
-            </p>
-          </article>
-        </main>
+            <section id="why-it-matters">
+              <h2 style={h2}>Why it matters</h2>
+              {n.take.map((r, i) => (
+                <p key={i} style={p}><NewsRich parts={r} /></p>
+              ))}
+            </section>
+
+            <section id="sources">
+              <p style={{ fontSize: '16px', fontWeight: 700, color: '#1e293b', marginBottom: '8px' }}>Sources:</p>
+              <ol style={{ fontSize: '15px', color: '#64748b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '24px', overflowWrap: 'anywhere' }}>
+                {n.sources.map((s) => (
+                  <li key={s.href}>
+                    {s.label}: <a href={s.href} style={linkStyle} target="_blank" rel="noopener noreferrer">{s.href}</a>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          </div>
+        </div>
+
+        <KeepReading slug={n.slug} category="google-ads" cards={keepReadingCards(n.slug, guideSlugs)} back={{ href: '/news', label: 'All news' }} />
         <Footer compact={true} />
       </div>
     </>

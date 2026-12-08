@@ -28,7 +28,7 @@ export default function ReadingProgress() {
     };
   }, [pathname]);
 
-  if (!pathname || pathname === '/blog' || pathname === '/blog/') return null;
+  if (!pathname || /^\/(blog|news)\/?$/.test(pathname)) return null;
 
   return (
     <div

@@ -43,7 +43,7 @@ export default function NewsHubPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
       <div style={{ minHeight: '100vh', background: 'white' }}>
         <Header />
-        <main>
+        <div>
           <section style={{ maxWidth: '1000px', margin: '0 auto', padding: '120px 24px 24px' }}>
             <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
               Kampaio News
@@ -73,7 +73,7 @@ export default function NewsHubPage() {
               </article>
             ))}
           </section>
-        </main>
+        </div>
         <Footer compact={true} />
       </div>
     </>
