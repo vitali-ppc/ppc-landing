@@ -349,14 +349,14 @@ const TEAM = [
 const TIERS = [
   {
     name: "Free", price: "Free", period: "early access",
-    desc: "For one account you run yourself.",
-    features: ["1 Google Ads account", "14 automatic campaign checks", "Search terms and negatives", "Changes with preview and rollback", "Change log"],
+    desc: "For up to 3 accounts you run yourself.",
+    features: ["Up to 3 Google Ads accounts", "All accounts on one screen", "14 automatic campaign checks", "Search terms and negatives", "Changes with preview and rollback", "Change log"],
     highlight: true, status: "live",
   },
   {
     name: "Pro", price: "", period: "",
     desc: "For freelancers and small agencies.",
-    features: ["Up to 5 Google Ads accounts", "Everything in Free", "All accounts on one screen", "Multi-currency totals"],
+    features: ["Up to 5 Google Ads accounts", "Everything in Free", "Multi-currency totals"],
     highlight: false, status: "next",
   },
 ];
@@ -436,7 +436,7 @@ const Hero: React.FC = () => (
           <div className="kx-wcell is-b6">
             <div className="kx-wlabel">Kampaio</div>
             <div className="kx-wprice">Free</div>
-            <div className="kx-wnote">early access, every account on one screen</div>
+            <div className="kx-wnote">early access, up to 3 accounts on one screen</div>
           </div>
         </div>
       </div>

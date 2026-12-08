@@ -17,7 +17,8 @@ const plans = [
     status: 'Available now',
     description: 'Free during early access. No card.',
     features: [
-      '1 Google Ads account',
+      'Up to 3 Google Ads accounts',
+      'All accounts on one screen',
       'All 14 automatic campaign checks',
       'Search terms report and negatives',
       'Changes with preview and rollback',
@@ -33,7 +34,6 @@ const plans = [
     features: [
       'Everything in Free',
       'Up to 5 Google Ads accounts',
-      'All accounts on one screen',
       'Multi-currency totals',
     ],
     available: false,
@@ -67,7 +67,7 @@ const pricingJsonLd = {
       name: 'Free',
       price: '0',
       priceCurrency: 'USD',
-      description: '1 Google Ads account, all 14 checks, search terms and negatives, changes with preview and rollback, change log. Free during early access.',
+      description: 'Up to 3 Google Ads accounts on one screen, all 14 checks, search terms and negatives, changes with preview and rollback, change log. Free during early access.',
       url: DASHBOARD_URL,
       availability: 'https://schema.org/InStock',
     },
