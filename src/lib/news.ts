@@ -48,6 +48,12 @@ export type NewsItem = {
 const MC_UPV = 'https://support.google.com/merchants/answer/19029296?hl=en';
 const MC_PRICING = 'https://merchants.google.com/mc/reporting/performance/pricing';
 
+const GA_SHOPPING = 'https://support.google.com/google-ads/answer/2454022?hl=en';
+const SEL_ITALY_PMAX = 'https://searchengineland.com/google-clarifies-how-italys-shopping-ads-suspension-will-impact-pmax-503983';
+const GTM_NOTES = 'https://support.google.com/tagmanager/answer/4620708?hl=en';
+const GTM_BUILTIN = 'https://support.google.com/tagmanager/answer/7182738?hl=en';
+const GTM_USER_VARS = 'https://support.google.com/tagmanager/answer/7683362?hl=en#geographic-match';
+
 export const newsItems: NewsItem[] = [
   {
     slug: 'merchant-center-unified-pricing-view',
@@ -131,12 +137,192 @@ export const newsItems: NewsItem[] = [
       { label: 'Google Merchant Center Help: Introducing the Unified Pricing View in Merchant Center, December 7, 2026', href: MC_UPV },
     ],
   },
+  {
+    slug: 'gtm-geographic-variables',
+    title: 'Google Tag Manager adds visitor country and region variables',
+    seoTitle: 'GTM Visitor Country, Region and Geographic Match',
+    dek: 'Web containers get built-in Visitor Country and Visitor Region variables and a new Geographic Match variable. Test them against your current geo setup before you switch.',
+    date: '2026-12-08',
+    product: 'Google Tag Manager',
+    lead: [
+      'Google Tag Manager web containers can now read the visitor\'s location without custom code, according to the ',
+      { label: 'Google Tag Manager release notes for December 8, 2026', href: GTM_NOTES },
+      '. The release adds two built-in variables, Visitor Country and Visitor Region, and a new user-defined variable, Geographic Match. If you fire tags differently by country today with a third-party geo script or your own code, this is a cleaner way to do it.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'The new variables are documented in the ',
+          { label: 'built-in variables help page', href: GTM_BUILTIN },
+          ' and the ',
+          { label: 'user-defined variables help page', href: GTM_USER_VARS },
+          '. The release note names web containers only; it does not mention server containers.',
+        ],
+        [
+          'In practice this covers the most common country rules: firing a market-specific conversion tag only for its own country, sending a different pixel per market, or using a stricter tag setup for visitors in Europe. Until now each of these needed a lookup table fed by an outside geo service or custom code on the site.',
+        ],
+      ],
+      bullets: [
+        ['Visitor Country: a built-in variable under Utilities that returns the ISO 3166-1 alpha-2 country code, such as US or DE.'],
+        ['Visitor Region: a built-in variable that returns the ISO 3166-2 region code, such as US-CA.'],
+        ['Geographic Match: a user-defined variable that returns true or false, based on whether the visitor is in the countries, regions or ready groups you pick, such as Geographic region - Europe.'],
+        ['All of them work in tags, triggers, lookup tables, RegEx tables and custom JavaScript variables.'],
+      ],
+    },
+    who: [
+      ['Sites on Google Tag Manager that fire tags by market, for example a different pixel or conversion setup per country.'],
+      ['Teams that run separate consent or tag rules for visitors in Europe.'],
+      ['Anyone paying for or maintaining a third-party geo lookup only to feed tag triggers.'],
+    ],
+    steps: [
+      {
+        title: 'Turn on the built-in variables',
+        body: [
+          'In your web container open Variables, then Configure in the built-in section, and tick Visitor Country and Visitor Region under Utilities.',
+        ],
+      },
+      {
+        title: 'Create a Geographic Match variable',
+        body: [
+          'Under User-Defined Variables click New, pick Geographic Match and select the countries, regions or group you need, for example Europe.',
+        ],
+      },
+      {
+        title: 'Compare with your current setup in Preview',
+        body: [
+          'Open Preview and check that the new variables give the same answer as your existing geo script on the same visits. Switch a trigger only when they match.',
+        ],
+      },
+      {
+        title: 'Keep consent logic where it is',
+        body: [
+          'A location variable helps choose which tags fire. It does not replace your consent setup, so leave consent mode and your banner rules as they are.',
+        ],
+      },
+    ],
+    screenshot: {
+      src: '/news/gtm-geographic-variables/google-help-gtm-release-notes.png',
+      alt: 'Google Tag Manager release notes, December 8, 2026: Geographic variables for web containers, describing Visitor Country, Visitor Region and Geographic Match',
+      caption: 'Screenshot: Google Tag Manager Help, release notes, December 8, 2026, cropped to the December 8 entry.',
+      width: 740,
+      height: 490,
+    },
+    take: [
+      [
+        'Fewer moving parts means fewer silent tracking gaps. A third-party geo script is one more request that can fail or slow the page, and when it fails, country rules fire wrong and conversions go missing without an error anywhere.',
+      ],
+      [
+        'Do not switch blindly. Location data can differ between providers near borders and on VPNs, so check the new variables against your current setup first. If tracking already looks off, our ',
+        { label: 'conversion tracking troubleshooting guide', href: '/blog/google-ads-conversion-tracking-not-working' },
+        ' walks through the usual causes, and the ',
+        { label: 'attribution models guide', href: '/blog/google-ads-attribution-models-guide' },
+        ' explains why clean data matters for bidding.',
+      ],
+    ],
+    sources: [
+      { label: 'Google Tag Manager Help: Release notes, December 8, 2026', href: GTM_NOTES },
+      { label: 'Google Tag Manager Help: Built-in variables for web containers', href: GTM_BUILTIN },
+      { label: 'Google Tag Manager Help: User-defined variable types, Geographic Match', href: GTM_USER_VARS },
+    ],
+  },
+  {
+    slug: 'italy-shopping-ads-pause-performance-max',
+    title: 'Shopping ads in Italy stop on December 16, and feed-only PMax loses most',
+    seoTitle: 'Italy Shopping Ads Pause: What Happens to PMax',
+    dek: 'Google has no restart date for Shopping ads in Italy. Feed-only Performance Max campaigns lose the most reach, so add assets and a Search backup before the pause.',
+    date: '2026-12-08',
+    product: 'Google Ads',
+    lead: [
+      'Google will temporarily remove Shopping ads in Italy by the morning of Wednesday, December 16, 2026, local time, according to a notice on the ',
+      { label: 'About Shopping ads page in Google Ads Help', href: GA_SHOPPING },
+      '. The pause covers Merchant Shopping ads, Comparison Shopping Service (CSS) Shopping ads and local inventory ads on Google Search, Google Image Search and Google Lens. On December 8, Google Ads Liaison Ginny Marvin explained what this does to Performance Max, and the answer depends on how your campaigns are built.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'Google says the removal is a response to an application for an interim injunction on Shopping ads. Free listings on Google Search keep running, and Shopping ads that target other European and global markets are not affected. There is no restart date. Asked about rumours of a January 2 return, Ginny Marvin said Google has not announced a date and expects to launch a new iteration of Shopping ads in the EEA, including Italy, in January 2027 (',
+          { label: 'Search Engine Land, December 8, 2026', href: SEL_ITALY_PMAX },
+          ').',
+        ],
+        ['For Performance Max, Google drew a line between two kinds of campaigns:'],
+      ],
+      bullets: [
+        ['Feed-only campaigns, without your own text, image or video assets, will not be able to serve Search text ads or ads on YouTube and Discover.'],
+        ['Campaigns with full assets will move eligible spend to Search text ads, YouTube, Discover, Gmail and Display. Google warns that CPC and ROAS will recalibrate for a while.'],
+      ],
+    },
+    who: [
+      ['Stores that sell to Italy with Standard Shopping or Performance Max on a Merchant Center feed.'],
+      ['Feed-only Performance Max campaigns targeting Italy: they are the most exposed.'],
+      ['CSS partners and retailers with local inventory ads in Italy.'],
+    ],
+    steps: [
+      {
+        title: 'Find what targets Italy',
+        body: [
+          'List every Shopping and Performance Max campaign with Italy in its locations, and note how much revenue in Italy comes from Shopping placements.',
+        ],
+      },
+      {
+        title: 'Add assets to Performance Max before December 16',
+        body: [
+          'Give each asset group approved headlines, descriptions, images and a video. Without them a feed-only campaign has almost nowhere left to serve in Italy.',
+        ],
+      },
+      {
+        title: 'Start a Search text campaign as a backup',
+        body: [
+          'Google recommends companion Search text campaigns to keep coverage, with URL exclusions where Performance Max should not send traffic.',
+        ],
+      },
+      {
+        title: 'Loosen targets and watch daily',
+        body: [
+          'Expect CPC and ROAS to move while delivery shifts. Review budgets and ROAS targets for Italy every day in the first week after December 16.',
+        ],
+      },
+      {
+        title: 'Keep the feed clean',
+        body: [
+          'Free listings still show in Italy, and the feed still powers YouTube and Display ads, so keep Merchant Center products approved.',
+        ],
+      },
+    ],
+    screenshot: {
+      src: '/news/italy-shopping-ads-pause-performance-max/google-help-shopping-ads-italy.png',
+      alt: 'Google Ads Help page "About Shopping ads" with a notice that Merchant Shopping ads, CSS Shopping ads and local inventory ads in Italy are temporarily removed by the morning of 16 December 2026',
+      caption: 'Screenshot: Google Ads Help, About Shopping ads, December 8, 2026, cropped to the title and the Italy notice.',
+      width: 800,
+      height: 276,
+    },
+    take: [
+      [
+        'The timing is the problem: nine days before Christmas, with no confirmed end. A feed-only Performance Max campaign was the easiest way to run products in Italy, and it is exactly the setup that loses most reach. Adding assets is a few hours of work; finding out on December 17 that spend stopped is a lost week.',
+      ],
+      [
+        'Do not plan around a January restart. Plan around what serves today: text ads, video and Display, with the feed kept healthy for when the new EEA format arrives. If Performance Max is already shaky, start with our ',
+        { label: 'Performance Max optimization guide', href: '/blog/performance-max-optimization' },
+        ' and the ',
+        { label: 'Google Shopping optimization checklist', href: '/blog/google-shopping-optimization' },
+        '.',
+      ],
+    ],
+    sources: [
+      { label: 'Google Ads Help: About Shopping ads (Italy notice), December 2026', href: GA_SHOPPING },
+      { label: 'Search Engine Land: Google clarifies how Italy\'s Shopping ads suspension will impact PMax, December 8, 2026', href: SEL_ITALY_PMAX },
+    ],
+  },
 ];
 
 export const newsBySlug = (slug: string) => newsItems.find((n) => n.slug === slug);
 
 /** Newest first. */
-export const newsSorted = () => [...newsItems].sort((a, b) => b.date.localeCompare(a.date));
+// Same date: the entry added later comes first.
+export const newsSorted = () =>
+  newsItems
+    .map((n, i) => ({ n, i }))
+    .sort((a, b) => b.n.date.localeCompare(a.n.date) || b.i - a.i)
+    .map((x) => x.n);
 
 export const richText = (r: Rich) => r.map((p) => (typeof p === 'string' ? p : p.label)).join('');
 
