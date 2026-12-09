@@ -7493,3 +7493,9 @@ a.kx-btn-primary, button.kx-btn-primary{ color:#FFFFFF !important; }
   .next-header .header__left > a{ margin-right:16px !important; }
   .next-header .header__nav{ margin-left:auto !important; margin-right:auto !important; }
 }
+/* 09.12: menu hover like the homepage: teal text with a thin teal underline, no white box */
+.next-header .header__nav > a,
+.next-header .industries-link{ text-decoration:underline !important; text-decoration-thickness:2px !important; text-underline-offset:6px !important; text-decoration-color:transparent !important; transition:color .15s, text-decoration-color .15s !important; }
+.next-header .header__nav > a:hover,
+.next-header .header__nav > a:focus-visible,
+.next-header .industries-link:hover{ color:var(--kp-accent) !important; text-decoration-color:var(--kp-accent) !important; background:none !important; }

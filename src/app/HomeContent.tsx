@@ -120,9 +120,12 @@ const STYLES = `
 .kx-dot{ width:10px; height:10px; border-radius:99px; background:var(--accent);
   box-shadow:0 0 12px var(--accent); }
 .kx-navlinks{ display:flex; align-items:center; gap:6px; }
+/* 09.12: hover was a white box on a near-white bar (read as a glitch); now teal text
+   with a thin teal underline, same on every page */
 .kx-navlink{ padding:8px 12px; border-radius:8px; font-size:14px; color:var(--muted);
-  text-decoration:none; transition:color .15s,background .15s; }
-.kx-navlink:hover{ color:var(--text); background:var(--surface); }
+  text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:6px;
+  text-decoration-color:transparent; transition:color .15s,text-decoration-color .15s; }
+.kx-navlink:hover, .kx-navlink:focus-visible{ color:var(--accent); text-decoration-color:var(--accent); }
 .kx-bar-cta{ display:flex; align-items:center; gap:8px; }
 
 /* buttons */
