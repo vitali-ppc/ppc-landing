@@ -235,7 +235,7 @@ export default function ArticleContent() {
         </div>
 
         {/* Article Header */}
-        <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
+        <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 20px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             <div
               style={{

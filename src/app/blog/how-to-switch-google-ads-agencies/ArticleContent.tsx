@@ -162,9 +162,9 @@ export default function ArticleContent() {
           <Breadcrumbs />
           <ArticleHero slug="how-to-switch-google-ads-agencies" />
         </div>
-        <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
+        <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 20px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', color: 'white', padding: '8px 16px', borderRadius: '20px', fontSize: '14px', fontWeight: 600, marginBottom: '20px' }}>
+            <div style={{ display: 'inline-block', background: '#ECF5F6', color: '#075E6A', padding: '4px 10px', borderRadius: '6px', fontFamily: 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace', fontSize: '12px', letterSpacing: '.04em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '20px' }}>
               PPC · Account Ownership · Switching
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: 1.2 }}>
@@ -173,7 +173,7 @@ export default function ArticleContent() {
             <p style={{ fontSize: '20px', color: '#64748b', marginBottom: '32px', lineHeight: 1.6, fontWeight: 500 }}>
               The Google Ads account belongs to you, the advertiser, not the agency, as long as it was set up correctly. Switching is a logistics problem, not a legal fight. Run the pre-switch checklist, transfer access and billing in order, and it wraps up in days.
             </p>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '0px', paddingBottom: '28px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                 <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 600, fontSize: '16px' }}>
                   VC

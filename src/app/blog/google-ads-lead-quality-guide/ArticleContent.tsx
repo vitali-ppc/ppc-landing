@@ -192,7 +192,7 @@ export default function ArticleContent() {
           <ArticleHero slug="google-ads-lead-quality-guide" />
         </div>
         {/* Article Header */}
-        <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 60px' }}>
+        <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 20px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             {/* Category Badge */}
             <div

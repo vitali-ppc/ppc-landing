@@ -7479,3 +7479,7 @@ html {
   .mobile-menu, .mobile-menu-overlay{ display:block !important; }
   .mobile-menu-close{ display:flex !important; }
 }
+/* 09.12: homepage footer inherited the old dark global footer (#18191a) with dark text on it; light like the rest of the site */
+footer.kx-foot{ background:#F6F8FB !important; color:#5B6979 !important; }
+/* 09.12: the close X in the menu was drawn white on the white button (looked like an empty square) */
+.mobile-menu-close, .mobile-menu-close svg, .mobile-menu-close svg line{ color:#0D1320 !important; stroke:#0D1320 !important; }
