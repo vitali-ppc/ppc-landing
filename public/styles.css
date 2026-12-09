@@ -7485,3 +7485,11 @@ footer.kx-foot{ background:#F6F8FB !important; color:#5B6979 !important; }
 .mobile-menu-close, .mobile-menu-close svg, .mobile-menu-close svg line{ color:#0D1320 !important; stroke:#0D1320 !important; }
 /* 09.12: homepage teal buttons showed near-black text (#0D1320); white like the rest of the site */
 a.kx-btn-primary, button.kx-btn-primary{ color:#FFFFFF !important; }
+/* 09.12: menu sat right next to the logo; on the homepage it sits in the middle between
+   the logo and the buttons, and logo and buttons line up with the homepage (1140px). */
+@media (min-width: 1024px){
+  .next-header .header__content{ max-width:1140px !important; }
+  .next-header .header__left{ flex:1 1 auto; min-width:0; gap:0 !important; }
+  .next-header .header__left > a{ margin-right:16px !important; }
+  .next-header .header__nav{ margin-left:auto !important; margin-right:auto !important; }
+}

@@ -127,14 +127,41 @@ function Motif({ kind }: { kind: ReturnType<typeof pickMotif> }) {
   );
 }
 
-// Lead-segment accent: colour the part before a colon, else the first 2 words.
-function splitTitle(title: string): { lead: string; rest: string } {
-  const colon = title.indexOf(':');
-  if (colon > 0 && colon < title.length - 1) {
-    return { lead: title.slice(0, colon), rest: title.slice(colon) };
+// Shorten at a word boundary, never mid-word ("and w..." on a cover reads as a bug).
+function clip(text: string, max: number): string {
+  const t = text.replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max - 1);
+  const sp = cut.lastIndexOf(' ');
+  return (sp > max * 0.6 ? cut.slice(0, sp) : cut).replace(/[\s,;:.\-\u2013\u2014]+$/, '') + '…';
+}
+
+// Lead-segment accent: colour the part up to the first ":" or "?" inside the title
+// (the mark stays with it), else the first 2 words.
+// 09.12.2026: the title is laid out word by word. Before, lead and rest were two
+// flex items, so the whole rest wrapped as one block and the second line began
+// with ": How to ...". One item per word means the renderer breaks only between
+// words, so punctuation always stays on the word it belongs to, for any title.
+// "?" counts as a cut too: "Is Google Ads Certification Worth It?" is one phrase,
+// and colouring only "Is Google" split "Google Ads" in two.
+export function titleWords(title: string): { word: string; accent: boolean }[] {
+  const t = title.replace(/\s+/g, ' ').trim();
+  const marks = [t.indexOf(':'), t.indexOf('?')].filter((i) => i > 0 && i < t.length - 1);
+  const at = marks.length ? Math.min(...marks) : -1;
+  let lead: string;
+  let rest: string;
+  if (at > 0) {
+    lead = t.slice(0, at + 1);
+    rest = t.slice(at + 1);
+  } else {
+    const w = t.split(' ');
+    lead = w.slice(0, 2).join(' ');
+    rest = w.slice(2).join(' ');
   }
-  const words = title.split(' ');
-  return { lead: words.slice(0, 2).join(' '), rest: words.length > 2 ? ' ' + words.slice(2).join(' ') : '' };
+  const out: { word: string; accent: boolean }[] = [];
+  for (const word of lead.split(' ').filter(Boolean)) out.push({ word, accent: true });
+  for (const word of rest.split(' ').filter(Boolean)) out.push({ word, accent: false });
+  return out;
 }
 
 export function articleOgImage(slug: string) {
@@ -154,8 +181,9 @@ export function articleOgImageFrom(o: { title: string; subtitle: string; categor
   const category = o.category;
   const chip = o.chip ?? CATEGORY_LABEL[category] ?? 'Kampaio';
   const readTime = o.readTime.replace(' read', '');
-  const { lead, rest } = splitTitle(title);
+  const words = titleWords(title);
   const size = title.length < 40 ? 56 : title.length < 70 ? 48 : 42;
+  const gap = Math.round(size * 0.26);
 
   return new ImageResponse(
     (
@@ -199,13 +227,14 @@ export function articleOgImageFrom(o: { title: string; subtitle: string; categor
 
         {/* middle: title + subtitle (left, safe-zone) and motif (right band) */}
         <div style={{ display: 'flex', flexDirection: 'column', maxWidth: 690 }}>
-          <div style={{ display: 'flex', flexWrap: 'wrap', fontSize: size, fontWeight: 800, lineHeight: 1.1, letterSpacing: '-0.02em' }}>
-            <span style={{ color: ACCENT }}>{lead}</span>
-            <span style={{ color: TEXT }}>{rest}</span>
+          <div style={{ display: 'flex', flexWrap: 'wrap', columnGap: gap, fontSize: size, fontWeight: 800, lineHeight: 1.1, letterSpacing: '-0.02em' }}>
+            {words.map((w, i) => (
+              <span key={i} style={{ color: w.accent ? ACCENT : TEXT }}>{w.word}</span>
+            ))}
           </div>
           {subtitle && (
             <div style={{ display: 'flex', marginTop: 20, maxWidth: 660, fontSize: 24, fontWeight: 500, lineHeight: 1.35, color: MUTED }}>
-              {subtitle.length > 130 ? subtitle.slice(0, 127) + '...' : subtitle}
+              {clip(subtitle, 130)}
             </div>
           )}
         </div>
