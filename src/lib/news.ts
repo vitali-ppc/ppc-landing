@@ -60,6 +60,10 @@ const GTM_USER_VARS = 'https://support.google.com/tagmanager/answer/7683362?hl=e
 const GA_AI_BRIEF = 'https://support.google.com/google-ads/answer/17092784?hl=en';
 const GA_TEXT_GUIDELINES = 'https://support.google.com/google-ads/answer/16489313?hl=en';
 const PPCT_AI_BRIEF = 'https://ppctimes.com/news/google-ads-ai-brief-text-guidelines-upgrade';
+const GSC_ANOMALIES = 'https://support.google.com/webmasters/answer/6211453?hl=en';
+const GSC_BRAND_FILTER = 'https://support.google.com/webmasters/answer/17010961?hl=en';
+const GSC_DIMENSIONS = 'https://support.google.com/webmasters/answer/17011259?hl=en';
+const SER_GSC_BRAND = 'https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html';
 
 export const newsItems: NewsItem[] = [
   {
@@ -432,6 +436,102 @@ export const newsItems: NewsItem[] = [
       { label: 'Google Ads Help: About AI Brief in Google Ads (beta), upgrading from text guidelines', href: GA_AI_BRIEF },
       { label: 'Google Ads Help: Use text guidelines with Performance Max and Search campaigns (beta)', href: GA_TEXT_GUIDELINES },
       { label: 'The PPC Times: Google Ads AI Brief text guidelines upgrade, December 8, 2026', href: PPCT_AI_BRIEF },
+    ],
+  },
+  {
+    slug: 'search-console-branded-queries-reclassified',
+    title: 'Search Console now counts fewer queries as branded from December 5',
+    seoTitle: 'Search Console Branded Queries Drop After Dec 5',
+    dek: 'Google tightened how Search Console classifies branded queries. Brand clicks and impressions can fall in your reports from December 5 while real Search traffic stays the same.',
+    date: '2026-12-09',
+    product: 'Search Console',
+    lead: [
+      'Search Console may show fewer clicks and impressions under the branded queries filter starting December 5, 2026, according to ',
+      { label: "Google's Search Console data anomalies page", href: GSC_ANOMALIES },
+      '. Google says the cause is more precise branded query classification. Search itself is not affected, only how the report labels queries.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'The branded and non-branded filter in the Performance report splits your search traffic into two groups. Google defines branded queries as searches that include your brand name, your domain, or a brand-specific product or service, including common misspellings and variations. Non-branded queries are everything else.',
+        ],
+        [
+          'Google added an entry dated December 5 to its list of known data anomalies. The note says the change is internal to Search Console. Queries that the old model counted as branded can now land in the non-branded group, so branded totals can drop and non-branded totals can rise without any change in rankings or real visits.',
+        ],
+        [
+          'Google already warns on its ',
+          { label: 'dimensions help page', href: GSC_DIMENSIONS },
+          ' that some queries may be identified incorrectly as branded or non-branded, and that the labels are for information only and do not affect ranking. The December 5 update is a correction to that model.',
+        ],
+      ],
+      bullets: [
+        ['Where: Performance report for Search results, Query filter, Branded or Non-branded.'],
+        ['When: data from December 5, 2026 onwards.'],
+        ['What moves: clicks and impressions in the branded view can go down.'],
+        ['What does not move: rankings, real traffic and data in the unfiltered report.'],
+      ],
+    },
+    who: [
+      ['Advertisers who compare brand search ads in Google Ads with organic brand clicks in Search Console.'],
+      ['Agencies that send clients monthly brand versus non-brand reports, or pull the filter into Looker Studio.'],
+      ['SEO and paid teams who treat non-branded growth as a sign of new audience reach.'],
+    ],
+    steps: [
+      {
+        title: 'Mark December 5 in every brand report',
+        body: [
+          'Add an annotation to dashboards and client decks that use the branded filter. A drop in early December can be the new classification, not lost brand demand.',
+        ],
+      },
+      {
+        title: 'Check the filter in Search Console',
+        body: [
+          'Open Performance, click the filter bar, choose Query and pick Branded, as described in ',
+          { label: "Google's guide to the branded filter", href: GSC_BRAND_FILTER },
+          '. Compare the weeks before and after December 5 with the unfiltered total next to it.',
+        ],
+      },
+      {
+        title: 'Compare like with like',
+        body: [
+          'Compare weeks after December 5 with each other, not with November. For year-over-year views, add a note that the split changed mid-period.',
+        ],
+      },
+      {
+        title: 'Recheck brand ads decisions',
+        body: [
+          'If you judge brand campaign value by how organic brand clicks react when ads pause, rerun that check on post-December 5 data before you cut or raise brand budgets.',
+        ],
+      },
+    ],
+    screenshot: {
+      src: '/news/search-console-branded-queries-reclassified/google-help-branded-queries.png',
+      alt: 'Google Search Console Help page "Data anomalies in Search Console", Performance reports section, entry dated December 5, 2026 about precision improvements in branded query classification',
+      caption: 'Screenshot: Google Search Console Help, Data anomalies in Search Console, December 9, 2026, cropped to the December 5 entry.',
+      width: 770,
+      height: 560,
+    },
+    take: [
+      [
+        'Search Console changed a label, not your traffic. The risk is a wrong budget call: someone sees organic brand clicks fall in December, decides brand demand is shrinking and moves money, or claims brand ads now carry more of the load. Both conclusions read a reporting change as a market change.',
+      ],
+      [
+        'Brand versus non-brand splits feed decisions on brand bidding and incrementality, so a quiet shift in the split deserves a note in every report. For testing whether brand ads add real value, see our ',
+        { label: 'incrementality testing guide for Google Ads', href: '/blog/incrementality-testing-google-ads' },
+        ', and for reports that leadership actually reads, ',
+        { label: 'what CEOs want from Google Ads reports', href: '/blog/what-ceos-want-google-ads-reports' },
+        '.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard flags spend spikes, lost conversions and campaigns with CPA above target across all your accounts, so you can tell a real brand campaign problem from a reporting change. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    sources: [
+      { label: 'Google Search Console Help: Data anomalies in Search Console, December 5, 2026 entry', href: GSC_ANOMALIES },
+      { label: 'Google Search Console Help: Performance report, measuring brand awareness', href: GSC_BRAND_FILTER },
+      { label: 'Search Engine Roundtable: Google Search Console improvements in branded query classification', href: SER_GSC_BRAND },
     ],
   },
 ];
