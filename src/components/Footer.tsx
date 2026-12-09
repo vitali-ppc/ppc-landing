@@ -41,7 +41,7 @@ export default function Footer(_props: FooterProps) {
           <a href="/privacy-policy" style={link}>Privacy</a>
           <a href="/terms-of-service" style={link}>Terms</a>
         </nav>
-        <div style={{ width: '100%', fontSize: '12px', color: '#8A96A6' }}>
+        <div style={{ width: '100%', fontSize: '12px', color: '#5B6979' }}>
           © Kampaio, {currentYear} · vitalii@kampaio.com
         </div>
       </div>
