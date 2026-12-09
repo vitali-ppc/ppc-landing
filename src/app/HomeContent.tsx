@@ -385,8 +385,9 @@ const TopBar: React.FC = () => (
     <div className="kx-bar-in">
       <a href="/" className="kx-logo"><span className="kx-dot" aria-hidden />kampaio</a>
       <nav className="kx-navlinks" aria-label="Primary">
-        <a className="kx-navlink" href="/pricing">Pricing</a>
         <a className="kx-navlink" href="/blog">Blog</a>
+        <a className="kx-navlink" href="/news">News</a>
+        <a className="kx-navlink" href="/pricing">Pricing</a>
       </nav>
       <div className="kx-bar-cta">
         <a className="kx-btn kx-btn-ghost kx-btn-sm" href="https://dashboard.kampaio.com/">Sign in</a>
