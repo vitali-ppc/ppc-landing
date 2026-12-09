@@ -282,7 +282,7 @@ const STYLES = `
 
 /* cta + footer + form */
 .kx-cta{ background:radial-gradient(800px 300px at 50% 0%,rgba(10,124,140,.08),transparent 60%),
-  linear-gradient(180deg,var(--bg),#EEF2F8); }
+  linear-gradient(180deg,#FFFFFF,#EEF2F8); }
 .kx-form{ display:flex; gap:10px; max-width:480px; flex-wrap:wrap; }
 .kx-input{ flex:1; min-width:230px; padding:14px 16px; font-size:15px; background:var(--surface-2);
   border:1px solid var(--border); border-radius:10px; color:var(--text); outline:none;
@@ -553,7 +553,7 @@ const Pricing: React.FC = () => (
 );
 
 const FAQ: React.FC = () => (
-  <section className="kx-sec alt" id="faq">
+  <section className="kx-sec" id="faq">
     <div className="kx-sec-in" style={{ maxWidth: 760 }}>
       <h2 className="kx-h2">Common questions</h2>
       <p className="kx-sec-sub">Real answers on control, safety, and what the dashboard does.</p>
