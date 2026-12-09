@@ -7499,3 +7499,9 @@ a.kx-btn-primary, button.kx-btn-primary{ color:#FFFFFF !important; }
 .next-header .header__nav > a:hover,
 .next-header .header__nav > a:focus-visible,
 .next-header .industries-link:hover{ color:var(--kp-accent) !important; text-decoration-color:var(--kp-accent) !important; background:none !important; }
+/* 09.12: ".header__nav a:hover" (more specific) still gave Industries the white box and dark text */
+.next-header .header__nav a.industries-link:hover,
+.next-header .header__nav a.industries-link:focus-visible{ color:var(--kp-accent) !important; text-decoration-color:var(--kp-accent) !important; background:none !important; }
+/* 09.12: footer links hover like the menu: teal text with a thin teal underline */
+.kp-foot-link{ text-decoration:underline !important; text-decoration-thickness:2px; text-underline-offset:5px; text-decoration-color:transparent !important; transition:color .15s, text-decoration-color .15s; }
+.kp-foot-link:hover, .kp-foot-link:focus-visible{ color:#0A7C8C !important; text-decoration-color:#0A7C8C !important; }

@@ -35,11 +35,11 @@ export default function Footer(_props: FooterProps) {
           kampaio · Google Ads dashboard
         </div>
         <nav aria-label="Footer" style={{ display: 'flex', flexWrap: 'wrap', gap: '20px' }}>
-          <a href="https://dashboard.kampaio.com/" style={link}>Dashboard</a>
-          <a href="/blog" style={link}>Blog</a>
-          <a href="/news" style={link}>News</a>
-          <a href="/privacy-policy" style={link}>Privacy</a>
-          <a href="/terms-of-service" style={link}>Terms</a>
+          <a href="https://dashboard.kampaio.com/" className="kp-foot-link" style={link}>Dashboard</a>
+          <a href="/blog" className="kp-foot-link" style={link}>Blog</a>
+          <a href="/news" className="kp-foot-link" style={link}>News</a>
+          <a href="/privacy-policy" className="kp-foot-link" style={link}>Privacy</a>
+          <a href="/terms-of-service" className="kp-foot-link" style={link}>Terms</a>
         </nav>
         <div style={{ width: '100%', fontSize: '12px', color: '#5B6979' }}>
           © Kampaio, {currentYear} · vitalii@kampaio.com
