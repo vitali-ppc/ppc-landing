@@ -411,7 +411,6 @@ const Hero: React.FC = () => (
         </p>
         <div className="kx-cta-row">
           <a className="kx-btn kx-btn-primary" href="https://dashboard.kampaio.com/">Start free &rarr;</a>
-          <a className="kx-btn kx-btn-ghost" href="https://dashboard.kampaio.com/">Open the dashboard</a>
         </div>
 
         {/* Four facts, each one checkable on the product itself. No customer
