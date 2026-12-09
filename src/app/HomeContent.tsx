@@ -213,7 +213,7 @@ const STYLES = `
 .kx-sec{ padding:84px 24px; }
 .kx-sec-in{ max-width:1140px; margin:0 auto; }
 .kx-sec.alt{ background:var(--surface); }
-.kx-h2{ font-size:clamp(28px,4vw,40px); font-weight:800; letter-spacing:-.02em; margin:0 0 12px; }
+.kx-h2{ font-size:clamp(28px,4vw,40px); font-weight:800; letter-spacing:-.02em; line-height:1.15; margin:0 0 12px; }
 .kx-sec-sub{ color:var(--muted); font-size:16px; margin:0 0 44px; max-width:620px; }
 
 /* bento / steps */
@@ -262,6 +262,8 @@ const STYLES = `
 .kx-agent .de{ color:var(--muted-2); font-size:13px; line-height:1.5; }
 
 /* pricing */
+/* 09.12: heading and subline share the cards' width, so "Pricing" starts where the first card starts */
+.kx-price-in{ max-width:780px; }
 .kx-tiers{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; align-items:start; }
 .kx-tier{ background:var(--surface); border:1px solid var(--border-soft); border-radius:18px;
   padding:30px; position:relative; transition:transform .15s,border-color .15s; }
@@ -272,7 +274,7 @@ const STYLES = `
   font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; white-space:nowrap; }
 .kx-tier h3{ font-size:17px; font-weight:700; margin:0 0 8px; }
 .kx-price{ font-family:var(--mono); font-size:42px; font-weight:800; }
-.kx-per{ color:var(--muted); font-size:15px; font-family:var(--mono); }
+.kx-per{ color:var(--muted); font-size:15px; font-family:var(--mono); margin-left:8px; }
 .kx-tier .td{ color:var(--muted); font-size:14px; margin:8px 0 22px; min-height:40px; }
 .kx-tier ul{ list-style:none; padding:0; margin:0 0 26px; }
 .kx-tier li{ color:var(--muted-2); font-size:14px; margin-bottom:10px; padding-left:24px; position:relative; }
@@ -309,6 +311,7 @@ const STYLES = `
   .kx-hero-in > .kx-feed{ margin-top:0; }
   .kx-bento{ grid-template-columns:1fr 1fr; }
   .kx-tiers, .kx-tiers.two{ grid-template-columns:1fr; max-width:460px; margin:0 auto; }
+  .kx-price-in{ max-width:460px; }
 }
 /* phone */
 @media (max-width:640px){
@@ -352,7 +355,7 @@ const TEAM = [
 
 const TIERS = [
   {
-    name: "Free", price: "Free", period: "early access",
+    name: "Free", price: "$0", period: "during early access",
     desc: "For up to 3 accounts you run yourself.",
     features: ["Up to 3 Google Ads accounts", "All accounts on one screen", "14 automatic campaign checks", "Search terms and negatives", "Changes with preview and rollback", "Change log"],
     highlight: true, status: "live",
@@ -521,7 +524,7 @@ const MeetTheTeam: React.FC = () => (
 
 const Pricing: React.FC = () => (
   <section className="kx-sec alt" id="pricing">
-    <div className="kx-sec-in">
+    <div className="kx-sec-in kx-price-in">
       <h2 className="kx-h2">Pricing</h2>
       <p className="kx-sec-sub">Free during early access. Billing is not open yet, so there is nothing to cancel.</p>
       <div className="kx-tiers two">
