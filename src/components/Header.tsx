@@ -179,9 +179,6 @@ export default function Header({ variant = 'full' }: HeaderProps) {
                   </a>
                 </div>
               </div>
-              <a href="/replace-google-ads-agency">Agency alternative</a>
-              <a href="/fix-google-ads-account">Fix my account</a>
-              <a href="/ai-google-ads-management">AI management</a>
               <a href="/blog">Blog</a>
               <a href="/news">News</a>
               <a href="/pricing">Pricing</a>
@@ -261,9 +258,6 @@ export default function Header({ variant = 'full' }: HeaderProps) {
                </ul>
              </div>
            </li>
-           <li><a href="/replace-google-ads-agency">Agency alternative</a></li>
-           <li><a href="/fix-google-ads-account">Fix my account</a></li>
-           <li><a href="/ai-google-ads-management">AI management</a></li>
            <li><a href="/blog">Blog</a></li>
            <li><a href="/news">News</a></li>
            <li><a href="/pricing">Pricing</a></li>

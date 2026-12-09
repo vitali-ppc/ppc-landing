@@ -7468,8 +7468,8 @@ html {
   .next-header .header__content{ flex:1 1 auto; min-width:0; padding-left:0 !important; padding-right:0 !important; min-height:0 !important; height:auto !important; }
   .next-header .burger{ flex:none; margin-left:12px; }
 }
-/* 09.12: the one-row desktop nav needs ~1400px; below that use the burger menu instead of pushing Start free off screen */
-@media (min-width: 769px) and (max-width: 1399px){
+/* 09.12: the one-row desktop nav (Industries, Blog, News, Pricing) needs ~1000px; below that use the burger menu instead of pushing Start free off screen */
+@media (min-width: 769px) and (max-width: 1023px){
   .next-header .header__nav{ display:none !important; }
   .next-header{ display:flex !important; align-items:center !important; justify-content:space-between !important; }
   .next-header .header__content{ flex:1 1 auto; min-width:0; flex-direction:row !important; flex-wrap:nowrap !important; justify-content:space-between !important; align-items:center !important; text-align:left !important; }
