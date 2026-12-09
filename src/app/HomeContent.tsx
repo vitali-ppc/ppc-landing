@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import SiteFooter from "../components/Footer";
 
 /* FAQ content, one source for both the visible section and the FAQPage schema */
 const FAQ_ITEMS: { q: string; a: string }[] = [
@@ -589,19 +590,8 @@ const CTA: React.FC = () => (
   </section>
 );
 
-const Footer: React.FC = () => (
-  <footer className="kx-foot">
-    <div className="kx-foot-in">
-      <div className="kx-logo" style={{ fontSize: 15 }}><span className="kx-dot" aria-hidden />kampaio · Google Ads dashboard</div>
-      <div className="kx-foot-links">
-        <a href="https://dashboard.kampaio.com/">Dashboard</a>
-        <a href="/blog">Blog</a>
-        <a href="/privacy-policy">Privacy</a>
-        <a href="/terms-of-service">Terms</a>
-      </div>
-    </div>
-  </footer>
-);
+// 09.12: same footer as every other page (owner: one footer, with News and the copyright line).
+const Footer: React.FC = () => <SiteFooter />;
 
 export default function HomeContent() {
   return (

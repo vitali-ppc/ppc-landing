@@ -7483,3 +7483,5 @@ html {
 footer.kx-foot{ background:#F6F8FB !important; color:#5B6979 !important; }
 /* 09.12: the close X in the menu was drawn white on the white button (looked like an empty square) */
 .mobile-menu-close, .mobile-menu-close svg, .mobile-menu-close svg line{ color:#0D1320 !important; stroke:#0D1320 !important; }
+/* 09.12: homepage teal buttons showed near-black text (#0D1320); white like the rest of the site */
+a.kx-btn-primary, button.kx-btn-primary{ color:#FFFFFF !important; }
