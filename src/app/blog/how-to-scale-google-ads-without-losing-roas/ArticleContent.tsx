@@ -36,7 +36,7 @@ export default function ArticleContent() {
       },
     },
     "datePublished": "2026-06-03T00:00:00.000Z",
-    "dateModified": "2026-06-03T00:00:00.000Z",
+    "dateModified": "2026-12-10T00:00:00.000Z",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://www.kampaio.com/blog/how-to-scale-google-ads-without-losing-roas"
@@ -88,7 +88,7 @@ export default function ArticleContent() {
         "name": "Should I raise budgets or bids to scale?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Start with budget in 20% increments. Never change budget and bid strategy in the same week. Simultaneous changes double the learning-phase shock and hide which lever moved performance."
+          "text": "Start with budget in 20% increments. Never change budget and bid strategy in the same week. A new bid strategy triggers a Learning status on its own, and two changes at once hide which lever moved performance."
         }
       },
       {
@@ -267,7 +267,7 @@ export default function ArticleContent() {
             <section id="tldr">
               <h2 style={h2Style}>TL;DR - The Rule That Keeps ROAS Intact While You Scale</h2>
               <p style={pStyle}>
-                You scale Google Ads without losing ROAS by staying below the Smart Bidding learning-phase trigger at every step. The core rule:
+                You scale Google Ads without losing ROAS by raising spend in steps small enough to read, so each step shows what the extra budget actually buys. The core rule:
               </p>
               <ol style={olStyle}>
                 <li style={liStyle}>Confirm conversion tracking is clean and you know your Max CPA and margin floor before touching anything.</li>
@@ -279,7 +279,7 @@ export default function ArticleContent() {
                 <li style={liStyle}>Watch the conversion-volume floor: below roughly 30 conversions per 30 days, fix volume before scaling spend.</li>
               </ol>
               <p style={pStyle}>
-                Done right, you compound spend 20% at a time and ROAS holds within roughly 10% of baseline through each step. Done wrong, every big jump resets the learning phase and you lose weeks.
+                Done right, you compound spend 20% at a time and ROAS holds within roughly 10% of baseline through each step. Done wrong, a big jump buys a pile of weaker clicks at once and you cannot tell which part of the new spend still pays.
               </p>
             </section>
 
@@ -287,10 +287,10 @@ export default function ArticleContent() {
             <section id="why-big-jumps">
               <h2 style={h2Style}>Why Big Budget Jumps Wreck ROAS</h2>
               <p style={pStyle}>
-                Large budget increases tank ROAS because they re-trigger the Smart Bidding learning phase, and during that window the algorithm bids erratically while it rebuilds its model. Four mechanics explain why the 20% ceiling exists.
+                Large budget increases tank ROAS because extra money buys weaker clicks faster than you can read the result. The cause is not a learning reset: Google&apos;s <a href="https://support.google.com/google-ads/answer/13020501" style={linkStyle} target="_blank" rel="noopener noreferrer">Smart Bidding learning page</a> now says budget changes apply in the next auction and never trigger a &quot;Learning&quot; status. Four mechanics explain why paced steps still beat big jumps.
               </p>
               <p style={pStyle}>
-                The <strong>learning phase</strong> is the period (roughly 7 days, or until about 30 conversions are recorded) when Smart Bidding recalibrates its auction predictions after a significant account change (<a href="https://support.google.com/google-ads/answer/7065882" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, Smart Bidding</a>). A budget jump above approximately 20% reads as a significant change and restarts the clock.
+                <strong>Conversion delay</strong> comes first. Google says Smart Bidding performance settles on new inputs over 1 to 2 conversion cycles (<a href="https://support.google.com/google-ads/answer/13020501" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, About Smart Bidding learning</a>), so the first days after a big raise show the extra cost before the matching conversions. One older Google page, <a href="https://support.google.com/google-ads/answer/11385582" style={linkStyle} target="_blank" rel="noopener noreferrer">Optimization tips for Performance Max</a>, still advises against frequent budget changes in a new campaign&apos;s first 6 weeks.
               </p>
               <p style={pStyle}>
                 <strong>CPC spikes</strong> follow immediately. More budget chasing the same auction inventory bids up your own average CPCs at the margin. The early clicks in a well-run campaign are the cheapest and highest-intent; each additional dollar buys progressively weaker clicks at higher cost.
@@ -325,7 +325,7 @@ export default function ArticleContent() {
             <section id="step-2">
               <h2 style={h2Style}>Step 2 - The 20 Percent Rule: Raise Budgets in Small Steps</h2>
               <p style={pStyle}>
-                Raise the daily budget by 20% or less per step, then wait 7-14 days for Smart Bidding to re-stabilize. Small, paced increases stay below the learning-phase trigger; large ones reset it.
+                Raise the daily budget by 20% or less per step, then wait 7-14 days for Smart Bidding to re-stabilize. Small steps keep the cost of each new click visible; large ones hide it under a week of pacing noise.
               </p>
               <p style={pStyle}>
                 The ramp math: 250 to 300 dollars per day (+20%), hold 7-14 days, ROAS within 90% of baseline? Push to 360, then 432, and so on. Going from 250 to 1,000 dollars per day takes 6-8 steps over 8-12 weeks. Slower than doubling overnight, yes. But without a three-week ROAS crater in the middle.
@@ -380,7 +380,7 @@ export default function ArticleContent() {
                   <span>Category error to avoid</span>
                 </div>
                 <p style={{ fontSize: '16px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}>
-                  The &quot;15-30% every 48-72 hours&quot; figure that appears in search results is Meta Ads guidance, not Google Ads. Google&apos;s Smart Bidding learning phase is slower than Meta&apos;s <a href="/blog/google-ads-optimization" style={linkStyle}>optimization</a> cycle. Applying Meta cadence to Google Search or Shopping causes exactly the three-week ROAS crater this playbook prevents.
+                  The &quot;15-30% every 48-72 hours&quot; figure that appears in search results is Meta Ads guidance, not Google Ads. Google&apos;s Smart Bidding settles on new inputs over 1 to 2 conversion cycles, slower than Meta&apos;s <a href="/blog/google-ads-optimization" style={linkStyle}>optimization</a> cycle. Applying Meta cadence to Google Search or Shopping causes exactly the three-week ROAS crater this playbook prevents.
                 </p>
               </div>
             </section>
@@ -389,10 +389,10 @@ export default function ArticleContent() {
             <section id="step-3">
               <h2 style={h2Style}>Step 3 - Change One Lever at a Time (Budget OR Bids, Never Both)</h2>
               <p style={pStyle}>
-                Never change the budget and the bid <a href="/blog/google-ads-strategy" style={linkStyle}>strategy</a> in the same week. Two simultaneous changes produce a double learning shock and make it impossible to isolate which variable moved performance.
+                Never change the budget and the bid <a href="/blog/google-ads-strategy" style={linkStyle}>strategy</a> in the same week. A new bid strategy puts the campaign into a &quot;Learning&quot; status for up to 7 days on its own (<a href="https://support.google.com/google-ads/answer/13020501" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help</a>), and a budget change on top of it makes it impossible to isolate which variable moved performance.
               </p>
               <p style={pStyle}>
-                Each significant account change restarts the learning phase independently. Raise budget 25% and switch bid strategies the same day: two compounding resets, no clean signal. When performance breaks, you cannot tell which lever caused it.
+                Budget edits do not trigger &quot;Learning&quot;, but they still change what the campaign buys. Raise budget 25% and switch bid strategies the same day: two changes in one window, no clean signal. When performance breaks, you cannot tell which lever caused it.
               </p>
               <p style={pStyle}>
                 Sequencing rule: settle budget first, stabilize for 7-14 days, then change bid strategy on a separate week. One lever, one window, one signal.
@@ -404,7 +404,7 @@ export default function ArticleContent() {
                   <thead>
                     <tr style={{ background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)' }}>
                       <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>Move</th>
-                      <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>Learning-phase risk</th>
+                      <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>Risk</th>
                       <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>Safe when</th>
                       <th style={{ padding: '14px 18px', textAlign: 'left', fontWeight: '700', color: 'white' }}>What to watch</th>
                     </tr>
@@ -412,8 +412,8 @@ export default function ArticleContent() {
                   <tbody>
                     {[
                       ['Raise budget 20% or less', 'Low', 'ROAS within 90% of baseline, stable 7+ days', 'CPA, ROAS, impression share for 7-14 days'],
-                      ['Raise budget over 50%', 'High, resets learning', 'Almost never; only accounts with 100+ conv per month', 'Expect 1-3 weeks of volatility'],
-                      ['Change bid strategy (e.g., Max Conv to Max Conv Value)', 'High, resets learning', 'Budget stable and no other changes that week', 'Allow 14 days before judging result'],
+                      ['Raise budget over 50%', 'High, weaker clicks all at once', 'Almost never; only accounts with 100+ conv per month', 'Expect 1-3 weeks of volatility'],
+                      ['Change bid strategy (e.g., Max Conv to Max Conv Value)', 'High, Learning status up to 7 days', 'Budget stable and no other changes that week', 'Allow 14 days before judging result'],
                       ['Tighten Target ROAS', 'Medium-high, can starve spend', 'After 4-6 weeks of value data, in 10-15% increments', 'Watch spend volume, not just ROAS'],
                       ['Add demand (keywords, segments)', 'Low-medium', 'Same keywords saturating, CPC climbing for 2+ weeks', 'Incremental conversions, not cannibalized ones'],
                     ].map((row, idx) => (
@@ -558,7 +558,7 @@ export default function ArticleContent() {
                 <strong>Should I use Performance Max to scale Google Ads?</strong> PMax adds headroom by capturing mid-funnel demand search campaigns miss. At scale it requires brand exclusions, structured asset groups, and placement review. Set-and-forget PMax is the most common way budget leaks at scale.
               </p>
               <p style={pStyle}>
-                <strong>Should I raise budgets or bids to scale?</strong> Start with budget in 20% increments. Never change budget and bid strategy in the same week. Simultaneous changes double the learning-phase shock and hide which lever moved performance.
+                <strong>Should I raise budgets or bids to scale?</strong> Start with budget in 20% increments. Never change budget and bid strategy in the same week. A new bid strategy triggers a Learning status on its own, and two changes at once hide which lever moved performance.
               </p>
               <p style={pStyle}>
                 <strong>What is the minimum conversion volume before scaling?</strong> About 30 conversions per 30 days. Below that, Smart Bidding&apos;s signal is too thin (<a href="https://support.google.com/google-ads/answer/7065882" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, Smart Bidding</a>). Build volume first.
@@ -569,7 +569,7 @@ export default function ArticleContent() {
             <section id="kampaio-cta">
               <h2 style={h2Style}>How Kampaio Helps With the Scaling Loop</h2>
               <p style={pStyle}>
-                The 20% rule works. Running it by hand is tedious: bump budget, wait 7-14 days, check ROAS, decide, repeat across multiple campaigns for months. Most PPC managers land in one of two failure modes, scaling too conservatively (leaving headroom untouched) or losing patience and scaling too fast (triggering the reset they were avoiding).
+                The 20% rule works. Running it by hand is tedious: bump budget, wait 7-14 days, check ROAS, decide, repeat across multiple campaigns for months. Most PPC managers land in one of two failure modes, scaling too conservatively (leaving headroom untouched) or losing patience and scaling too fast (buying a pile of weak clicks before the data can show it).
               </p>
               <p style={pStyle}>
                 The <a href="https://dashboard.kampaio.com/" style={linkStyle}>Kampaio dashboard</a> makes the manual version less tedious. It shows spend, ROAS, CPA and budget per campaign with a daily chart, across all your accounts on one screen, and its automatic checks flag impressions lost to budget (headroom) and ROAS below target (a step that went too far). You make each 20% budget step from the dashboard with a preview first and a rollback after, and the change log records the numbers before every edit, so you can see when the last step happened.

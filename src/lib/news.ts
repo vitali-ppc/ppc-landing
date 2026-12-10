@@ -66,7 +66,8 @@ const GSC_DIMENSIONS = 'https://support.google.com/webmasters/answer/17011259?hl
 const SER_GSC_BRAND = 'https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html';
 const GA_SB_LEARNING = 'https://support.google.com/google-ads/answer/13020501?hl=en';
 const GA_PMAX_CREATE = 'https://support.google.com/google-ads/answer/9918441?hl=en';
-const PPCT_PMAX_LEARNING = 'https://ppctimes.com/news/google-ads-performance-max-learning-status-budget-changes';
+const GA_PMAX_TIPS = 'https://support.google.com/google-ads/answer/11385582?hl=en';
+const PPCT_PMAX_LEARNING ='https://ppctimes.com/news/google-ads-performance-max-learning-status-budget-changes';
 
 export const newsItems: NewsItem[] = [
   {
@@ -560,7 +561,9 @@ export const newsItems: NewsItem[] = [
           ' guide carries the same rule in its Smart Bidding learning section. Google writes that you can adjust budgets anytime to capture demand and relax a target that is too tight. One limit stays: avoid several target changes within a single conversion cycle.',
         ],
         [
-          'The PPC Times, which tracks edits to Google help pages, reports that the earlier Performance Max page described a learning period of 1-2 weeks and asked advertisers to hold changes during it. According to Google, the "Learning" status still appears for these reasons:',
+          'The PPC Times, which tracks edits to Google help pages, reports that the earlier Performance Max page described a learning period of 1-2 weeks and asked advertisers to hold changes during it. One older Google page, ',
+          { label: 'Optimization tips for Performance Max', href: GA_PMAX_TIPS },
+          ', still advises against frequent budget changes in a new campaign\'s first 6 weeks. According to Google, the "Learning" status still appears for these reasons:',
         ],
       ],
       bullets: [

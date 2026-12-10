@@ -51,7 +51,7 @@ export default function ArticleContent() {
       },
     },
     datePublished: '2026-06-29T00:00:00.000Z',
-    dateModified: '2026-06-29T00:00:00.000Z',
+    dateModified: '2026-12-10T00:00:00.000Z',
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': 'https://www.kampaio.com/blog/performance-max-optimization',
@@ -106,7 +106,7 @@ export default function ArticleContent() {
         acceptedAnswer: {
           '@type': 'Answer',
           text:
-            "Google's official guidance is at least 6 weeks. Jyll Saskin Gales of Optmyzr targets 30 conversions in 30 days as the signal threshold. Campaigns with thin data can take two to four months to stabilize.",
+            "The Learning status itself lasts up to 7 days after a structural change, such as a new bid strategy or a conversion goal change. Optimizing takes longer: Google's Performance Max tips suggest running new campaigns for at least 6 weeks, and Jyll Saskin Gales of Optmyzr targets 30 conversions in 30 days as the signal threshold. Campaigns with thin data can take two to four months to stabilize.",
         },
       },
       {
@@ -273,14 +273,14 @@ export default function ArticleContent() {
               <p style={P}>
                 Jyll Saskin Gales and Optmyzr recommend targeting roughly 30 conversions in 30 days as the signal-volume benchmark for smart bidding to work efficiently. Below that, the algorithm is still guessing.
               </p>
-              <Callout variant="warning" title="Resets learning">
-                A budget increase over 20%, a new bid target, or a complete asset group overhaul all reset learning. After any of those, wait 1-2 weeks before drawing conclusions. Safe to change anytime: adding exclusions, fixing tracking, updating individual assets.
+              <Callout variant="warning" title="What triggers Learning">
+                Google&apos;s <a href="https://support.google.com/google-ads/answer/13020501" style={LINK} target="_blank" rel="noopener noreferrer">Smart Bidding learning page</a> lists three triggers: a new or reactivated bid strategy, campaigns or ad groups added to or removed from the strategy, and a significant conversion goal change. Budget, Target ROAS, Target CPA and targeting edits apply in the next auction and do not trigger &quot;Learning&quot;. Still judge any change over a full conversion cycle, and avoid several target changes within one cycle.
               </Callout>
               <p style={P}>
                 If your campaign is spending but generating zero conversions, you don't have an optimization problem, you have a diagnosis problem. See <a href="/blog/performance-max-not-converting" style={LINK}>Performance Max Not Converting? 9 Fixes That Actually Work</a>.
               </p>
               <MascotQuote mascot="maximus">
-                I am being built to enforce the learning guardrail. The rule I follow: if a campaign is still short of roughly 30 conversions in 30 days, hold all changes and do not touch the target. The algorithm needs that signal batch to confidently allocate budget.
+                I am being built to enforce the learning guardrail. The rule I follow: if a campaign is still short of roughly 30 conversions in 30 days, hold structural changes and keep target edits to one per conversion cycle. Budget can still follow demand. The algorithm needs that signal batch to confidently allocate budget.
               </MascotQuote>
             </section>
 
@@ -424,7 +424,7 @@ export default function ArticleContent() {
 
               <p style={QSTYLE}>How long before Performance Max optimizes or exits learning?</p>
               <p style={P}>
-                Google's official guidance is at least 6 weeks (<a href="https://support.google.com/google-ads/answer/11385582" style={LINK} target="_blank" rel="noopener noreferrer">Google Ads Help, 2026</a>). Jyll Saskin Gales of Optmyzr targets 30 conversions in 30 days as the signal threshold. Campaigns with thin data can take two to four months to stabilize.
+                The &quot;Learning&quot; status itself lasts up to 7 days after a structural change, such as a new bid strategy or a conversion goal change (<a href="https://support.google.com/google-ads/answer/13020501" style={LINK} target="_blank" rel="noopener noreferrer">Google Ads Help, About Smart Bidding learning</a>). Optimizing takes longer: Google&apos;s Performance Max tips suggest at least 6 weeks for a new campaign (<a href="https://support.google.com/google-ads/answer/11385582" style={LINK} target="_blank" rel="noopener noreferrer">Google Ads Help, 2026</a>). Jyll Saskin Gales of Optmyzr targets 30 conversions in 30 days as the signal threshold. Campaigns with thin data can take two to four months to stabilize.
               </p>
 
               <p style={QSTYLE}>What should I optimize first in Performance Max?</p>

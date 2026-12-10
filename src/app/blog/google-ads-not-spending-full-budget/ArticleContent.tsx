@@ -37,7 +37,7 @@ export default function ArticleContent() {
       },
     },
     "datePublished": "2026-05-14T00:00:00.000Z",
-    "dateModified": "2026-05-14T00:00:00.000Z",
+    "dateModified": "2026-12-10T00:00:00.000Z",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://kampaio.com/blog/google-ads-not-spending-full-budget"
@@ -89,7 +89,7 @@ export default function ArticleContent() {
         "name": "How long does it take for a new Google Ads campaign to start spending?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Most campaigns begin spending within 24-48 hours of going live, once ads clear the review process. Campaigns using Smart Bidding typically spend erratically for 1-2 weeks during the learning period before stabilizing. Google recommends measuring Smart Bidding performance only after accumulating at least 30 conversions."
+          "text": "Most campaigns begin spending within 24-48 hours of going live, once ads clear the review process. Campaigns using Smart Bidding can spend unevenly while the Learning status shows, up to 7 days, and results settle over 1 to 2 conversion cycles. Google recommends measuring Smart Bidding performance only after accumulating at least 30 conversions."
         }
       }
     ]
@@ -247,7 +247,7 @@ export default function ArticleContent() {
                 <li style={{ marginBottom: '16px' }}><strong>Geo-targeting limited to a single ZIP code or small city</strong>: the impression pool is tiny. Expand to metro or state level.</li>
                 <li style={{ marginBottom: '16px' }}><strong>One or more ads disapproved</strong>: they cannot serve. Check the Ads and Assets tab, read the policy note, correct the copy.</li>
                 <li style={{ marginBottom: '16px' }}><strong>Billing failed</strong> (expired card, declined payment): Google pauses all campaigns silently. Check Billing and Payments.</li>
-                <li style={{ marginBottom: '16px' }}><strong>Campaign in the Smart Bidding learning period</strong> (first 1-2 weeks): underspending is expected. Wait, do not change settings.</li>
+                <li style={{ marginBottom: '16px' }}><strong>Campaign in the Smart Bidding learning period</strong> (new campaign, Learning status for up to 7 days): uneven spend is expected. Keep the structure as it is; loosening a target that is too tight does not restart Learning.</li>
               </ol>
 
               <MermaidDiagram
@@ -264,7 +264,7 @@ flowchart TD
   Q4 -->|No| Q5{Billing or campaign<br/>status problem?}
   Q5 -->|Yes - technical block| Fix5[Update payment method<br/>check campaign status]
   Q5 -->|No| Q6{New campaign<br/>under 2 weeks old?}
-  Q6 -->|Yes| Wait[Smart Bidding learning -<br/>wait, do not change settings]
+  Q6 -->|Yes| Wait[Smart Bidding learning -<br/>keep structure, check target]
   Q6 -->|No| Q7[Market demand may be<br/>below budget ceiling - normal]
 
   style Fix2 fill:#fef3c7,stroke:#f59e0b,stroke-width:2px
@@ -314,7 +314,7 @@ flowchart TD
                 Smart Bidding targets set too aggressively cause a different kind of throttling. Smart Bidding is Google&apos;s suite of auction-time bidding strategies - Target CPA, Target ROAS, Maximize Conversions, and Maximize Conversion Value - that <a href="/blog/google-ads-optimization" style={{ color: '#0A8294', textDecoration: 'underline' }}>optimizes</a> bids for conversions in each individual auction. When the target you set is far above what the auction landscape can realistically deliver (Target ROAS at 800% when the account&apos;s 90-day average is 400%, or Target CPA at $5 when the historical average is $15), Google will not spend just to miss the target. The system holds back rather than bid into auctions it predicts will fail. The fix is to relax the target by 20-30% and allow the learning period to recalibrate. According to Google&apos;s own guidance, accurate performance evaluation requires at least 30 conversions over the measurement period (50 for Target ROAS).
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                New campaigns in the Smart Bidding learning period follow a third pattern. Google&apos;s algorithms need real auction data to calibrate bid adjustments across contextual signals: device type, location, time of day, search query text, and more. During the first 1-2 weeks, spend will be erratic and often well below the daily budget. This is intentional. The mistake most advertisers make here is changing settings mid-learning, which resets the clock entirely. If the campaign was set up at realistic targets, leave it alone.
+                New campaigns in the Smart Bidding learning period follow a third pattern. Google&apos;s algorithms need real auction data to calibrate bid adjustments across contextual signals: device type, location, time of day, search query text, and more. During the first days, spend will be erratic and often well below the daily budget. Google shows a &quot;Learning&quot; status for up to 7 days and says results settle over 1 to 2 conversion cycles (<a href="https://support.google.com/google-ads/answer/13020501" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">Google Ads Help, About Smart Bidding learning</a>). The mistake is a structural change mid-learning, such as a new bid strategy or a conversion goal change, which starts the status again. Budget, target and targeting edits do not, so a target that is clearly too tight can be loosened right away.
               </p>
 
               <MascotQuote mascot="aegis">
@@ -385,7 +385,7 @@ flowchart TD
                   { cells: ['Targeting (keywords, geo, schedule)', 'Keywords tab, campaign settings', '15-30 min', 'Easy'] },
                   { cells: ['Ad quality (disapprovals, low QS)', 'Ads and Assets tab, Quality Score column', '20-60 min', 'Medium'] },
                   { cells: ['Technical (billing, status)', 'Billing and Payments, campaign status', '5 min', 'Easy'], highlight: true },
-                  { cells: ['Smart Bidding learning period', 'Campaign creation date', 'Wait 1-2 weeks', 'Patience'] },
+                  { cells: ['Smart Bidding learning period', 'Campaign creation date', 'Up to 7 days, then 1-2 conversion cycles', 'Patience'] },
                 ]}
                 caption="Where to check first by suspected cause category - the technical category is fastest to rule out"
               />
@@ -400,7 +400,7 @@ flowchart TD
                 Not every case of underspending is a problem. Treating it as one leads to changes that hurt performance.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                The Smart Bidding learning period is the clearest example. A new campaign running Target ROAS or Target CPA will underspend for 1-2 weeks while Google&apos;s system gathers data. Changing bids, targets, or targeting during this window resets the learning clock. If the campaign was set up at realistic targets, the right move is to leave it alone and wait.
+                The Smart Bidding learning period is the clearest example. A new campaign running Target ROAS or Target CPA can underspend in its first days while Google&apos;s system gathers data. Google says budget, target and targeting changes never restart the &quot;Learning&quot; status (<a href="https://support.google.com/google-ads/answer/13020501" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">Google Ads Help, About Smart Bidding learning</a>). If the target is realistic, wait; if it is far tighter than your history, loosen it once and judge the result over a full conversion cycle.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 Seasonal and weekly demand patterns produce natural underspending that looks alarming if you check the account on the wrong day. B2B campaigns routinely underspend on weekends. E-commerce accounts often slow mid-month between paycheck cycles. This reflects real shifts in search demand, not a campaign problem. Checking daily spend on a Sunday and panicking is a common and expensive mistake.
@@ -459,7 +459,7 @@ flowchart TD
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 <strong>How long does it take for a new Google Ads campaign to start spending?</strong><br />
-                Most campaigns begin spending within 24-48 hours of going live, once ads clear the review process. Campaigns using Smart Bidding typically spend erratically for 1-2 weeks during the learning period before stabilizing. Google recommends measuring Smart Bidding performance only after accumulating at least 30 conversions.
+                Most campaigns begin spending within 24-48 hours of going live, once ads clear the review process. Campaigns using Smart Bidding can spend unevenly while the Learning status shows, up to 7 days, and results settle over 1 to 2 conversion cycles. Google recommends measuring Smart Bidding performance only after accumulating at least 30 conversions.
               </p>
             </section>
 
