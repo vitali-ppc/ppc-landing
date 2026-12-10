@@ -64,6 +64,9 @@ const GSC_ANOMALIES = 'https://support.google.com/webmasters/answer/6211453?hl=e
 const GSC_BRAND_FILTER = 'https://support.google.com/webmasters/answer/17010961?hl=en';
 const GSC_DIMENSIONS = 'https://support.google.com/webmasters/answer/17011259?hl=en';
 const SER_GSC_BRAND = 'https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html';
+const GA_SB_LEARNING = 'https://support.google.com/google-ads/answer/13020501?hl=en';
+const GA_PMAX_CREATE = 'https://support.google.com/google-ads/answer/9918441?hl=en';
+const PPCT_PMAX_LEARNING = 'https://ppctimes.com/news/google-ads-performance-max-learning-status-budget-changes';
 
 export const newsItems: NewsItem[] = [
   {
@@ -532,6 +535,105 @@ export const newsItems: NewsItem[] = [
       { label: 'Google Search Console Help: Data anomalies in Search Console, December 5, 2026 entry', href: GSC_ANOMALIES },
       { label: 'Google Search Console Help: Performance report, measuring brand awareness', href: GSC_BRAND_FILTER },
       { label: 'Search Engine Roundtable: Google Search Console improvements in branded query classification', href: SER_GSC_BRAND },
+    ],
+  },
+  {
+    slug: 'smart-bidding-learning-status-budget-changes',
+    title: 'Google Ads says budget and target edits no longer trigger Learning',
+    seoTitle: 'Budget and tROAS Edits No Longer Trigger Learning',
+    dek: 'Google rewrote its Smart Bidding and Performance Max help pages. Budget, Target CPA, Target ROAS and targeting edits apply in the next auction, with no "Learning" status and no lost history.',
+    date: '2026-12-10',
+    product: 'Google Ads',
+    lead: [
+      'Google Ads now says that changing a budget, Target CPA, Target ROAS or targeting never puts a campaign into "Learning" status, according to ',
+      { label: "Google's About Smart Bidding learning page", href: GA_SB_LEARNING },
+      ', checked on December 10, 2026. The new setting applies in the next auction and keeps your historical data. Google rewrote its Performance Max setup guide the same way.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'Google\'s help pages now split account changes into two groups. Settings changes apply right away: daily budget, Target CPA, Target ROAS, targeting such as location or audience, and creatives. Google says none of them remove historical data or trigger the "Learning" status, while structural changes still show it for up to 7 days.',
+        ],
+        [
+          'The ',
+          { label: 'Create a Performance Max campaign', href: GA_PMAX_CREATE },
+          ' guide carries the same rule in its Smart Bidding learning section. Google writes that you can adjust budgets anytime to capture demand and relax a target that is too tight. One limit stays: avoid several target changes within a single conversion cycle.',
+        ],
+        [
+          'The PPC Times, which tracks edits to Google help pages, reports that the earlier Performance Max page described a learning period of 1-2 weeks and asked advertisers to hold changes during it. According to Google, the "Learning" status still appears for these reasons:',
+        ],
+      ],
+      bullets: [
+        ['New strategy: a bid strategy was created or reactivated.'],
+        ['Composition change: campaigns, ad groups or keywords added to or removed from the strategy.'],
+        ['Goal change: conversion goals or actions changed significantly.'],
+      ],
+    },
+    who: [
+      ['Advertisers using Smart Bidding in Performance Max, Search or Shopping.'],
+      ['Stores going into the Christmas peak with budgets held flat to "protect learning".'],
+      ['Agencies and in-house teams whose rules block budget or target edits for 1-2 weeks after any change.'],
+    ],
+    steps: [
+      {
+        title: 'Check the bid status, not the calendar',
+        body: [
+          'Open the bid strategy status of the campaign and hover over "Learning" to see the reason Google gives: New strategy, Composition change or Goal change.',
+        ],
+      },
+      {
+        title: 'Move the budget on the day demand moves',
+        body: [
+          'Raise the daily budget when demand rises instead of waiting out a learning window. Google says budget changes take effect immediately and let campaigns scale without triggering "Learning".',
+        ],
+      },
+      {
+        title: 'Relax a target that limits serving',
+        body: [
+          'If a campaign barely spends because the Target ROAS is set too high or the Target CPA too low, loosen it now. Make one target change, then leave the target alone for a full conversion cycle.',
+        ],
+      },
+      {
+        title: 'Rewrite your freeze rule',
+        body: [
+          'Replace "no edits for 1-2 weeks" with two rules from Google\'s pages: at most one target change per conversion cycle, and judge new campaigns over 2 conversion cycles or 2 weeks, whichever is longer, allowing for conversion delay.',
+        ],
+      },
+      {
+        title: 'Keep structural changes out of peak weeks',
+        body: [
+          'New bid strategies, portfolio moves and conversion goal changes still trigger up to 7 days of "Learning". Schedule them for quiet weeks, not the days before a sale.',
+        ],
+      },
+    ],
+    screenshot: {
+      src: '/news/smart-bidding-learning-status-budget-changes/google-help-smart-bidding-learning.png',
+      alt: 'Google Ads Help page "About Smart Bidding learning": updates to budgets, ROI targets or targeting settings take effect in the next auction but never trigger "Learning" status, which lasts up to 7 days after structural changes',
+      caption: 'Screenshot: Google Ads Help, About Smart Bidding learning, December 10, 2026, cropped to the top of the page.',
+      width: 830,
+      height: 445,
+    },
+    take: [
+      [
+        'The update removes a reason to wait, not the need for patience. Google still says Smart Bidding results settle on a new target over 1 to 2 conversion cycles.',
+      ],
+      [
+        'The costly habit was the freeze. A store that kept its budget flat for two weeks after an edit could miss its busiest days, and a team that never loosened an over-tight Target ROAS kept the campaign starved. If a tight target is the reason Performance Max barely spends, start with ',
+        { label: 'Performance Max not converting: 9 fixes', href: '/blog/performance-max-not-converting' },
+        ', and for target problems see ',
+        { label: 'Target ROAS underperforming after a Google update', href: '/blog/target-roas-underperforming-after-google-update' },
+        '.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard flags campaigns with ROAS below target, CPA above target and sudden spend spikes across all your accounts, so every budget or target change is checked against real numbers. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    sources: [
+      { label: 'Google Ads Help: About Smart Bidding learning', href: GA_SB_LEARNING },
+      { label: 'Google Ads Help: Create a Performance Max campaign, Smart Bidding learning section', href: GA_PMAX_CREATE },
+      { label: 'The PPC Times: Performance Max learning status and budget changes, December 10, 2026', href: PPCT_PMAX_LEARNING },
     ],
   },
 ];
