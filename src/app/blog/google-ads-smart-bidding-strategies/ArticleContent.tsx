@@ -622,6 +622,8 @@ export default function ArticleContent() {
       </div>
 
       <style jsx>{`
+        /* 10.12.2026: the grids carry an inline 3-column style, which beat these phone rules:
+           the cards ran off the screen on phones. !important lets the phone layout win. */
         .sb-statgrid {
           grid-template-columns: repeat(3, 1fr);
         }
@@ -630,10 +632,10 @@ export default function ArticleContent() {
         }
         @media (max-width: 760px) {
           .sb-statgrid {
-            grid-template-columns: 1fr;
+            grid-template-columns: 1fr !important;
           }
           .df-grid {
-            grid-template-columns: 1fr;
+            grid-template-columns: 1fr !important;
           }
         }
       `}</style>

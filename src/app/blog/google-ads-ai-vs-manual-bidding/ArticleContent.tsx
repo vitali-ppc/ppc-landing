@@ -677,6 +677,8 @@ export default function ArticleContent() {
       </div>
 
       <style jsx>{`
+        /* 10.12.2026: the grids carry an inline 3-column style, which beat these phone rules:
+           the cards ran off the screen on phones. !important lets the phone layout win. */
         .qa-statgrid {
           grid-template-columns: repeat(3, 1fr);
         }
@@ -685,17 +687,17 @@ export default function ArticleContent() {
         }
         @media (max-width: 900px) {
           .test-grid {
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: repeat(2, 1fr) !important;
           }
         }
         @media (max-width: 760px) {
           .qa-statgrid {
-            grid-template-columns: 1fr;
+            grid-template-columns: 1fr !important;
           }
         }
         @media (max-width: 560px) {
           .test-grid {
-            grid-template-columns: 1fr;
+            grid-template-columns: 1fr !important;
           }
         }
       `}</style>

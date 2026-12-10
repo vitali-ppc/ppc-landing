@@ -2,6 +2,7 @@
 
 import React from "react";
 import SiteFooter from "../components/Footer";
+import MobileMenu from "../components/MobileMenu";
 
 /* FAQ content, one source for both the visible section and the FAQPage schema */
 const FAQ_ITEMS: { q: string; a: string }[] = [
@@ -319,6 +320,9 @@ const STYLES = `
 /* phone */
 @media (max-width:640px){
   .kx-navlinks{ display:none; }
+  /* 10.12: on phones the bar is logo + Start free + menu; Sign in lives in the menu */
+  .kx-bar-cta .kx-btn-ghost{ display:none; }
+  .kx-bar-in{ padding:10px 16px; }
   .kx-bento{ grid-template-columns:1fr; }
   .kx-wedge{ grid-template-columns:1fr; }
   .kx-foot-in{ flex-direction:column; text-align:center; }
@@ -401,6 +405,7 @@ const TopBar: React.FC = () => (
       <div className="kx-bar-cta">
         <a className="kx-btn kx-btn-ghost kx-btn-sm" href="https://dashboard.kampaio.com/">Sign in</a>
         <a className="kx-btn kx-btn-primary kx-btn-sm" href="https://dashboard.kampaio.com/">Start free</a>
+        <MobileMenu showBelow={640} links={[{ href: "/blog", label: "Blog" }, { href: "/news", label: "News" }, { href: "/pricing", label: "Pricing" }]} />
       </div>
     </div>
   </header>

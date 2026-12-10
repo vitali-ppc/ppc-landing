@@ -56,11 +56,13 @@ html:has(.blog-shell main .article-hero) .blog-shell main section[id] > h2::befo
    reserves the space from the first paint and the trail is laid absolutely into it. Offsets are the
    measured header bottoms (129px below 800, 143px 800-1023, 102px from 1024) + 24px gap - the
    container's 20px top padding; the hero top lands where it did before (196 / 210 / 169px). */
-.blog-shell main .article-hero { position: relative; padding-top: 176px; }
-.blog-shell main .article-hero > [data-article-breadcrumbs] { position: absolute; left: 0; right: 0; top: 133px; }
-@media (min-width: 800px) {
-  .blog-shell main .article-hero { padding-top: 190px; }
-  .blog-shell main .article-hero > [data-article-breadcrumbs] { top: 147px; }
+/* 10.12.2026: the header is one row on phones now (65px up to 768, 77px up to 1023, was 129 / 143),
+   so the old offsets left ~90px of empty space above the breadcrumbs on phones. Same formula. */
+.blog-shell main .article-hero { position: relative; padding-top: 112px; }
+.blog-shell main .article-hero > [data-article-breadcrumbs] { position: absolute; left: 0; right: 0; top: 69px; }
+@media (min-width: 769px) {
+  .blog-shell main .article-hero { padding-top: 124px; }
+  .blog-shell main .article-hero > [data-article-breadcrumbs] { top: 81px; }
 }
 @media (min-width: 1024px) {
   .blog-shell main .article-hero { padding-top: 149px; }
