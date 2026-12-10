@@ -7514,3 +7514,36 @@ a.kx-btn-primary, button.kx-btn-primary{ color:#FFFFFF !important; }
 }
 /* 10.12: long URLs and e-mails in text (Privacy: myaccount.google.com/permissions) ran off phone screens */
 body{ overflow-wrap:break-word; }
+
+/* 10.12.2026: wide tables that scroll sideways on phones get a visible hint
+   (class set by src/components/TableScrollHint.tsx only when the box really scrolls).
+   The line stays pinned on the left while the table moves; the shadow sits on the
+   edge that still has more columns and disappears at the end (local/scroll backgrounds). */
+.kp-scrollx::before {
+  content: "Swipe to see all columns \2192";
+  display: block;
+  position: sticky;
+  left: 0;
+  width: max-content;
+  margin: 0 0 8px;
+  padding: 4px 10px;
+  border-radius: 99px;
+  background: #ECF5F6;
+  color: #0A7C8C;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  text-transform: none;
+}
+.kp-scrollx {
+  background-color: #FFFFFF;
+  background-image:
+    linear-gradient(to right, #FFFFFF 30%, rgba(255,255,255,0)),
+    linear-gradient(to left, #FFFFFF 30%, rgba(255,255,255,0)),
+    radial-gradient(farthest-side at 0 50%, rgba(13,19,32,.12), rgba(13,19,32,0)),
+    radial-gradient(farthest-side at 100% 50%, rgba(13,19,32,.12), rgba(13,19,32,0)) !important;
+  background-position: left center, right center, left center, right center !important;
+  background-repeat: no-repeat !important;
+  background-size: 40px 100%, 40px 100%, 12px 100%, 12px 100% !important;
+  background-attachment: local, local, scroll, scroll !important;
+}

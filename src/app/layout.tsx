@@ -5,6 +5,7 @@ import { Analytics } from '@vercel/analytics/next'
 import Script from 'next/script'
 import './globals.css'
 import ScrollToTop from '../components/ScrollToTop'
+import TableScrollHint from '../components/TableScrollHint'
 
 const inter = Inter({ subsets: ['latin'] })
 
@@ -86,6 +87,7 @@ export default function RootLayout({
       <body className={inter.className}>
         {children}
         <ScrollToTop />
+        <TableScrollHint />
         <Analytics />
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-SFW7SQSRWK"
