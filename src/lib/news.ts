@@ -68,6 +68,10 @@ const GA_SB_LEARNING = 'https://support.google.com/google-ads/answer/13020501?hl
 const GA_PMAX_CREATE = 'https://support.google.com/google-ads/answer/9918441?hl=en';
 const GA_PMAX_TIPS = 'https://support.google.com/google-ads/answer/11385582?hl=en';
 const PPCT_PMAX_LEARNING ='https://ppctimes.com/news/google-ads-performance-max-learning-status-budget-changes';
+const MC_AUTO_IMAGES = 'https://support.google.com/merchants/answer/12724659?hl=en';
+const MC_IMAGE_TOO_SMALL = 'https://support.google.com/merchants/answer/12159030?hl=en';
+const MC_ITEMS = 'https://merchants.google.com/mc/items';
+const PPCT_MC_UPSCALING = 'https://ppctimes.com/news/merchant-center-automatic-image-upscaling';
 
 export const newsItems: NewsItem[] = [
   {
@@ -637,6 +641,103 @@ export const newsItems: NewsItem[] = [
       { label: 'Google Ads Help: About Smart Bidding learning', href: GA_SB_LEARNING },
       { label: 'Google Ads Help: Create a Performance Max campaign, Smart Bidding learning section', href: GA_PMAX_CREATE },
       { label: 'The PPC Times: Performance Max learning status and budget changes, December 10, 2026', href: PPCT_PMAX_LEARNING },
+    ],
+  },
+  {
+    slug: 'merchant-center-automatic-image-upscaling',
+    title: 'Merchant Center now upscales small product images automatically',
+    seoTitle: 'Merchant Center Image Upscaling: What to Do',
+    dek: 'Automatic image improvements in Merchant Center now also upscale low-resolution product photos. The setting is off by default, and the 500 x 500 pixel minimum starts January 31, 2027.',
+    date: '2026-12-11',
+    product: 'Merchant Center',
+    lead: [
+      'Google Merchant Center can now upscale low-resolution product images, not only remove promotional overlays, according to ',
+      { label: "Google's About automatic image improvements page", href: MC_AUTO_IMAGES },
+      ', checked on December 11, 2026. The setting is off by default, and upscaling is rolling out gradually. From January 31, 2027, every product image must be at least 500 x 500 pixels.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'Automatic image improvements used to fix one problem: promotional text, watermarks and logos on product photos. Google\'s help page now lists a second fix. When an image is below the minimum size, Merchant Center tries to raise its resolution so it meets the requirements while keeping product details.',
+        ],
+        [
+          'Merchant Center checks every improved image before it goes live. If an image cannot be improved without losing quality, the original stays unchanged, and Google says the process keeps the product\'s original look and adds no new scenes. Upscaling reaches accounts gradually, so image size issues should fall over time after you switch the setting on.',
+        ],
+        [
+          'The deadline is what makes the update urgent. Google\'s ',
+          { label: 'How to fix: Image too small', href: MC_IMAGE_TOO_SMALL },
+          ' page says enforcement of the 500 x 500 pixel minimum begins January 31, 2027, across all product categories. Until then, the current limits apply:',
+        ],
+      ],
+      bullets: [
+        ['Apparel: at least 250 x 250 pixels.'],
+        ['All other products: at least 100 x 100 pixels.'],
+        ['YouTube Shopping ads on TV: at least 500 x 500 pixels already.'],
+        ['Recommended for the best performance across listing formats: 1500 x 1500 pixels or larger.'],
+      ],
+    },
+    who: [
+      ['Stores whose feeds use supplier or manufacturer photos, which often come in below 500 x 500 pixels.'],
+      ['Merchants importing product data from marketplaces or old catalogues with small thumbnails.'],
+      ['Agencies with multi-client accounts: sub-accounts can choose "Use same settings as main account" to follow the main account\'s choice.'],
+    ],
+    steps: [
+      {
+        title: 'Count the products at risk',
+        body: [
+          'In Merchant Center open Products, then the Needs attention tab, and select "View history". Look for the warnings "Image too small for upcoming enforcement" and "Image resolution optimizations applied". Select "View fix", then "Download impacted products" for the full list.',
+        ],
+      },
+      {
+        title: 'Turn on automatic image improvements',
+        body: [
+          'Go to Products & shop > ',
+          { label: 'Products', href: MC_ITEMS },
+          ', open the Automations tab, find Automatic image improvements and select View details. Switch the toggle on. In a multi-client account, set the main account first and let sub-accounts inherit it.',
+        ],
+      },
+      {
+        title: 'Replace photos on your best sellers',
+        body: [
+          'Google says upscaling may not resolve every disapproval. For the products that bring most of your sales, submit new images of 1500 x 1500 pixels or more in the image_link attribute. Keep the product at 75 to 90 percent of the frame, as Google recommends.',
+        ],
+      },
+      {
+        title: 'Recheck the list before January 31',
+        body: [
+          'Return to the Needs attention tab every week in January. If you dislike an upscaled image, upload a new one that meets the requirements, and the tab will show whether the issue is gone.',
+        ],
+      },
+    ],
+    screenshot: {
+      src: '/news/merchant-center-automatic-image-upscaling/google-help-automatic-image-improvements.png',
+      alt: 'Google Merchant Center Help page "About automatic image improvements": the setting is off by default, all product images must be at least 500 x 500 pixels from January 31, 2027, and the feature removes promotional overlays and upscales low-resolution images',
+      caption: 'Screenshot: Google Merchant Center Help, About automatic image improvements, December 11, 2026, cropped to the top of the page.',
+      width: 840,
+      height: 870,
+    },
+    take: [
+      [
+        'Automatic upscaling helps stores with thousands of small supplier images, where manual replacement before the deadline is not realistic. The risk sits on the other side of January 31. A product whose image could not be upscaled without quality loss keeps its original file and can be disapproved, which takes it out of Shopping and Performance Max with no change in the campaign itself.',
+      ],
+      [
+        'Google also asks for a sharp original with no heavy text overlays, dense watermarks or multi-panel layouts, because the tool needs good input to work. For more on clean product data, see our ',
+        { label: 'Google Shopping feed optimization guide', href: '/blog/google-shopping-feed-optimization' },
+        ', and if disapprovals already cut Performance Max volume, read ',
+        { label: 'Performance Max not converting: 9 fixes', href: '/blog/performance-max-not-converting' },
+        '.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard audits Shopping and Performance Max products and flags campaigns that stopped or lost their conversions across all your accounts, so a wave of image disapprovals after January 31 shows up fast. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    spottedBy: { label: 'Thomas Eccel, The PPC Times', href: PPCT_MC_UPSCALING },
+    sources: [
+      { label: 'Google Merchant Center Help: About automatic image improvements', href: MC_AUTO_IMAGES },
+      { label: 'Google Merchant Center Help: How to fix: Image too small', href: MC_IMAGE_TOO_SMALL },
+      { label: 'The PPC Times: Merchant Center automatic image upscaling, December 10, 2026', href: PPCT_MC_UPSCALING },
     ],
   },
 ];
