@@ -689,7 +689,7 @@ export default function ArticleContent() {
                   Open the dashboard
                 </a>{' '}
                 and connect your Google Ads account to see what Display is costing you per campaign. The{' '}
-                <a href="/how-it-works" style={linkStyle}>
+                <a href="/" style={linkStyle}>
                   how Kampaio works
                 </a>{' '}
                 page covers the product if you want the technical picture first. If you want to handle ad-side audits without an agency in the loop, the{' '}

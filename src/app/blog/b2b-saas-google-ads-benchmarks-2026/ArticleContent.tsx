@@ -666,7 +666,7 @@ export default function ArticleContent() {
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '16px' }}>
                 <strong>Search campaign cannibalization.</strong> PMax will bid on brand terms and Search campaign keywords unless you apply account-level negative keyword lists. This inflates PMax's attributed conversions while suppressing Search attribution. Fix: apply a negative keyword list that excludes all Search campaign exact-match terms from PMax. See our{' '}
-                <a href="/blog/google-ads-negative-keywords-best-practices" style={{ color: '#0A8294', textDecoration: 'underline' }}>negative keyword strategy for SaaS</a>{' '}
+                <a href="/blog/google-ads-negative-keywords" style={{ color: '#0A8294', textDecoration: 'underline' }}>negative keyword strategy for SaaS</a>{' '}
                 guide for implementation.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '28px' }}>
@@ -681,7 +681,7 @@ export default function ArticleContent() {
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px', marginTop: '12px' }}>
                 See our guide on{' '}
-                <a href="/blog/google-ads-smart-bidding-for-b2b-lead-gen" style={{ color: '#0A8294', textDecoration: 'underline' }}>Smart Bidding for B2B lead gen</a>{' '}
+                <a href="/blog/google-ads-smart-bidding-strategies" style={{ color: '#0A8294', textDecoration: 'underline' }}>Smart Bidding for B2B lead gen</a>{' '}
                 for the conversion threshold detail behind this decision.
               </p>
             </section>
@@ -772,7 +772,7 @@ export default function ArticleContent() {
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 The Kampaio dashboard flags deviations from your own targets automatically: its checks cover ROAS below target and CPA above target, across every account on one screen. It does not compare you to these segment benchmarks or adjust bids; you make any target or budget change yourself, with a preview first and a rollback after. Buzz, our bidding agent, is in development. See{' '}
-                <a href="/features" style={{ color: '#0A8294', textDecoration: 'underline' }}>what the Kampaio dashboard does</a>{' '}
+                <a href="/" style={{ color: '#0A8294', textDecoration: 'underline' }}>what the Kampaio dashboard does</a>{' '}
                 for the full list.
               </p>
 
