@@ -50,6 +50,9 @@ export type NewsItem = {
   /** Set only for a spotted feature or test (not announced by Google). */
   spottedBy?: NewsLink;
   sources: NewsLink[];
+  /** 2-3 short questions and answers on the news, only facts already in the article. Shown as an
+   *  FAQ block before Sources and sent as FAQPage JSON-LD for AI search (owner via Koka, 12.12.2026). */
+  faq?: { q: string; a: string }[];
 };
 
 const DASHBOARD = 'https://dashboard.kampaio.com/';
@@ -172,6 +175,11 @@ export const newsItems: NewsItem[] = [
       { label: 'Open Kampaio Dashboard', href: DASHBOARD },
       ': free during early access.',
     ],
+    faq: [
+      { q: "Why did my Merchant Center Promotions clicks drop in December?", a: "From December 7, 2026, clicks from sale price and price drop badges moved out of the Promotions report into the new Unified Pricing View, so Promotions can show fewer clicks with no change in your account." },
+      { q: "Where is the Unified Pricing View?", a: "In Merchant Center under Analytics > Pricing, as a scorecard at the top of the page." },
+      { q: "What does the Pricing scorecard show?", a: "Clicks, sale prices, promotions, price changes and automated discounts, with organic listings and ads counted together." },
+    ],
     sources: [
       { label: 'Google Merchant Center Help: Introducing the Unified Pricing View in Merchant Center, December 7, 2026', href: MC_UPV },
     ],
@@ -263,6 +271,11 @@ export const newsItems: NewsItem[] = [
       'Kampaio Dashboard flags campaigns where conversions suddenly drop or spend runs without conversions, so a country rule that fires wrong shows up within days, not at month end. ',
       { label: 'Open Kampaio Dashboard', href: DASHBOARD },
       ': free during early access.',
+    ],
+    faq: [
+      { q: "Which new location variables does Google Tag Manager have?", a: "Two built-in variables, Visitor Country and Visitor Region, and a user-defined variable, Geographic Match, added on December 8, 2026." },
+      { q: "Do the GTM geographic variables work in server containers?", a: "The release note names web containers only and does not mention server containers." },
+      { q: "What does Geographic Match return?", a: "True or false, depending on whether the visitor is in the countries, regions or ready groups you pick, such as Europe." },
     ],
     sources: [
       { label: 'Google Tag Manager Help: Release notes, December 8, 2026', href: GTM_NOTES },
@@ -361,6 +374,11 @@ export const newsItems: NewsItem[] = [
       { label: 'Open Kampaio Dashboard', href: DASHBOARD },
       ': free during early access.',
     ],
+    faq: [
+      { q: "When do Shopping ads stop in Italy?", a: "Google said it will temporarily remove Shopping ads in Italy by the morning of December 16, 2026. Google has not announced a restart date." },
+      { q: "Are free listings affected by the Italy Shopping pause?", a: "No. Free listings on Google Search keep running, and Shopping ads for other markets are not affected." },
+      { q: "What happens to feed-only Performance Max campaigns in Italy?", a: "Campaigns without your own text, image or video assets cannot serve Search text ads or ads on YouTube and Discover, so they lose the most reach." },
+    ],
     sources: [
       { label: 'Google Ads Help: About Shopping ads (Italy notice), December 2026', href: GA_SHOPPING },
       { label: 'Search Engine Land: Google clarifies how Italy\'s Shopping ads suspension will impact PMax, December 8, 2026', href: SEL_ITALY_PMAX },
@@ -454,6 +472,11 @@ export const newsItems: NewsItem[] = [
       'Kampaio Dashboard flags spend spikes, CPA above target and lost conversions across all your accounts, so a shift in AI Max or Performance Max after the upgrade shows up early. ',
       { label: 'Open Kampaio Dashboard', href: DASHBOARD },
       ': free during early access.',
+    ],
+    faq: [
+      { q: "When will Google Ads move text guidelines to AI Brief?", a: "Google targets the first half of 2027 for the automatic upgrade of every account that still uses text guidelines." },
+      { q: "Can I switch back to text guidelines after the AI Brief upgrade?", a: "No. Google says you cannot switch back after the upgrade." },
+      { q: "Where do my word exclusions go after the upgrade?", a: "Term exclusions and messaging restrictions move into Messaging guidelines inside the AI Brief panel." },
     ],
     sources: [
       { label: 'Google Ads Help: About AI Brief in Google Ads (beta), upgrading from text guidelines', href: GA_AI_BRIEF },
@@ -551,6 +574,11 @@ export const newsItems: NewsItem[] = [
       'Kampaio Dashboard flags spend spikes, lost conversions and campaigns with CPA above target across all your accounts, so you can tell a real brand campaign problem from a reporting change. ',
       { label: 'Open Kampaio Dashboard', href: DASHBOARD },
       ': free during early access.',
+    ],
+    faq: [
+      { q: "Why did branded clicks drop in Search Console after December 5?", a: "Google made branded query classification more precise from December 5, 2026, so some queries moved from the branded to the non-branded group." },
+      { q: "Does the branded query change affect rankings or traffic?", a: "No. Google says the change is internal to Search Console and only changes how queries are labelled." },
+      { q: "Which report is affected?", a: "The Performance report for Search results, when you filter queries by Branded or Non-branded." },
     ],
     sources: [
       { label: 'Google Search Console Help: Data anomalies in Search Console, December 5, 2026 entry', href: GSC_ANOMALIES },
@@ -654,6 +682,11 @@ export const newsItems: NewsItem[] = [
       { label: 'Open Kampaio Dashboard', href: DASHBOARD },
       ': free during early access.',
     ],
+    faq: [
+      { q: "Does changing a budget put a campaign into Learning?", a: "No. Google Ads now says budget, Target CPA, Target ROAS and targeting changes never trigger the Learning status." },
+      { q: "What still triggers Smart Bidding Learning?", a: "A new or reactivated bid strategy, a composition change such as adding or removing campaigns, and a significant change to conversion goals. Learning lasts up to 7 days." },
+      { q: "How often can I change a Target ROAS or Target CPA?", a: "Google advises against several target changes within a single conversion cycle." },
+    ],
     sources: [
       { label: 'Google Ads Help: About Smart Bidding learning', href: GA_SB_LEARNING },
       { label: 'Google Ads Help: Create a Performance Max campaign, Smart Bidding learning section', href: GA_PMAX_CREATE },
@@ -752,6 +785,11 @@ export const newsItems: NewsItem[] = [
       ': free during early access.',
     ],
     spottedBy: { label: 'Thomas Eccel, The PPC Times', href: PPCT_MC_UPSCALING },
+    faq: [
+      { q: "Does Merchant Center upscale product images automatically?", a: "Yes, when automatic image improvements is switched on. The setting is off by default and upscaling is rolling out gradually." },
+      { q: "What is the new minimum product image size?", a: "From January 31, 2027, every product image must be at least 500 x 500 pixels." },
+      { q: "What happens if an image cannot be upscaled?", a: "Merchant Center keeps the original image unchanged, and the product can still be disapproved for a small image." },
+    ],
     sources: [
       { label: 'Google Merchant Center Help: About automatic image improvements', href: MC_AUTO_IMAGES },
       { label: 'Google Merchant Center Help: How to fix: Image too small', href: MC_IMAGE_TOO_SMALL },
@@ -853,6 +891,11 @@ export const newsItems: NewsItem[] = [
       ': free during early access.',
     ],
     spottedBy: { label: 'Thomas Eccel, The PPC Times', href: PPCT_MC_PROMO },
+    faq: [
+      { q: "Can a Merchant Center promotion title say \"Up to 50% off\"?", a: "Not for a standard promotion. Google says titles that only state a ceiling are not generally permitted, unless the offer is an eligible sitewide event promotion." },
+      { q: "Does a free shipping promotion need a code?", a: "Yes, unless free shipping is combined with another permissible promotion, for example \"Free shipping + 10% off\"." },
+      { q: "Do first order promotions show in free listings?", a: "No. Google says first order promotions are eligible for Shopping ads only." },
+    ],
     sources: [
       { label: 'Google Merchant Center Help: Step 2: Create a promotion', href: MC_CREATE_PROMO },
       { label: 'Google Merchant Center Help: Combined promotions policies', href: MC_COMBINED_PROMO },
@@ -951,6 +994,11 @@ export const newsItems: NewsItem[] = [
       'Kampaio Dashboard flags campaigns whose conversions disappeared or whose spend jumped across all your Google Ads accounts, so a broken GA4 report is not your only warning. ',
       { label: 'Open Kampaio Dashboard', href: DASHBOARD },
       ': free during early access.',
+    ],
+    faq: [
+      { q: "When will Google Analytics stop using \"(not set)\"?", a: "In early 2027, according to Google's email to Analytics users. Google has not given an exact date." },
+      { q: "What replaces \"(not set)\" in Google Analytics?", a: "An empty string. Rows that showed \"(not set)\" will come back blank." },
+      { q: "How do I filter empty values in the GA4 Data API?", a: "Use EmptyFilter. Google says it matches both \"\" and \"(not set)\", so it works before and after the change." },
     ],
     sources: [
       { label: 'Google Analytics Data API reference: FilterExpression, EmptyFilter', href: GA_EMPTY_FILTER },

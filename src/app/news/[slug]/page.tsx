@@ -105,9 +105,19 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
     ],
   };
 
+  // FAQPage for AI search (owner via Koka, 12.12.2026): the same questions as the visible FAQ.
+  const faqSchema = n.faq?.length
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: n.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      }
+    : null;
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+      {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <div style={{ minHeight: '100vh', background: 'white' }}>
         <Header />
@@ -203,6 +213,18 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
               <p style={p}><NewsRich parts={n.cta} /></p>
             </section>
 
+            {n.faq?.length ? (
+              <section id="faq">
+                <h2 style={h2}>FAQ</h2>
+                {n.faq.map((f, i) => (
+                  <div key={i} style={{ marginBottom: '20px' }}>
+                    <h3 style={{ fontSize: '19px', fontWeight: 700, color: '#1e293b', margin: '0 0 6px', lineHeight: '1.4' }}>{f.q}</h3>
+                    <p style={{ ...p, marginBottom: 0 }}>{f.a}</p>
+                  </div>
+                ))}
+              </section>
+            ) : null}
+
             <section id="sources">
               <p style={{ fontSize: '16px', fontWeight: 700, color: '#1e293b', marginBottom: '8px' }}>Sources:</p>
               <ol style={{ fontSize: '15px', color: '#64748b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '24px', overflowWrap: 'anywhere' }}>
@@ -213,6 +235,15 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                 ))}
               </ol>
             </section>
+
+            {/* Reader tips (owner via Koka, 12.12.2026): advertisers send what they see in their accounts. */}
+            <aside id="send-screenshot" style={{ background: '#ECF5F6', borderRadius: '12px', padding: '20px 24px', margin: '8px 0 24px' }}>
+              <p style={{ fontSize: '18px', fontWeight: 700, color: '#1e293b', margin: '0 0 6px' }}>Seen something new in your Google Ads account?</p>
+              <p style={{ fontSize: '16px', color: '#334155', margin: 0, lineHeight: '1.6' }}>
+                Send us a screenshot at{' '}
+                <a href="mailto:vitalii@kampaio.com?subject=Kampaio%20News%20tip" style={linkStyle}>vitalii@kampaio.com</a>. We check it against Google&apos;s documentation before we write about it.
+              </p>
+            </aside>
           </div>
         </div>
 

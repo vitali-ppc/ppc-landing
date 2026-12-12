@@ -1,0 +1,47 @@
+import { sortedPosts } from '../../lib/posts';
+import { newsSorted } from '../../lib/news';
+
+// llms.txt (llmstxt.org) for AI assistants and AI search (owner via Koka, 12.12.2026). A short
+// map of what Kampaio is and where the useful pages are. Built at deploy time from the same
+// lists as the blog and news hubs, so new articles appear without editing this file.
+export const dynamic = 'force-static';
+
+const BASE = 'https://www.kampaio.com';
+
+export function GET() {
+  const news = newsSorted()
+    .map((n) => `- [${n.title}](${BASE}/news/${n.slug}): ${n.dek}`)
+    .join('\n');
+  const guides = sortedPosts()
+    .map((p) => `- [${p.title}](${BASE}/blog/${p.slug}): ${p.excerpt}`)
+    .join('\n');
+  const body = `# Kampaio
+
+> Kampaio is a Google Ads dashboard for marketers and PPC managers. All your Google Ads accounts on one screen, 14 automatic checks that flag wasted spend and stalled campaigns, and budget and target changes with a preview and a rollback. Free during early access.
+
+Written by Vitalii Chornyi, Google Ads strategist. Every news page links to the Google source it is based on and says what to change in the account.
+
+## Product
+
+- [Kampaio home](${BASE}/): what the dashboard does and who it is for
+- [Pricing](${BASE}/pricing): free during early access, no card
+- [Open the dashboard](https://dashboard.kampaio.com/): sign in with Google and connect Google Ads
+- [About the author](${BASE}/author/vitalii-chornyi): Vitalii Chornyi, Google Ads strategist
+
+## Google Ads news
+
+${news}
+
+## Guides
+
+${guides}
+
+## Optional
+
+- [All news](${BASE}/news)
+- [All guides](${BASE}/blog)
+- [News RSS feed](${BASE}/news/feed.xml)
+- [Sitemap](${BASE}/sitemap.xml)
+`;
+  return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+}
