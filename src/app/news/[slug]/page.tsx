@@ -6,6 +6,7 @@ import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading, { type KeepReadingCard } from '../../../components/blog/KeepReading';
 import { postBySlug, relatedPosts, CATEGORY_LABEL } from '../../../lib/posts';
 import NewsRich from '../../../components/news/NewsRich';
+import { AUTHOR } from '../../../lib/author';
 import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount, newsPublished, newsPublishedTime, newsEffectiveLabel, NEWS_STATUS_LABEL, newsCoverAlt, COVER_W, COVER_H } from '../../../lib/news';
 
 const BASE = 'https://www.kampaio.com';
@@ -91,9 +92,11 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
     dateModified: newsPublished(n),
     author: {
       '@type': 'Person',
-      '@id': `${BASE}/#person-vitalii-chornyi`,
-      name: 'Vitalii Chornyi',
-      url: `${BASE}/author/vitalii-chornyi`,
+      '@id': AUTHOR.id,
+      name: AUTHOR.name,
+      url: AUTHOR.url,
+      jobTitle: AUTHOR.jobTitle,
+      sameAs: [AUTHOR.linkedin],
     },
     publisher: { '@type': 'Organization', '@id': `${BASE}/#organization`, name: 'Kampaio', url: BASE, logo: { '@type': 'ImageObject', url: `${BASE}/logo.png` } },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
@@ -158,8 +161,14 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                   VC
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
-                  <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitalii Chornyi</a></span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
+                  {/* Name as on LinkedIn, Follow button, role line (owner via Koka, 12.12.2026). */}
+                  <span style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '10px', color: '#64748b', fontSize: '16px', fontWeight: 600 }}>
+                    <span>By <a href={`/author/${AUTHOR.slug}`} style={{ color: 'inherit', textDecoration: 'underline' }}>{AUTHOR.name}</a></span>
+                    <a id="follow-linkedin" href={AUTHOR.linkedin} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', padding: '1px 10px', border: '1px solid #0A8294', borderRadius: '999px', color: '#0A8294', fontSize: '13px', fontWeight: 600, lineHeight: '20px', textDecoration: 'none' }}>
+                      Follow on LinkedIn
+                    </a>
+                  </span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>Google Ads specialist, founder of Kampaio</span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>
                     <time dateTime={newsPublished(n)}>{formatNewsDate(n.date)}{time && `, ${time} (Kyiv)`}</time> · {minutes} min read
                     {n.spottedBy && (
@@ -274,6 +283,10 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                 ))}
               </ol>
             </section>
+
+            <p id="follow-line" style={{ fontSize: '16px', color: '#334155', margin: '0 0 16px' }}>
+              <a href={AUTHOR.linkedin} target="_blank" rel="noopener noreferrer" style={linkStyle}>Follow Vitali on LinkedIn</a> for Google Ads updates.
+            </p>
 
             {/* Reader tips (owner via Koka, 12.12.2026): advertisers send what they see in their accounts. */}
             <aside id="send-screenshot" style={{ background: '#ECF5F6', borderRadius: '12px', padding: '20px 24px', margin: '8px 0 24px' }}>

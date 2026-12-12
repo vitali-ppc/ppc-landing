@@ -19,14 +19,14 @@ export function GET() {
 
 > Kampaio is a Google Ads dashboard for marketers and PPC managers. All your Google Ads accounts on one screen, 14 automatic checks that flag wasted spend and stalled campaigns, and budget and target changes with a preview and a rollback. Free during early access.
 
-Written by Vitalii Chornyi, Google Ads strategist. Every news page links to the Google source it is based on and says what to change in the account.
+Written by Vitali Chornyi, Google Ads specialist. Every news page links to the Google source it is based on and says what to change in the account.
 
 ## Product
 
 - [Kampaio home](${BASE}/): what the dashboard does and who it is for
 - [Pricing](${BASE}/pricing): free during early access, no card
 - [Open the dashboard](https://dashboard.kampaio.com/): sign in with Google and connect Google Ads
-- [About the author](${BASE}/author/vitalii-chornyi): Vitalii Chornyi, Google Ads strategist
+- [About the author](${BASE}/author/vitalii-chornyi): Vitali Chornyi, Google Ads specialist
 
 ## Google Ads news
 

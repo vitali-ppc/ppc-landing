@@ -30,7 +30,7 @@ export default function ArticleContent() {
     author: {
       '@type': 'Person',
       '@id': 'https://www.kampaio.com/#person-vitalii-chornyi',
-      name: 'Vitalii Chornyi',
+      name: 'Vitali Chornyi',
       url: 'https://www.kampaio.com/author/vitalii-chornyi',
       worksFor: { '@id': 'https://www.kampaio.com/#organization' },
     },
@@ -305,7 +305,7 @@ export default function ArticleContent() {
                   }}
                 >
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>
-                    By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitalii Chornyi</a>
+                    By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a>
                   </span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>

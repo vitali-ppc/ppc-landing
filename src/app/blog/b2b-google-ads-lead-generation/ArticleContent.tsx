@@ -21,7 +21,7 @@ export default function ArticleContent() {
     author: {
       '@type': 'Person',
       '@id': 'https://www.kampaio.com/#person-vitalii-chornyi',
-      name: 'Vitalii Chornyi',
+      name: 'Vitali Chornyi',
       url: 'https://www.kampaio.com/author/vitalii-chornyi',
       worksFor: { '@id': 'https://www.kampaio.com/#organization' },
     },
@@ -391,7 +391,7 @@ export default function ArticleContent() {
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                 <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'linear-gradient(135deg, #0A7C8C 0%, #0A8294 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '600', fontSize: '16px' }}>VC</div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
-                  <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitalii Chornyi</a></span>
+                  <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>May 28, 2026 · Updated December 12, 2026 · 15 min read</span>
                 </div>
