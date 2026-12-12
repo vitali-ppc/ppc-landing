@@ -76,6 +76,9 @@ function Table({ rows, id, inEffectTable }: { rows: NewsItem[]; id: string; inEf
               ) : (
                 <span style={{ color: '#64748b', fontSize: '14px' }}>No action</span>
               )}
+              {n.kind === 'turning-off' && (
+                <span className="turning-off" style={{ display: 'block', marginTop: '6px', color: '#9F1239', fontSize: '13px', fontWeight: 500 }}>Turning off</span>
+              )}
             </td>
             <td style={{ ...td, whiteSpace: 'nowrap' }} data-label="News">
               <a href={`/news/${n.slug}`} style={link}>Read the news</a>

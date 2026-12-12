@@ -53,6 +53,10 @@ export type NewsItem = {
   /** The change already applies, and the news text says so (e.g. "now asks", "no longer permits").
    *  With `action` and no `effective`, the tracker shows "In effect now" first in Coming up. */
   inEffect?: boolean;
+  /** 'turning-off' ONLY when the news text says outright that Google removes, stops, turns off, retires or
+   *  replaces a feature with no way back. Shown as a small "Turning off" note in /news/tracker only, not on
+   *  the news page (Koka, 13.12.2026; model: GitHub Changelog "Retired"). */
+  kind?: 'turning-off';
   /** Action needed: true when "What to do in your account" has something to do before the date or
    *  right away; false when the steps only adjust reports or are optional. */
   action: boolean;
@@ -359,6 +363,7 @@ export const newsItems: NewsItem[] = [
     status: 'official',
     effective: '2026-12-16',
     action: true,
+    kind: 'turning-off',
     summary: {
       changed: "Google removes Shopping ads in Italy by December 16, with no restart date. Feed-only Performance Max loses the most.",
       who: "Stores selling to Italy with Standard Shopping or Performance Max, plus CSS partners and local inventory ads.",
@@ -469,6 +474,7 @@ export const newsItems: NewsItem[] = [
     product: 'Google Ads',
     status: 'official',
     action: true,
+    kind: 'turning-off',
     when: 'First half of 2027',
     whenSort: '2027-06-30',
     summary: {
