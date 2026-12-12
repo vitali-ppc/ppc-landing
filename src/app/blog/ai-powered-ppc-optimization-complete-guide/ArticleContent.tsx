@@ -10,6 +10,7 @@ import MascotQuote from '../../../components/blog/MascotQuote';
 import ComparisonTable from '../../../components/blog/ComparisonTable';
 import MermaidDiagram from '../../../components/blog/MermaidDiagram';
 import InlineSVG from '../../../components/blog/InlineSVG';
+import { KeyTakeaways } from '../../../components/blog/primitives';
 
 export default function ArticleContent() {
   const [isTableOfContentsOpen, setIsTableOfContentsOpen] = useState(false);
@@ -217,6 +218,17 @@ export default function ArticleContent() {
 
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px 80px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+
+            <KeyTakeaways
+              title="The short version"
+              items={[
+                <>The distinction that matters is <strong>recommendation versus autonomous</strong>: who actually pushes the bid, budget, keyword, and creative changes.</>,
+                <>Native Google AI like Smart Bidding and PMax is the <strong>free baseline</strong>; recommendation tools cost $69-499/mo and need a daily human loop.</>,
+                <>Adopt in steps: <strong>start in approval mode</strong>, set a CPA ceiling, ROAS floor, and daily budget cap, then loosen after three clean weeks.</>,
+                <>Expect a <strong>12-25% cumulative ROAS lift over 90 days</strong> on a maturing account, not the 300% that vendor marketing promises.</>,
+                <>AI still loses to humans on <strong>strategy, brand voice, off-platform events, and thin-data accounts</strong>.</>,
+              ]}
+            />
 
             {/* Featured snippet intro */}
             <section id="what-is">

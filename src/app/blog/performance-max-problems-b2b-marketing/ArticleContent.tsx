@@ -6,6 +6,7 @@ import Footer from '../../../components/Footer';
 import Breadcrumbs from '../../../components/Breadcrumbs';
 import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading from '../../../components/blog/KeepReading';
+import { KeyTakeaways } from '../../../components/blog/primitives';
 
 export default function ArticleContent() {
   const [isTableOfContentsOpen, setIsTableOfContentsOpen] = useState(false);
@@ -177,6 +178,16 @@ export default function ArticleContent() {
                 In this article, we'll break down the 5 biggest reasons why Performance Max fails for B2B, and show you how to fix them (or when to avoid PMax entirely).
               </p>
             </section>
+            <KeyTakeaways
+              title="The short version"
+              items={[
+                <>PMax <strong>optimizes for volume, not quality</strong>, so B2B accounts often get irrelevant demo requests, job seekers or spam instead of real buyers.</>,
+                <>It optimizes for quick conversions and <strong>can&apos;t see months-long B2B sales cycles</strong>, and broken tracking points it at the wrong actions.</>,
+                <><strong>Start with Search and Display</strong> to build quality data before you launch PMax.</>,
+                <><strong>Feed PMax your CRM data</strong>: import offline conversions, use Customer Match lists and track form fills, calls and meetings booked.</>,
+                <><strong>Check lead quality weekly</strong>, and pause PMax until you have better data if you can&apos;t get quality or control.</>,
+              ]}
+            />
             {/* 5 Problems */}
             <section>
               <h2 style={{ fontSize: '32px', fontWeight: '700', color: '#1e293b', marginBottom: '32px', marginTop: '48px' }}>

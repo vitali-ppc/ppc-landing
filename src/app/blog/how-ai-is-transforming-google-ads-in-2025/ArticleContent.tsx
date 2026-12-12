@@ -6,6 +6,7 @@ import Footer from '../../../components/Footer';
 import Breadcrumbs from '../../../components/Breadcrumbs';
 import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading from '../../../components/blog/KeepReading';
+import { KeyTakeaways } from '../../../components/blog/primitives';
 
 export default function ArticleContent() {
   const [isTableOfContentsOpen, setIsTableOfContentsOpen] = useState(false);
@@ -178,6 +179,16 @@ export default function ArticleContent() {
                 In this article, we'll break down the 5 biggest ways AI is transforming Google Ads, give you practical tips to win in the new era of automation, and share <strong>Performance Max examples</strong> to illustrate what's working now.
               </p>
             </section>
+            <KeyTakeaways
+              title="The short version"
+              items={[
+                <><strong>Performance Max</strong> combines search, display, video and more in one campaign, but it only drives results with the right data and strategy.</>,
+                <><strong>Smart Bidding</strong> adapts in real time, and with Responsive Search Ads, AI writes, tests and optimizes your ad copy and assets.</>,
+                <>Google&apos;s AI <strong>predicts who&apos;s most likely to convert</strong>, using your data and its own signals.</>,
+                <>Recommendations can <strong>auto-apply changes if you allow it</strong>, and those changes are often the prime suspect when ROAS suddenly drops.</>,
+                <><strong>Don&apos;t set and forget</strong>: review AI-driven changes weekly and feed the machine quality conversion tracking and audience signals.</>,
+              ]}
+            />
             {/* 5 AI-Driven Changes */}
             <section>
               <h2 style={{ fontSize: '32px', fontWeight: '700', color: '#1e293b', marginBottom: '32px', marginTop: '48px' }}>

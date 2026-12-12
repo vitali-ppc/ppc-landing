@@ -10,6 +10,7 @@ import MascotQuote from '../../../components/blog/MascotQuote';
 import ComparisonTable from '../../../components/blog/ComparisonTable';
 import MermaidDiagram from '../../../components/blog/MermaidDiagram';
 import InlineSVG from '../../../components/blog/InlineSVG';
+import { KeyTakeaways } from '../../../components/blog/primitives';
 
 export default function ArticleContent() {
   const [isTableOfContentsOpen, setIsTableOfContentsOpen] = useState(false);
@@ -224,6 +225,17 @@ export default function ArticleContent() {
             <p style={{ ...paragraphStyle, fontSize: '20px', fontWeight: 500, background: '#f8fafc', borderLeft: '4px solid #0A8294', padding: '20px 24px', borderRadius: '8px' }}>
               Google Ads strategy fails at scale for eight specific reasons that compound between $30K and $100K per month: auction signal exhaustion, Smart Bidding training dilution, attribution decay, audience saturation, creative fatigue, org silos, KPI misalignment, and vendor stack sprawl. Viral 5-step scaling frameworks miss every single one.
             </p>
+
+            <KeyTakeaways
+              title="The short version"
+              items={[
+                <>Google Ads strategy fails at scale for <strong>eight reasons that compound between $30K and $100K per month</strong>, and viral 5-step frameworks miss them all.</>,
+                <>Auction signal exhaustion starts when <strong>absolute impression share passes roughly 65%</strong>; the remedy is segmenting by intent tier, not bid changes.</>,
+                <>Blended ROAS can hold while <strong>new-customer ROAS quietly drops</strong>; run geo holdout testing or an MMM cross-check at least quarterly.</>,
+                <>Each pattern has a <strong>measurable threshold</strong>: check the symptom, pull the number, and give any remedy 21 days to settle.</>,
+                <>Tool spend over <strong>10% of management fee revenue</strong> means the stack is over-built; make consolidation the default in an annual review.</>,
+              ]}
+            />
 
             <section id="myth">
               <h2 style={h2Style}>The Myth of Linear Scaling</h2>

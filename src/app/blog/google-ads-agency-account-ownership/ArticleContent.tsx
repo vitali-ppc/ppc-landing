@@ -8,7 +8,7 @@ import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading from '../../../components/blog/KeepReading';
 import MascotQuote from '../../../components/blog/MascotQuote';
 import ResponsiveTable from '../../../components/blog/ResponsiveTable';
-import { BigStat, Callout, HubSpokes, Steps, Step } from '../../../components/blog/primitives';
+import { BigStat, Callout, HubSpokes, KeyTakeaways, Steps, Step } from '../../../components/blog/primitives';
 
 export default function ArticleContent() {
   const [isTableOfContentsOpen, setIsTableOfContentsOpen] = useState(false);
@@ -287,6 +287,17 @@ export default function ArticleContent() {
         {/* Article Content */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px 80px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+
+            <KeyTakeaways
+              title="The short version"
+              items={[
+                <>A Google Ads account has <strong>exactly one owner</strong>; if your agency created it inside its own manager account, the agency is the owner.</>,
+                <>Of the five access levels, <strong>only Admin can unlink an agency&apos;s manager account</strong>; Standard lets you edit every campaign but not remove the agency.</>,
+                <><strong>Create the account yourself</strong> under your company-domain email, then link the agency&apos;s manager account rather than transferring ownership.</>,
+                <>An agency can hold <strong>six separate Google assets</strong>, including the payments profile, conversion tags, GA4 and Merchant Center, and each strands independently.</>,
+                <>Before you sign, get a <strong>written offboarding clause</strong>: access handed over within a stated number of business days, not tied to final invoice settlement.</>,
+              ]}
+            />
 
             {/* Short answer */}
             <section id="short-answer">

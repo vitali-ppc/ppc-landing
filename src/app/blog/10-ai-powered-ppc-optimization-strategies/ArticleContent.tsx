@@ -6,6 +6,7 @@ import Footer from '../../../components/Footer';
 import Breadcrumbs from '../../../components/Breadcrumbs';
 import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading from '../../../components/blog/KeepReading';
+import { KeyTakeaways } from '../../../components/blog/primitives';
 
 export default function ArticleContent() {
   const [isTableOfContentsOpen, setIsTableOfContentsOpen] = useState(false);
@@ -181,6 +182,16 @@ export default function ArticleContent() {
                 Artificial intelligence is no longer a buzzword in PPC. It's a game-changer. From automating tedious tasks to uncovering insights humans might miss, AI is transforming how top advertisers run and scale their campaigns. In this article, you'll discover 10 proven AI-powered strategies that deliver real results in Google Ads and beyond. If your account already runs on automation but the numbers look off, our diagnostic on <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#0A8294', textDecoration: 'underline' }}>why Google Ads ROAS suddenly drops</a> is a good companion read.
               </p>
             </section>
+            <KeyTakeaways
+              title="The short version"
+              items={[
+                <>AI can <strong>adjust bids in real time</strong> from auction data, user intent and conversion likelihood, saving hours of manual work.</>,
+                <>Machine learning helps you <strong>find new keywords and add negatives at scale</strong>, which reduces wasted spend.</>,
+                <>AI tools can <strong>write and test dozens of ad variations</strong> and move spend to the best-performing campaigns, channels or times of day.</>,
+                <><strong>Anomaly detection</strong> flags unusual performance shifts or spend spikes so you can act before they impact your results.</>,
+                <><strong>Start small</strong> with one or two strategies, monitor results, and keep strategy and creative direction in human hands.</>,
+              ]}
+            />
             {/* 10 Strategies */}
             <section>
               <h2 style={{ fontSize: '32px', fontWeight: '700', color: '#1e293b', marginBottom: '32px', marginTop: '48px' }}>

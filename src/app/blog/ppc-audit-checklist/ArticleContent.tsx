@@ -9,6 +9,7 @@ import KeepReading from '../../../components/blog/KeepReading';
 import MascotQuote from '../../../components/blog/MascotQuote';
 import ComparisonTable from '../../../components/blog/ComparisonTable';
 import MermaidDiagram from '../../../components/blog/MermaidDiagram';
+import { KeyTakeaways } from '../../../components/blog/primitives';
 
 export default function ArticleContent() {
   const [isTableOfContentsOpen, setIsTableOfContentsOpen] = useState(false);
@@ -386,6 +387,17 @@ export default function ArticleContent() {
         {/* Article body */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px 80px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+            <KeyTakeaways
+              title="The short version"
+              items={[
+                <>Run a PPC audit at <strong>three triggers</strong>: new client onboarding, a quarterly health check, and a performance crisis.</>,
+                <>Match scope to the trigger: <strong>Quick takes 30 minutes, Deep 60 to 90, Forensic 2 to 3 hours</strong>.</>,
+                <>Walk the <strong>25 checks in pillar order</strong>: foundation, structure and tracking first, because bidding, creative and landing only matter if those are clean.</>,
+                <>The most important check is <strong>conversion-tracking variance</strong>: over 15 percent against Shopify, Stripe or your CRM over 7 days means tracking is the bug.</>,
+                <><strong>Automate the recurring 18 checks</strong> and keep the 7 strategic ones manual, batched into the quarterly review.</>,
+              ]}
+            />
+
             {/* 1. What a PPC audit tells you */}
             <section id="what-audit-tells">
               <h2 style={h2Style}>What a PPC Audit Actually Tells You (and What It Doesn&apos;t)</h2>

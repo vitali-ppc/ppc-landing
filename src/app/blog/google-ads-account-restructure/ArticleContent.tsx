@@ -9,6 +9,7 @@ import KeepReading from '../../../components/blog/KeepReading';
 import MascotQuote from '../../../components/blog/MascotQuote';
 import ComparisonTable from '../../../components/blog/ComparisonTable';
 import MermaidDiagram from '../../../components/blog/MermaidDiagram';
+import { KeyTakeaways } from '../../../components/blog/primitives';
 
 export default function ArticleContent() {
   const [isTableOfContentsOpen, setIsTableOfContentsOpen] = useState(false);
@@ -413,6 +414,17 @@ export default function ArticleContent() {
         {/* Article body */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px 80px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+            <KeyTakeaways
+              title="The short version"
+              items={[
+                <>Restructure when <strong>keyword distribution is bimodal</strong>, broad match takes over 40% of spend but under 20% of conversions, or Learning Limited lasts 4+ weeks.</>,
+                <>Accounts under $30K per month should run <strong>3 campaigns max</strong>, so each bid strategy gets enough conversions to work.</>,
+                <>Rebuild in <strong>4 phases over 8 weeks</strong>: foundation, consolidate, migrate bidding, then stabilize with no structural changes.</>,
+                <>Expect a <strong>5 to 10 day learning dip</strong> after the Phase 3 bidding migration, and do not roll back on day 3.</>,
+                <>Decide <strong>merge, split, kill, or leave alone per campaign</strong>; roughly 10% of campaigns in a mature account should be left alone.</>,
+              ]}
+            />
+
             {/* 1. The 3-Campaign Rule */}
             <section id="three-campaign-rule">
               <h2 style={h2Style}>The 3-Campaign Rule (Why Most Accounts Are Over-Structured)</h2>

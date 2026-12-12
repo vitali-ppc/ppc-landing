@@ -6,6 +6,7 @@ import Footer from '../../../components/Footer';
 import Breadcrumbs from '../../../components/Breadcrumbs';
 import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading from '../../../components/blog/KeepReading';
+import { KeyTakeaways } from '../../../components/blog/primitives';
 
 export default function ArticleContent() {
   const [isTableOfContentsOpen, setIsTableOfContentsOpen] = useState(false);
@@ -176,6 +177,16 @@ export default function ArticleContent() {
                 <a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI-powered PPC</a> tools are changing the way marketers manage, optimize, and scale their campaigns. But to get the most out of these platforms, you need more than just access: you need the right approach. Here are five essential tips to help you work smarter (not just harder) with AI in your paid search efforts. If you're weighing the build-vs-buy question, our guide on <a href="/blog/google-ads-without-agency" style={{ color: '#0A8294', textDecoration: 'underline' }}>running Google Ads without an agency</a> covers what changes when AI does the heavy lifting.
               </p>
             </section>
+            <KeyTakeaways
+              title="The short version"
+              items={[
+                <><strong>Define what success looks like</strong>, such as lower CPA, higher ROAS or more conversions, so the AI optimizes toward the right outcome.</>,
+                <><strong>Clean data comes first</strong>: audit your conversion tracking, audience signals and negative keywords, because better data makes the AI smarter.</>,
+                <><strong>Don&apos;t blindly accept every suggestion</strong>: review changes, test incrementally and check them against what makes sense for your business.</>,
+                <>Use AI for <strong>scale and speed</strong>, and keep creative, messaging and big-picture decisions with your own strategic thinking.</>,
+                <><strong>Start with one tool</strong>, document what works and what doesn&apos;t, and keep your team aligned on how AI is used.</>,
+              ]}
+            />
             {/* 5 Tips */}
             <section>
               <h2 style={{ fontSize: '32px', fontWeight: '700', color: '#1e293b', marginBottom: '32px', marginTop: '48px' }}>

@@ -6,6 +6,7 @@ import Footer from '../../../components/Footer';
 import Breadcrumbs from '../../../components/Breadcrumbs';
 import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading from '../../../components/blog/KeepReading';
+import { KeyTakeaways } from '../../../components/blog/primitives';
 
 export default function ArticleContent() {
   const [isTableOfContentsOpen, setIsTableOfContentsOpen] = useState(false);
@@ -174,6 +175,15 @@ export default function ArticleContent() {
                 Quality Score is one of the most important (and most misunderstood) factors in Google Ads. In this comprehensive guide, you'll learn what Quality Score really is, how it's calculated, and the proven strategies top advertisers use to boost their scores and lower costs in 2026. If your CPCs have been creeping up despite stable bids, our 9-cause breakdown on <a href="/blog/google-ads-cost-per-click-too-high" style={{ color: '#0A8294', textDecoration: 'underline' }}>why Google Ads CPC gets too high</a> is the first thing to check before tweaking ad copy.
               </p>
             </section>
+            <KeyTakeaways
+              title="The short version"
+              items={[
+                <>Quality Score is Google&apos;s <strong>1 to 10 rating</strong> of how relevant your keywords, ads, and landing pages are.</>,
+                <>It rests on three components: <strong>expected CTR, ad relevance, and landing page experience</strong>.</>,
+                <>To raise it, <strong>group keywords by theme</strong>, match ad copy to intent, make landing pages fast and mobile-friendly, and use sitelinks, callouts, and structured snippets.</>,
+                <><strong>Don&apos;t chase 10/10 on every keyword</strong>: focus on high-value terms, and treat landing page experience as often the biggest lever.</>,
+              ]}
+            />
             {/* What is Quality Score */}
             <section id="what-is-quality-score">
               <h2 style={{ fontSize: '28px', fontWeight: '700', color: '#1e293b', marginBottom: '24px', marginTop: '48px' }}>
