@@ -273,7 +273,7 @@ export default function ArticleContent() {
 
             {/* TL;DR */}
             <section id="tldr">
-              <h2 style={h2Style}>TL;DR &mdash; What AI Max Is and Who Should Enable It</h2>
+              <h2 style={h2Style}>TL;DR: What AI Max Is and Who Should Enable It</h2>
               <KeyTakeaways
                 items={[
                   'Not a campaign type. An optimization layer inside a Search campaign you already run.',

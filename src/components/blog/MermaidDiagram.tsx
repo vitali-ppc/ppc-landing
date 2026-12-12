@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 /**
- * MermaidDiagram — renders Mermaid syntax as SVG inside blog articles.
+ * MermaidDiagram: renders Mermaid syntax as SVG inside blog articles.
  *
  * Mermaid is the de-facto standard for embedded diagrams in technical blogs
  * (used by Stripe Press, GitHub docs, Vercel blog). Renders client-side so
@@ -197,7 +197,7 @@ export default function MermaidDiagram({ chart, caption }: MermaidDiagramProps) 
           (e.currentTarget as HTMLElement).style.boxShadow = 'none';
           (e.currentTarget as HTMLElement).style.borderColor = '#e2e8f0';
         }}
-        aria-label={caption ? `${caption} — click to enlarge` : 'Diagram — click to enlarge'}
+        aria-label={caption ? `${caption} (click to enlarge)` : 'Diagram (click to enlarge)'}
       >
         {svg && (
           <span

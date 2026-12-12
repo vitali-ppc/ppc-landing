@@ -253,12 +253,12 @@ export default function ArticleContent() {
                 A good PPC agency plans, runs, and optimizes your paid search and shopping campaigns as a managed service. The real work breaks into six deliverables you should expect in writing:
               </p>
               <ol style={{ ...pStyle, paddingLeft: '24px' }}>
-                <li style={liStyle}><strong>Account structure</strong> &mdash; campaign segmentation, ad group architecture, match type strategy</li>
-                <li style={liStyle}><strong>Keyword and negative keyword strategy</strong> &mdash; ongoing search terms review, blocking irrelevant traffic</li>
-                <li style={liStyle}><strong>Bid and budget management</strong> &mdash; <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>Smart Bidding adjustments</a>, budget pacing</li>
-                <li style={liStyle}><strong>Ad copy and creative testing</strong> &mdash; RSA headline rotation, A/B testing, seasonal updates</li>
-                <li style={liStyle}><strong>Performance Max budget allocation</strong> &mdash; asset group setup, audience signals, PMax vs Search budget split (<a href="https://developers.google.com/google-ads/api/performance-max" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads: About Performance Max</a>)</li>
-                <li style={liStyle}><strong>Reporting</strong> &mdash; a weekly or monthly view of spend, conversions, ROAS, and next steps</li>
+                <li style={liStyle}><strong>Account structure</strong>: campaign segmentation, ad group architecture, match type strategy</li>
+                <li style={liStyle}><strong>Keyword and negative keyword strategy</strong>: ongoing search terms review, blocking irrelevant traffic</li>
+                <li style={liStyle}><strong>Bid and budget management</strong>: <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>Smart Bidding adjustments</a>, budget pacing</li>
+                <li style={liStyle}><strong>Ad copy and creative testing</strong>: RSA headline rotation, A/B testing, seasonal updates</li>
+                <li style={liStyle}><strong>Performance Max budget allocation</strong>: asset group setup, audience signals, PMax vs Search budget split (<a href="https://developers.google.com/google-ads/api/performance-max" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads: About Performance Max</a>)</li>
+                <li style={liStyle}><strong>Reporting</strong>: a weekly or monthly view of spend, conversions, ROAS, and next steps</li>
               </ol>
               <p style={pStyle}>
                 PMax budget allocation and auction insights interpretation require genuine expertise. Basic reporting and copy edits do not. A good agency assigns a named senior strategist to your account, but small accounts ($3-15K spend) tend to get junior managers, because the economics don&apos;t justify senior time at that fee level.
@@ -327,13 +327,13 @@ export default function ArticleContent() {
                 <strong>Three fee models:</strong>
               </p>
               <p style={pStyle}>
-                <strong>Flat retainer</strong> &mdash; predictable, easiest to budget for smaller accounts.
+                <strong>Flat retainer</strong>: predictable, easiest to budget for smaller accounts.
               </p>
               <p style={pStyle}>
-                <strong>Percent of ad spend (10-20%)</strong> &mdash; scales with your budget, but creates a structural misalignment: the agency earns more when you spend more, not when you profit more. At scale this is fine; at $5-10K/month it belongs on the table.
+                <strong>Percent of ad spend (10-20%)</strong>: scales with your budget, but creates a structural misalignment: the agency earns more when you spend more, not when you profit more. At scale this is fine; at $5-10K/month it belongs on the table.
               </p>
               <p style={pStyle}>
-                <strong>Performance-based</strong> &mdash; rare for SMBs because monthly PPC results fluctuate. Watch for hidden minimums in the contract.
+                <strong>Performance-based</strong>: rare for SMBs because monthly PPC results fluctuate. Watch for hidden minimums in the contract.
               </p>
 
               <p style={pStyle}>
@@ -442,10 +442,10 @@ export default function ArticleContent() {
                 <strong>Two meaningful categories:</strong>
               </p>
               <p style={pStyle}>
-                <strong>Recommendation tools</strong> &mdash; Optmyzr (starting at $499/month) and Madgicx (starting at $499/month) analyze your account and tell you what to change. You execute every change manually. At $499+ on a $5K spend, that is 10% of your budget for advice without execution.
+                <strong>Recommendation tools</strong>: Optmyzr (starting at $499/month) and Madgicx (starting at $499/month) analyze your account and tell you what to change. You execute every change manually. At $499+ on a $5K spend, that is 10% of your budget for advice without execution.
               </p>
               <p style={pStyle}>
-                <strong>Autonomous tools</strong> &mdash; these execute changes for you; Synter is one, at $199/month. Kampaio is building in this direction: Buzz for bids, Aegis for risk, Echo for reporting, Vox for cross-campaign <a href="/blog/google-ads-strategy" style={linkStyle}>strategy</a>, Maximus to orchestrate the <a href="/blog/google-ads-optimization" style={linkStyle}>optimization</a> cycle, and Sage for research are all in development and do not run on live accounts yet. What works today is the Kampaio dashboard: 14 automatic campaign checks on every account you connect, and changes you make yourself with a preview first and a rollback after, so you learn the account rather than delegating blindly. Free during early access.
+                <strong>Autonomous tools</strong>: these execute changes for you; Synter is one, at $199/month. Kampaio is building in this direction: Buzz for bids, Aegis for risk, Echo for reporting, Vox for cross-campaign <a href="/blog/google-ads-strategy" style={linkStyle}>strategy</a>, Maximus to orchestrate the <a href="/blog/google-ads-optimization" style={linkStyle}>optimization</a> cycle, and Sage for research are all in development and do not run on live accounts yet. What works today is the Kampaio dashboard: 14 automatic campaign checks on every account you connect, and changes you make yourself with a preview first and a rollback after, so you learn the account rather than delegating blindly. Free during early access.
               </p>
               <p style={pStyle}>
                 <strong>Honest limitation:</strong> this path fits the $3-15K/month spend band. It is not a replacement for an agency handling bundled creative production, landing page builds, or multi-market coordination.
