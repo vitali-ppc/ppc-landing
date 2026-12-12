@@ -68,6 +68,11 @@ export type NewsItem = {
   lead: Rich;
   /** "What changed" paragraphs and optional bullet list. */
   changed: { paragraphs: Rich[]; bullets?: Rich[] };
+  /** One line at the end of "What changed?" when Google announced the change (blog, email, Ads Liaison,
+   *  release notes) but its Help page on the topic, opened on the check date, says the old thing or nothing:
+   *  "As of <date>, Google's <page> (link) does not yet mention this change." Only after really opening
+   *  the page. When the page catches up, remove it and set `updated` (Koka, 13.12.2026; model: SEJ). */
+  helpGap?: Rich;
   /** "Who it affects" bullets. */
   who: Rich[];
   /** Step-by-step: what to do in the account. */
@@ -391,6 +396,7 @@ export const newsItems: NewsItem[] = [
         ['Campaigns with full assets will move eligible spend to Search text ads, YouTube, Discover, Gmail and Display. Google warns that CPC and ROAS will recalibrate for a while.'],
       ],
     },
+    helpGap: ["As of December 13, 2026, Google's ", { label: 'About Shopping ads page', href: GA_SHOPPING }, ' does not yet mention the Performance Max split.'],
     who: [
       ['Stores that sell to Italy with Standard Shopping or Performance Max on a Merchant Center feed.'],
       ['Feed-only Performance Max campaigns targeting Italy: they are the most exposed.'],
@@ -1070,7 +1076,7 @@ export const newsItems: NewsItem[] = [
           '. After the change, the same field holds an empty string. Google gives no exact date, only "early 2027".',
         ],
         [
-          'The notice arrived by email from the Google Analytics team, marked as a mandatory service announcement, with the subject "[Action Required] Google Analytics Data and Admin APIs empty field changes". On December 12, 2026, the change was not yet listed in the Data API or Admin API changelogs, or on the (not set) help page.',
+          'The notice arrived by email from the Google Analytics team, marked as a mandatory service announcement, with the subject "[Action Required] Google Analytics Data and Admin APIs empty field changes". On December 12, 2026, the change was not yet listed in the Data API or Admin API changelogs.',
         ],
         [
           'The EmptyFilter already exists in the Data API, so the fix can ship today. Google\'s email and API reference say:',
@@ -1083,6 +1089,7 @@ export const newsItems: NewsItem[] = [
         ['EmptyFilter matches both "" and "(not set)", and combined with notExpression it excludes both in one step.'],
       ],
     },
+    helpGap: ["As of December 13, 2026, Google's ", { label: 'What the value (not set) means in your reports', href: GA_NOT_SET }, ' page does not yet mention this change.'],
     who: [
       ['Teams that pull GA4 data into dashboards or spreadsheets through the Google Analytics Data API.'],
       ['Agencies with client reporting scripts that filter out or relabel "(not set)" rows.'],

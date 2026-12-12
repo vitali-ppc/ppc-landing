@@ -230,6 +230,9 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                   ))}
                 </ul>
               )}
+              {n.helpGap && (
+                <p id="help-gap" style={p}><NewsRich parts={n.helpGap} /></p>
+              )}
               <figure style={{ margin: '0 0 32px' }}>
                 <img
                   src={n.screenshot.src}
