@@ -7,7 +7,7 @@ import KeepReading, { type KeepReadingCard } from '../../../components/blog/Keep
 import { postBySlug, relatedPosts, CATEGORY_LABEL } from '../../../lib/posts';
 import NewsRich from '../../../components/news/NewsRich';
 import { AUTHOR } from '../../../lib/author';
-import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount, newsPublished, newsPublishedTime, newsEffectiveLabel, NEWS_STATUS_LABEL, newsCoverAlt, COVER_W, COVER_H } from '../../../lib/news';
+import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount, newsPublished, newsPublishedTime, newsActionBadge, newsStatusBadge, newsCoverAlt, COVER_W, COVER_H } from '../../../lib/news';
 
 const BASE = 'https://www.kampaio.com';
 
@@ -43,11 +43,6 @@ const h2: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e
 const ul: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px', paddingLeft: '24px' };
 const li: React.CSSProperties = { marginBottom: '12px' };
 const chip: React.CSSProperties = { display: 'inline-block', background: '#ECF5F6', color: '#075E6A', padding: '4px 10px', borderRadius: '6px', fontFamily: 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace', fontSize: '12px', letterSpacing: '.04em', textTransform: 'uppercase', fontWeight: 600 };
-const STATUS_COLOR: Record<string, React.CSSProperties> = {
-  official: { background: '#DCFCE7', color: '#166534' },
-  testing: { background: '#FEF3C7', color: '#92400E' },
-  spotted: { background: '#F1F5F9', color: '#334155' },
-};
 
 /** Other news first, then the blog guides this news links to, then recent Google Ads guides: 3 cards. */
 function keepReadingCards(slug: string, guideSlugs: string[]): KeepReadingCard[] {
@@ -74,7 +69,8 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
   const url = `${BASE}/news/${n.slug}`;
   const words = newsWordCount(n);
   const time = newsPublishedTime(n);
-  const effectiveLabel = newsEffectiveLabel(n);
+  const actionBadge = newsActionBadge(n);
+  const statusBadge = newsStatusBadge(n);
   const minutes = Math.max(1, Math.round(words / 230));
   const guideSlugs = n.take
     .flat()
@@ -144,14 +140,14 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
 
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 20px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            {/* Badge row (Koka, 12.12.2026): status, deadline, action needed. Values come from the news data. */}
+            {/* At most two badges on one line, like news leaders (owner via Koka, 12.12.2026): topic, then
+                action only when needed, then a status only for a test or a spotted feature. */}
+            {/* Phone: slightly smaller chips so two fit on one line at 375px (Koka, 12.12.2026). */}
+            <style>{'@media (max-width: 480px) { #news-badges > span { font-size: 11px !important; letter-spacing: .01em !important; padding: 4px 7px !important; } }'}</style>
             <div id="news-badges" style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '20px' }}>
               <span style={chip}>News · {n.product}</span>
-              <span style={{ ...chip, ...STATUS_COLOR[n.status] }}>{NEWS_STATUS_LABEL[n.status]}</span>
-              {effectiveLabel && <span style={{ ...chip, background: '#F1F5F9', color: '#334155' }}>{effectiveLabel}</span>}
-              <span style={{ ...chip, ...(n.action ? { background: '#FEF3C7', color: '#92400E' } : { background: '#F1F5F9', color: '#475569' }) }}>
-                Action needed: {n.action ? 'Yes' : 'No'}
-              </span>
+              {actionBadge && <span style={{ ...chip, background: '#FEF3C7', color: '#92400E' }}>{actionBadge}</span>}
+              {statusBadge && <span style={{ ...chip, background: '#F1F5F9', color: '#334155' }}>{statusBadge}</span>}
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>{n.title}</h1>
             <p style={{ fontSize: '20px', color: '#64748b', marginBottom: '32px', lineHeight: '1.6', fontWeight: 500 }}>{n.dek}</p>

@@ -37,8 +37,8 @@ export type NewsItem = {
    *  spotted = seen in accounts, Google has not confirmed it. */
   status: 'official' | 'testing' | 'spotted';
   /** Exact date (YYYY-MM-DD) the change takes effect, only when the news names one ("early 2027" or
-   *  "first half of 2027" is not exact: leave it out). After `published` it shows as "Deadline",
-   *  on or before it as "Effective". Never guessed. */
+   *  "first half of 2027" is not exact: leave it out). Never guessed. With `action` and a date
+   *  after the publish day, the badge reads "Action needed by Dec 16". */
   effective?: string;
   /** Action needed: true when "What to do in your account" has something to do before the date or
    *  right away; false when the steps only adjust reports or are optional. */
@@ -1074,15 +1074,21 @@ export const newsPublished = (n: NewsItem) => n.published ?? `${n.date}T00:00:00
 /** "12:57" from `published` (stored in Kyiv time), or null when there is no exact time. */
 export const newsPublishedTime = (n: NewsItem) => n.published?.match(/T(\d{2}:\d{2})/)?.[1] ?? null;
 
-export const NEWS_STATUS_LABEL: Record<NewsItem['status'], string> = {
-  official: 'Official',
-  testing: 'Testing',
-  spotted: 'Spotted in accounts',
-};
+/** Status badge, shown only when the news is not official (owner via Koka, 12.12.2026: "как у лидеров",
+ *  no OFFICIAL badge). */
+export const newsStatusBadge = (n: NewsItem) =>
+  n.status === 'testing' ? 'Testing' : n.status === 'spotted' ? 'Spotted in accounts' : null;
 
-/** "Deadline" when the date is after the publish day, "Effective" when it already applied. */
-export const newsEffectiveLabel = (n: NewsItem) =>
-  n.effective ? `${n.effective > n.date ? 'Deadline' : 'Effective'}: ${formatNewsDate(n.effective)}` : null;
+/** Action badge, only when action is true: "Action needed by Dec 16" when `effective` is after the
+ *  publish day, otherwise "Action needed" (no date, or the date already passed). */
+export const newsActionBadge = (n: NewsItem) => {
+  if (!n.action) return null;
+  if (n.effective && n.effective > n.date) {
+    const d = new Date(`${n.effective}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+    return `Action needed by ${d}`;
+  }
+  return 'Action needed';
+};
 
 export const newsBySlug = (slug: string) => newsItems.find((n) => n.slug === slug);
 
