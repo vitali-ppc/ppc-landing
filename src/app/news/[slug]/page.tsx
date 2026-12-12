@@ -96,6 +96,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
     publisher: { '@type': 'Organization', '@id': `${BASE}/#organization`, name: 'Kampaio', url: BASE, logo: { '@type': 'ImageObject', url: `${BASE}/logo.png` } },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     isBasedOn: n.sources.map((s) => s.href),
+    abstract: `${n.summary.changed} ${n.summary.who} ${n.summary.todo}`,
     articleSection: n.product,
     wordCount: words,
     inLanguage: 'en',
@@ -192,6 +193,17 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                 />
               </a>
             )}
+
+            {/* In short, like Axios (owner via Koka, 12.12.2026): the news in 10 seconds, under the cover.
+                An aside, so it stays out of the word count and the "On this page" rail. */}
+            <aside id="in-short" style={{ borderLeft: '3px solid #0A8294', padding: '2px 0 2px 18px', margin: n.cover ? '0 0 32px' : '28px 0 32px' }}>
+              <p style={{ fontSize: '16px', fontWeight: 700, color: '#1e293b', margin: '0 0 8px' }}>In short</p>
+              {([['What changed', n.summary.changed], ['Who it affects', n.summary.who], ['What to do', n.summary.todo]] as const).map(([k, v]) => (
+                <p key={k} style={{ fontSize: '17px', lineHeight: '1.6', color: '#1e293b', margin: '0 0 6px' }}>
+                  <strong>{k}:</strong> {v}
+                </p>
+              ))}
+            </aside>
 
             {/* Summary: no H2, so it is not numbered and not in the rail. */}
             <section id="summary">

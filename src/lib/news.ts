@@ -43,6 +43,10 @@ export type NewsItem = {
   /** Action needed: true when "What to do in your account" has something to do before the date or
    *  right away; false when the steps only adjust reports or are optional. */
   action: boolean;
+  /** "In short" block under the cover, like Axios (owner via Koka, 12.12.2026): three lines of up to
+   *  ~20 words, only facts already in this news (sections 01-03). `todo` says "by <date>" when there is
+   *  a deadline, and starts with "Nothing required." when `action` is false. Also sent as `abstract`. */
+  summary: { changed: string; who: string; todo: string };
   /** Opening paragraph. Must carry the link to the Google source. */
   lead: Rich;
   /** "What changed" paragraphs and optional bullet list. */
@@ -123,6 +127,11 @@ export const newsItems: NewsItem[] = [
     status: 'official',
     effective: '2026-12-07',
     action: false,
+    summary: {
+      changed: "Merchant Center moved sale price and price drop badge clicks from Promotions into a new Unified Pricing View.",
+      who: "Stores running sale prices, promotions or automated discounts, and teams reporting Promotions clicks month over month.",
+      todo: "Nothing required. Mark December 7 in reports so a Promotions drop is not read as weaker promotions.",
+    },
     lead: [
       'Google Merchant Center moved clicks from sale price and price drop badges out of the Promotions report on December 7, 2026, according to ',
       { label: "Google's Merchant Center announcement", href: MC_UPV },
@@ -222,6 +231,11 @@ export const newsItems: NewsItem[] = [
     product: 'Google Tag Manager',
     status: 'official',
     action: false,
+    summary: {
+      changed: "Google Tag Manager web containers get Visitor Country, Visitor Region and a Geographic Match variable, without custom code.",
+      who: "Sites that fire tags by country or run separate tag rules for visitors in Europe.",
+      todo: "Nothing required. To replace a third-party geo script, test the new variables in Preview first.",
+    },
     lead: [
       'Google Tag Manager web containers can now read the visitor\'s location without custom code, according to the ',
       { label: 'Google Tag Manager release notes for December 8, 2026', href: GTM_NOTES },
@@ -325,6 +339,11 @@ export const newsItems: NewsItem[] = [
     status: 'official',
     effective: '2026-12-16',
     action: true,
+    summary: {
+      changed: "Google removes Shopping ads in Italy by December 16, with no restart date. Feed-only Performance Max loses the most.",
+      who: "Stores selling to Italy with Standard Shopping or Performance Max, plus CSS partners and local inventory ads.",
+      todo: "Add assets to Performance Max and start a backup Search text campaign by December 16.",
+    },
     lead: [
       'Google will temporarily remove Shopping ads in Italy by the morning of December 16, 2026, according to a notice on the ',
       { label: 'About Shopping ads page in Google Ads Help', href: GA_SHOPPING },
@@ -430,6 +449,11 @@ export const newsItems: NewsItem[] = [
     product: 'Google Ads',
     status: 'official',
     action: true,
+    summary: {
+      changed: "Google Ads will move all text guidelines into AI Brief in the first half of 2027, with no way back.",
+      who: "Advertisers using text guidelines in AI Max for Search or Performance Max, and teams working in Editor or the API.",
+      todo: "Export your term exclusions and messaging restrictions now, then rewrite vague rules before the upgrade.",
+    },
     lead: [
       'Google Ads will automatically upgrade every account that still uses text guidelines to AI Brief, targeted for the first half of 2027, according to ',
       { label: "Google's AI Brief help page", href: GA_AI_BRIEF },
@@ -535,6 +559,11 @@ export const newsItems: NewsItem[] = [
     status: 'official',
     effective: '2026-12-05',
     action: false,
+    summary: {
+      changed: "Search Console counts fewer queries as branded from December 5, so branded clicks can drop without any real change.",
+      who: "Advertisers and agencies who report brand versus non-brand traffic or compare brand ads with organic brand clicks.",
+      todo: "Nothing required. Mark December 5 in brand reports and compare weeks after it with each other.",
+    },
     lead: [
       'Search Console may show fewer clicks and impressions under the branded queries filter starting December 5, 2026, according to ',
       { label: "Google's Search Console data anomalies page", href: GSC_ANOMALIES },
@@ -641,6 +670,11 @@ export const newsItems: NewsItem[] = [
     product: 'Google Ads',
     status: 'official',
     action: false,
+    summary: {
+      changed: "Google Ads says budget, Target CPA, Target ROAS and targeting edits no longer trigger \"Learning\" status.",
+      who: "Advertisers using Smart Bidding in Performance Max, Search or Shopping, and teams with rules that freeze edits.",
+      todo: "Nothing required. You can move budgets when demand moves, but keep structural changes out of peak weeks.",
+    },
     lead: [
       'Google Ads now says that changing a budget, Target CPA, Target ROAS or targeting never puts a campaign into "Learning" status, according to ',
       { label: "Google's About Smart Bidding learning page", href: GA_SB_LEARNING },
@@ -753,6 +787,11 @@ export const newsItems: NewsItem[] = [
     status: 'official',
     effective: '2027-01-31',
     action: true,
+    summary: {
+      changed: "Merchant Center can now upscale low-resolution product images. The setting is off by default and rolls out gradually.",
+      who: "Stores whose feeds use small supplier, manufacturer or marketplace photos below 500 x 500 pixels.",
+      todo: "Turn on automatic image improvements and replace small photos on best sellers by January 31, 2027.",
+    },
     lead: [
       'Google Merchant Center can now upscale low-resolution product images, not only remove promotional overlays, according to ',
       { label: "Google's About automatic image improvements page", href: MC_AUTO_IMAGES },
@@ -860,6 +899,11 @@ export const newsItems: NewsItem[] = [
     product: 'Merchant Center',
     status: 'official',
     action: true,
+    summary: {
+      changed: "Merchant Center promotion titles must state the minimum discount. \"Up to\" alone stays only for eligible sitewide events.",
+      who: "Stores running holiday or January promotions, free shipping without a code, cashback or first order offers.",
+      todo: "Rewrite ceiling-only titles with the minimum discount and add a promo code to standalone free shipping.",
+    },
     lead: [
       'Google Merchant Center no longer generally permits promotion titles that only state a ceiling, such as "Up to 50% off", according to the updated ',
       { label: "Step 2: Create a promotion help page", href: MC_CREATE_PROMO },
@@ -972,6 +1016,11 @@ export const newsItems: NewsItem[] = [
     product: 'GA4',
     status: 'official',
     action: true,
+    summary: {
+      changed: "Google Analytics will store an empty string instead of \"(not set)\" for missing dimension values in early 2027.",
+      who: "Teams, agencies and tool developers that read GA4 data through the Data or Admin API.",
+      todo: "Find filters on \"(not set)\" in your API queries and scripts and switch them to EmptyFilter.",
+    },
     lead: [
       'Google Analytics will store an empty string instead of "(not set)" for missing dimension values in early 2027, according to a mandatory email Google sent to Analytics users on December 12, 2026. Filters that match the text "(not set)" through the Data or Admin API need to switch to the ',
       { label: 'EmptyFilter type', href: GA_EMPTY_FILTER },
