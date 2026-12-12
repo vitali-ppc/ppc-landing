@@ -44,6 +44,9 @@ export type NewsItem = {
    *  "first half of 2027" is not exact: leave it out). Never guessed. With `action` and a date
    *  after the publish day, the badge reads "Action needed by Dec 16". */
   effective?: string;
+  /** Timing in the news's own words when there is no exact `effective` date, e.g. "Early 2027". Shown in
+   *  the Date column of /news/tracker; only wording already in this news (Koka, 13.12.2026). */
+  when?: string;
   /** Action needed: true when "What to do in your account" has something to do before the date or
    *  right away; false when the steps only adjust reports or are optional. */
   action: boolean;
@@ -460,6 +463,7 @@ export const newsItems: NewsItem[] = [
     product: 'Google Ads',
     status: 'official',
     action: true,
+    when: 'First half of 2027',
     summary: {
       changed: "Google Ads will move all text guidelines into AI Brief in the first half of 2027, with no way back.",
       who: "Advertisers using text guidelines in AI Max for Search or Performance Max, and teams working in Editor or the API.",
@@ -1032,6 +1036,7 @@ export const newsItems: NewsItem[] = [
     product: 'GA4',
     status: 'official',
     action: true,
+    when: 'Early 2027',
     summary: {
       changed: "Google Analytics will store an empty string instead of \"(not set)\" for missing dimension values in early 2027.",
       who: "Teams, agencies and tool developers that read GA4 data through the Data or Admin API.",

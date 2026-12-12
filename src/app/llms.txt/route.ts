@@ -40,6 +40,7 @@ ${guides}
 
 - [All news](${BASE}/news)
 - [How we check the news](${BASE}/news/how-we-check)
+- [Google Ads changes tracker](${BASE}/news/tracker): dates and deadlines from Kampaio News
 - [All guides](${BASE}/blog)
 - [News RSS feed](${BASE}/news/feed.xml)
 - [Sitemap](${BASE}/sitemap.xml)

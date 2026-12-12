@@ -330,6 +330,11 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
               Found a mistake? Email{' '}
               <a href="mailto:vitalii@kampaio.com?subject=Kampaio%20News%20correction" style={{ color: 'inherit', textDecoration: 'underline' }}>vitalii@kampaio.com</a> and we will correct it.
             </p>
+            {n.effective && (
+              <p id="tracker-link" style={{ fontSize: '15px', color: '#64748b', margin: '0 0 6px' }}>
+                <a href="/news/tracker" style={{ color: 'inherit', textDecoration: 'underline' }}>See all upcoming Google deadlines</a>
+              </p>
+            )}
             <p id="how-we-check-link" style={{ fontSize: '15px', color: '#64748b', margin: '0 0 24px' }}>
               <a href="/news/how-we-check" style={{ color: 'inherit', textDecoration: 'underline' }}>How we check the news</a>
             </p>

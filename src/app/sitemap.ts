@@ -29,6 +29,7 @@ const STATIC_ROUTES: Array<{
   // News hub (2026-12-08): separate from /blog, brief seo-agent-team/BRIEF-kampaio-news-0812.md.
   { path: '/news', changeFrequency: 'daily', priority: 0.8 },
   { path: '/news/how-we-check', changeFrequency: 'yearly', priority: 0.4 },
+  { path: '/news/tracker', changeFrequency: 'daily', priority: 0.7 },
   { path: '/tools/roas-calculator', changeFrequency: 'monthly', priority: 0.7 },
   // /b6 removed 2026-11-13: noindex until it has signed-out copy (flag O-3).
   { path: '/pricing', changeFrequency: 'monthly', priority: 0.7 },
