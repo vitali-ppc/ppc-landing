@@ -8,6 +8,7 @@ import { postBySlug, relatedPosts, CATEGORY_LABEL } from '../../../lib/posts';
 import NewsRich from '../../../components/news/NewsRich';
 import ActionBadge, { NEWS_CHIP as chip } from '../../../components/news/ActionBadge';
 import { AUTHOR } from '../../../lib/author';
+import ShareButtons from '../../../components/news/ShareButtons';
 import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount, newsPublished, newsPublishedTime, newsStatusBadge, newsCoverAlt, COVER_W, COVER_H } from '../../../lib/news';
 
 const BASE = 'https://www.kampaio.com';
@@ -68,6 +69,11 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
 
   const url = `${BASE}/news/${n.slug}`;
   const words = newsWordCount(n);
+  // newsSorted() is newest first: the entry after this one is older, the one before is newer.
+  const order = newsSorted();
+  const pos = order.findIndex((x) => x.slug === n.slug);
+  const older = order[pos + 1];
+  const newer = pos > 0 ? order[pos - 1] : undefined;
   const time = newsPublishedTime(n);
   const statusBadge = newsStatusBadge(n);
   const minutes = Math.max(1, Math.round(words / 230));
@@ -196,7 +202,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
 
             {/* In short, like Axios (owner via Koka, 12.12.2026): the news in 10 seconds, under the cover.
                 An aside, so it stays out of the word count and the "On this page" rail. */}
-            <aside id="in-short" style={{ borderLeft: '3px solid #0A8294', padding: '2px 0 2px 18px', margin: n.cover ? '0 0 32px' : '28px 0 32px' }}>
+            <aside id="in-short" style={{ borderLeft: '3px solid #0A8294', padding: '2px 0 2px 18px', margin: n.cover ? '0 0 20px' : '28px 0 20px' }}>
               <p style={{ fontSize: '16px', fontWeight: 700, color: '#1e293b', margin: '0 0 8px' }}>In short</p>
               {([['What changed', n.summary.changed], ['Who it affects', n.summary.who], ['What to do', n.summary.todo]] as const).map(([k, v]) => (
                 <p key={k} style={{ fontSize: '17px', lineHeight: '1.6', color: '#1e293b', margin: '0 0 6px' }}>
@@ -204,6 +210,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                 </p>
               ))}
             </aside>
+            <ShareButtons url={url} />
 
             {/* Summary: no H2, so it is not numbered and not in the rail. */}
             <section id="summary">
@@ -303,6 +310,24 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                 <a href="mailto:vitalii@kampaio.com?subject=Kampaio%20News%20tip" style={linkStyle}>vitalii@kampaio.com</a>. We check it against Google&apos;s documentation before we write about it.
               </p>
             </aside>
+
+            {/* Previous (older) / Next (newer) news by date (Koka, step 6, 12.12.2026). */}
+            {(older || newer) && (
+              <nav id="news-prev-next" aria-label="More news" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '16px', borderTop: '1px solid #e5e7eb', padding: '24px 0 8px', margin: '8px 0 0' }}>
+                {older ? (
+                  <a href={`/news/${older.slug}`} style={{ flex: '1 1 260px', minWidth: 0, textDecoration: 'none' }}>
+                    <span style={{ display: 'block', fontSize: '14px', color: '#64748b', marginBottom: '4px' }}>← Previous</span>
+                    <span style={{ display: 'block', fontSize: '17px', fontWeight: 600, color: '#1e293b', lineHeight: 1.4 }}>{older.title}</span>
+                  </a>
+                ) : <span style={{ flex: '1 1 260px' }} />}
+                {newer ? (
+                  <a href={`/news/${newer.slug}`} style={{ flex: '1 1 260px', minWidth: 0, textDecoration: 'none', textAlign: 'right' }}>
+                    <span style={{ display: 'block', fontSize: '14px', color: '#64748b', marginBottom: '4px' }}>Next →</span>
+                    <span style={{ display: 'block', fontSize: '17px', fontWeight: 600, color: '#1e293b', lineHeight: 1.4 }}>{newer.title}</span>
+                  </a>
+                ) : <span style={{ flex: '1 1 260px' }} />}
+              </nav>
+            )}
           </div>
         </div>
 
