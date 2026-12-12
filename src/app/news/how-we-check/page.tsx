@@ -51,9 +51,10 @@ export default function HowWeCheckPage() {
           <ul style={{ paddingLeft: '22px', margin: '0 0 24px' }}>
             <li style={li}>
               <strong>Google&apos;s own source first.</strong> Every fact on a news page (what changed, dates, limits, where to
-              click) has to be on a Google page: Help Center, release notes, the Google blog or developer documentation. If
-              Google does not confirm it, we do not publish it. When the only source is an official Google email, the page
-              says so.
+              click) has to be on a Google page (Help Center, release notes, the Google blog or developer documentation) or in
+              a public statement by a Google representative, such as the Google Ads Liaison. For a statement, we name the
+              person and link to where it was published. If Google does not confirm it, we do not publish it. When the only
+              source is an official Google email, the page says so.
             </li>
             <li style={li}>
               <strong>The source is linked.</strong> The first paragraph links to the Google page, and the Sources list at the
@@ -65,7 +66,7 @@ export default function HowWeCheckPage() {
             </li>
             <li style={li}>
               <strong>Credit for the find.</strong> When someone else spotted the change first, a &quot;Spotted by&quot; line
-              names them and links to their post.
+              names them and links to their post or to where it was reported.
             </li>
             <li style={li}>
               <strong>Corrections are marked.</strong> If we change a fact after publishing, the page shows &quot;Updated&quot;
