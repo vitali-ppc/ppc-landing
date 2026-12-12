@@ -42,9 +42,6 @@ export default function HowWeCheckPage() {
       <div style={{ minHeight: '100vh', background: 'white' }}>
         <Header />
         <section style={{ maxWidth: '760px', margin: '0 auto', padding: '120px 24px 80px' }}>
-          <p style={{ fontSize: '14px', margin: '0 0 16px' }}>
-            <a href="/news" style={link}>Kampaio News</a>
-          </p>
           <h1 style={{ fontSize: 'clamp(32px, 4vw, 44px)', fontWeight: 700, color: '#1e293b', lineHeight: 1.2, margin: '0 0 24px' }}>{TITLE}</h1>
           <p style={p}>
             Kampaio News covers changes in Google Ads, Merchant Center, GA4, Google Tag Manager and Search Console that
