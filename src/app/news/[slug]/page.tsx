@@ -123,17 +123,9 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
         <Header />
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '20px 24px 0' }}>
           {n.cover ? (
-            // Cover = our LinkedIn post image (owner via Koka, 12.12.2026). Portrait 4:5, so it is
-            // capped at 520px wide to leave room for the headline; a click opens it full size.
-            <a href={n.cover.src} target="_blank" rel="noopener" style={{ display: 'block', maxWidth: '520px', margin: '0 auto' }}>
-              <img
-                src={n.cover.src}
-                alt={newsCoverAlt(n)}
-                width={COVER_W}
-                height={COVER_H}
-                style={{ display: 'block', width: '100%', height: 'auto', border: '1px solid #e5e7eb', borderRadius: '16px' }}
-              />
-            </a>
+            // With a post cover the hero stays empty: it only keeps the shell spacing under the fixed
+            // header and hosts the breadcrumbs, so the H1 stays on the first screen (Koka, 12.12.2026).
+            <div className="article-hero" style={{ maxWidth: '800px', margin: '0 auto' }} />
           ) : (
             <ArticleHero slug={n.slug} src={`/news/${n.slug}/opengraph-image?v=t2`} />
           )}
@@ -168,6 +160,20 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                 </div>
               </div>
             </div>
+
+            {n.cover && (
+              // Our LinkedIn post image (owner via Koka, 12.12.2026), under the byline. Portrait 4:5, so
+              // the height is capped; a click opens it full size.
+              <a href={n.cover.src} target="_blank" rel="noopener" style={{ display: 'block', margin: '28px 0 32px' }}>
+                <img
+                  src={n.cover.src}
+                  alt={newsCoverAlt(n)}
+                  width={COVER_W}
+                  height={COVER_H}
+                  style={{ display: 'block', width: 'auto', maxWidth: '100%', height: 'auto', maxHeight: '440px', margin: '0 auto', border: '1px solid #e5e7eb', borderRadius: '12px' }}
+                />
+              </a>
+            )}
 
             {/* Summary: no H2, so it is not numbered and not in the rail. */}
             <section id="summary">
