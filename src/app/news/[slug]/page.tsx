@@ -9,7 +9,7 @@ import NewsRich from '../../../components/news/NewsRich';
 import ActionBadge, { NEWS_CHIP as chip } from '../../../components/news/ActionBadge';
 import { AUTHOR } from '../../../lib/author';
 import ShareButtons from '../../../components/news/ShareButtons';
-import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount, newsPublished, newsPublishedTime, newsStatusBadge, newsCoverAlt, COVER_W, COVER_H } from '../../../lib/news';
+import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount, newsPublished, newsModified, newsPublishedTime, newsStatusBadge, newsCoverAlt, COVER_W, COVER_H } from '../../../lib/news';
 
 const BASE = 'https://www.kampaio.com';
 
@@ -90,7 +90,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
     description: n.dek,
     image: `${url}/opengraph-image`,
     datePublished: newsPublished(n),
-    dateModified: newsPublished(n),
+    dateModified: newsModified(n),
     author: {
       '@type': 'Person',
       '@id': AUTHOR.id,
@@ -99,7 +99,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
       jobTitle: AUTHOR.jobTitle,
       sameAs: [AUTHOR.linkedin],
     },
-    publisher: { '@type': 'Organization', '@id': `${BASE}/#organization`, name: 'Kampaio', url: BASE, logo: { '@type': 'ImageObject', url: `${BASE}/logo.png` } },
+    publisher: { '@type': 'Organization', '@id': `${BASE}/#organization`, name: 'Kampaio', url: BASE, logo: { '@type': 'ImageObject', url: `${BASE}/logo.png` }, publishingPrinciples: `${BASE}/news/how-we-check` },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     isBasedOn: n.sources.map((s) => s.href),
     abstract: `${n.summary.changed} ${n.summary.who} ${n.summary.todo}`,
@@ -172,7 +172,8 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                   </span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Google Ads specialist, founder of Kampaio</span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>
-                    <time dateTime={newsPublished(n)}>{formatNewsDate(n.date)}{time && `, ${time} (Kyiv)`}</time> · {minutes} min read
+                    <time dateTime={newsPublished(n)}>{formatNewsDate(n.date)}{time && `, ${time} (Kyiv)`}</time>
+                    {n.updated && n.updated.at.slice(0, 10) !== n.date && <> · Updated <time dateTime={n.updated.at}>{formatNewsDate(n.updated.at.slice(0, 10))}</time></>} · {minutes} min read
                     {n.spottedBy && (
                       <>
                         {' '}· Spotted by{' '}
@@ -283,6 +284,11 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
             ) : null}
 
             <section id="sources">
+              {n.updated && n.updated.at.slice(0, 10) !== n.date && (
+                <p id="updated-note" style={{ fontSize: '16px', color: '#334155', marginBottom: '16px' }}>
+                  <strong>Updated {formatNewsDate(n.updated.at.slice(0, 10))}:</strong> {n.updated.note}
+                </p>
+              )}
               {n.credit && (
                 <p id="credit" style={{ fontSize: '16px', color: '#334155', marginBottom: '16px' }}>
                   <NewsRich parts={n.credit} />
@@ -310,6 +316,15 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                 <a href="mailto:vitalii@kampaio.com?subject=Kampaio%20News%20tip" style={linkStyle}>vitalii@kampaio.com</a>. We check it against Google&apos;s documentation before we write about it.
               </p>
             </aside>
+
+            {/* Trust lines (Koka, step 8, 12.12.2026): corrections address and how we check. */}
+            <p id="found-mistake" style={{ fontSize: '15px', color: '#64748b', margin: '0 0 6px' }}>
+              Found a mistake? Email{' '}
+              <a href="mailto:vitalii@kampaio.com?subject=Kampaio%20News%20correction" style={{ color: 'inherit', textDecoration: 'underline' }}>vitalii@kampaio.com</a> and we will correct it.
+            </p>
+            <p id="how-we-check-link" style={{ fontSize: '15px', color: '#64748b', margin: '0 0 24px' }}>
+              <a href="/news/how-we-check" style={{ color: 'inherit', textDecoration: 'underline' }}>How we check the news</a>
+            </p>
 
             {/* Previous (older) / Next (newer) news by date (Koka, step 6, 12.12.2026). KeepReading pulls itself
                 up with margin-top -40px, so the 56px bottom margin keeps its rule off the titles. */}

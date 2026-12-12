@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 import fs from 'fs';
 import path from 'path';
-import { newsItems, newsPublished } from '../lib/news';
+import { newsItems, newsModified } from '../lib/news';
 
 /**
  * Dynamic sitemap for kampaio.com
@@ -28,6 +28,7 @@ const STATIC_ROUTES: Array<{
   { path: '/blog', changeFrequency: 'daily', priority: 0.8 },
   // News hub (2026-12-08): separate from /blog, brief seo-agent-team/BRIEF-kampaio-news-0812.md.
   { path: '/news', changeFrequency: 'daily', priority: 0.8 },
+  { path: '/news/how-we-check', changeFrequency: 'yearly', priority: 0.4 },
   { path: '/tools/roas-calculator', changeFrequency: 'monthly', priority: 0.7 },
   // /b6 removed 2026-11-13: noindex until it has signed-out copy (flag O-3).
   { path: '/pricing', changeFrequency: 'monthly', priority: 0.7 },
@@ -111,7 +112,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // News pages declare their exact publish time in src/lib/news.ts; that time is the lastmod.
   const newsEntries = newsItems.map((n) => ({
     url: `${BASE_URL}/news/${n.slug}`,
-    lastModified: new Date(newsPublished(n)),
+    lastModified: new Date(newsModified(n)),
     changeFrequency: 'monthly' as const,
     priority: 0.6,
   }));

@@ -30,6 +30,10 @@ export type NewsItem = {
    *  datePublished, article:published_time, the sitemap lastmod and the RSS pubDate, so Google
    *  sees how fresh the news is (owner, 12.12.2026). Falls back to `date` at midnight UTC. */
   published?: string;
+  /** Set only when a fact was changed after publishing (Koka, step 8 "trust", 12.12.2026): `at` is
+   *  the ISO time of the change, `note` says what changed. Shown as "Updated <date>" in the byline and
+   *  as a line above Sources; feeds dateModified and the sitemap lastmod. */
+  updated?: { at: string; note: string };
   /** Short product label for the chip, e.g. "Merchant Center". */
   product: string;
   /** Badge row above the H1 (Koka, 12.12.2026). official = Google announced it (Help page, release
@@ -1119,6 +1123,9 @@ export const newsItems: NewsItem[] = [
 
 /** Exact publish time as ISO string (falls back to the date at 00:00 UTC). */
 export const newsPublished = (n: NewsItem) => n.published ?? `${n.date}T00:00:00Z`;
+
+/** dateModified: the correction time if there is one, else the publish time. */
+export const newsModified = (n: NewsItem) => n.updated?.at ?? newsPublished(n);
 
 /** "12:57" from `published` (stored in Kyiv time), or null when there is no exact time. */
 export const newsPublishedTime = (n: NewsItem) => n.published?.match(/T(\d{2}:\d{2})/)?.[1] ?? null;

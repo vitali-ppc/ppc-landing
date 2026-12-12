@@ -39,6 +39,7 @@ ${guides}
 ## Optional
 
 - [All news](${BASE}/news)
+- [How we check the news](${BASE}/news/how-we-check)
 - [All guides](${BASE}/blog)
 - [News RSS feed](${BASE}/news/feed.xml)
 - [Sitemap](${BASE}/sitemap.xml)
