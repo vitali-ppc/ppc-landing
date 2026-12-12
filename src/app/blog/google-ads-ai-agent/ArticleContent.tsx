@@ -38,7 +38,7 @@ export default function ArticleContent() {
       },
     },
     datePublished: '2026-06-23T00:00:00.000Z',
-    dateModified: '2026-07-07T00:00:00.000Z',
+    dateModified: '2026-12-12T00:00:00.000Z',
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': 'https://www.kampaio.com/blog/google-ads-ai-agent',
@@ -46,7 +46,7 @@ export default function ArticleContent() {
     keywords:
       'google ads ai agent, ai agent for google ads, autonomous campaign management, Smart Bidding, Performance Max, Ads Advisor, Analytics Advisor, Ask Advisor, Optmyzr, Madgicx, negative keywords, anomaly detection, account control, Kampaio',
     inLanguage: 'en',
-    "wordCount": 1859,
+    "wordCount": 2600,
     "articleSection": "Google Ads"
   };
 
@@ -75,7 +75,7 @@ export default function ArticleContent() {
         name: "Are Google's AI agents (Ads Advisor, Analytics Advisor, Ask Advisor) autonomous?",
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "No. All three of Google's agentic products operate in an advisory or assisted model: they recommend actions or implement them with your explicit permission. None runs your account end-to-end without your involvement. This is stated in Google's own product descriptions. Roll-out availability varies by region and account type as of mid-2026.",
+          text: "No. Google's agentic products operate in an advisory or assisted model: they recommend actions or implement them with your explicit permission. Google's Ask Advisor FAQ says it will seek your approval before completing actions or making changes to your account. Ads Advisor and Analytics Advisor are now part of Ask Advisor, which is in beta for English-language accounts and, per Google Ads Help, is not available in manager (MCC) accounts.",
         },
       },
       {
@@ -91,7 +91,7 @@ export default function ArticleContent() {
         name: 'How much does an AI agent for Google Ads cost?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "Costs range from included (Google's native agents) to $499+/mo for recommendation tools (Optmyzr, Madgicx). Kampaio's dashboard is free during early access; its agents are still in development. Evaluate cost as a percentage of your managed spend: $499/mo on a $5K budget is a 10% fee, which makes advisory tools a poor value for smaller accounts. Many vendors (AdSpyder, Adsroid, Ryze, Markifact) do not publish pricing.",
+          text: "Google's own agents (Ask Advisor, including the former Ads Advisor and Analytics Advisor) are included in Google Ads and Google Analytics at no extra charge. Third-party recommendation and automation tools charge a monthly fee, and pricing models differ (flat fee, spend-based tiers, custom quotes), so check each vendor's current pricing page. Kampaio's dashboard is free during early access; its agents are still in development. Evaluate any fee as a percentage of your managed spend: a $500/mo tool on a $5K/mo budget is a 10% fee before it has done anything.",
         },
       },
       {
@@ -99,7 +99,7 @@ export default function ArticleContent() {
         name: 'Do I still need a PPC specialist if I use an AI agent?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'For most SMB accounts in the $3 to 50K/mo range, an autonomous AI agent with approval gates can handle day-to-day execution without a dedicated in-house specialist. A PPC specialist still adds value for strategy, creative direction, and interpreting results in business context. Think of it as replacing the reactive monitoring and execution work, not the strategic judgment.',
+          text: 'For SMB accounts in the $3 to 50K/mo range, AI tools can take over much of the reactive monitoring: spotting spend without conversions, flagging CPA or ROAS drift, and drafting fixes for your approval. A PPC specialist still adds value for strategy, creative direction, and interpreting results in business context. Think of AI as replacing the repetitive checking and execution work, not the strategic judgment.',
         },
       },
       {
@@ -107,7 +107,7 @@ export default function ArticleContent() {
         name: 'Can AI run my ad account for me at this point?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes, with constraints. Current AI agents handle bidding, budget reallocation, negative keyword management, ad copy testing, and anomaly detection reliably. They break on context they cannot access (margins, promotions, brand decisions) and on hallucinated root-cause analysis. The practical setup: autonomous execution within spend caps, with approval gates for larger moves and a daily change log review.',
+          text: 'Partly, and with your approval. Smart Bidding already sets bids on its own at auction time. Per Google Ads Help, Ask Advisor can pause a campaign, change a daily budget or update location targeting when you ask and approve, but it is not available in manager (MCC) accounts. AI breaks on context it cannot access (margins, promotions, stock) and on wrong root-cause analysis. The practical setup: approval gates for budget and target moves, spend caps, and a change log you review daily.',
         },
       },
     ],
@@ -135,6 +135,7 @@ export default function ArticleContent() {
     { id: 'googles-agents', title: "Google's Own AI Agents: Ads Advisor, Analytics Advisor, Ask Advisor", level: 1 },
     { id: 'where-break', title: 'Where AI Agents Break (The Honest Section)', level: 1 },
     { id: 'vs-smart-bidding', title: 'AI Agent vs Smart Bidding vs Recommendation Tools', level: 1 },
+    { id: 'google-rules-2026', title: 'What Google Changed in 2026 That Any AI Agent Must Respect', level: 1 },
     { id: 'how-to-choose', title: 'How to Choose a Google Ads AI Agent for Your Budget', level: 1 },
     { id: 'faq', title: 'Frequently Asked Questions', level: 1 },
     { id: 'bottom-line', title: 'The Bottom Line: An Agent That Does the Work', level: 1 },
@@ -170,11 +171,11 @@ export default function ArticleContent() {
 
   // TL;DR comparison table (agent type / what it does / autonomous or advisory / starting price).
   const tldrRows = [
-    { type: 'Google Ads Advisor', does: 'Recommendations inside Google Ads; implements with approval (GA Dec 2025)', mode: 'Advisory (you approve)', price: 'Included in Google Ads' },
-    { type: 'Google Analytics Advisor', does: 'Surfaces GA insights, trends, anomalies (GA Dec 2025)', mode: 'Advisory only', price: 'Included in Google Analytics' },
-    { type: 'Google Ask Advisor', does: 'Proactive hub across Ads, Analytics, DV360, Merchant Center (beta, May 2026)', mode: 'Advisory / proactive', price: 'Included in Google Ads' },
-    { type: 'Optmyzr', does: 'Budget pacing, rule-based automation, recommendations', mode: 'Advisory', price: '~$499/mo' },
-    { type: 'Madgicx', does: 'Audience insights, automated rules, ad suggestions', mode: 'Advisory / semi-auto', price: '$499+/mo' },
+    { type: 'Google Ads Advisor', does: 'Recommendations inside Google Ads; implements with approval (GA Dec 2025, now part of Ask Advisor)', mode: 'Advisory (you approve)', price: 'Included in Google Ads' },
+    { type: 'Google Analytics Advisor', does: 'Surfaces GA insights, trends, anomalies (GA Dec 2025, now part of Ask Advisor)', mode: 'Advisory only', price: 'Included in Google Analytics' },
+    { type: 'Google Ask Advisor', does: 'Proactive hub across Ads, Analytics, Google Marketing Platform; Merchant Center agent announced (beta, May 2026; not in MCC accounts)', mode: 'Advisory / proactive, asks before changes', price: 'Included in Google Ads' },
+    { type: 'Optmyzr', does: 'Budget pacing, rule-based automation, recommendations', mode: 'Advisory', price: 'Paid plans (see vendor pricing page)' },
+    { type: 'Madgicx', does: 'Audience insights, automated rules, ad suggestions', mode: 'Advisory / semi-auto', price: 'Paid plans (see vendor pricing page)' },
     { type: 'AdSpyder / Adsroid / Ryze', does: 'Campaign build + copy generation', mode: 'Semi-auto (build-focused)', price: 'Pricing not published' },
     { type: 'Kampaio', does: 'Today: multi-account dashboard with 14 automatic campaign checks; changes you make with preview and rollback. Agents in development', mode: 'Dashboard flags, you decide', price: 'Free during early access', highlight: true },
   ];
@@ -191,16 +192,16 @@ export default function ArticleContent() {
 
   // Three predictable failure modes.
   const failures = [
-    { n: '1', title: 'Hallucinated reasoning', body: 'AI agents can act with high confidence on wrong inferences. An agent reading "CPA rose 30%" may blame bidding when the real cause is a broken conversion tag. The action (lower bids) is logical given the wrong premise, but makes performance worse.', accent: '#ef4444' },
-    { n: '2', title: 'No business context', body: 'An agent knows your Google Ads data. It does not know you are running a flash sale, that your top SKU is out of stock, or that your margins dropped 15% last month. Reallocations that look smart in isolation get costly when they ignore context the agent cannot see.', accent: '#f59e0b' },
+    { n: '1', title: 'Hallucinated reasoning', body: 'AI agents can act with high confidence on wrong inferences. An agent reading "CPA went up this week" may blame bidding when the real cause is a broken conversion tag. The action (lower bids) is logical given the wrong premise, but makes performance worse.', accent: '#ef4444' },
+    { n: '2', title: 'No business context', body: 'An agent knows your Google Ads data. It does not know you are running a flash sale, that your top SKU is out of stock, or that your margins dropped last month. Reallocations that look smart in isolation get costly when they ignore context the agent cannot see.', accent: '#f59e0b' },
     { n: '3', title: 'The accountability gap', body: 'When an agent makes a wrong call, the budget loss is real and the audit trail matters. "The AI did it" is not a useful explanation. Agents that log every action with reasoning (timestamped, reversible) close this gap. Agents that act silently do not.', accent: '#0A8294' },
   ];
 
   // AI Agent vs Smart Bidding vs recommendation tools.
   const compareRows = [
     { tool: 'Smart Bidding (Google)', scope: 'Bid adjustments only, using Google\'s data', auto: 'Autonomous within bidding only', price: 'Included in Google Ads' },
-    { tool: 'Optmyzr', scope: 'Rules, budget pacing, recommendations across account', auto: 'Advisory (you implement)', price: '~$499/mo' },
-    { tool: 'Madgicx', scope: 'Audience insights, automated rules, ad suggestions', auto: 'Semi-autonomous (rules-based)', price: '$499+/mo' },
+    { tool: 'Optmyzr', scope: 'Rules, budget pacing, recommendations across account', auto: 'Advisory (you implement)', price: 'Paid plans (see vendor pricing page)' },
+    { tool: 'Madgicx', scope: 'Audience insights, automated rules, ad suggestions', auto: 'Semi-autonomous (rules-based)', price: 'Paid plans (see vendor pricing page)' },
     { tool: 'Kampaio', scope: 'Today: campaign checks, search terms and negatives, product audit; agents in development', auto: 'No: flags issues, you make the change', price: 'Free during early access', highlight: true },
   ];
 
@@ -236,7 +237,7 @@ export default function ArticleContent() {
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitalii Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>June 23, 2026 · Updated July 7, 2026 · 12 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>June 23, 2026 · Updated December 12, 2026 · 14 min read</span>
                 </div>
               </div>
             </div>
@@ -352,10 +353,10 @@ export default function ArticleContent() {
               </ol>
 
               <p style={paragraphStyle}>
-                This distinction matters because most vendors blur it deliberately. Any tool with &quot;AI&quot; in the name gets called an agent. The A2A Spectrum cuts through that: advisory tools tell you what to do, autonomous agents do it.
+                The distinction matters because most vendors blur it deliberately. Any tool with &quot;AI&quot; in the name gets called an agent. The A2A Spectrum cuts through that: advisory tools tell you what to do, autonomous agents do it.
               </p>
               <p style={paragraphStyle}>
-                Concrete example: an AI agent detects that a search term is burning 18% of campaign budget at 0 conversions over 14 days, adds it as a negative keyword, reallocates the freed budget to a high-ROAS ad group, and logs the action, end to end, no human click required.
+                Concrete example: an AI agent detects a search term that keeps spending with zero conversions over the last two weeks, adds it as a negative keyword, reallocates the freed budget to a high-ROAS ad group, and logs the action, end to end, no human click required.
               </p>
               <p style={paragraphStyle}>
                 Google first previewed its own agentic products at <a href="https://blog.google/products/ads-commerce/ai-agents-marketing-advisor/" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Marketing Live 2025</a>, then shipped them to general availability in December 2025 as Ads Advisor (inside Google Ads) and Analytics Advisor (inside Google Analytics), unified in 2026 by Ask Advisor, a proactive cross-product hub. We cover those in detail below.
@@ -395,19 +396,19 @@ export default function ArticleContent() {
             <section id="googles-agents">
               <h2 style={h2Style}>Google&apos;s Own AI Agents: Ads Advisor, Analytics Advisor, Ask Advisor</h2>
               <p style={paragraphStyle}>
-                Google now ships these agentic products (first previewed as &quot;Marketing Advisor&quot; and agentic concepts at Google Marketing Live in May 2025, then renamed and shipped to general availability for all English-language accounts in December 2025). All advise and assist; none runs your account end-to-end without your involvement.
+                Google now ships these agentic products (first previewed as &quot;Marketing Advisor&quot; and agentic concepts at Google Marketing Live in May 2025, then <a href="https://blog.google/products/ads-commerce/ads-advisor-and-analytics-advisor/" style={linkStyle} target="_blank" rel="noopener noreferrer">announced for all English-language accounts in December 2025</a>). Since May 2026, Google&apos;s own FAQ says the advisors across Ads, Analytics, Google Marketing Platform and Merchant Center are now &quot;Ask Advisor&quot;. All advise and assist; none runs your account end-to-end without your involvement.
               </p>
               <p style={paragraphStyle}>
-                <strong>Ads Advisor</strong> lives inside Google Ads (GA December 2025). It answers your questions, delivers personalized recommendations tailored to your account&apos;s goals, can suggest tightly themed ad groups and assets, and can implement recommendations on your behalf once you approve. It is reactive and advisory: you still own the execution decision.
+                <strong>Ads Advisor</strong> launched inside Google Ads in December 2025 and now runs under the Ask Advisor name. It answers your questions, delivers personalized recommendations tailored to your account&apos;s goals, can suggest tightly themed ad groups and assets, and can implement recommendations on your behalf once you approve. It is reactive and advisory: you still own the execution decision.
               </p>
               <p style={paragraphStyle}>
-                <strong>Analytics Advisor</strong> operates inside Google Analytics (GA December 2025). It surfaces insights, trends, and anomalies and answers analytics questions. No campaign execution: it reads, it tells you, you act.
+                <strong>Analytics Advisor</strong> launched inside Google Analytics in December 2025, also now under Ask Advisor. It surfaces insights, trends, and anomalies and answers analytics questions. No campaign execution: it reads, it tells you, you act.
               </p>
               <p style={paragraphStyle}>
-                <strong>Ask Advisor</strong> (announced May 20, 2026 at Google Marketing Live 2026, and in beta for English-language accounts as of this writing) is the proactive, Gemini-powered hub that orchestrates the specialist agents across Google Ads, Google Analytics, Display &amp; Video 360, and Merchant Center. Where Ads Advisor waits for your question, Ask Advisor surfaces recommendations on its own from your account data. Still permissioned: it proposes, you approve. Because it is a rolling beta, treat availability as a moving target and confirm access in your own account.
+                <strong>Ask Advisor</strong> (<a href="https://blog.google/products/ads-commerce/ask-advisor/" style={linkStyle} target="_blank" rel="noopener noreferrer">announced May 20, 2026</a> at Google Marketing Live 2026, and in beta for English-language accounts as of this writing) is the proactive, Gemini-powered hub that orchestrates the specialist agents across Google Ads, Google Analytics and Google Marketing Platform, with a Merchant Center agent announced as joining. Where the original Ads Advisor waited for your question, Ask Advisor also offers proactive recommendations from your account data. Still permissioned: <a href="https://business.google.com/us/ad-tools/ask-advisor/" style={linkStyle} target="_blank" rel="noopener noreferrer">Google&apos;s Ask Advisor FAQ</a> says it seeks your approval before completing actions or making changes. Because it is a beta, treat features as a moving target and confirm access in your own account.
               </p>
               <p style={paragraphStyle}>
-                All three products operate &quot;with permission&quot; or &quot;on behalf of&quot; the advertiser, as described in <a href="https://blog.google/products/ads-commerce/ai-agents-marketing-advisor/" style={linkStyle} target="_blank" rel="noopener noreferrer">Google&apos;s announcement</a>. Roll-out was announced in May 2025 as &quot;will begin rolling out later this year.&quot; As of this writing, availability varies by region and account type. Verify current access in your own Google Ads account before planning around these features.
+                All three products operate &quot;with permission&quot; or &quot;on behalf of&quot; the advertiser, as described in <a href="https://blog.google/products/ads-commerce/ai-agents-marketing-advisor/" style={linkStyle} target="_blank" rel="noopener noreferrer">Google&apos;s announcement</a>. Per <a href="https://support.google.com/google-ads/answer/16574983" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help on Ask Advisor</a>, the agent shows up only if your account is eligible, and it is not available in manager (MCC) accounts. Agencies running many client accounts from one MCC should verify access account by account before planning around it.
               </p>
 
               <KeyTakeaways
@@ -423,7 +424,7 @@ export default function ArticleContent() {
             <section id="where-break">
               <h2 style={h2Style}>Where AI Agents Break (The Honest Section)</h2>
               <p style={paragraphStyle}>
-                Across 63 public discussions on google ads ai agent (Reddit: 33, Hacker News: 25, Stack Exchange: 4, X: 1, analyzed 2026-06-22), the dominant theme is not &quot;does it work.&quot; The dominant theme is account control: who is responsible when AI spends wrong.
+                In public threads about Google Ads AI agents on Reddit, Hacker News and X, the recurring question is not &quot;does it work.&quot; The recurring question is account control: who is responsible when AI spends wrong.
               </p>
               <p style={paragraphStyle}>
                 When <a href="https://x.com/AIFrontliner/status/2049031444375175291" style={linkStyle} target="_blank" rel="noopener noreferrer">@AIFrontliner posted on X</a> in April 2026, &quot;Google just gave an AI agent control over your ad account,&quot; the quote spread because it named a fear that had been building for two years. It is worth taking that fear seriously rather than dismissing it as technophobia.
@@ -448,11 +449,11 @@ export default function ArticleContent() {
               </p>
 
               <MascotQuote mascot="aegis">
-                I am being built to sit in front of every proposed change. In our one prototype run, on a live e-commerce account in May 2026, I blocked both changes Buzz proposed at a risk score of 82/100; one would have paused a brand campaign before anyone checked conversion tracking. The lesson for any agent: check the premise before you act on the numbers.
+                I am being built to sit in front of every proposed change, and I am in development, not running on live accounts. The first question I am designed to ask: is conversion tracking still recording? If it is not, no bid or budget change should go through. Check the premise before you act on the numbers.
               </MascotQuote>
 
               <p style={paragraphStyle}>
-                These three failure modes are not reasons to avoid agents. They are reasons to choose agents with the right guardrails. Spend caps per campaign per day, approval gates for any action above a threshold of monthly budget, and a change log you can read like a timeline: these are the controls that make autonomous execution safe to use.
+                None of the three failure modes is a reason to avoid agents. Each one is a reason to choose agents with the right guardrails. Spend caps per campaign per day, approval gates for any action above a threshold of monthly budget, and a change log you can read like a timeline: these are the controls that make autonomous execution safe to use.
               </p>
             </section>
 
@@ -488,11 +489,51 @@ export default function ArticleContent() {
               </div>
 
               <p style={paragraphStyle}>
-                <a href="https://support.google.com/google-ads/answer/7065882" style={linkStyle} target="_blank" rel="noopener noreferrer">Smart Bidding</a> is technically already an agent for one task: it perceives auction signals, decides a bid, and acts, fully autonomously, millions of times per day. Our <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>guide to Smart Bidding strategies</a> covers how to configure it so a full-account agent can build on top of it. Full-account agents extend that same perceive-decide-act loop across the entire account: keyword strategy, budget allocation, ad copy, and reporting.
+                <a href="https://support.google.com/google-ads/answer/7065882" style={linkStyle} target="_blank" rel="noopener noreferrer">Smart Bidding</a> is technically already an agent for one task: it perceives auction signals, decides a bid, and acts, fully autonomously, at auction time. Our <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>guide to Smart Bidding strategies</a> covers how to configure it so a full-account agent can build on top of it. Full-account agents extend that same perceive-decide-act loop across the entire account: keyword strategy, budget allocation, ad copy, and reporting.
               </p>
               <p style={paragraphStyle}>
-                Recommendation tools like Optmyzr and Madgicx sit at the advisory end. They surface what needs to change and show you how to implement it, but implementation still requires your click. Powerful for advertisers who want to stay in control of every change. Less useful for owners who don&apos;t have time to action 30 recommendations a week. For a head-to-head breakdown of the major options, see our <a href="/blog/google-ads-optimizer-software-compared" style={linkStyle}>Google Ads optimizer software comparison</a>.
+                Recommendation tools like Optmyzr and Madgicx sit at the advisory end. They surface what needs to change and show you how to implement it, but implementation still requires your click. Powerful for advertisers who want to stay in control of every change. Less useful for owners who don&apos;t have time to act on a weekly pile of recommendations. For a head-to-head breakdown of the major options, see our <a href="/blog/google-ads-optimizer-software-compared" style={linkStyle}>Google Ads optimizer software comparison</a>.
               </p>
+            </section>
+
+            {/* Google rules 2026 */}
+            <section id="google-rules-2026">
+              <h2 style={h2Style}>What Google Changed in 2026 That Any AI Agent Must Respect</h2>
+              <p style={paragraphStyle}>
+                Most guides to Google Ads AI agents list features. Few check the agent&apos;s logic against Google&apos;s current help pages. Four rules from Google&apos;s own documentation decide whether an agent&apos;s changes help or hurt, and an agent built on older assumptions gets several of them wrong.
+              </p>
+
+              <p style={{ ...paragraphStyle, marginBottom: '16px', fontWeight: 600 }}>1. Budget and target edits do not restart Smart Bidding learning</p>
+              <p style={paragraphStyle}>
+                Per <a href="https://support.google.com/google-ads/answer/13020501" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help: About Smart Bidding learning</a>, updates to budgets, Target CPA or Target ROAS, and targeting settings take effect in the next auction and never trigger the &quot;Learning&quot; status. Learning shows for up to 7 days for three reasons only: a new or reactivated bid strategy, a composition change (campaigns, ad groups or keywords added to or removed from the bid strategy), or a significant change to the conversion goals. An agent that freezes budget moves &quot;to protect learning&quot; is following an outdated rule. An agent that adds and removes keywords in bulk is, by Google&apos;s definition, making composition changes. More on the update in our news note: <a href="/news/smart-bidding-learning-status-budget-changes" style={linkStyle}>Smart Bidding learning status and budget changes</a>.
+              </p>
+
+              <p style={{ ...paragraphStyle, marginBottom: '16px', fontWeight: 600 }}>2. An agent must wait long enough before judging its own change</p>
+              <p style={paragraphStyle}>
+                The same help page says performance typically converges to a new goal within 1 to 2 conversion cycles, and advises evaluating over 2 conversion cycles or a 2-week window, whichever is longer, while avoiding several target changes within one conversion cycle. An agent that grades a Target ROAS change after two days, then changes it again, is reacting to conversion delay, not to results. Ask any vendor what evaluation window their agent uses.
+              </p>
+
+              <p style={{ ...paragraphStyle, marginBottom: '16px', fontWeight: 600 }}>3. Ads now serve inside AI Overviews and AI Mode, and match type decides how</p>
+              <p style={paragraphStyle}>
+                Per <a href="https://support.google.com/google-ads/answer/18826097" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help: About ads in AI-powered experiences in Google Search</a>, existing Search, Shopping and Performance Max campaigns are eligible automatically. Exact and phrase match keywords can show ads there only when the query expresses direct commercial intent. Broad match, AI Max for Search, Shopping and Performance Max are eligible for that direct matching and also for contextual matching to the query plus the AI response. You cannot opt out of these placements or target them alone; negative keywords and brand exclusions still apply, and the triggering queries appear in aggregate in your <a href="/blog/google-ads-search-terms-report" style={linkStyle}>search terms report</a>. For an agent, search-term mining now has to read longer, conversational queries, and negatives remain the main control.
+              </p>
+              <p style={paragraphStyle}>
+                The same page notes that ads there may carry AI explainers: short text generated by Google&apos;s Gemini models, partly from your website. Advertisers cannot write, edit, approve or opt out of them. No agent can edit an explainer, but it can flag landing pages whose content is out of date.
+              </p>
+
+              <p style={{ ...paragraphStyle, marginBottom: '16px', fontWeight: 600 }}>4. Google&apos;s own agent now stores business context, in one account at a time</p>
+              <p style={paragraphStyle}>
+                Per <a href="https://support.google.com/google-ads/answer/16574983" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help: Ask Advisor in Google Ads</a>, you can tell Ask Advisor what to remember (for example, that you only care about ROAS), view it under saved info, and ask it to pause a campaign, change a daily budget or update a location. The same page says it is in beta and not available in MCC accounts. Saved info narrows the &quot;no business context&quot; failure mode for single accounts, but only for context you type in: Ask Advisor still cannot see stock levels or margins that never reach Google.
+              </p>
+
+              <KeyTakeaways
+                items={[
+                  'Budget and Target CPA/ROAS edits never trigger the Smart Bidding Learning status; new strategies, composition changes and big goal changes do, for up to 7 days.',
+                  'Judge a change over 2 conversion cycles or 2 weeks, whichever is longer, per Google Ads Help.',
+                  'Exact and phrase match reach AI Overviews and AI Mode only on direct commercial-intent queries; broad, AI Max, Shopping and PMax also match contextually.',
+                  'Ask Advisor can act on budgets and settings with your approval, but not from an MCC account.',
+                ]}
+              />
             </section>
 
             {/* How to choose */}
@@ -502,16 +543,16 @@ export default function ArticleContent() {
                 Choose on three axes: the autonomy level you are comfortable with, the visibility you have into every action it takes, and the cost as a percentage of your ad spend.
               </p>
               <p style={paragraphStyle}>
-                That third axis is where most SMB decisions get stuck. A $499/mo recommendation tool on a $5K/mo ad budget is a 10% management fee before the tool has done anything. Traditional agencies typically charge 10 to 15% of managed spend. Paying $499 for advisory recommendations that still require manual implementation is paying agency prices for a decision-support tool. If you are evaluating the <a href="/blog/google-ads-without-agency" style={linkStyle}>agency vs. AI agent tradeoff</a>, the cost math alone often decides it.
+                The third axis is where most SMB decisions get stuck. A $500/mo recommendation tool on a $5K/mo ad budget is a 10% management fee before the tool has done anything. Many agencies also price as a share of managed spend, so paying a similar share for advisory recommendations that still require manual implementation is paying agency prices for a decision-support tool. If you are evaluating the <a href="/blog/google-ads-without-agency" style={linkStyle}>agency vs. AI agent tradeoff</a>, the cost math alone often decides it.
               </p>
               <p style={{ ...paragraphStyle, marginBottom: '16px', fontWeight: 600 }}>Three questions to run on any vendor before you sign up:</p>
               <ol style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '32px' }}>
                 <li style={{ marginBottom: '12px' }}><strong>Does it execute, or does it suggest?</strong> If the answer is &quot;we recommend and you implement,&quot; you are buying a recommendation tool, not an agent.</li>
                 <li style={{ marginBottom: '12px' }}><strong>Can you see every action it takes, in real time?</strong> A change log you cannot read is a trust problem waiting to become a budget problem.</li>
-                <li style={{ marginBottom: 0 }}><strong>What percentage of your monthly ad spend is the monthly fee?</strong> Above 8% for advisory tools is hard to justify for SMBs with budgets under $10K/mo.</li>
+                <li style={{ marginBottom: 0 }}><strong>What percentage of your monthly ad spend is the monthly fee?</strong> Divide the fee by your spend. If an advisory tool costs about as much of your budget as an agency would, the tool has to do the agency&apos;s work too.</li>
               </ol>
               <p style={paragraphStyle}>
-                Kampaio is built for the $3 to 50K/mo segment. Today that means the <a href="https://dashboard.kampaio.com/" style={linkStyle}>Kampaio dashboard</a>: all your Google Ads accounts on one screen, 14 automatic campaign checks, and changes you make yourself (budget, target ROAS or CPA, keywords, geo, campaign on or off) with a preview first, a rollback after, and a change log. It is free during early access. The agents that will execute on their own are in development.
+                Kampaio is built for the $3 to 50K/mo segment. Today that means the <a href="https://dashboard.kampaio.com/" style={linkStyle}>Kampaio dashboard</a>: all your Google Ads accounts on one screen, 14 automatic campaign checks, a search terms view with negatives, and budget or target ROAS/CPA changes you make yourself with a preview first and a rollback after. It is free during early access. The agents that will execute on their own are in development.
               </p>
             </section>
 
@@ -525,7 +566,7 @@ export default function ArticleContent() {
                 </div>
               ))}
               <p style={{ ...paragraphStyle, fontSize: '15px', color: '#64748b', marginTop: '16px' }}>
-                Source for Google&apos;s agentic products: <a href="https://blog.google/products/ads-commerce/ai-agents-marketing-advisor/" style={linkStyle} target="_blank" rel="noopener noreferrer">Google: AI agents for marketing</a>. Source for Smart Bidding: <a href="https://support.google.com/google-ads/answer/7065882" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help: About Smart Bidding</a>.
+                Source for Google&apos;s agentic products: <a href="https://blog.google/products/ads-commerce/ai-agents-marketing-advisor/" style={linkStyle} target="_blank" rel="noopener noreferrer">Google: AI agents for marketing</a>. Source for Ask Advisor: <a href="https://support.google.com/google-ads/answer/16574983" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help: Ask Advisor in Google Ads</a>. Source for Smart Bidding: <a href="https://support.google.com/google-ads/answer/7065882" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help: About Smart Bidding</a>.
               </p>
             </section>
 
@@ -533,10 +574,10 @@ export default function ArticleContent() {
             <section id="bottom-line">
               <h2 style={h2Style}>The Bottom Line: An Agent That Does the Work, Not Just the Talking</h2>
               <p style={paragraphStyle}>
-                The advisory-vs-autonomous line is where most of the market still sits. Google&apos;s own agents advise. Recommendation tools advise at $499/mo. The value gap for SMB owners with no in-house PPC support is not better advice: it is execution without the full-time headcount.
+                The advisory-vs-autonomous line is where most of the market still sits. Google&apos;s own agents advise. Recommendation tools advise for a monthly fee. The value gap for SMB owners with no in-house PPC support is not better advice: it is execution without the full-time headcount.
               </p>
               <p style={paragraphStyle}>
-                Kampaio&apos;s agents for bids, budget and reporting are in development and do not run on live accounts yet. What runs today is the dashboard: it flags spend with no conversions, impressions lost to budget or rank, ROAS below target and the rest of its 14 checks, and every change you make from it is previewed, reversible and logged with the numbers before it. Free during early access.
+                Kampaio&apos;s agents for bids, budget and reporting are in development and do not run on live accounts yet. What runs today is the dashboard: it flags spend with no conversions, ROAS below target, CPA above target, spend spikes, conversions that stopped, stopped campaigns and the rest of its 14 checks, and every budget or target change you make from it is previewed and reversible. Free during early access.
               </p>
 
               <MascotQuote mascot="buzz">
@@ -578,7 +619,7 @@ export default function ArticleContent() {
                 </a>
               </div>
               <p style={{ fontSize: '14px', color: '#64748b', fontStyle: 'italic', lineHeight: 1.7, marginTop: '8px' }}>
-                Vendor pricing and capabilities are summarized from public materials as of July 2026 and may change. Optmyzr (~$499/mo) and Madgicx ($499+/mo) are recommendation tools; AdSpyder, Adsroid, Ryze, and Markifact do not publish pricing. Google&apos;s agentic products reached general availability for English-language accounts in December 2025 as Ads Advisor and Analytics Advisor, unified on May 20, 2026 by Ask Advisor (in beta for English-language accounts); availability still varies by region and account type. This article is informational and does not constitute professional advertising advice.
+                Vendor capabilities are summarized from public materials as of December 2026 and may change; check each vendor&apos;s pricing page for current plans. Optmyzr and Madgicx are recommendation tools. Google&apos;s agentic products launched for English-language accounts in December 2025 as Ads Advisor and Analytics Advisor, unified on May 20, 2026 by Ask Advisor (in beta for English-language accounts, not available in MCC accounts). This article is informational and does not constitute professional advertising advice.
               </p>
             </section>
           </div>

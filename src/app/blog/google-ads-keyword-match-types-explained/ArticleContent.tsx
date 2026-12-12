@@ -38,7 +38,7 @@ export default function ArticleContent() {
       },
     },
     "datePublished": "2026-05-20T00:00:00.000Z",
-    "dateModified": "2026-05-20T00:00:00.000Z",
+    "dateModified": "2026-12-12T00:00:00.000Z",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://kampaio.com/blog/google-ads-keyword-match-types-explained"
@@ -58,7 +58,7 @@ export default function ArticleContent() {
         "name": "Should I still use broad match modifier in 2026?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. BMM was deprecated in February 2021. Phrase match absorbed BMM's behaviour. If your account still has BMM keywords (with the + symbol), Google treats them as phrase match."
+          "text": "No. Google announced the change on February 4, 2021 and blocked new BMM keywords from July 2021. Phrase match absorbed BMM's behaviour, and legacy +keywords still run exactly as phrase match."
         }
       },
       {
@@ -66,7 +66,7 @@ export default function ArticleContent() {
         "name": "What is the difference between phrase match and exact match in Google Ads?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Phrase match shows your ad on queries that contain the meaning of your keyword in the order specified. Exact match shows it on same-meaning queries including close variants like plurals, misspellings, and paraphrases. Exact is tighter; phrase has more reach."
+          "text": "Phrase match shows your ad on searches that include the meaning of your keyword, including more specific forms of it. Exact match shows it on same-meaning queries including close variants like plurals, misspellings, and paraphrases. Exact is tighter; phrase has more reach."
         }
       },
       {
@@ -82,7 +82,7 @@ export default function ArticleContent() {
         "name": "How often should I review my search terms report for negative keywords?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Every 14 days, minimum. Weekly if you are running broad match on a new account. The savings on a typical $5K per month SMB account run 18% to 28% of wasted spend."
+          "text": "Every 14 days, minimum. Weekly if you are running broad match on a new account. Negative keywords do not match close variants, so add plurals and synonyms yourself."
         }
       },
       {
@@ -98,7 +98,7 @@ export default function ArticleContent() {
         "name": "Can I use all three match types in the same campaign?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, in separate ad groups. Same ad group with mixed match types creates an internal auction and is the highest-frequency structural mistake we see. One match type per ad group."
+          "text": "Yes. Google says a broad keyword already covers the searches of the same keyword in phrase and exact, and an identical exact keyword gets priority when the search matches it word for word. Split match types into separate ad groups only when you want separate bids, ads or reporting."
         }
       }
     ]
@@ -136,6 +136,7 @@ export default function ArticleContent() {
     { id: 'broad', title: 'Broad Match', level: 2 },
     { id: 'phrase', title: 'Phrase Match', level: 2 },
     { id: 'exact', title: 'Exact Match', level: 2 },
+    { id: 'changes-2026', title: 'What Changed for Match Types in 2026', level: 1 },
     { id: 'smart-bidding', title: 'The Match Type x Smart Bidding Interaction', level: 1 },
     { id: 'negatives', title: 'The Negative-Keyword Discipline', level: 1 },
     { id: 'decision', title: 'Which Match Type Should You Actually Use?', level: 1 },
@@ -181,7 +182,7 @@ export default function ArticleContent() {
 
   <g>
     <circle cx="280" cy="150" r="14" fill="#7c6df0" stroke="white" stroke-width="3"/>
-    <text x="280" y="110" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="14" font-weight="700" fill="#1e293b">Sept 2019</text>
+    <text x="280" y="110" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="14" font-weight="700" fill="#1e293b">2018-2019</text>
     <text x="280" y="195" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="13" fill="#475569">Same-meaning</text>
     <text x="280" y="212" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="13" fill="#475569">close variants</text>
     <text x="280" y="229" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="13" fill="#475569">on phrase and exact</text>
@@ -341,13 +342,13 @@ export default function ArticleContent() {
             <section id="tldr">
               <h2 style={h2Style}>TL;DR - The 3 Match Types and When to Use Each</h2>
               <p style={pStyle}>
-                Google Ads has three keyword match types in 2026: broad, phrase, and exact. Broad shows your ad on any related query and is the modern default with Smart Bidding. Phrase shows your ad on queries containing the meaning of your keyword. Exact shows it on same-meaning queries plus close variants.
+                Google Ads has three keyword match types in 2026: broad, phrase, and exact. Broad shows your ad on related searches and is the default match type Google assigns to new keywords. Phrase shows your ad on searches that include the meaning of your keyword. Exact shows it on searches with the same meaning or intent. Since December 2026, exact and phrase keywords can also serve ads in AI Overviews and AI Mode on clearly commercial searches.
               </p>
               <p style={pStyle}>
                 Most &quot;broad vs exact&quot; guides on the internet still read like 2019. They miss the two things that decide whether match types work for you today: how each one feeds Smart Bidding, and whether you actually run a 14-day negative-keyword review. This article is the explanation of the system. If you came here because your CPC is high, that is a downstream symptom; we wrote the diagnostic version separately at <a href="/blog/google-ads-cost-per-click-too-high" style={linkStyle}>Google Ads cost per click too high</a>.
               </p>
               <p style={pStyle}>
-                Triage rule of thumb. Under 10 conversions per month: start exact. 10 to 30 per month: phrase with Maximize Conversions. 30 or more per month: broad with Target CPA or Target ROAS, with disciplined negatives. The detail is in the rest of the article, but that rule alone covers 80% of accounts we audit.
+                Triage rule of thumb. Under 10 conversions per month: start exact. 10 to 30 per month: phrase with Maximize Conversions. 30 or more per month: broad with Target CPA or Target ROAS, with disciplined negatives. These thresholds are our working rule of thumb, not a Google rule; the detail is in the rest of the article.
               </p>
 
               <MascotQuote mascot="sage">
@@ -362,10 +363,10 @@ export default function ArticleContent() {
                 Three changes broke the way most guides talk about match types.
               </p>
               <p style={pStyle}>
-                September 2019: Google expanded close variants on phrase and exact match to include same-meaning queries. Before that, &quot;exact&quot; meant the keyword or a misspelling, plural, or reordering. After 2019, &quot;exact&quot; includes paraphrases (&quot;lawn mowing service&quot; matching &quot;grass cutting service&quot;) the system reads as identical intent. The official notes live in the <a href="https://support.google.com/google-ads/answer/2497836" style={linkStyle} target="_blank" rel="noopener noreferrer">close variants documentation</a>.
+                2018 and 2019: Google expanded close variants to same-meaning queries, first for exact match and then for phrase. Before that, &quot;exact&quot; meant the keyword or a misspelling, plural, or reordering. Now &quot;exact&quot; includes paraphrases (&quot;lawn mowing service&quot; matching &quot;grass cutting service&quot;) the system reads as identical intent. The official notes live in the <a href="https://support.google.com/google-ads/answer/2497836" style={linkStyle} target="_blank" rel="noopener noreferrer">close variants documentation</a>.
               </p>
               <p style={pStyle}>
-                February 2021: broad match modifier (BMM, the +keyword syntax) was deprecated. Phrase match absorbed BMM behaviour. Most account audits we see in 2026 still reference BMM as if it exists. It does not.
+                February 2021: Google announced that broad match modifier (BMM, the +keyword syntax) would fold into phrase match, and from July 2021 new BMM keywords could not be created. Legacy +keywords still run, exactly as phrase match. The full timeline is in our <a href="/blog/broad-match-modifier" style={linkStyle}>broad match modifier guide</a>.
               </p>
               <p style={pStyle}>
                 2022: Google publicly repositioned broad match as the recommended pairing with Smart Bidding. The pitch is that the algorithm needs query diversity to find converting intent humans miss. Partly true. Without Smart Bidding and tight negatives, broad match is what it always was: a budget incinerator.
@@ -374,8 +375,8 @@ export default function ArticleContent() {
               {/* VISUAL 1: Inline SVG timeline of the 2014-2022 changes */}
               <InlineSVG
                 svg={timelineSvg}
-                caption="The four changes that broke older match-type guides. Anything written before September 2019 is out of date on close variants. Anything from before February 2021 still believes BMM exists. Anything before 2022 misses the Smart Bidding repositioning."
-                ariaLabel="Horizontal timeline of Google Ads match type changes from 2014 close variants on exact, to September 2019 same-meaning expansion, to February 2021 BMM deprecation, to 2022 broad plus Smart Bidding default"
+                caption="The four changes that broke older match-type guides. Anything written before 2019 is out of date on close variants. Anything from before February 2021 still believes BMM exists. Anything before 2022 misses the Smart Bidding repositioning."
+                ariaLabel="Horizontal timeline of Google Ads match type changes from 2014 close variants on exact, to the 2018-2019 same-meaning expansion, to February 2021 BMM deprecation, to 2022 broad plus Smart Bidding default"
               />
 
               <p style={pStyle}>
@@ -396,20 +397,20 @@ export default function ArticleContent() {
                   Sample search-term width. The keyword &quot;running shoes&quot; on broad match can trigger &quot;marathon footwear,&quot; &quot;trail sneakers for women,&quot; &quot;best brands for plantar fasciitis,&quot; and (with Smart Bidding looser) &quot;Nike sale 2026.&quot; Some convert beautifully. Some burn $80 of spend in a day.
                 </p>
                 <p style={pStyle}>
-                  Why it works in 2026. Smart Bidding uses the broader query stream as training data. With enough conversion volume, the algorithm finds buyers in queries you would never have added as exact keywords. We have seen broad outperform exact on lift in well-instrumented accounts with 30 plus monthly conversions.
+                  Why it works in 2026. Smart Bidding uses the broader query stream as training data. With enough conversion volume, the algorithm finds buyers in queries you would never have added as exact keywords. Google&apos;s own help page says Smart Bidding works best with broad match for this reason, and that broad match also reads your landing pages, your assets and the other keywords in the ad group to understand intent.
                 </p>
                 <p style={pStyle}>
-                  Why it fails. Without that conversion volume AND a robust negative list, broad match spends budget on intent that does not match the offer. Google&apos;s algorithm <a href="/blog/google-ads-optimization" style={linkStyle}>optimizes</a> for your bidding target. If the target is loose or the <a href="/blog/google-ads-conversion-tracking-not-working" style={linkStyle}>conversion tracking is broken</a>, broad match will faithfully spend your money chasing the wrong signal.
+                  Why it fails. Without that conversion volume AND a maintained negative list, broad match spends budget on intent that does not match the offer. Google&apos;s algorithm <a href="/blog/google-ads-optimization" style={linkStyle}>optimizes</a> for your bidding target. If the target is loose or the <a href="/blog/google-ads-conversion-tracking-not-working" style={linkStyle}>conversion tracking is broken</a>, broad match will faithfully spend your money chasing the wrong signal.
                 </p>
               </section>
 
               <section id="phrase">
                 <h3 style={h3Style}>Phrase Match - The Controlled Middle</h3>
                 <p style={pStyle}>
-                  Phrase match shows your ad on searches that contain the meaning of your keyword in the order you specified. Since February 2021 it has absorbed what BMM used to do.
+                  Phrase match shows your ad on searches that include the meaning of your keyword. The meaning can be implied, and the search can be a more specific form of it. Since 2021 it has absorbed what BMM used to do, and word order no longer has to match exactly.
                 </p>
                 <p style={pStyle}>
-                  Sample search-term width. The keyword &quot;running shoes for women&quot; on phrase triggers &quot;best running shoes for women,&quot; &quot;women&apos;s marathon shoes,&quot; &quot;running shoes women 2026,&quot; but not &quot;trail sneakers&quot; or &quot;marathon footwear.&quot; Order plus meaning together cut out the wildest broad-match drift.
+                  Sample search-term width. The keyword &quot;running shoes for women&quot; on phrase triggers &quot;best running shoes for women,&quot; &quot;women&apos;s marathon shoes,&quot; &quot;running shoes women 2026,&quot; but not &quot;trail sneakers&quot; or &quot;marathon footwear.&quot; Meaning has to be present, which cuts out the wildest broad-match drift.
                 </p>
                 <p style={pStyle}>
                   Why it works. Tighter intent signal than broad, broader signal than exact. Pairs well with Maximize Conversions for accounts in the 10 to 30 conversions per month range. Wide enough for the algorithm to learn, narrow enough to keep waste under control.
@@ -417,15 +418,12 @@ export default function ArticleContent() {
                 <p style={pStyle}>
                   Why it fails. It still requires negatives. Less predictable than exact, less expansive than broad. People reach for phrase as a comfort default when they cannot decide. Comfort is not a <a href="/blog/google-ads-strategy" style={linkStyle}>strategy</a>.
                 </p>
-                <p style={pStyle}>
-                  One concrete. We ran phrase match on &quot;plumber near me&quot; for an HVAC client. Over 90 days, 312 unique queries appeared; 87% had clear local intent. The other 13% (mostly &quot;what does a plumber do&quot;) became negatives in week 3.
-                </p>
               </section>
 
               <section id="exact">
                 <h3 style={h3Style}>Exact Match - Tightest, but Not Literal</h3>
                 <p style={pStyle}>
-                  Exact match shows your ad on searches with the same meaning as your keyword, including close variants like plurals, misspellings, reorderings, and (since 2019) paraphrases. The brackets in your account still say [exact], but the matching is no longer literal.
+                  Exact match shows your ad on searches with the same meaning as your keyword, including close variants like plurals, misspellings, reorderings, and (since 2018) paraphrases. The brackets in your account still say [exact], but the matching is no longer literal.
                 </p>
                 <p style={pStyle}>
                   Sample search-term width. The keyword [blue widget] triggers &quot;blue widget,&quot; &quot;blue widgets,&quot; &quot;bluewidget,&quot; and depending on Google&apos;s same-meaning model, &quot;azure widget&quot; or &quot;navy widget&quot; if read as identical intent. Queries you did not bid on appear in your search terms report under your exact-match keyword. This is by design.
@@ -434,12 +432,40 @@ export default function ArticleContent() {
                   Why it works. Highest control, lowest waste. The right choice for proven converters with 30 plus days of data and a healthy conversion rate.
                 </p>
                 <p style={pStyle}>
-                  Why it fails. Volume is 5 to 10 times lower than broad on the same keyword. The query stream is too narrow for Smart Bidding to learn much, and bids get competitive because everyone else wants exact match on the same proven query.
+                  Why it fails. Volume is much lower than broad on the same keyword. The query stream is too narrow for Smart Bidding to learn much, and bids get competitive because everyone else wants exact match on the same proven query.
                 </p>
                 <p style={pStyle}>
-                  One concrete. Across our audit set, exact-match conversion rate runs 1.5x to 2x phrase and 2x to 3x broad. Volume runs the inverse. You buy precision with reach.
+                  Exact match also decides who wins between your Search campaign and Performance Max. Google&apos;s help page says that when a search is identical to an eligible exact match keyword, the Search campaign is prioritized over Performance Max. Phrase and broad keywords only share priority with an identical Performance Max search theme.
                 </p>
               </section>
+            </section>
+
+            {/* 2026 changes (refresh 2026-12-12) */}
+            <section id="changes-2026">
+              <h2 style={h2Style}>What Changed for Match Types in 2026</h2>
+              <p style={pStyle}>
+                Two Google help pages changed what match types do this year, and most guides have not caught up.
+              </p>
+              <h3 style={h3Style}>Exact and phrase keywords can now show ads in AI Overviews and AI Mode</h3>
+              <p style={pStyle}>
+                Google&apos;s page <a href="https://support.google.com/google-ads/answer/18826097" style={linkStyle} target="_blank" rel="noopener noreferrer">About ads in AI-powered experiences in Google Search</a> splits eligibility by match type. Exact and phrase keywords can serve in AI Overviews and AI Mode when the search shows direct commercial intent, with &quot;pool vacuum cleaners&quot; as Google&apos;s example. They are not eligible for broader exploratory questions.
+              </p>
+              <p style={pStyle}>
+                Broad match, AI Max for Search, Shopping and Performance Max can match both the query and the AI answer around it. So switching everything to broad just to appear in AI answers is not required for buying-intent searches. Negative keywords and brand exclusions still apply there, and Google says you cannot opt out of AI Overviews separately from Search.
+              </p>
+              <h3 style={h3Style}>Exact match decides Search versus Performance Max</h3>
+              <p style={pStyle}>
+                Google&apos;s <a href="https://support.google.com/google-ads/answer/7478529" style={linkStyle} target="_blank" rel="noopener noreferrer">keyword matching options page</a> now lists the order in which a Search campaign and Performance Max compete for the same search:
+              </p>
+              <ol style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '32px' }}>
+                <li style={{ marginBottom: '10px' }}>An eligible exact match keyword identical to the search wins over any broad or phrase keyword and over Performance Max.</li>
+                <li style={{ marginBottom: '10px' }}>Phrase and broad keywords (including AI Max) identical to the search share priority with an identical Performance Max search theme.</li>
+                <li style={{ marginBottom: '10px' }}>If several ad groups could match, Google picks the most relevant ones with AI.</li>
+                <li style={{ marginBottom: '10px' }}>Among the rest, the highest Ad Rank serves.</li>
+              </ol>
+              <p style={pStyle}>
+                Google also names the usual reasons your keyword loses to Performance Max anyway: the Search campaign is limited by budget, the keyword has low search volume status, all ads or landing pages in the ad group are disapproved, or targeting is not met. If brand or top converting searches drift into Performance Max, an exact keyword in Search is the cleanest fix.
+              </p>
             </section>
 
             {/* Smart Bidding interaction */}
@@ -534,7 +560,7 @@ export default function ArticleContent() {
                 <li style={{ marginBottom: '14px' }}>Re-pull search terms in 14 days. Verify the flagged queries dropped to zero spend. Look for new offenders that emerged.</li>
               </ol>
               <p style={pStyle}>
-                On a typical $5K per month SMB account with broad match enabled, 4 hours of negative-list work in week 1 cuts 18% to 28% of wasted spend by week 3. We see this repeatedly. The work is not glamorous. It is not optional either.
+                One trap in this step: negative keywords do not match close variants. Google&apos;s <a href="https://support.google.com/google-ads/answer/2453972" style={linkStyle} target="_blank" rel="noopener noreferrer">negative keyword help page</a> gives the example that a negative for &quot;flowers&quot; still lets your ad show on &quot;red flower&quot;. Add the plural, the singular and the obvious synonyms yourself.
               </p>
 
               {/* VISUAL 3: ComparisonTable - negative match types */}
@@ -620,14 +646,14 @@ export default function ArticleContent() {
             <section id="mistakes">
               <h2 style={h2Style}>Common Mistakes That Tank Match Type Strategy</h2>
               <ol style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '32px' }}>
-                <li style={{ marginBottom: '18px' }}><strong>Treating exact match as literal.</strong> It includes close variants since 2014, same-meaning paraphrases since 2019. If you have not pulled the search terms report under your [exact] keywords lately, you are missing what the system is actually showing on.</li>
+                <li style={{ marginBottom: '18px' }}><strong>Treating exact match as literal.</strong> It includes close variants since 2014 and same-meaning paraphrases since 2018. If you have not pulled the search terms report under your [exact] keywords lately, you are missing what the system is actually showing on.</li>
                 <li style={{ marginBottom: '18px' }}><strong>Using broad without Smart Bidding.</strong> You owe Google the intent filter; Google owes you nothing back. Manual CPC with broad match has been a known anti-pattern for four years.</li>
                 <li style={{ marginBottom: '18px' }}><strong>Skipping negatives because Smart Bidding will figure it out.</strong> It will not. Smart Bidding optimizes for your KPI, not your bank account.</li>
-                <li style={{ marginBottom: '18px' }}><strong>Mixing match types in the same ad group.</strong> Broad, phrase, and exact versions of the same keyword in one ad group create an internal auction. Broad usually wins because it has more impression opportunity, and it cannibalizes exact&apos;s data.</li>
-                <li style={{ marginBottom: '18px' }}><strong>Switching match types every 7 days.</strong> Give 14 days minimum before deciding a change worked or failed. Smart Bidding takes 2 weeks to stabilize after any significant change.</li>
+                <li style={{ marginBottom: '18px' }}><strong>Stacking every match type of every keyword.</strong> Google says a broad keyword already covers the searches of the same keyword in phrase and exact, and that an identical exact keyword gets priority when the search matches it word for word. Three copies of each keyword add work without new reach. Keep exact copies only for the searches you want to bid on separately.</li>
+                <li style={{ marginBottom: '18px' }}><strong>Judging a match-type change after a few days.</strong> Give it at least one full conversion cycle. Google now says budget and target edits do not trigger the Smart Bidding Learning status, while a new bid strategy or a big change in what the strategy covers does, for up to 7 days (<a href="/news/smart-bidding-learning-status-budget-changes" style={linkStyle}>our news on the change</a>).</li>
               </ol>
               <p style={pStyle}>
-                We see mistake #4 in roughly 1 in 3 SMB accounts we audit. Splitting into separate ad groups by match type lifts <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={linkStyle}>Quality Score</a> 0.5 to 1.0 points within 21 days because ad relevance improves when ad groups are themed by intent width, not just keyword theme.
+                Ad groups themed by intent still matter for ad relevance and <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={linkStyle}>Quality Score</a>: the closer the ad text is to the searches an ad group really gets, the better. Check that in the search terms report, not in the keyword list.
               </p>
 
               <MascotQuote mascot="aegis">
@@ -660,22 +686,22 @@ export default function ArticleContent() {
             <section id="faq">
               <h2 style={h2Style}>FAQ</h2>
               <p style={pStyle}>
-                <strong>Should I still use broad match modifier in 2026?</strong> No. BMM was deprecated in February 2021. Phrase match absorbed BMM&apos;s behaviour. If your account still has BMM keywords (with the + symbol), Google treats them as phrase match.
+                <strong>Should I still use broad match modifier in 2026?</strong> No. Google announced the change on February 4, 2021 and blocked new BMM keywords from July 2021. Phrase match absorbed BMM&apos;s behaviour, and legacy +keywords still run exactly as phrase match (<a href="/blog/broad-match-modifier" style={linkStyle}>full BMM guide</a>).
               </p>
               <p style={pStyle}>
-                <strong>What is the difference between phrase match and exact match in Google Ads?</strong> Phrase match shows your ad on queries that contain the meaning of your keyword in the order specified. Exact match shows it on same-meaning queries including close variants like plurals, misspellings, and paraphrases. Exact is tighter; phrase has more reach.
+                <strong>What is the difference between phrase match and exact match in Google Ads?</strong> Phrase match shows your ad on searches that include the meaning of your keyword, including more specific forms of it. Exact match shows it on same-meaning queries including close variants like plurals, misspellings, and paraphrases. Exact is tighter; phrase has more reach.
               </p>
               <p style={pStyle}>
                 <strong>Does Smart Bidding work better with broad or exact match?</strong> Broad, in most cases, once you have 30 or more monthly conversions feeding the algorithm. The wider query stream gives Smart Bidding more learning data. Below 30 conversions per month, the math reverses and exact or phrase tends to perform better.
               </p>
               <p style={pStyle}>
-                <strong>How often should I review my search terms report for <a href="/blog/google-ads-negative-keywords" style={linkStyle}>negative keywords</a>?</strong> Every 14 days, minimum. Weekly if you are running broad match on a new account. The work is not glamorous; the savings are 18% to 28% of wasted spend on a typical $5K per month SMB account.
+                <strong>How often should I review my search terms report for <a href="/blog/google-ads-negative-keywords" style={linkStyle}>negative keywords</a>?</strong> Every 14 days, minimum. Weekly if you are running broad match on a new account. Negative keywords do not match close variants, so add plurals and synonyms yourself.
               </p>
               <p style={pStyle}>
                 <strong>Will Google penalize me for using too many exact-match keywords?</strong> No. There is no penalty for match-type composition. The trade-off is volume: more exact match means less impression share, which can starve Smart Bidding of learning data. Use exact when control matters, not as a default.
               </p>
               <p style={pStyle}>
-                <strong>Can I use all three match types in the same campaign?</strong> Yes, in separate ad groups. Same ad group with mixed match types creates an internal auction and is the highest-frequency structural mistake we see. One match type per ad group.
+                <strong>Can I use all three match types in the same campaign?</strong> Yes. Google says a broad keyword already covers the searches of the same keyword in phrase and exact, and an identical exact keyword gets priority when the search matches it word for word. Split match types into separate ad groups only when you want separate bids, ads or reporting.
               </p>
             </section>
 

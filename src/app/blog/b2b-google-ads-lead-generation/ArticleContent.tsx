@@ -16,7 +16,7 @@ export default function ArticleContent() {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'B2B Google Ads Lead Generation: How to Build a Campaign That Feeds the Pipeline',
-    description: 'B2B Google Ads requires a different structure than B2C. Here is how to set up campaigns, conversion tracking, and bidding for long sales cycles that actually produce qualified pipeline.',
+    description: 'A hands-on B2B Google Ads build guide for 2026: conversion actions, enhanced conversions for leads, offline conversion import through Data Manager, conversion windows, campaign settings, keyword match types and bid strategy sequencing for long sales cycles.',
     image: 'https://www.kampaio.com/og/b2b-google-ads-lead-generation.png',
     author: {
       '@type': 'Person',
@@ -36,13 +36,13 @@ export default function ArticleContent() {
       },
     },
     datePublished: '2026-05-28T00:00:00.000Z',
-    dateModified: '2026-05-28T00:00:00.000Z',
+    dateModified: '2026-12-12T00:00:00.000Z',
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': 'https://www.kampaio.com/blog/b2b-google-ads-lead-generation',
     },
-    keywords: 'B2B Google Ads, lead generation, conversion tracking, Smart Bidding, sales cycle, offline conversions, campaign structure, TOFU MOFU BOFU, Target CPA, audience targeting, MQL SQL, cost per lead, CRM integration, value-based bidding, Kampaio',
-    wordCount: 2630,
+    keywords: 'B2B Google Ads, lead generation, Google Ads setup, conversion actions, enhanced conversions for leads, offline conversion import, Data Manager, conversion window, Smart Bidding learning status, Target CPA, Target ROAS, lead form assets, AI Overviews ads, keyword match types, Kampaio',
+    wordCount: 3340,
     articleSection: 'B2B Marketing',
     inLanguage: 'en',
   };
@@ -57,68 +57,51 @@ export default function ArticleContent() {
     ],
   };
 
+  const faqItems = [
+    {
+      q: 'Does Google Ads work for B2B lead generation?',
+      a: 'Yes, when the account is built around B2B conversion data rather than B2C defaults. That means a CRM-qualified stage as the primary conversion action, enhanced conversions for leads or offline conversion import feeding CRM outcomes back, a click-through conversion window that fits the sales cycle (Google allows up to 90 days, depending on the conversion source), and campaigns split by search intent. Fix that build and the channel has something real to optimize toward.',
+    },
+    {
+      q: 'How much should I spend on B2B Google Ads?',
+      a: 'Google does not publish a minimum budget for lead generation. The practical floor is conversion volume: Target ROAS on Search, for example, needs at least 15 conversions in the past 30 days. If your budget cannot produce steady qualified conversions, run fewer, tighter BOFU campaigns instead of spreading spend across every funnel stage.',
+    },
+    {
+      q: 'Should I use lead form assets or website forms for B2B?',
+      a: 'Lead form assets work in Search and Performance Max campaigns and let people submit details without leaving the ad. Two rules matter for B2B: CSV downloads only cover the last 30 days and Google stores leads for 60 days, so connect a webhook, Zapier or the Google Ads API to your CRM on day one. The campaign also needs a conversion-focused bid strategy and a Google lead form conversion goal for the form to serve.',
+    },
+    {
+      q: 'How long does it take to see results from B2B Google Ads?',
+      a: 'Google says the Learning status lasts at most 7 days and that performance typically converges to a new goal within 1 to 2 conversion cycles. Google recommends judging results over 2 conversion cycles or 2 weeks, whichever is longer. With a B2B conversion cycle measured in weeks, that puts a fair read on a new bid strategy well past the first month.',
+    },
+    {
+      q: 'Should I use Performance Max for B2B lead generation?',
+      a: 'Add Performance Max after your Search campaigns import CRM-qualified conversions, and give it the same primary goal. Performance Max optimizes toward the conversion goal you assign, so a form-fill goal invites form-fill volume. Customer Match lists can be added as an audience signal, and lead form assets can run inside Performance Max campaigns.',
+    },
+    {
+      q: 'What landing pages convert best for B2B Google Ads?',
+      a: 'B2B Google Ads landing pages convert best when they match the funnel stage of the keyword. BOFU keywords (demo, pricing, vs [competitor]) need pages that directly address comparison intent, no homepage redirects. MOFU keywords convert better with specific offers: free audit, ROI calculator, or a relevant case study. Every BOFU keyword cluster should have its own dedicated landing page.',
+    },
+    {
+      q: 'How do I track offline conversions in Google Ads for B2B?',
+      a: 'Turn on auto-tagging so every click carries a GCLID, store the GCLID and the form email in your CRM, create an offline conversion action for each CRM stage you want to count, and upload through Google Ads Data Manager. Google recommends that new setups start with enhanced conversions for leads, which matches hashed email or phone as well as GCLID. Since June 15, 2026, these uploads are blocked in the Google Ads API for developer tokens without legacy access and go through the Data Manager API instead.',
+    },
+  ];
+
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: [
-      {
-        '@type': 'Question',
-        name: 'Does Google Ads work for B2B lead generation?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'B2B Google Ads generates qualified pipeline consistently for software, SaaS, and professional services companies, but only with the right structure. The problem most teams encounter is not the platform. It is setup built on B2C assumptions: wrong conversion tracking, wrong attribution window, wrong bid strategy sequence.',
-        },
+    mainEntity: faqItems.map(({ q, a }) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: a,
       },
-      {
-        '@type': 'Question',
-        name: 'How much should I spend on B2B Google Ads?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'B2B Google Ads requires a minimum of $3,000-$5,000 per month to collect enough conversion data for Smart Bidding to function. Below that threshold, conversion volume is typically insufficient for Target CPA to exit Learning Limited. BOFU-focused campaigns can work at lower budgets if keyword volume is narrow.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'What is the average cost per lead for B2B Google Ads?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'B2B Google Ads CPL-form-fill ranges widely by industry and offer type. Technology and SaaS companies typically see CPL of $50-$200 for form fills. Professional services run $100-$500+. CPL-MQL will be 2-5x higher depending on your qualification rate.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'How long does it take to see results from B2B Google Ads?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'B2B Google Ads takes 90 days minimum before you can draw reliable conclusions on lead quality. The first 30 days are data collection. Days 30-60 are bid strategy calibration. Days 60-90 are the earliest point where pipeline data begins to reflect campaign performance.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Should I use Performance Max for B2B lead generation?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Performance Max is a legitimate B2B tactic when scoped correctly as a retargeting and TOFU channel, not as a primary lead gen vehicle. pMax works best in B2B after Search campaigns have 60+ conversions and established quality signals.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'What landing pages convert best for B2B Google Ads?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'B2B Google Ads landing pages convert best when they match the funnel stage of the keyword. BOFU keywords need pages that directly address comparison intent. MOFU keywords convert better with specific offers: free audit, ROI calculator, or a relevant case study.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'How do I track offline conversions in Google Ads for B2B?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Offline conversion tracking in Google Ads requires four steps: enable auto-tagging, export CRM records with GCLID and conversion timestamp, format the file per Google specification, then upload via Google Ads Manager or API on a scheduled basis.',
-        },
-      },
-    ],
+    })),
   };
+
+  const linkStyle = { color: '#0A8294', textDecoration: 'underline' } as const;
 
   const tableOfContents = [
     { id: 'why-b2b-fails', title: 'Why B2B Google Ads Fails Before Launch', level: 1 },
@@ -127,8 +110,9 @@ export default function ArticleContent() {
     { id: 'campaign-structure', title: 'Campaign Structure: Funnel First', level: 1 },
     { id: 'keyword-strategy', title: 'Keyword Strategy: Intent Over Volume', level: 1 },
     { id: 'bidding-strategy', title: 'Bidding Strategy for Long Sales Cycles', level: 1 },
+    { id: 'changes-2026', title: 'What Changed for Lead Gen Accounts in 2026', level: 1 },
     { id: 'audience-targeting', title: 'Audience Targeting: The B2B Multiplier', level: 1 },
-    { id: 'lead-quality-metrics', title: 'Tracking What Matters: B2B Lead Quality', level: 1 },
+    { id: 'weekly-checks', title: 'Weekly Checks Inside Google Ads', level: 1 },
     { id: 'common-mistakes', title: 'Common B2B Google Ads Mistakes', level: 1 },
     { id: 'faq', title: 'FAQ', level: 1 },
     { id: 'scaling', title: 'Building a B2B Google Ads Machine That Scales', level: 1 },
@@ -156,7 +140,7 @@ export default function ArticleContent() {
             strategy: 'Maximize Conversions',
             constraint: 'No CPA target',
             goal: 'Data collection',
-            goalDetail: 'Reach 30+ conversions in 30 days',
+            goalDetail: 'Build steady qualified-lead volume',
             color: '#0A8294',
             bg: '#f0f4ff',
           },
@@ -164,7 +148,7 @@ export default function ArticleContent() {
             phase: 'Phase 2',
             weeks: 'Weeks 5-8',
             strategy: 'Target CPA',
-            constraint: 'Set 20% above average',
+            constraint: 'Start near your actual CPA',
             goal: 'Calibration',
             goalDetail: 'Give algorithm room to operate',
             color: '#0A8294',
@@ -174,7 +158,7 @@ export default function ArticleContent() {
             phase: 'Phase 3',
             weeks: 'Month 3+',
             strategy: 'Target ROAS',
-            constraint: 'Requires deal value in CRM',
+            constraint: 'Needs conversion values, 15+ conversions in 30 days',
             goal: 'Value optimization',
             goalDetail: 'Optimize toward high-value leads',
             color: '#10b981',
@@ -272,14 +256,14 @@ export default function ArticleContent() {
         </thead>
         <tbody>
           {[
-            ['Impression Share', 'Competitive pressure and budget headroom'],
-            ['CTR', 'Ad relevance to search query'],
-            ['Conversion Rate by stage', 'Landing page quality per funnel level'],
-            ['CPL-form-fill', 'Volume efficiency'],
-            ['CPL-MQL', 'Lead quality relative to your ICP'],
-            ['CPL-SQL', 'Sales team alignment with campaign targeting'],
-            ['Pipeline-to-spend ratio', 'ROI proxy for stakeholder reporting'],
-            ['Close rate by campaign', 'Long-term lead quality signal (60-90 day lag)'],
+            ['Conversions vs All conversions', 'Bidding uses primary actions only; secondary form fills show up in All conversions'],
+            ['Conversions (by conv. time)', 'When imported CRM stages actually landed, not when the click happened'],
+            ['Bid strategy status', 'Learning (never more than 7 days), Limited or Misconfigured, and why'],
+            ['Enhanced conversions diagnostics', 'Whether hashed lead data is arriving and matching'],
+            ['Data Manager upload history', 'Failed or partial CRM imports before they distort bidding'],
+            ['Search terms report', 'Negatives to add; AI Overviews and AI Mode queries appear here in aggregate'],
+            ['Time lag report (Attribution)', 'Whether your click-through window covers the real sales cycle'],
+            ['Auction insights', 'Competitive pressure on BOFU and competitor terms'],
           ].map(([metric, meaning], idx) => (
             <tr key={metric} style={{ background: idx % 2 === 0 ? 'white' : '#f8fafc' }}>
               <td style={{ padding: '13px 18px', borderBottom: '1px solid #e5e7eb', fontWeight: '600', color: '#1e293b' }}>{metric}</td>
@@ -309,19 +293,19 @@ export default function ArticleContent() {
           {
             num: '01',
             title: 'Tracking Form Fills as Primary Conversions',
-            fix: 'Import offline SQLs within 90 days. Smart Bidding finds form-fillers, not buyers.',
+            fix: 'Make a CRM-qualified stage the primary conversion and upload it through Data Manager. Keep form fills secondary.',
             color: '#ef4444',
           },
           {
             num: '02',
-            title: 'Starting Target CPA with Fewer Than 30 Conversions',
-            fix: 'Start with Maximize Conversions. Set Target CPA only after 50+ conversions in 30 days.',
+            title: 'Starting Target CPA Before Conversions Flow Steadily',
+            fix: 'Start with Maximize Conversions. Add a Target CPA near your actual CPA once qualified conversions arrive every week.',
             color: '#f59e0b',
           },
           {
             num: '03',
-            title: 'Broad Match Without Audience Overlays',
-            fix: 'Always apply Customer Match or in-market audiences when using broad match in B2B.',
+            title: 'Broad Match Without a Qualified-Lead Goal',
+            fix: 'Broad match follows your bidding goal. Pair it with Smart Bidding on a CRM-qualified conversion and review search terms weekly.',
             color: '#f59e0b',
           },
           {
@@ -359,7 +343,7 @@ export default function ArticleContent() {
         >
           <div style={{ fontSize: '28px', fontWeight: '800', color: '#0A7C8C22', lineHeight: 1, marginBottom: '8px' }}>05</div>
           <p style={{ fontSize: '15px', fontWeight: '700', color: '#1e293b', marginBottom: '10px', lineHeight: '1.4' }}>Launching Performance Max Before Establishing Search Baselines</p>
-          <p style={{ fontSize: '14px', color: '#475569', lineHeight: '1.5', margin: 0 }}><strong style={{ color: '#0A8294' }}>Fix:</strong> Establish Search with 60+ conversions before launching pMax. Exclude your Search keywords from pMax using account-level negative lists to prevent cannibalization.</p>
+          <p style={{ fontSize: '14px', color: '#475569', lineHeight: '1.5', margin: 0 }}><strong style={{ color: '#0A8294' }}>Fix:</strong> Launch Performance Max only after Search is importing CRM-qualified conversions, and give it the same primary goal. A form-fill goal invites form-fill volume.</p>
         </div>
       </div>
       <style jsx>{`
@@ -409,7 +393,7 @@ export default function ArticleContent() {
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitalii Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>May 28, 2026 · 13 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>May 28, 2026 · Updated December 12, 2026 · 15 min read</span>
                 </div>
               </div>
             </div>
@@ -448,17 +432,17 @@ export default function ArticleContent() {
 
             {/* Intro */}
             <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-              B2B Google Ads generates pipeline when it is built for B2B buying behavior, and falls apart when it is not. Most B2B campaigns are structured for B2C outcomes: optimize for volume, measure cost-per-form-fill, declare success. This guide covers the structural setup that feeds a real sales pipeline, covering conversion tracking, campaign structure, and bid strategy sequencing.
+              B2B Google Ads lead generation starts with the build: what to click, in what order, inside the account. This guide covers conversion actions, enhanced conversions for leads, offline conversion import through Data Manager, conversion windows, campaign settings, keyword match types and bid strategy sequencing, all checked against Google&apos;s help pages as of December 2026. For the strategy side (which levers decide lead quality and how to judge pipeline instead of lead count), read our <a href="/blog/b2b-ppc-lead-generation" style={linkStyle}>B2B PPC lead generation guide</a>.
             </p>
 
             {/* TL;DR callout */}
             <div style={{ background: '#f0f4ff', border: '1px solid #CFE3E6', borderLeft: '4px solid #0A7C8C', borderRadius: '10px', padding: '24px 28px', marginBottom: '48px' }}>
               <p style={{ fontSize: '15px', fontWeight: '700', color: '#0A8294', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '14px' }}>TL;DR</p>
               <ul style={{ margin: 0, padding: '0 0 0 20px', color: '#1e293b', fontSize: '16px', lineHeight: '1.7' }}>
-                <li style={{ marginBottom: '10px' }}>B2B Google Ads works when you optimize for lead quality, not form fill volume. Tracking form submits as primary conversions trains Smart Bidding to find more form-fillers, not buyers.</li>
-                <li style={{ marginBottom: '10px' }}>Import offline conversions from your CRM, or Smart Bidding has no signal on which clicks produced revenue.</li>
-                <li style={{ marginBottom: '10px' }}>Google's default attribution window is 30 days. Most B2B deals close in 60-180 days. This mismatch causes Smart Bidding to undervalue the campaigns that actually drive pipeline.</li>
-                <li style={{ marginBottom: '10px' }}>Audience layering, in-market segments plus customer match lists, tightens B2B targeting without sacrificing reach for the right buyers.</li>
+                <li style={{ marginBottom: '10px' }}>Make a CRM-qualified stage the primary conversion action. Keep form fills and demo bookings as secondary actions so Smart Bidding does not chase them.</li>
+                <li style={{ marginBottom: '10px' }}>Turn on enhanced conversions (one account setting since 2026) and upload CRM stages through Data Manager. Offline import through the Google Ads API is blocked since June 15, 2026 without legacy access.</li>
+                <li style={{ marginBottom: '10px' }}>The default click-through conversion window is 30 days. Raise it toward the 90-day maximum when your sales cycle is longer, or later conversions are never recorded.</li>
+                <li style={{ marginBottom: '10px' }}>Budget and target edits never trigger the Smart Bidding Learning status; a new strategy or a big goal change does, for up to 7 days.</li>
               </ul>
               <p style={{ fontSize: '15px', color: '#475569', marginTop: '14px', marginBottom: 0, fontStyle: 'italic' }}>Before changing any bids, verify your conversion tracking captures lead quality signals, not just form submissions.</p>
             </div>
@@ -469,13 +453,10 @@ export default function ArticleContent() {
                 Why B2B Google Ads Fails Before the Campaign Launches
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
-                B2B Google Ads campaigns fail because they are built on B2C assumptions: optimize for volume, set a 30-day attribution window, measure cost-per-form-fill. None of these hold when sales cycles run 60-180 days and three stakeholders must approve the purchase.
+                B2B Google Ads campaigns usually fail at setup, because the account keeps B2C defaults: a website form fill as the primary conversion, the default 30-day click-through window, and a bid strategy aimed at volume. None of these hold when a sale takes weeks or months and several people must approve it.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
-                The problem is not Google Ads as a channel. Google Ads works for B2B. The problem is setup that ignores how B2B buyers actually behave. <a href="https://www.gartner.com/en/sales/insights/b2b-buying-journey" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">Gartner's B2B buying journey research</a> documents 6-10 stakeholders involved in the typical B2B purchase decision. That number changes everything: your ad copy, landing page design, conversion definition, and bid strategy all need to account for a longer, more complex process than a single buyer clicking "buy now."
-              </p>
-              <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Understanding this structural gap is what prevents teams from drawing the wrong conclusion, "Google Ads does not work for B2B," when the actual issue is that their account is built for the wrong buying model.
+                <a href="https://www.gartner.com/en/sales/insights/b2b-buying-journey" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">Gartner's B2B buying journey research</a> puts 6-10 stakeholders in the typical B2B purchase decision. For the build, that changes three settings before launch: which conversion action is primary, how long the conversion window is, and which bid strategy you start with. Each one is covered step by step below.
               </p>
 
               <section id="structural-differences">
@@ -495,11 +476,11 @@ export default function ArticleContent() {
                     </thead>
                     <tbody>
                       {[
-                        ['Sales cycle', 'Hours to days', '30-180 days'],
+                        ['Sales cycle', 'Hours to days', 'Weeks to months'],
                         ['Decision makers', '1-2', '6-10 (Gartner)'],
                         ['Conversion signal', 'Purchase, add-to-cart', 'Form fill, demo booking, MQL/SQL'],
-                        ['Attribution window', '7-30 days', '60-90 days minimum'],
-                        ['Typical CPL range', '$5-$50', '$50-$500+'],
+                        ['Click-through conversion window', '30-day default often fits', 'Raise toward the 90-day maximum'],
+                        ['Primary conversion action', 'Online purchase', 'CRM stage imported from offline'],
                       ].map(([dim, b2c, b2b], idx) => (
                         <tr key={dim} style={{ background: idx % 2 === 0 ? 'white' : '#f8fafc' }}>
                           <td style={{ padding: '13px 18px', borderBottom: '1px solid #e5e7eb', fontWeight: '600', color: '#1e293b' }}>{dim}</td>
@@ -512,7 +493,7 @@ export default function ArticleContent() {
                 </div>
 
                 <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                  A 90-day sales cycle means your CPA data at 30 days is an incomplete picture. Smart Bidding trained on 30-day data will underbid on keywords that deliver high-value deals on a longer timeline, penalizing the campaigns that are working.
+                  Google&apos;s <a href="https://support.google.com/google-ads/answer/3123169" style={linkStyle} target="_blank" rel="noopener noreferrer">conversion window documentation</a> is blunt about the cost: any conversion that happens after the window closes is not recorded and does not appear in reports. Keep the 30-day default on a 60-day sales cycle and Smart Bidding never sees the deals that took longer, so it underbids on the keywords that produce them.
                 </p>
               </section>
             </section>
@@ -523,7 +504,7 @@ export default function ArticleContent() {
                 Setting Up Conversion Tracking Before You Touch Bidding
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '28px' }}>
-                Conversion tracking for B2B requires more than a Google Ads tag on the thank-you page. Without CRM integration and offline conversion import, Smart Bidding optimizes for form fill volume and trains itself to find people who fill out forms, not people who become customers. This is the step most teams skip, and it is why so many B2B accounts look like they are generating leads while the sales team calls them garbage.
+                Conversion tracking for B2B requires more than a Google Ads tag on the thank-you page. Smart Bidding optimizes only toward your primary conversion goal, per <a href="https://support.google.com/google-ads/answer/13020501" style={linkStyle} target="_blank" rel="noopener noreferrer">Google&apos;s Smart Bidding learning page</a>. If that goal is a form fill, the bidder learns to find people who fill out forms. The four steps below give it a CRM stage to aim at instead.
               </p>
 
               {/* VISUAL 4: Offline conversion flowchart */}
@@ -533,20 +514,20 @@ export default function ArticleContent() {
               />
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '20px' }}>
-                <strong>Step 1: Define your conversion hierarchy.</strong> Set your primary conversion as the marketing qualified lead (MQL) or sales qualified lead (SQL), depending on where your CRM handoff happens. Form fills and demo bookings are secondary conversions, track them in Google Ads as Observation only. Optimizing toward secondary conversions is the single most common B2B tracking mistake. It produces volume with no pipeline correlation.
+                <strong>Step 1: Define your conversion hierarchy.</strong> Set your primary conversion as the marketing qualified lead (MQL) or sales qualified lead (SQL), depending on where your CRM handoff happens. Form fills and demo bookings stay in the account as secondary conversion actions: they still report in the All conversions column, but bidding ignores them. In Goals &gt; Conversions &gt; Summary, open each action and set it to primary or secondary before the first campaign goes live.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '20px' }}>
-                <strong>Step 2: Set up offline conversion import.</strong> Export CRM data (HubSpot, Salesforce, or Pipedrive) with GCLID and conversion timestamp. Import via Google Ads Manager or the Google Ads API. <a href="https://support.google.com/google-ads/answer/2998031" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">Google's offline conversion import documentation</a> covers the full technical setup. Without this import, Smart Bidding is optimizing against a signal with no connection to closed revenue.
+                <strong>Step 2: Connect your CRM through Data Manager.</strong> Turn on auto-tagging, store the GCLID and the form email on each CRM record (HubSpot, Salesforce, or Pipedrive), create one offline conversion action per stage you want to count, and upload through Google Ads Data Manager. <a href="https://support.google.com/google-ads/answer/2998031" style={{ color: '#0A8294', textDecoration: 'underline' }} target="_blank" rel="noopener noreferrer">Google's offline conversion import documentation</a> now recommends that accounts which have not adopted offline import yet start with enhanced conversions for leads instead. Without this import, Smart Bidding is optimizing against a signal with no connection to closed revenue.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '20px' }}>
-                <strong>Step 3: Extend your attribution window.</strong> Navigate to Tools &gt; Conversions &gt; Attribution model and set the lookback window to 90 days for both search and display. The 30-day default undercounts conversions from long sales cycles and causes Smart Bidding to systematically undervalue your best-performing campaigns. Our <a href="/blog/google-ads-attribution-models-guide" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads attribution models guide</a> explains how each model affects B2B conversion credit across long buying cycles.
+                <strong>Step 3: Extend the click-through conversion window.</strong> Go to Goals &gt; Conversions &gt; Summary, open the conversion action, select Edit settings and change the Click-through conversion window. Google allows 1 to 90 days depending on the conversion source, and the default is 30. Check the time lag report in Attribution first to see how long your clicks really take to convert. Changes apply only to conversions recorded from that day forward. Our <a href="/blog/google-ads-attribution-models-guide" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads attribution models guide</a> explains how each model affects B2B conversion credit across long buying cycles.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Step 4: Enable enhanced conversions for leads.</strong> Enhanced conversions use hashed first-party data (email from forms) to match conversions back to Google Ads clicks even when cookies are missing. B2B buyers research across weeks and multiple devices, enhanced conversions improve data accuracy and give Smart Bidding better signal quality throughout the learning period.
+                <strong>Step 4: Turn on enhanced conversions.</strong> In Goals &gt; Settings, check Turn on enhanced conversions. Enhanced conversions for leads sends hashed first-party data (the email or phone from your form) and matches it to the same data you upload from the CRM, so a conversion still attributes when the GCLID is missing. Google&apos;s <a href="https://support.google.com/google-ads/answer/15713840" style={linkStyle} target="_blank" rel="noopener noreferrer">enhanced conversions for leads page</a> lists cross-device conversions among the benefits, which suits buyers who research for weeks on several devices. Confirm it works in the enhanced conversions diagnostics report.
               </p>
 
               <MascotQuote mascot="sage">
-                A scenario, not a result: a B2B Search account where most form fills carry no GCLID and offline conversions have never been imported. Smart Bidding in that account has zero signal on lead quality. The fix I am being built to recommend: export the last 90 days of CRM-qualified leads, match each record to its GCLID, import the full batch, then wait 30 days before evaluating bid strategy changes. Check Smart Bidding status after that full learning cycle, the algorithm needs time to absorb new quality signals before the numbers tell you anything reliable. I am in development and have not audited a live account yet.
+                A scenario, not a result: a B2B Search account where most form fills carry no GCLID and offline conversions have never been imported. Smart Bidding in that account has zero signal on lead quality. The fix I am being built to recommend: export the last 90 days of CRM-qualified leads, match each record to its GCLID and hashed email, import the batch through Data Manager, then judge the bid strategy over 2 conversion cycles or 2 weeks, whichever is longer, as Google advises. The Learning label is gone within 7 days; the numbers take longer to mean anything. I am in development and have not audited a live account yet.
               </MascotQuote>
             </section>
 
@@ -563,13 +544,13 @@ export default function ArticleContent() {
                 <strong>1. TOFU campaign:</strong> Broad match keywords around the problem space ("reduce B2B CAC", "B2B demand generation tools"). Bid strategy: Maximize Clicks or Target Impression Share. Goal: build <a href="/blog/google-ads-remarketing" style={{ color: '#0A8294', textDecoration: 'underline' }}>remarketing</a> audiences and fill the top of the funnel. Do not expect direct conversions from TOFU, audience building is the objective.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '16px' }}>
-                <strong>2. MOFU campaign:</strong> Phrase and exact match keywords around solution categories ("B2B lead generation software", "Google Ads management platform"). Bid strategy: Maximize Conversions once you have 30+ conversions in the last 30 days; otherwise Maximize Clicks. Landing page: solution-specific with a concrete offer (free audit, ROI calculator, case study).
+                <strong>2. MOFU campaign:</strong> Phrase and exact match keywords around solution categories ("B2B lead generation software", "Google Ads management platform"). Bid strategy: Maximize Conversions toward the CRM-qualified primary goal. Landing page: solution-specific with a concrete offer (free audit, ROI calculator, case study).
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '28px' }}>
                 <strong>3. BOFU campaign:</strong> Exact match, competitor terms, brand terms, and high-intent modifiers ("pricing", "demo", "free trial", "vs [competitor]"). Bid strategy: <a href="/blog/target-cpa" style={{ color: '#0A8294', textDecoration: 'underline' }}>Target CPA</a> once conversion data is sufficient. Landing page: directly addresses comparison intent, pricing page, comparison page, or a demo-specific page. This is where 50-60% of your budget belongs.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Within each campaign, keep this ad group discipline: one theme per ad group, 10-20 tightly related keywords maximum, 3-5 Responsive Search Ads per ad group. These numbers prevent ad group sprawl from fragmenting Smart Bidding's conversion signal. For ad copy within those groups, see <a href="/blog/responsive-search-ads-best-practices" style={{ color: '#0A8294', textDecoration: 'underline' }}>responsive search ads best practices</a> on pinning, asset variety, and Ad Strength signals.
+                Within each campaign, keep this ad group discipline: one theme per ad group, a short list of tightly related keywords, and at least 2 responsive search ads with Good or Excellent Ad Strength, which is Google&apos;s own recommendation. Google&apos;s learning page also advises consolidating ad groups and campaigns where possible, so conversion data pools instead of fragmenting. For ad copy within those groups, see <a href="/blog/responsive-search-ads-best-practices" style={{ color: '#0A8294', textDecoration: 'underline' }}>responsive search ads best practices</a> on pinning, asset variety, and Ad Strength signals.
               </p>
 
               {/* VISUAL 2: Budget allocation bar chart */}
@@ -582,7 +563,7 @@ export default function ArticleContent() {
                 Keyword Strategy for B2B: Intent Over Volume
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '28px' }}>
-                In B2B Google Ads, keyword volume is a vanity metric. A keyword with 100 monthly searches and $45 CPC that generates one $50K deal beats a keyword with 10,000 searches and $5 CPC that generates zero pipeline. This is a genuinely different mental model than what most PPC managers learned running e-commerce campaigns.
+                In B2B Google Ads, keyword volume is a vanity metric. On paper, a keyword with 100 monthly searches that produces one signed contract beats a keyword with 10,000 searches that produces none. Build the keyword list by buying stage, then assign each stage to its campaign.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '16px' }}>
                 <strong>Problem-aware searches:</strong> Queries where the buyer describes their pain ("B2B lead quality problem", "why are our Google Ads leads bad quality"). High intent, low volume. Do not skip them because Keyword Planner shows low estimates, the buyer using this language has already identified the exact problem your product solves.
@@ -597,7 +578,7 @@ export default function ArticleContent() {
                 <strong>Negative intent filter:</strong> Queries that look relevant but signal no purchase intent ("B2B lead generation jobs", "B2B Google Ads certification", "what is B2B marketing"). Build your negative keyword list from these before launch. A disciplined <a href="/blog/google-ads-negative-keywords" style={{ color: '#0A8294', textDecoration: 'underline' }}>B2B negative keyword strategy</a> stops TOFU campaigns from burning budget on research queries and career searches.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Match type strategy for B2B: phrase match is the workhorse for MOFU (captures natural search variation without broad match chaos), exact match locks in BOFU terms, and broad match is only for TOFU with a tight audience overlay. Broad match without audience targeting in B2B is a budget risk, it serves to anyone searching the topic, including students, competitors, and job seekers. See our <a href="/blog/google-ads-keyword-match-types-explained" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads keyword match types guide</a> for a full breakdown of how match type behavior differs in practice from the official documentation.
+                Match type strategy for B2B: phrase match is the workhorse for MOFU (captures natural search variation without broad match chaos), exact match locks in BOFU terms, and broad match belongs only where Smart Bidding has a CRM-qualified goal to steer it. Broad match on a form-fill goal serves to anyone searching the topic, including students, competitors, and job seekers. One 2026 detail matters here: per <a href="https://support.google.com/google-ads/answer/18826097" style={linkStyle} target="_blank" rel="noopener noreferrer">Google&apos;s page on ads in AI Overviews and AI Mode</a>, exact and phrase keywords can show ads there when the query itself has direct commercial intent, while broad match, AI Max and Performance Max can also match to the wider AI conversation. See our <a href="/blog/google-ads-keyword-match-types-explained" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads keyword match types guide</a> for a full breakdown of how match type behavior differs in practice from the official documentation.
               </p>
             </section>
 
@@ -607,25 +588,56 @@ export default function ArticleContent() {
                 Bidding Strategy for Long Sales Cycles
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '28px' }}>
-                Smart Bidding for B2B requires patience and sequencing. Starting with Target CPA is the most common setup mistake. The correct sequence: start with Maximize Conversions, let the algorithm collect 30+ conversions per month, then switch to Target CPA set above your current average. Starting Target CPA on thin conversion volume produces throttled delivery and data you cannot trust.
+                Smart Bidding for B2B requires patience and sequencing. The sequence that fits thin B2B data: start with Maximize Conversions, let qualified conversions build up, then add a Target CPA near the average you are actually getting. Starting Target CPA on thin conversion volume produces throttled delivery and data you cannot trust. Since June 2026, Google labels the old &quot;Maximize conversions with a Target CPA&quot; simply as Target CPA; the bidding behavior is unchanged.
               </p>
 
               {/* VISUAL 1: Bidding phase timeline cards */}
               <BiddingPhaseTimeline />
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
-                <strong>Phase 1 (weeks 1-4):</strong> Maximize Conversions, no CPA target. The goal here is purely data collection. Smart Bidding needs volume before it can model a reliable CPA estimate. If your campaign enters <a href="/blog/google-ads-bid-strategy-status-limited" style={{ color: '#0A8294', textDecoration: 'underline' }}>bid strategy status: limited</a>, conversion volume is the first thing to check before adjusting anything else.
+                <strong>Phase 1 (weeks 1-4):</strong> Maximize Conversions, no CPA target. The goal here is purely data collection. A new strategy shows the Learning status for up to 7 days, and ads keep serving during it. If your campaign enters <a href="/blog/google-ads-bid-strategy-status-limited" style={{ color: '#0A8294', textDecoration: 'underline' }}>bid strategy status: limited</a>, conversion volume is the first thing to check before adjusting anything else.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
-                <strong>Phase 2 (weeks 5-8):</strong> Once 30+ conversions exist in the last 30 days, move to Target CPA set 20% above the current average. Give the algorithm room to operate, setting your ideal CPA on day one constrains Smart Bidding before it has calibrated anything.
+                <strong>Phase 2 (weeks 5-8):</strong> Once qualified conversions arrive every week, add a Target CPA near the current average, not your ideal number. Tightening it later is a target change, and Google says target changes never trigger Learning status (more in our note on <a href="/news/smart-bidding-learning-status-budget-changes" style={linkStyle}>Learning status and budget changes</a>). Google still advises against several target changes within one conversion cycle, so step down slowly.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Phase 3 (month 3+):</strong> Once offline conversions are importing consistently, consider Target ROAS if your CRM tracks deal value. Value-based bidding lets Smart Bidding optimize toward high-value leads rather than any lead, the advanced play that separates top-performing B2B accounts from average ones.
+                <strong>Phase 3 (month 3+):</strong> Once offline conversions are importing consistently, consider Target ROAS if your CRM tracks deal value. <a href="https://support.google.com/google-ads/answer/6268637" style={linkStyle} target="_blank" rel="noopener noreferrer">Google&apos;s Target ROAS page</a> requires values on the conversions you track and, for Search, at least 15 conversions in the past 30 days. Value-based bidding lets Smart Bidding favor high-value leads over any lead.
               </p>
 
               <MascotQuote mascot="buzz">
-                A scenario, not a result: a BOFU B2B campaign on Target CPA with only a handful of conversions in the last 30 days. Smart Bidding stays stuck in learning: it has too little conversion volume to model a reliable CPA and throttles delivery. The sequence I am being built to recommend: switch to Maximize Conversions for 60 days with no CPA constraint, collect the data, then set Target CPA at 20% above the average CPA that emerges. Specific timeline: 60 days to stable data collection, then 30 days to confirm CPA stability before tightening the target. I am in development, so this sequence is yours to run for now.
+                A scenario, not a result: a BOFU B2B campaign on Target CPA with only a handful of conversions in the last 30 days. Delivery is erratic, and the Learning label is not the cause: Google caps it at 7 days. A few conversions are simply too little data to model a reliable CPA. The sequence I am being built to recommend: switch to Maximize Conversions with no CPA constraint, expect Learning for up to 7 days because that is a new strategy, collect the data, then set Target CPA near the average CPA that emerges. I am in development, so this sequence is yours to run for now.
               </MascotQuote>
+            </section>
+
+            {/* H2: 2026 changes */}
+            <section id="changes-2026">
+              <h2 style={{ fontSize: '32px', fontWeight: '700', color: '#1e293b', marginBottom: '24px', marginTop: '56px' }}>
+                What Changed for Lead Gen Accounts in 2026
+              </h2>
+              <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
+                None of the top-ranking B2B Google Ads guides we checked in December 2026 mention the changes below, yet each one alters how a lead gen account is built. Every point comes from Google&apos;s own help pages.
+              </p>
+              <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '20px' }}>
+                <strong>1. CRM uploads moved to Data Manager.</strong> Starting June 15, 2026, offline conversion import and enhanced conversions for leads uploads moved to the Data Manager API and are blocked in the Google Ads API. Developer tokens that sent no request between January and June 2026 do not get legacy access. If your CRM sync is a custom script on the Google Ads API, check it now. Source: <a href="https://support.google.com/google-ads/answer/15713840" style={linkStyle} target="_blank" rel="noopener noreferrer">About enhanced conversions for leads</a>.
+              </p>
+              <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '20px' }}>
+                <strong>2. One enhanced conversions switch.</strong> From April 2026, Google Ads accepts user-provided data from website tags, Data Manager and API connections at the same time, and enhanced conversions for web and for leads became a single on/off setting. You no longer pick one implementation method. Source: <a href="https://support.google.com/google-ads/answer/16884284" style={linkStyle} target="_blank" rel="noopener noreferrer">Updates to your enhanced conversions settings</a>.
+              </p>
+              <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '20px' }}>
+                <strong>3. Enhanced conversions for leads first, GCLID still included.</strong> Google now recommends that accounts without offline import start with enhanced conversions for leads, and still asks you to include GCLIDs whenever possible (required if no tag collects user data). Google reports a median 10% increase in conversions for advertisers who sent first-party data such as email alongside GCLIDs, compared with standard offline import. Source: <a href="https://support.google.com/google-ads/answer/2998031" style={linkStyle} target="_blank" rel="noopener noreferrer">About offline conversion imports</a>.
+              </p>
+              <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '20px' }}>
+                <strong>4. Learning status is narrower than most advice assumes.</strong> Budget, Target CPA, Target ROAS and targeting edits never trigger Learning. Only a new or reactivated bid strategy, a composition change (campaigns, ad groups or keywords added or removed), or a significant conversion goal change does, and the status never lasts more than 7 days. Switching the primary conversion from form fill to a CRM stage counts as a goal change, so plan it for a quiet week. Source: <a href="https://support.google.com/google-ads/answer/13020501" style={linkStyle} target="_blank" rel="noopener noreferrer">About Smart Bidding learning</a>.
+              </p>
+              <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '20px' }}>
+                <strong>5. Budget-limited target campaigns behave differently.</strong> From August 17, 2026, Google changed how campaigns limited by budget are optimized when they use Target CPA or Target ROAS, aiming for more consistent delivery and warning of temporary fluctuations. Lead gen campaigns often sit in Limited by budget with a target set at launch, so review those targets. Source: <a href="https://support.google.com/google-ads/answer/6268637" style={linkStyle} target="_blank" rel="noopener noreferrer">About Target ROAS bidding</a>.
+              </p>
+              <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '20px' }}>
+                <strong>6. Your Search ads already run in AI Overviews and AI Mode.</strong> Existing Search, Shopping and Performance Max campaigns are eligible automatically, and you cannot target or opt out of these placements separately. Exact and phrase keywords qualify when the query shows direct commercial intent; broad match, AI Max and Performance Max can also match to the AI response. Some 2026 industry coverage says only AI Max and Performance Max serve there, which Google&apos;s page contradicts. Those queries appear in aggregate in your search terms report. Source: <a href="https://support.google.com/google-ads/answer/18826097" style={linkStyle} target="_blank" rel="noopener noreferrer">About ads in AI-powered experiences in Google Search</a>.
+              </p>
+              <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
+                <strong>7. Lead form assets need a CRM connection on day one.</strong> Lead forms run in Search and Performance Max campaigns. CSV downloads only cover the last 30 days and Google stores leads for 60 days, so connect a webhook, Zapier or the Google Ads API to your CRM. For a lead form to serve, the campaign needs a conversion-focused bid strategy and a Google lead form conversion goal. Source: <a href="https://support.google.com/google-ads/answer/9423234" style={linkStyle} target="_blank" rel="noopener noreferrer">About lead form assets</a>.
+              </p>
             </section>
 
             {/* H2: Audience Targeting */}
@@ -637,33 +649,33 @@ export default function ArticleContent() {
                 Audience layers do not replace keywords in B2B Google Ads, they multiply them. Applying in-market segments and customer match lists to Search campaigns narrows who sees your ads without reducing reach for the right buyers. Most B2B teams skip this layer entirely and wonder why their broad match campaigns are serving students.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '16px' }}>
-                <strong>Customer Match:</strong> Upload your CRM's existing customer and lead lists. Apply to campaigns as an Observation layer with bid adjustments of +20-40% for known contacts or target account list matches. Customer Match applied to Search is Account-Based Marketing running directly inside Google Ads, and it is underused.
+                <strong>Customer Match:</strong> Upload your CRM's existing customer and lead lists. Apply it to campaigns as an Observation layer. Under Smart Bidding (Target CPA, Target ROAS, Maximize Conversions), manual audience bid adjustments are not used, per <a href="https://support.google.com/google-ads/answer/2732132" style={linkStyle} target="_blank" rel="noopener noreferrer">Google&apos;s bid adjustment page</a>; the list still shows how known accounts perform, and it can serve as an audience signal in Performance Max.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '16px' }}>
-                <strong>In-market audiences:</strong> Google's B2B in-market segments are limited but functional. Relevant segments include "Business Software &amp; Services," "Enterprise Software," "CRM Software," and "Marketing Software &amp; Services." Apply as Observation (not Targeting-only, too narrow for most B2B accounts). Bid up on segments that show lower CPA in your campaign data.
+                <strong>In-market audiences:</strong> Google&apos;s business-focused in-market segments are limited but functional. Search the audience manager for segments that match your software or service category and apply them as Observation (not Targeting-only, too narrow for most B2B accounts). On manual or Maximize Clicks bidding you can bid up on segments with lower CPA; on Smart Bidding, use them to read performance.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '16px' }}>
-                <strong>Remarketing by funnel stage:</strong> Segment remarketing lists by engagement depth. Website visitors (all traffic) for TOFU retargeting. Pricing page visitors for BOFU retargeting with a stronger CTA (demo, free trial). Form abandoners for MOFU retargeting with a softer offer (case study, whitepaper). Minimum audience size for remarketing in Search: 1,000 users.
+                <strong>Remarketing by funnel stage:</strong> Segment remarketing lists by engagement depth. Website visitors (all traffic) for TOFU retargeting. Pricing page visitors for BOFU retargeting with a stronger CTA (demo, free trial). Form abandoners for MOFU retargeting with a softer offer (case study, whitepaper). Check list size first: Google sets a minimum before a remarketing list can serve on Search.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 Google Ads does not natively integrate LinkedIn job title targeting, but a two-channel play works well for B2B teams with the resources to run both: run a TOFU LinkedIn campaign to a content offer, then apply Google Ads Search remarketing to that traffic. The LinkedIn audience carries job title qualification; Google Search remarketing captures those same people when they express active buying intent.
               </p>
             </section>
 
-            {/* H2: Lead Quality Metrics */}
-            <section id="lead-quality-metrics">
+            {/* H2: Weekly Checks */}
+            <section id="weekly-checks">
               <h2 style={{ fontSize: '32px', fontWeight: '700', color: '#1e293b', marginBottom: '24px', marginTop: '56px' }}>
-                Tracking What Matters: B2B Lead Quality Metrics
+                Weekly Checks Inside Google Ads
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '28px' }}>
-                B2B Google Ads success is measured by cost per marketing qualified lead (CPL-MQL) or cost per sales qualified lead (CPL-SQL), not cost per form fill. Form fill CPL is a process metric. Pipeline generated is the outcome metric. These are not the same thing, and conflating them is how marketing and sales end up in the same monthly meeting talking past each other.
+                Cost per MQL, SQL and closed deal lives in your CRM. Inside Google Ads, the weekly job is narrower: confirm that imported CRM stages arrive, that bidding sees them, and that no setting quietly broke. The columns and reports below cover that in about fifteen minutes.
               </p>
 
               {/* VISUAL 3: Metrics table */}
               <MetricsTable />
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Pipeline data from a B2B Google Ads campaign lags 60-90 days. A new campaign cannot be evaluated at 30 days, 90 days is the minimum before you can draw any conclusions on lead quality. Set this expectation with stakeholders before campaigns launch, not after your first month review produces a number nobody likes.
+                Imported CRM stages arrive late by design, because a lead becomes an SQL days or weeks after the click. Google&apos;s guidance is to evaluate a bid strategy over 2 conversion cycles or 2 weeks, whichever is longer, and to account for conversion delay. Set that expectation with stakeholders before campaigns launch, not after your first month review produces a number nobody likes.
               </p>
 
               <MascotQuote mascot="echo">
@@ -671,12 +683,12 @@ export default function ArticleContent() {
                 {/* Echo weekly report block */}
                 <br /><br />
                 <code style={{ display: 'block', background: '#1e293b', color: '#a5f3fc', padding: '16px', borderRadius: '8px', fontSize: '13px', lineHeight: '1.8', overflowX: 'auto', whiteSpace: 'pre' }}>
-                  {`Week of [date] | Impressions | Clicks | CTR
-CPL-form-fill (week) | CPL-MQL (30-day rolling)
-Pipeline attributed (90-day rolling) | Smart Bidding status`}
+                  {`Week of [date] | Spend | Clicks | Primary conversions
+CRM uploads received | Enhanced conversions diagnostics
+Bid strategy status | New negatives added`}
                 </code>
                 <br />
-                The 90-day pipeline column is the only number that matters to your VP Sales. Everything else on this report is a leading indicator.
+                If the CRM uploads line reads zero, stop there: nothing else on this report means anything until the import is fixed.
               </MascotQuote>
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
@@ -690,7 +702,7 @@ Pipeline attributed (90-day rolling) | Smart Bidding status`}
                 Common B2B Google Ads Mistakes and How to Fix Them
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '28px' }}>
-                The five most common B2B Google Ads mistakes are: tracking form fills as the primary conversion, starting Target CPA before collecting sufficient data, running broad match without audience overlays, sending all traffic to the homepage, and launching Performance Max before establishing Search baselines. In our experience, most struggling B2B accounts are making at least three of these simultaneously.
+                Five build mistakes undo most of the setup above: tracking form fills as the primary conversion, starting Target CPA before conversions flow steadily, running broad match on a form-fill goal, sending all traffic to the homepage, and launching Performance Max before Search imports qualified conversions.
               </p>
 
               {/* VISUAL 5: Mistake cards */}
@@ -707,36 +719,7 @@ Pipeline attributed (90-day rolling) | Smart Bidding status`}
                 FAQ
               </h2>
 
-              {[
-                {
-                  q: 'Does Google Ads work for B2B lead generation?',
-                  a: 'B2B Google Ads generates qualified pipeline consistently for software, SaaS, and professional services companies, but only with the right structure. The problem most teams encounter is not the platform. It is setup built on B2C assumptions: wrong conversion tracking, wrong attribution window, wrong bid strategy sequence. Fix the structure and the channel performs.',
-                },
-                {
-                  q: 'How much should I spend on B2B Google Ads?',
-                  a: 'B2B Google Ads requires a minimum of $3,000-$5,000 per month to collect enough conversion data for Smart Bidding to function. Below that threshold, conversion volume is typically insufficient for Target CPA to exit Learning Limited. BOFU-focused campaigns can work at lower budgets if keyword volume is narrow, but the majority of spend should concentrate on high-intent terms.',
-                },
-                {
-                  q: 'What is the average cost per lead for B2B Google Ads?',
-                  a: 'B2B Google Ads CPL-form-fill ranges widely by industry and offer type. Technology and SaaS companies typically see CPL of $50-$200 for form fills. Professional services run $100-$500+. CPL-MQL will be 2-5x higher depending on your qualification rate. Use these as a reference range, not a performance target.',
-                },
-                {
-                  q: 'How long does it take to see results from B2B Google Ads?',
-                  a: 'B2B Google Ads takes 90 days minimum before you can draw reliable conclusions on lead quality. The first 30 days are data collection. Days 30-60 are bid strategy calibration. Days 60-90 are the earliest point where pipeline data begins to reflect campaign performance. Any evaluation before 90 days measures process metrics, not outcomes.',
-                },
-                {
-                  q: 'Should I use Performance Max for B2B lead generation?',
-                  a: 'Performance Max is a legitimate B2B tactic when scoped correctly, as a retargeting and TOFU channel, not as a primary lead gen vehicle. pMax works best in B2B after Search campaigns have 60+ conversions and established quality signals. Launching pMax first produces high impression volume and low-quality leads from display and YouTube inventory.',
-                },
-                {
-                  q: 'What landing pages convert best for B2B Google Ads?',
-                  a: 'B2B Google Ads landing pages convert best when they match the funnel stage of the keyword. BOFU keywords (demo, pricing, vs [competitor]) need pages that directly address comparison intent, no homepage redirects. MOFU keywords convert better with specific offers: free audit, ROI calculator, or a relevant case study. Every BOFU keyword cluster should have its own dedicated landing page.',
-                },
-                {
-                  q: 'How do I track offline conversions in Google Ads for B2B?',
-                  a: 'Offline conversion tracking in Google Ads requires four steps: enable auto-tagging on your Google Ads account, export CRM records (HubSpot, Salesforce, or Pipedrive) with GCLID and conversion timestamp, format the file per Google specification, then upload via Google Ads Manager or API on a scheduled basis. Imported conversions typically appear in your Conversions column within 24-48 hours.',
-                },
-              ].map(({ q, a }) => (
+              {faqItems.map(({ q, a }) => (
                 <div key={q} style={{ marginBottom: '32px', paddingBottom: '32px', borderBottom: '1px solid #e5e7eb' }}>
                   <h3 style={{ fontSize: '20px', fontWeight: '700', color: '#1e293b', marginBottom: '12px' }}>{q}</h3>
                   <p style={{ fontSize: '17px', lineHeight: '1.7', color: '#475569', margin: 0 }}>{a}</p>
@@ -760,12 +743,12 @@ Pipeline attributed (90-day rolling) | Smart Bidding status`}
                   <li>Funnel-staged campaign structure (TOFU, MOFU, BOFU with separate budgets)</li>
                   <li>Intent-first keyword strategy (low-volume, high-intent over vanity volume)</li>
                   <li>Properly sequenced Smart Bidding (data collection first, CPA targets second)</li>
-                  <li>Lead quality metrics that align with sales (CPL-MQL, pipeline lag, 90-day view)</li>
+                  <li>Weekly in-account checks (upload health, primary conversions, bid strategy status, search terms)</li>
                 </ol>
               </div>
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '28px' }}>
-                Kampaio&apos;s AI <a href="/blog/google-ads-ai-agent" style={{ color: '#0A8294', textDecoration: 'underline' }}>agents</a> for bidding and reporting are in development and do not run on live accounts yet. What works today is the <a href="https://dashboard.kampaio.com/" style={{ color: '#0A8294', textDecoration: 'underline' }}>Kampaio dashboard</a>: every account on one screen, automatic checks such as spend with no conversions, CPA above target and disabled keywords, a search terms report for negatives, and budget or target CPA changes you make yourself with a preview first. Against Optmyzr&apos;s $499+, it is free during early access.
+                Kampaio&apos;s AI <a href="/blog/google-ads-ai-agent" style={{ color: '#0A8294', textDecoration: 'underline' }}>agents</a> for bidding and reporting are in development and do not run on live accounts yet. What works today is the <a href="https://dashboard.kampaio.com/" style={{ color: '#0A8294', textDecoration: 'underline' }}>Kampaio dashboard</a>: all your Google Ads accounts on one screen with 14 automatic checks (spend without conversions, CPA above target, ROAS below target, spend spikes, conversions that stop, campaigns that stop, and a Shopping and Performance Max product audit), search terms with negatives, and budget or target changes you make yourself with a preview first and a rollback after. It is free during early access.
               </p>
 
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '40px' }}>

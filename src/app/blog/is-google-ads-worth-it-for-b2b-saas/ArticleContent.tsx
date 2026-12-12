@@ -37,14 +37,14 @@ export default function ArticleContent() {
       },
     },
     datePublished: '2026-06-16T00:00:00.000Z',
-    dateModified: '2026-06-16T00:00:00.000Z',
+    dateModified: '2026-12-12T00:00:00.000Z',
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': 'https://www.kampaio.com/blog/is-google-ads-worth-it-for-b2b-saas',
     },
     keywords: 'is google ads worth it for b2b saas, google ads b2b saas, b2b saas cpl, cpl to cac, google ads decision framework, b2b saas ppc, google ads test budget, offline conversion import',
     inLanguage: 'en',
-    "wordCount": 1828,
+    "wordCount": 2550,
     "articleSection": "B2B Marketing"
   };
 
@@ -67,7 +67,7 @@ export default function ArticleContent() {
         name: 'Is Google Ads worth it for B2B SaaS?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Google Ads is worth it when your category has existing search demand, your ACV and LTV can absorb high CPCs and low conversion rates, and you can feed lead-quality signal back to Google\'s algorithm. It is a money-pit when your category is brand-new, your ACV is too low to survive $150-300+ CPLs, or you have no attribution feedback loop. Score your situation on the six factors before committing.',
+          text: 'Google Ads is worth it when your category has existing search demand, your ACV and LTV can absorb high CPCs and low conversion rates, and you can feed lead-quality signal back to Google\'s algorithm. It is a money-pit when your category is brand-new, your ACV is too low to absorb the cost per qualified lead your category terms produce, or you have no attribution feedback loop. Score your situation on the six factors before committing.',
         },
       },
       {
@@ -75,7 +75,7 @@ export default function ArticleContent() {
         name: 'How much does Google Ads cost for B2B SaaS?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Powered by Search\'s 2026 B2B benchmark puts the average CPC at $4.22 and average CPL at $53.52, but competitive SaaS terms regularly run $10-30+ per click. After sales filters out unqualified leads, cost-per-qualified-opportunity is a multiple of CPL. A real validation test runs about $2-5K over 4-6 weeks.',
+          text: 'Click and lead costs vary widely by category, so check segmented 2026 benchmarks for your space rather than one average. The number that decides the question is cost per sales-qualified lead, not CPL: Farsiight shows a $150 CPL at a 5% SQL rate costs $3,000 per SQL, while a $250 CPL at a 20% SQL rate costs $1,250. A time-boxed validation test runs about $2-5K over 4-6 weeks.',
         },
       },
       {
@@ -83,7 +83,7 @@ export default function ArticleContent() {
         name: 'Why are my B2B SaaS Google Ads leads low quality?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'The most common cause: Google is optimizing on raw form-fills it cannot distinguish from unqualified traffic. Without offline conversion import feeding pipeline signal back (MQL, SQL, Opportunity, Closed Won from your CRM), Smart Bidding learns from the wrong signal and finds cheap, unqualified leads.',
+          text: 'The most common cause: Google is optimizing on raw form-fills it cannot distinguish from unqualified traffic. Smart Bidding optimizes only toward your primary conversion goal, so without pipeline signal flowing back from your CRM (MQL, SQL, Opportunity, Closed Won), it learns from the wrong signal and finds cheap, unqualified leads. Google now recommends enhanced conversions for leads, an upgraded form of offline conversion import, for advertisers setting this up for the first time.',
         },
       },
       {
@@ -99,7 +99,7 @@ export default function ArticleContent() {
         name: 'How long before Google Ads shows results for B2B SaaS?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Plan around your sales cycle, not the click. A 4-6 week test tells you whether high-intent demand converts to demos profitably, but pipeline-attributed results on a 90-180 day sales cycle take a quarter or more. Do not judge the channel on 30-day CPL alone.',
+          text: 'Plan around your sales cycle, not the click. Google says Smart Bidding performance converges to a new goal within 1 to 2 conversion cycles and recommends evaluating over 2 conversion cycles or a 2-week window, whichever is longer. A 4-6 week test tells you whether high-intent demand converts to demos profitably, but pipeline-attributed results on a 90-180 day sales cycle take a quarter or more. Do not judge the channel on 30-day CPL alone.',
         },
       },
       {
@@ -118,6 +118,7 @@ export default function ArticleContent() {
     { id: 'scorecard', title: 'It Depends on Six Things: The B2B SaaS Google Ads Scorecard', level: 1 },
     { id: 'cpl-to-cac', title: 'Will It Actually Pay Back? The CPL-to-CAC Math', level: 1 },
     { id: 'not-first-dollar', title: 'When Google Ads Is NOT Your Best First Dollar', level: 1 },
+    { id: 'missed-in-2026', title: 'What Most "Is It Worth It" Answers Miss in 2026', level: 1 },
     { id: 'test-first', title: 'If You\'re Unsure, Test for $2-5K Before You Commit a Quarter', level: 1 },
     { id: 'faq', title: 'Frequently Asked Questions', level: 1 },
     { id: 'bottom-line', title: 'The Bottom Line: Decide, Then Run It Without the Retainer', level: 1 },
@@ -168,7 +169,7 @@ export default function ArticleContent() {
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitalii Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>June 16, 2026 · 11 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>June 16, 2026 · Updated December 12, 2026 · 13 min read</span>
                 </div>
               </div>
             </div>
@@ -214,7 +215,7 @@ export default function ArticleContent() {
             <section id="tldr">
               <h2 style={h2Style}>TL;DR: When Google Ads Is Worth It for B2B SaaS (and When It Isn&apos;t)</h2>
               <p style={pStyle}>
-                This is not a category verdict. It&apos;s a verdict about your specific situation.
+                Nobody can hand you a category verdict here. The answer depends on your specific situation.
               </p>
 
               {/* VISUAL 1: KeyTakeaways (structural) - worth-it conditions */}
@@ -223,12 +224,12 @@ export default function ArticleContent() {
                   'Worth it: real search demand already exists for your category or competitor brand terms. Google captures demand, it cannot create it.',
                   'Worth it: your ACV and LTV are high enough to absorb expensive clicks and low conversion rates.',
                   'Worth it: you can feed lead-quality signal back so Google optimizes for pipeline, not form-fills.',
-                  'Money-pit: brand-new category, ACV too low to survive $150-300+ CPLs, or no attribution feedback loop.',
+                  'Money-pit: brand-new category, ACV too low to absorb the cost per qualified lead your category terms produce, or no attribution feedback loop.',
                 ]}
               />
 
               <p style={pStyle}>
-                Silvio Perez of <a href="https://www.adconversion.com/blog/b2b-google-ads-saas" style={linkStyle} target="_blank" rel="noopener noreferrer">AdConversion</a>, managing $10M+ in Google Ads spend for SaaS companies including ActiveCampaign and Mixpanel, frames this as three gates: proven concept, existing demand, and sufficient margin. The scorecard below extends that logic across six factors so you can self-score your situation.
+                Silvio Perez of <a href="https://www.adconversion.com/blog/b2b-google-ads-saas" style={linkStyle} target="_blank" rel="noopener noreferrer">AdConversion</a>, writing after $10M in Google Ads spend managed for SaaS companies including ActiveCampaign and Mixpanel, frames this as three criteria he calls the Google Ads Sweet Spot: proven concept, existing demand, and sufficient margin. The scorecard below extends that logic across six factors so you can self-score your situation.
               </p>
             </section>
 
@@ -261,7 +262,7 @@ export default function ArticleContent() {
                     </tr>
                     <tr style={{ background: '#fafbfc' }}>
                       <td style={{ ...tdStyle, fontWeight: 700 }}>2. Unit economics fit</td>
-                      <td style={tdStyle}>Can your ACV/LTV absorb a $150-300+ CPL and still hit a payback CAC?</td>
+                      <td style={tdStyle}>Can your ACV/LTV absorb the cost per qualified lead on your category terms and still hit a payback CAC?</td>
                       <td style={tdStyle}>Low-ACV self-serve under ~$50/mo with thin expansion. Math won&apos;t close.</td>
                       <td style={tdStyle}>Borderline. ACV in the $3K-$10K range; test would clarify.</td>
                       <td style={tdStyle}>High ACV ($15K+) or strong LTV with expansion. Math closes comfortably.</td>
@@ -275,10 +276,10 @@ export default function ArticleContent() {
                     </tr>
                     <tr style={{ background: '#fafbfc' }}>
                       <td style={{ ...tdStyle, fontWeight: 700 }}>4. Attribution readiness</td>
-                      <td style={tdStyle}>Can you feed pipeline signal back to Google via offline conversion import?</td>
+                      <td style={tdStyle}>Can you feed pipeline signal back to Google via enhanced conversions for leads or offline conversion import?</td>
                       <td style={tdStyle}>No feedback loop. Google is optimizing on raw form-fills.</td>
                       <td style={tdStyle}>Partial. Some conversion data flowing, but no CRM signal.</td>
-                      <td style={tdStyle}>Offline conversion import + CRM signal connected and working</td>
+                      <td style={tdStyle}>CRM pipeline stages uploaded to Google Ads and set as the primary goal</td>
                     </tr>
                     <tr>
                       <td style={{ ...tdStyle, fontWeight: 700 }}>5. Budget vs. minimum viable test</td>
@@ -315,7 +316,7 @@ export default function ArticleContent() {
               </div>
 
               <p style={{ ...pStyle, marginTop: '32px' }}>
-                As Perez puts it: &quot;If you create an innovative product in a new category that no one understands, you likely won&apos;t see a great return on effort from Google. It&apos;d make more sense to focus on educating the market about the problem you solve via demand gen channels such as paid and organic social.&quot;
+                As Perez puts it, a startup &quot;that creates an innovative product in a new category that no one understands&quot; is unlikely to see a good return from Google. His advice in that case is to educate the market about the problem first and create demand through a mix of PPC and inbound marketing.
               </p>
             </section>
 
@@ -326,16 +327,16 @@ export default function ArticleContent() {
                 The real question is whether the channel <a href="/ads/saas" style={linkStyle}>pays back</a>. For B2B SaaS, the math starts with <a href="/blog/google-ads-cost-per-click-too-high" style={linkStyle}>expensive clicks</a> and low conversion rates and ends at a CAC your ACV either supports or doesn&apos;t. Here is what that chain looks like.
               </p>
 
-              {/* VISUAL 3: BigStat (bold-viz) - sourced benchmark figure */}
+              {/* VISUAL 3: BigStat (bold-viz) - sourced figure */}
               <BigStat
-                value="$53.52"
-                label="average B2B CPL"
-                claim="on a $4.22 average CPC, but competitive SaaS category terms (CRM, HR software, project management) routinely run $10-30+ per click."
-                source="Source: Powered by Search, 2026 B2B benchmark"
+                value="$3,000 vs $1,250"
+                label="cost per sales-qualified lead"
+                claim="A $150 CPL with a 5% SQL rate costs $3,000 per SQL. A $250 CPL with a 20% SQL rate costs $1,250. The cheaper lead is the more expensive one."
+                source="Source: Farsiight, Google Ads for SaaS (2026)"
               />
 
               <p style={pStyle}>
-                <a href="https://www.poweredbysearch.com/learn/b2b-saas-google-ads-stats-benchmarks/" style={linkStyle} target="_blank" rel="noopener noreferrer">Powered by Search&apos;s 2026 B2B data</a> puts the average CPC at $4.22 and average CPL at $53.52 across general B2B. Competitive B2B SaaS category terms run higher. See the <a href="/blog/b2b-saas-google-ads-benchmarks-2026" style={linkStyle}>B2B SaaS Google Ads benchmarks</a> for the full segmented data.
+                Click and lead prices swing too much between SaaS categories for one average to settle the question, so this page does not repeat them. For segmented 2026 CPC, CPL and conversion-rate ranges, use the <a href="/blog/b2b-saas-google-ads-benchmarks-2026" style={linkStyle}>B2B SaaS Google Ads benchmarks</a> and plug your category&apos;s numbers into the chain below.
               </p>
 
               <p style={{ ...pStyle, marginBottom: '20px' }}>Here&apos;s the economics chain with a worked example (all figures illustrative; your numbers will differ):</p>
@@ -358,12 +359,12 @@ export default function ArticleContent() {
                 ACV is the hidden variable in &quot;is Google Ads worth it.&quot; The same $240 CPL is a bargain for a high-ACV enterprise tool and a disaster for a low-ACV self-serve app. Same channel, same clicks, different verdict.
               </p>
               <p style={pStyle}>
-                <a href="https://www.farsiight.com/resources/google-ads-for-saas/" style={linkStyle} target="_blank" rel="noopener noreferrer">Farsiight&apos;s 2026 research</a> makes the point sharper: a $150 CPL with a 5% SQL rate equals $3,000 per sales-qualified lead, while a $250 CPL with a 20% SQL rate equals only $1,250 per SQL. CPL is the wrong <a href="/blog/google-ads-optimization" style={linkStyle}>optimization</a> target. Pipeline cost per SQL is the real number. That&apos;s why attribution readiness is Factor 4 on the scorecard. Without it, you&apos;re optimizing the wrong metric from day one.
+                <a href="https://www.farsiight.com/resources/google-ads-for-saas/" style={linkStyle} target="_blank" rel="noopener noreferrer">Farsiight&apos;s worked example</a> in the stat above makes the point sharper: the lead that looks cheaper on a CPL report costs more than twice as much per sales-qualified lead. CPL is the wrong <a href="/blog/google-ads-optimization" style={linkStyle}>optimization</a> target. Pipeline cost per SQL is the real number. That&apos;s why attribution readiness is Factor 4 on the scorecard. Without it, you&apos;re optimizing the wrong metric from day one.
               </p>
 
               {/* VISUAL 5: MascotQuote (Buzz) - converted blockquote */}
               <MascotQuote mascot="buzz">
-                What I am being built to do: turn a test into a number. Hypothetical math, not a client result: at a $13.40 average CPC and 6.2% conversion to demo, a demo costs about $216. If sales qualifies 44%, that is ~$491 per SQL, and at a 23% close rate, ~$2,135 CAC. Against a $9,600 ACV with 1.8-year average retention, LTV:CAC lands near 8:1. Run the same chain with your own numbers and &quot;worth it&quot; stops being a guess.
+                What I am being built to do (I am in development, not live yet): take the chain above and run it on your own account, with your real CPC, demo rate, SQL rate and close rate, so the CAC comes from your data instead of someone else&apos;s benchmark. Until then, run the same arithmetic by hand with your CRM numbers. Once the inputs are yours, &quot;worth it&quot; stops being a guess.
               </MascotQuote>
             </section>
 
@@ -421,6 +422,26 @@ export default function ArticleContent() {
               </p>
             </section>
 
+            {/* What the top results miss (2026) */}
+            <section id="missed-in-2026">
+              <h2 style={h2Style}>What Most &quot;Is It Worth It&quot; Answers Miss in 2026</h2>
+              <p style={pStyle}>
+                Most answers to this question stop at demand, deal size and tracking. Three changes in Google&apos;s own documentation affect how you should run and read a test in 2026, and the usual advice has not caught up with them.
+              </p>
+
+              <p style={pStyle}>
+                <strong>1. The &quot;Learning&quot; phase is shorter and narrower than the folklore.</strong> A common reason founders give up early is the belief that every budget tweak sends Smart Bidding back to square one. Google&apos;s <a href="https://support.google.com/google-ads/answer/13020501" style={linkStyle} target="_blank" rel="noopener noreferrer">help page on Smart Bidding learning</a> says otherwise: the &quot;Learning&quot; status lasts up to 7 days and appears only for a new or reactivated bid strategy, a composition change (campaigns, ad groups or keywords added to or removed from the strategy), or a significant change to the conversion goals. Changes to budgets, Target CPA, Target ROAS and targeting settings take effect in the next auction and never trigger it. The same page says performance converges to a new goal within 1 to 2 conversion cycles, and recommends judging results over 2 conversion cycles or a 2-week window, whichever is longer. For a test, the practical consequence: you can raise the budget on a campaign that works without resetting it, but you should lock the primary conversion goal before launch, because Smart Bidding optimizes only toward that primary goal. We covered the documentation change in our news note on <a href="/news/smart-bidding-learning-status-budget-changes" style={linkStyle}>budget and target edits no longer triggering Learning</a>.
+              </p>
+
+              <p style={pStyle}>
+                <strong>2. A tight exact and phrase test can still show in AI Overviews and AI Mode.</strong> Google&apos;s <a href="https://support.google.com/google-ads/answer/18826097" style={linkStyle} target="_blank" rel="noopener noreferrer">help page on ads in AI-powered experiences</a> says existing Search, Shopping and Performance Max campaigns are eligible automatically, with no separate campaign or budget. Exact and phrase match keywords qualify when the query expresses direct commercial intent. Broad match, AI Max for Search, Shopping and Performance Max can also be matched contextually to longer, exploratory questions and the AI response. You cannot target or opt out of these placements separately, negative keywords still apply, and their results are folded into your normal campaign and search terms reports. Ads inside AI Overviews and AI Mode currently serve in English in the US and a list of other markets on that page. For a B2B SaaS test, the result is useful: a high-intent exact and phrase test measures direct demand, including on AI surfaces, while the long research-style questions buyers ask earlier stay out of the read until you deliberately add broader targeting.
+              </p>
+
+              <p style={pStyle}>
+                <strong>3. The CRM feedback loop has a new default.</strong> Factor 4 on the scorecard still decides most verdicts, but the recommended plumbing moved. Google&apos;s <a href="https://support.google.com/google-ads/answer/2998031" style={linkStyle} target="_blank" rel="noopener noreferrer">offline conversion import page</a> now recommends that advertisers who have not adopted offline conversion import start with enhanced conversions for leads instead, an upgraded version that adds hashed first-party data such as email addresses to the click ID. As of April 2026, enhanced conversions for web and for leads are combined into a single setting, and from June 15, 2026, offline conversion and enhanced conversions for leads uploads move from the Google Ads API to the Data Manager API. Google reports that advertisers who sent first-party data alongside click IDs saw a median 10% increase in conversions compared with standard offline imports. If your CRM sync was built on the old upload path, confirm it still delivers before you judge a test on it.
+              </p>
+            </section>
+
             {/* Test first */}
             <section id="test-first">
               <h2 style={h2Style}>If You&apos;re Unsure, Test for $2-5K Before You Commit a Quarter</h2>
@@ -428,7 +449,7 @@ export default function ArticleContent() {
                 If your scorecard landed in the 5-8 &quot;maybe&quot; band, don&apos;t commit a quarter&apos;s budget to find out. Run a small, time-boxed test that gives you a clean read for the price of a rounding error.
               </p>
               <p style={pStyle}>
-                <a href="https://www.llamaleadgen.com/blog/google-ads-for-b2b-saas/" style={linkStyle} target="_blank" rel="noopener noreferrer">Adam Yaeger, CEO of LlamaLeadGen</a> (managing $1.7M+ in spend on a single account), is direct on budget: &quot;Testing with $1,000 per month won&apos;t produce enough conversion data. Most B2B SaaS companies need a minimum of $3,000 to $5,000 per month before scaling is a realistic option.&quot; The test structure below is a one-time 4-6 week validation, not a monthly commitment, but the minimum data threshold holds.
+                <a href="https://www.llamaleadgen.com/blog/google-ads-for-b2b-saas/" style={linkStyle} target="_blank" rel="noopener noreferrer">Adam Yaeger, CEO of LlamaLeadGen</a> (managing $1.7M+ in spend on a single account), is direct on budget: &quot;Testing with $1,000 per month won&apos;t produce enough conversion data to improve customer acquisition cost or optimize for qualified leads. Most B2B SaaS companies need a minimum of $3,000 to $5,000 per month in test budget before scaling is a realistic option.&quot; The test structure below is a one-time 4-6 week validation, not a monthly commitment, but the minimum data threshold holds.
               </p>
 
               <p style={{ ...pStyle, marginBottom: '20px', fontWeight: 600 }}>The test structure:</p>
@@ -440,10 +461,10 @@ export default function ArticleContent() {
               </ul>
 
               <p style={pStyle}>
-                A clean test answers the question this article is asking, with real numbers from your account instead of someone else&apos;s benchmark. Once it pays back, scaling is a known quantity. Once it doesn&apos;t, you saved a quarter&apos;s budget. For the actual account build, see the complete operator&apos;s playbook for Google Ads.
+                A clean test answers the question this article is asking, with real numbers from your account instead of someone else&apos;s benchmark. Once it pays back, scaling is a known quantity. Once it doesn&apos;t, you saved a quarter&apos;s budget. For how to lay out brand, competitor and category campaigns so the test data stays readable, see our guide to <a href="/blog/b2b-saas-google-ads-campaign-structure" style={linkStyle}>B2B SaaS Google Ads campaign structure</a>; for the full account build, see the complete operator&apos;s playbook for Google Ads.
               </p>
               <p style={pStyle}>
-                One critical setup step before you launch: connect your CRM&apos;s pipeline signal back to Google Ads via offline conversion import. Without it, <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>Smart Bidding</a> optimizes on raw form-fills and you can&apos;t measure the test accurately. Google&apos;s <a href="https://support.google.com/google-ads/answer/2998031" style={linkStyle} target="_blank" rel="noopener noreferrer">guide to importing offline conversions</a> covers the setup in full. The same gap is why <a href="/blog/b2b-google-ads-low-quality-leads" style={linkStyle}>B2B Google Ads produces low-quality leads</a> when the loop is missing.
+                One critical setup step before you launch: connect your CRM&apos;s pipeline signal back to Google Ads. For a new setup, Google now recommends enhanced conversions for leads over classic offline conversion import. Without that loop, <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>Smart Bidding</a> optimizes on raw form-fills and you can&apos;t measure the test accurately. Google&apos;s <a href="https://support.google.com/google-ads/answer/2998031" style={linkStyle} target="_blank" rel="noopener noreferrer">page on offline conversion imports</a> covers both options and the setup paths. The same gap is why <a href="/blog/b2b-google-ads-low-quality-leads" style={linkStyle}>B2B Google Ads produces low-quality leads</a> when the loop is missing.
               </p>
             </section>
 
@@ -453,15 +474,15 @@ export default function ArticleContent() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', marginBottom: '32px' }}>
                 <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '20px 24px' }}>
                   <p style={{ fontSize: '17px', fontWeight: 700, color: '#1e293b', marginBottom: '8px' }}>Is Google Ads worth it for B2B SaaS?</p>
-                  <p style={{ fontSize: '16px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}>Google Ads is worth it when your category has existing search demand, your ACV and LTV can absorb high CPCs and low conversion rates, and you can feed lead-quality signal back to Google&apos;s algorithm. It&apos;s a money-pit when your category is brand-new, your ACV is too low to survive $150-300+ CPLs (illustrative), or you have no attribution feedback loop. Score your situation on the six factors above before committing.</p>
+                  <p style={{ fontSize: '16px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}>Google Ads is worth it when your category has existing search demand, your ACV and LTV can absorb high CPCs and low conversion rates, and you can feed lead-quality signal back to Google&apos;s algorithm. It&apos;s a money-pit when your category is brand-new, your ACV is too low to absorb the cost per qualified lead your category terms produce, or you have no attribution feedback loop. Score your situation on the six factors above before committing.</p>
                 </div>
                 <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '20px 24px' }}>
                   <p style={{ fontSize: '17px', fontWeight: 700, color: '#1e293b', marginBottom: '8px' }}>How much does Google Ads cost for B2B SaaS?</p>
-                  <p style={{ fontSize: '16px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}><a href="https://www.poweredbysearch.com/learn/b2b-saas-google-ads-stats-benchmarks/" style={linkStyle} target="_blank" rel="noopener noreferrer">Powered by Search&apos;s 2026 B2B benchmark</a> puts the average CPC at $4.22 and average CPL at $53.52, but competitive SaaS terms regularly run $10-30+ per click. After sales filters out unqualified leads, cost-per-qualified-opportunity is a multiple of CPL. A real validation test runs ~$2-5K over 4-6 weeks. For full segmented ranges, see our B2B SaaS Google Ads benchmarks.</p>
+                  <p style={{ fontSize: '16px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}>Click and lead costs vary widely by category, so check segmented 2026 numbers for your space in our <a href="/blog/b2b-saas-google-ads-benchmarks-2026" style={linkStyle}>B2B SaaS Google Ads benchmarks</a> rather than one average. The number that decides the question is cost per sales-qualified lead, not CPL: <a href="https://www.farsiight.com/resources/google-ads-for-saas/" style={linkStyle} target="_blank" rel="noopener noreferrer">Farsiight</a> shows a $150 CPL at a 5% SQL rate costs $3,000 per SQL, while a $250 CPL at a 20% SQL rate costs $1,250. A time-boxed validation test runs about $2-5K over 4-6 weeks.</p>
                 </div>
                 <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '20px 24px' }}>
                   <p style={{ fontSize: '17px', fontWeight: 700, color: '#1e293b', marginBottom: '8px' }}>Why are my B2B SaaS Google Ads leads low quality?</p>
-                  <p style={{ fontSize: '16px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}>The most common cause: Google is optimizing on raw form-fills it can&apos;t distinguish from unqualified traffic. Without offline conversion import feeding pipeline signal back (MQL, SQL, Opportunity, Closed Won from your CRM), Smart Bidding learns from the wrong signal and finds cheap, unqualified leads. The full diagnostic is in our guide on <a href="/blog/b2b-google-ads-low-quality-leads" style={linkStyle}>why B2B Google Ads produces low-quality leads</a>.</p>
+                  <p style={{ fontSize: '16px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}>The most common cause: Google is optimizing on raw form-fills it can&apos;t distinguish from unqualified traffic. Smart Bidding optimizes only toward your primary conversion goal, so without pipeline signal flowing back from your CRM (MQL, SQL, Opportunity, Closed Won), it learns from the wrong signal and finds cheap, unqualified leads. Google now recommends enhanced conversions for leads, an upgraded form of offline conversion import, for advertisers setting this up for the first time. The full diagnostic is in our guide on <a href="/blog/b2b-google-ads-low-quality-leads" style={linkStyle}>why B2B Google Ads produces low-quality leads</a>.</p>
                 </div>
                 <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '20px 24px' }}>
                   <p style={{ fontSize: '17px', fontWeight: 700, color: '#1e293b', marginBottom: '8px' }}>Is Google Ads or LinkedIn Ads better for B2B SaaS?</p>
@@ -469,7 +490,7 @@ export default function ArticleContent() {
                 </div>
                 <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '20px 24px' }}>
                   <p style={{ fontSize: '17px', fontWeight: 700, color: '#1e293b', marginBottom: '8px' }}>How long before Google Ads shows results for B2B SaaS?</p>
-                  <p style={{ fontSize: '16px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}>Plan around your sales cycle, not the click. A 4-6 week test tells you whether high-intent demand converts to demos profitably, but pipeline-attributed results on a 90-180 day sales cycle take a quarter or more. Don&apos;t judge the channel on 30-day CPL alone.</p>
+                  <p style={{ fontSize: '16px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}>Plan around your sales cycle, not the click. Google says Smart Bidding performance converges to a new goal within 1 to 2 conversion cycles and recommends evaluating over 2 conversion cycles or a 2-week window, whichever is longer. A 4-6 week test tells you whether high-intent demand converts to demos profitably, but pipeline-attributed results on a 90-180 day sales cycle take a quarter or more. Don&apos;t judge the channel on 30-day CPL alone.</p>
                 </div>
                 <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '20px 24px' }}>
                   <p style={{ fontSize: '17px', fontWeight: 700, color: '#1e293b', marginBottom: '8px' }}>What&apos;s the minimum budget to test Google Ads for B2B SaaS?</p>
@@ -485,7 +506,7 @@ export default function ArticleContent() {
                 The answer to &quot;is Google Ads worth it for B2B SaaS&quot; is never a category verdict. It&apos;s your scorecard. Strong demand plus ACV that supports the math plus an attribution loop means go. A borderline scorecard means run the $2-5K test before committing. A brand-new category or sub-economics ACV means capture demand elsewhere first and revisit when the conditions change.
               </p>
               <p style={pStyle}>
-                The reason many founders avoid even testing Google Ads is the overhead cost of doing it right: an agency retainer on top of ad spend just to validate a channel that might not work. The Kampaio dashboard lowers part of that cost today: it is free during early access and puts the test campaigns&apos; spend, CPA, and conversions on one screen, with automatic checks for spend with no conversions and conversions that stopped. You still run the test yourself; any budget, target, or keyword change you make from the dashboard is previewed first and can be rolled back. Kampaio&apos;s <a href="/blog/google-ads-ai-agent" style={linkStyle}>agents</a> (Buzz on bids, Vox on budget allocation) are in development and will propose changes for your approval. That makes &quot;test first&quot; cheaper than the default assumption.
+                The reason many founders avoid even testing Google Ads is the overhead cost of doing it right: an agency retainer on top of ad spend just to validate a channel that might not work. The Kampaio dashboard lowers part of that cost today. It is free during early access, shows all your Google Ads accounts on one screen, and runs 14 automatic checks, including spend without conversions, CPA above target, ROAS below target, a sudden spend spike, conversions that disappeared and a campaign that stopped. Search terms and negatives sit in the same view, and any budget or target change you make from the dashboard is previewed first and can be rolled back. You still run the test yourself. Kampaio&apos;s <a href="/blog/google-ads-ai-agent" style={linkStyle}>agents</a> (Sage, Buzz, Mira and Aegis) are in development and do not run accounts today. Even without them, the dashboard makes &quot;test first&quot; cheaper than the default assumption.
               </p>
               <div style={{ background: 'linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%)', borderRadius: '16px', padding: '40px', textAlign: 'center', marginTop: '40px', marginBottom: '40px' }}>
                 <h3 style={{ fontSize: '22px', fontWeight: 700, color: '#1e293b', marginBottom: '18px', lineHeight: '1.3' }}>
@@ -511,10 +532,11 @@ export default function ArticleContent() {
               <h3 style={{ fontSize: '20px', fontWeight: 700, color: '#1e293b', marginBottom: '16px', marginTop: '24px' }}>Sources</h3>
               <ul style={{ fontSize: '15px', color: '#64748b', lineHeight: '1.7', paddingLeft: '20px' }}>
                 <li><a href="https://www.adconversion.com/blog/b2b-google-ads-saas" style={linkStyle} target="_blank" rel="noopener noreferrer">Silvio Perez / AdConversion, Is Google Ads the Right Channel for B2B SaaS</a></li>
-                <li><a href="https://www.poweredbysearch.com/learn/b2b-saas-google-ads-stats-benchmarks/" style={linkStyle} target="_blank" rel="noopener noreferrer">Powered by Search, B2B SaaS Google Ads Stats and Benchmarks (2026)</a></li>
                 <li><a href="https://www.farsiight.com/resources/google-ads-for-saas/" style={linkStyle} target="_blank" rel="noopener noreferrer">Farsiight, Google Ads for SaaS (2026)</a></li>
                 <li><a href="https://www.llamaleadgen.com/blog/google-ads-for-b2b-saas/" style={linkStyle} target="_blank" rel="noopener noreferrer">LlamaLeadGen / Adam Yaeger, Google Ads for B2B SaaS (2026)</a></li>
-                <li><a href="https://support.google.com/google-ads/answer/2998031" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, Import Offline Conversions</a></li>
+                <li><a href="https://support.google.com/google-ads/answer/2998031" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, About offline conversion imports</a></li>
+                <li><a href="https://support.google.com/google-ads/answer/13020501" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, About Smart Bidding learning</a></li>
+                <li><a href="https://support.google.com/google-ads/answer/18826097" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, About ads in AI-powered experiences in Google Search</a></li>
                 <li><a href="https://www.factors.ai/blog/are-google-ads-worth-it" style={linkStyle} target="_blank" rel="noopener noreferrer">Factors.ai, Are Google Ads Worth It (2026)</a></li>
               </ul>
             </section>
