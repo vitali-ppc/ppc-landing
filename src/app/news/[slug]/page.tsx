@@ -258,6 +258,14 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                 {n.steps.map((s, i) => (
                   <li key={i} style={{ marginBottom: '16px' }}>
                     <strong>{s.title}.</strong> <NewsRich parts={s.body} />
+                    {s.open && (
+                      <>
+                        {' '}
+                        <a className="news-open-link" href={s.open.href} target="_blank" rel="noopener noreferrer" style={{ ...linkStyle, fontWeight: 600, whiteSpace: 'nowrap' }}>
+                          Open in {s.open.product} →
+                        </a>
+                      </>
+                    )}
                   </li>
                 ))}
               </ol>

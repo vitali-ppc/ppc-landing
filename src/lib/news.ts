@@ -58,7 +58,13 @@ export type NewsItem = {
   /** "Who it affects" bullets. */
   who: Rich[];
   /** Step-by-step: what to do in the account. */
-  steps: { title: string; body: Rich }[];
+  steps: {
+    title: string;
+    body: Rich;
+    /** Deep link into the product screen for this step, shown as "Open in <product> →" (Koka, 13.12.2026).
+     *  ONLY a link Google itself gives on a Help page (`from` = that page); never built by guess. */
+    open?: { href: string; product: 'Google Ads' | 'Merchant Center' | 'GA4' | 'Google Tag Manager' | 'Search Console'; from: string };
+  }[];
   /** Screenshot with a caption "Screenshot: who, date". */
   screenshot: { src: string; alt: string; caption: string; width: number; height: number };
   /** Our take: why it matters, with links to blog guides. */
@@ -172,6 +178,7 @@ export const newsItems: NewsItem[] = [
       },
       {
         title: 'Open the new Pricing scorecard',
+        open: { href: MC_PRICING, product: 'Merchant Center', from: MC_UPV },
         body: [
           'In Merchant Center go to Analytics > ',
           { label: 'Pricing', href: MC_PRICING },
@@ -490,6 +497,7 @@ export const newsItems: NewsItem[] = [
     steps: [
       {
         title: 'Export your current rules today',
+        open: { href: 'https://ads.google.com/aw/settings', product: 'Google Ads', from: GA_TEXT_GUIDELINES },
         body: [
           'Open each campaign that uses ',
           { label: 'text guidelines', href: GA_TEXT_GUIDELINES },
@@ -714,6 +722,7 @@ export const newsItems: NewsItem[] = [
     steps: [
       {
         title: 'Check the bid status, not the calendar',
+        open: { href: 'https://ads.google.com/aw/campaigns', product: 'Google Ads', from: GA_PMAX_CREATE },
         body: [
           'Open the bid strategy status of the campaign and hover over "Learning" to see the reason Google gives: New strategy, Composition change or Goal change.',
         ],
@@ -830,12 +839,14 @@ export const newsItems: NewsItem[] = [
     steps: [
       {
         title: 'Count the products at risk',
+        open: { href: 'https://merchants.google.com/mc/products/diagnostics', product: 'Merchant Center', from: MC_AUTO_IMAGES },
         body: [
           'In Merchant Center open Products, then the Needs attention tab, and select "View history". Look for the warnings "Image too small for upcoming enforcement" and "Image resolution optimizations applied". Select "View fix", then "Download impacted products" for the full list.',
         ],
       },
       {
         title: 'Turn on automatic image improvements',
+        open: { href: MC_ITEMS, product: 'Merchant Center', from: MC_AUTO_IMAGES },
         body: [
           'Go to Products & shop > ',
           { label: 'Products', href: MC_ITEMS },
@@ -941,6 +952,7 @@ export const newsItems: NewsItem[] = [
     steps: [
       {
         title: 'List active and scheduled promotions',
+        open: { href: MC_PROMO_LIST, product: 'Merchant Center', from: MC_CREATE_PROMO },
         body: [
           'In Merchant Center open Marketing > ',
           { label: 'Promotions', href: MC_PROMO_LIST },
