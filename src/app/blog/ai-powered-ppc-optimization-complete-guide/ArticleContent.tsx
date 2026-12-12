@@ -184,7 +184,7 @@ export default function ArticleContent() {
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>May 18, 2026 · 14 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>May 18, 2026 · 11 min read</span>
                 </div>
               </div>
             </div>
@@ -273,7 +273,7 @@ export default function ArticleContent() {
                 Performance Max sits one layer above bidding. PMax is a campaign type that runs Google AI across Search, Display, YouTube, Discover, Maps, and Gmail from a single goal, <a href="https://support.google.com/google-ads/answer/10724817" target="_blank" rel="noopener noreferrer" style={linkStyle}>per Google's PMax overview</a>. Inside PMax, asset-AI handles a separate problem: combinatorial creative testing across headlines, descriptions, images, and videos. Bidding-AI and asset-AI run as distinct models, and confusing them is the most common mistake we see senior teams make when they debug a PMax drop.
               </p>
               <p style={paragraphStyle}>
-                <a href="/blog/google-ads-anomaly-detection" style={{ color: '#0A8294', textDecoration: 'underline' }}>Anomaly detection</a> is the third AI layer most senior managers underweight. Rule-based alerts ("notify if CPA exceeds $25") generate noise. Modern AI anomaly detection compares time-series deltas against a learned baseline that respects seasonality, dayparts, and account-specific volatility. The false-positive rate drops sharply once you replace flat thresholds with baselines, which is the broader pattern we covered in our piece on <a href="/blog/how-ai-is-transforming-google-ads-in-2025" style={linkStyle}>how AI is transforming Google Ads in 2025</a>.
+                <a href="/blog/google-ads-anomaly-detection" style={{ color: '#0A8294', textDecoration: 'underline' }}>Anomaly detection</a> is the third AI layer most senior managers underweight. Rule-based alerts ("notify if CPA exceeds $25") generate noise. Modern AI anomaly detection compares time-series deltas against a learned baseline that respects seasonality, dayparts, and account-specific volatility. The false-positive rate drops sharply once you replace flat thresholds with baselines, which is the broader pattern we covered in our piece on <a href="/blog/how-ai-is-transforming-google-ads-in-2025" style={linkStyle}>how AI is transforming Google Ads in 2026</a>.
               </p>
             </section>
 
@@ -447,7 +447,7 @@ export default function ArticleContent() {
                 <a href="/blog/how-ai-is-transforming-google-ads-in-2025" style={{ textDecoration: 'none', color: 'inherit' }}>
                   <SpokeCard
                     label="Industry view"
-                    title="How AI is transforming Google Ads in 2025"
+                    title="How AI is transforming Google Ads in 2026"
                     body="The industry trajectory: PMax updates, the broad match + Smart Bidding shift, and the agentic AI emergence."
                   />
                 </a>

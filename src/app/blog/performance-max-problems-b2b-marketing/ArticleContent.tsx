@@ -35,7 +35,7 @@ export default function ArticleContent() {
       },
     },
     "datePublished": "2025-07-23T00:00:00.000Z",
-    "dateModified": "2026-05-15T00:00:00.000Z",
+    "dateModified": "2026-12-12T00:00:00.000Z",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://kampaio.com/blog/performance-max-problems-b2b-marketing"
@@ -131,7 +131,7 @@ export default function ArticleContent() {
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 23, 2025 · Updated May 15, 2026 · 9 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 23, 2025 · Updated December 12, 2026 · 3 min read</span>
                 </div>
               </div>
             </div>
@@ -197,8 +197,8 @@ export default function ArticleContent() {
                 <li id="problem-1" style={{ marginBottom: '24px' }}><strong>Poor Lead Quality:</strong> PMax optimizes for volume, not quality. In B2B, this means lots of irrelevant demo requests, job seekers, or spam, not real buyers.</li>
                 <li id="problem-2" style={{ marginBottom: '24px' }}><strong>Long & Complex Sales Cycles:</strong> PMax can't see your true sales funnel. It optimizes for quick conversions, not the months-long journeys typical in B2B.</li>
                 <li id="problem-3" style={{ marginBottom: '24px' }}><strong>Broken Conversion Tracking:</strong> If your tracking isn't perfect, PMax will optimize for the wrong actions (or nothing at all). B2B tracking is notoriously tricky: think phone calls, offline sales, or multi-touch journeys. Our guide on <a href="/blog/google-ads-conversion-tracking-not-working" style={{ color: '#0A8294', textDecoration: 'underline' }}>why Google Ads conversion tracking breaks</a> covers the failure modes specific to long sales cycles.</li>
-                <li id="problem-4" style={{ marginBottom: '24px' }}><strong>Weak Audience Signals:</strong> PMax relies on strong audience signals (lists, custom segments, CRM data). Most B2B accounts don't have enough data, so Google's AI guesses, and often gets it wrong.</li>
-                <li id="problem-5" style={{ marginBottom: '24px' }}><strong>Budget Waste & Lack of Control:</strong> PMax spends aggressively and gives you little control over placements, search terms, or creative. In B2B, this means wasted spend on irrelevant clicks and channels.</li>
+                <li id="problem-4" style={{ marginBottom: '24px' }}><strong>Weak Audience Signals:</strong> PMax works best with strong audience signals (lists, custom segments, CRM data), although Google treats them as optional hints and can show ads outside them. Most B2B accounts don't have enough data, so Google's AI guesses, and often gets it wrong.</li>
+                <li id="problem-5" style={{ marginBottom: '24px' }}><strong>Budget Waste & Lack of Control:</strong> PMax spends aggressively and gives you less control than a Search campaign. Google has added a search terms report, negative keywords, brand exclusions and a channel performance report, but without using them, B2B accounts waste spend on irrelevant clicks and channels.</li>
               </ol>
             </section>
             {/* Solutions */}

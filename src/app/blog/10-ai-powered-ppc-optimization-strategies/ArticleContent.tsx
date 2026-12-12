@@ -35,7 +35,7 @@ export default function ArticleContent() {
       },
     },
     "datePublished": "2025-07-14T00:00:00.000Z",
-    "dateModified": "2026-05-15T00:00:00.000Z",
+    "dateModified": "2026-12-12T00:00:00.000Z",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://kampaio.com/blog/10-ai-powered-ppc-optimization-strategies"
@@ -77,7 +77,7 @@ export default function ArticleContent() {
     { id: 'strategy-2', title: '2. Smart Keyword Expansion', level: 2 },
     { id: 'strategy-3', title: '3. Dynamic Ad Copy Generation', level: 2 },
     { id: 'strategy-4', title: '4. Predictive Budget Allocation', level: 2 },
-    { id: 'strategy-5', title: '5. Real-Time Search Term Mining', level: 2 },
+    { id: 'strategy-5', title: '5. Search Term Mining', level: 2 },
     { id: 'strategy-6', title: '6. Automated Negative Keyword Discovery', level: 2 },
     { id: 'strategy-7', title: '7. AI-Powered Audience Targeting', level: 2 },
     { id: 'strategy-8', title: '8. Smart Ad Scheduling', level: 2 },
@@ -136,7 +136,7 @@ export default function ArticleContent() {
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 14, 2025 · Updated May 15, 2026 · 8 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 14, 2025 · Updated December 12, 2026 · 3 min read</span>
                 </div>
               </div>
             </div>
@@ -202,7 +202,7 @@ export default function ArticleContent() {
                 <li id="strategy-2" style={{ marginBottom: '24px' }}><strong>Smart Keyword Expansion:</strong> Use machine learning to discover new, high-converting keywords and long-tail opportunities your competitors miss.</li>
                 <li id="strategy-3" style={{ marginBottom: '24px' }}><strong>Dynamic Ad Copy Generation:</strong> AI tools can write and test dozens of ad variations, personalizing messaging for each audience segment and boosting CTR.</li>
                 <li id="strategy-4" style={{ marginBottom: '24px' }}><strong>Predictive Budget Allocation:</strong> Allocate spend automatically to the best-performing campaigns, channels, or times of day using predictive analytics.</li>
-                <li id="strategy-5" style={{ marginBottom: '24px' }}><strong>Real-Time Search Term Mining:</strong> Instantly identify new search terms that drive conversions and add them as keywords or negatives on the fly.</li>
+                <li id="strategy-5" style={{ marginBottom: '24px' }}><strong>Search Term Mining:</strong> Review the search terms report as it updates (Google refreshes search terms data with a delay, not in real time), find new terms that drive conversions and add them as keywords or negatives.</li>
                 <li id="strategy-6" style={{ marginBottom: '24px' }}><strong>Automated Negative Keyword Discovery:</strong> AI can spot irrelevant queries and add negatives at scale, reducing wasted spend.</li>
                 <li id="strategy-7" style={{ marginBottom: '24px' }}><strong>AI-Powered Audience Targeting:</strong> Build and refine audiences using behavioral, demographic, and intent signals for laser-focused targeting.</li>
                 <li id="strategy-8" style={{ marginBottom: '24px' }}><strong>Smart Ad Scheduling:</strong> Automatically adjust ad schedules based on when your audience is most likely to convert.</li>

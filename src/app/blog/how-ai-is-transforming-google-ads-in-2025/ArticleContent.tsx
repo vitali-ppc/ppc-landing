@@ -40,7 +40,7 @@ export default function ArticleContent() {
       "@type": "WebPage",
       "@id": "https://kampaio.com/blog/how-ai-is-transforming-google-ads-in-2025"
     },
-    "keywords": "AI Google Ads, PPC automation, Performance Max, Smart Bidding, Responsive Search Ads, Audience Signals, Automated Insights, Google Ads 2025",
+    "keywords": "AI Google Ads, PPC automation, Performance Max, Smart Bidding, Responsive Search Ads, Audience Signals, Automated Insights, Google Ads 2026",
     "wordCount": 469,
     "articleSection": "AI",
     "inLanguage": "en"
@@ -131,7 +131,7 @@ export default function ArticleContent() {
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 24, 2025 · Updated May 15, 2026 · 10 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 24, 2025 · Updated May 15, 2026 · 3 min read</span>
                 </div>
               </div>
             </div>
@@ -174,7 +174,7 @@ export default function ArticleContent() {
             {/* Introduction */}
             <section id="introduction">
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Artificial intelligence is no longer a buzzword in Google Ads: it's the new reality. In 2025, every part of your PPC workflow is touched by AI: from campaign setup to bidding, targeting, and even creative. <strong>Google Ads automation</strong> is now essential for staying competitive. But what does this mean for advertisers, and how can you stay ahead with <strong><a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI PPC strategies</a></strong>?
+                Artificial intelligence is no longer a buzzword in Google Ads: it's the new reality. In 2026, every part of your PPC workflow is touched by AI: from campaign setup to bidding, targeting, and even creative. <strong>Google Ads automation</strong> is now essential for staying competitive. But what does this mean for advertisers, and how can you stay ahead with <strong><a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI PPC strategies</a></strong>?
                 <br /><br />
                 In this article, we'll break down the 5 biggest ways AI is transforming Google Ads, give you practical tips to win in the new era of automation, and share <strong>Performance Max examples</strong> to illustrate what's working now.
               </p>

@@ -40,7 +40,7 @@ export default function ArticleContent() {
       },
     },
     datePublished: '2026-05-27T00:00:00.000Z',
-    dateModified: '2026-05-27T00:00:00.000Z',
+    dateModified: '2026-12-12T00:00:00.000Z',
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': 'https://kampaio.com/blog/google-ads-account-restructure',
@@ -69,7 +69,7 @@ export default function ArticleContent() {
         name: 'Will I lose all my conversion data when I restructure?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'No, if you preserve the conversion actions and bid-strategy IDs through Phase 1 and Phase 2. The risk is renaming or recreating strategies, which resets learning. The conversion actions themselves are account-level objects and survive campaign-level changes.',
+          text: 'No, if you preserve the conversion actions and bid-strategy IDs through Phase 1 and Phase 2. The risk is recreating strategies, which resets learning. The conversion actions themselves are account-level objects and survive campaign-level changes.',
         },
       },
       {
@@ -320,7 +320,7 @@ export default function ArticleContent() {
                 >
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>May 27, 2026 &middot; 10 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>May 27, 2026 &middot; Updated December 12, 2026 &middot; 12 min read</span>
                 </div>
               </div>
             </div>
@@ -546,7 +546,7 @@ export default function ArticleContent() {
             <section id="four-phase-playbook">
               <h2 style={h2Style}>The 4-Phase Restructure Playbook (8-Week Timeline)</h2>
               <p style={pStyle}>
-                A restructure is not a weekend project. The Smart Bidding learning period alone needs 2 to 3 weeks per bid strategy change. Compressed into one week, you lose 30 days of conversion data and spend Monday explaining a CPA spike to your CFO. Spread across 8 weeks, the account learns its way into the new structure with most of the performance preserved.
+                A restructure is not a weekend project. Each new bid strategy starts a Smart Bidding &quot;Learning&quot; status that lasts up to 7 days. Compressed into one week, you lose 30 days of conversion data and spend Monday explaining a CPA spike to your CFO. Spread across 8 weeks, the account learns its way into the new structure with most of the performance preserved.
               </p>
               <p style={pStyle}>
                 The four phases below map to a defensive sequence. Foundation first because it gates everything downstream. Consolidation second because misnamed campaigns waste the next two weeks. Bidding migration third because every bid decision rides on the structure being right. Stabilization fourth because the only reliable measure of a restructure is what the account does in week 8, not week 2.
@@ -691,7 +691,7 @@ export default function ArticleContent() {
               </p>
               <ul style={ulStyle}>
                 <li style={liStyle}>
-                  <strong>Do not rename Smart Bidding strategies during the restructure.</strong> The strategy ID stores the learning. A new name on the same strategy is fine; a brand-new strategy is a reset.
+                  <strong>Do not recreate Smart Bidding strategies during the restructure.</strong> The strategy ID stores the learning. A new name on the same strategy is fine; a brand-new strategy is a reset.
                 </li>
                 <li style={liStyle}>
                   <strong>Do not pause and resume campaigns to &quot;freshen them up.&quot;</strong> A pause of more than 30 days triggers a relearning period when you resume. There is no upside.
@@ -780,7 +780,7 @@ export default function ArticleContent() {
               <p style={pStyle}>
                 <strong>Will I lose all my conversion data when I restructure?</strong>
                 <br />
-                No, if you preserve the conversion actions and bid-strategy IDs through Phase 1 and Phase 2. The risk is renaming or recreating strategies, which resets learning. The conversion actions themselves are account-level objects and survive campaign-level changes.
+                No, if you preserve the conversion actions and bid-strategy IDs through Phase 1 and Phase 2. The risk is recreating strategies, which resets learning. The conversion actions themselves are account-level objects and survive campaign-level changes.
               </p>
               <p style={pStyle}>
                 <strong>Should I restructure before or after migrating to Performance Max?</strong>

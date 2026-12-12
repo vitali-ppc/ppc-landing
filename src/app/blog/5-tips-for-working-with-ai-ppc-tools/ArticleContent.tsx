@@ -131,7 +131,7 @@ export default function ArticleContent() {
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 22, 2025 · Updated May 15, 2026 · 7 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 22, 2025 · Updated May 15, 2026 · 3 min read</span>
                 </div>
               </div>
             </div>

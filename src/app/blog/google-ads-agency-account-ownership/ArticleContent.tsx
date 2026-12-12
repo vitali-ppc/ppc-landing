@@ -39,7 +39,7 @@ export default function ArticleContent() {
       },
     },
     datePublished: '2026-07-27T00:00:00.000Z',
-    dateModified: '2026-11-09T00:00:00.000Z',
+    dateModified: '2026-12-12T00:00:00.000Z',
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': 'https://www.kampaio.com/blog/google-ads-agency-account-ownership',
@@ -245,7 +245,7 @@ export default function ArticleContent() {
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 27, 2026 &middot; Updated November 9, 2026 &middot; 11 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 27, 2026 &middot; Updated December 12, 2026 &middot; 14 min read</span>
                 </div>
               </div>
             </div>
@@ -310,7 +310,7 @@ export default function ArticleContent() {
               </p>
 
               <Callout variant="warning" title="Run this check now">
-                Open Tools &gt; Setup &gt; Account access and security and look for Admin next to your own name. If it does not say Admin, you do not control
+                Open Admin &gt; Access and security and look for Admin next to your own name. If it does not say Admin, you do not control
                 this account today.
               </Callout>
 
@@ -418,7 +418,7 @@ export default function ArticleContent() {
               <ol style={listStyle}>
                 <li style={{ marginBottom: '12px' }}>Create the account under an email on your own company domain.</li>
                 <li style={{ marginBottom: '12px' }}>Get the agency&apos;s manager account ID.</li>
-                <li style={{ marginBottom: '12px' }}>In Account access and security &gt; Managers, send or accept the link request.</li>
+                <li style={{ marginBottom: '12px' }}>In Admin &gt; Access and security &gt; Managers, send or accept the link request.</li>
                 <li style={{ marginBottom: '12px' }}>Confirm your access level still shows Admin after linking.</li>
               </ol>
               <p style={paragraphStyle}>
@@ -461,7 +461,7 @@ export default function ArticleContent() {
                   [
                     'Google Ads account (owner status)',
                     'Whichever manager account is Owner, automatic if it created the account. Ownership is transitive up the chain.',
-                    'Account access and security > Managers tab, check the Owner column.',
+                    'Admin > Access and security > Managers tab, check the Owner column.',
                     'If no one on your side holds Admin, you cannot unlink anyone.',
                   ],
                   [
@@ -478,7 +478,7 @@ export default function ArticleContent() {
                       Users &quot;can&apos;t directly add or remove users from the payments profile or change existing user permissions&quot; (
                       <a href="https://support.google.com/google-ads/answer/9978556" style={linkStyle} {...extAttr}>Google Ads Help, 2026</a>); fixing this
                       needs the primary contact, or someone on your domain, contacting support with the Payments Profile ID. An invite lapses after two weeks (
-                      <a href="https://support.google.com/paymentscenter/answer/7162853" style={linkStyle} {...extAttr}>Google Ads Help, 2026</a>).
+                      <a href="https://support.google.com/paymentscenter/answer/7162853" style={linkStyle} {...extAttr}>Google Payments Help, 2026</a>).
                     </span>,
                   ],
                   [
@@ -494,7 +494,7 @@ export default function ArticleContent() {
                   [
                     'GA4 property and its Ads link',
                     'Whoever created the GA4 property; only an Admin can link it.',
-                    'GA4 Property Access Management; Ads Account access and security.',
+                    'GA4 Property Access Management; Ads Admin > Access and security.',
                     'Conversions stop feeding Smart Bidding without an Admin on your side. Agency-owned GA4 means losing the historical view too.',
                   ],
                   [
@@ -505,7 +505,7 @@ export default function ArticleContent() {
                       Lists stop populating on unlink (
                       <a href="https://support.google.com/google-ads/answer/7458428" style={linkStyle} {...extAttr}>Google Ads Help, 2026</a>). Merchant Center
                       access does not transfer; one email creates only one account (
-                      <a href="https://support.google.com/merchants/answer/188924" style={linkStyle} {...extAttr}>Google Ads Help, 2026</a>).
+                      <a href="https://support.google.com/merchants/answer/188924" style={linkStyle} {...extAttr}>Merchant Center Help, 2026</a>).
                     </span>,
                   ],
                 ]}
@@ -523,20 +523,20 @@ export default function ArticleContent() {
               </p>
 
               <MascotQuote mascot="echo">
-                Open Account access and security and check two things: your own access level, and whether Tag Diagnostics is warning you about a single admin.
+                Open Admin &gt; Access and security and check two things: your own access level, and whether Tag Diagnostics is warning you about a single admin.
                 Five access levels exist and only Admin can unlink a manager. An unaccepted payments profile invite lapses in two weeks. None of this needs a
                 phone call. Just look.
               </MascotQuote>
 
               <h3 id="who-owns-a-google-account" style={h3Style}>Can You Find Out Who Owns a Google Account?</h3>
               <p style={paragraphStyle}>
-                For a Google Ads account, yes. Open Settings &gt; Account information or Account access and security to see the owner, linked manager
+                For a Google Ads account, yes. Open Settings &gt; Account information or Admin &gt; Access and security to see the owner, linked manager
                 accounts, and every user&apos;s access level. For a personal Google account, a plain Gmail address, no: Google does not publish who owns an
                 email address.
               </p>
               <p style={paragraphStyle}>
                 An unrecognized manager account name is usually a white-label reseller or a parent MCC above your agency; ownership is transitive, so it has
-                access too. If you cannot open Account access and security at all, that itself is the answer: your access level is below Standard. That is the
+                access too. If you cannot open Access and security at all, that itself is the answer: your access level is below Standard. That is the
                 quiet version of this problem, the one you catch by checking a settings screen. The loud version shows up in agency disputes, and it looks
                 remarkably similar.
               </p>
@@ -674,7 +674,7 @@ export default function ArticleContent() {
             <section id="check-your-access">
               <h2 style={h2Style}>Check Your Access Before You Need To</h2>
               <p style={paragraphStyle}>
-                Open Tools &gt; Setup &gt; Account access and security and confirm Admin sits next to your name. It takes under a minute, and it is the only
+                Open Admin &gt; Access and security and confirm Admin sits next to your name. It takes under a minute, and it is the only
                 thing on this page that is genuinely urgent today.
               </p>
               <p style={paragraphStyle}>
@@ -743,10 +743,10 @@ export default function ArticleContent() {
                   <a href="https://support.google.com/google-ads/answer/7458428" style={linkStyle} {...extAttr}>What happens when you unlink, Google Ads Help</a>
                 </li>
                 <li style={{ marginBottom: '12px' }}>
-                  <a href="https://support.google.com/paymentscenter/answer/7162853" style={linkStyle} {...extAttr}>Payments profile users, Google Ads Help</a>
+                  <a href="https://support.google.com/paymentscenter/answer/7162853" style={linkStyle} {...extAttr}>Payments profile users, Google Payments Help</a>
                 </li>
                 <li style={{ marginBottom: '12px' }}>
-                  <a href="https://support.google.com/merchants/answer/188924" style={linkStyle} {...extAttr}>Merchant Center accounts, Google Ads Help</a>
+                  <a href="https://support.google.com/merchants/answer/188924" style={linkStyle} {...extAttr}>Merchant Center accounts, Merchant Center Help</a>
                 </li>
                 <li style={{ marginBottom: '12px' }}>
                   <a href="https://support.google.com/google-ads/answer/16891189" style={linkStyle} {...extAttr}>About multi-party approval, Google Ads Help</a>

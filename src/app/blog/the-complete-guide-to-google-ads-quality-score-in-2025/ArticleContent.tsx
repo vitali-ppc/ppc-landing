@@ -35,7 +35,7 @@ export default function ArticleContent() {
       },
     },
     "datePublished": "2025-07-21T00:00:00.000Z",
-    "dateModified": "2026-05-15T00:00:00.000Z",
+    "dateModified": "2026-12-12T00:00:00.000Z",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://kampaio.com/blog/the-complete-guide-to-google-ads-quality-score-in-2025"
@@ -129,7 +129,7 @@ export default function ArticleContent() {
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 21, 2025 · Updated May 15, 2026 · 12 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 21, 2025 · Updated December 12, 2026 · 3 min read</span>
                 </div>
               </div>
             </div>
@@ -190,7 +190,7 @@ export default function ArticleContent() {
                 What is Google Ads Quality Score?
               </h2>
               <p style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', marginBottom: '24px' }}>
-                Quality Score is Google's rating of the relevance and quality of your keywords, ads, and landing pages. It's reported on a 1–10 scale and directly impacts your ad rank and cost per click (CPC).
+                Quality Score is Google's rating of the relevance and quality of your keywords, ads, and landing pages. It's reported on a 1–10 scale at the keyword level. Google calls it a diagnostic tool: Quality Score itself is not an input in the ad auction, but it shows how your ads, keywords and landing pages compare with other advertisers.
               </p>
               {/* WOW Quality Score Diagram */}
               <div style={{ textAlign: 'center', margin: '32px 0' }}>
@@ -280,7 +280,7 @@ export default function ArticleContent() {
                 <li style={{ marginBottom: '16px' }}><strong>Group keywords by theme:</strong> Create tightly themed ad groups for higher relevance.</li>
                 <li style={{ marginBottom: '16px' }}><strong>Write compelling, relevant ads:</strong> Match ad copy to keywords and user intent.</li>
                 <li style={{ marginBottom: '16px' }}><strong>Optimize landing pages:</strong> Ensure fast load times, mobile-friendliness, and clear calls to action.</li>
-                <li style={{ marginBottom: '16px' }}><strong>Use all available ad extensions:</strong> Sitelinks, callouts, and structured snippets can boost CTR and relevance.</li>
+                <li style={{ marginBottom: '16px' }}><strong>Use all available assets:</strong> Sitelinks, callouts, and structured snippets can boost CTR and relevance.</li>
                 <li style={{ marginBottom: '16px' }}><strong>Monitor and test regularly:</strong> Track Quality Score changes and test new ideas to keep improving.</li>
               </ul>
             </section>

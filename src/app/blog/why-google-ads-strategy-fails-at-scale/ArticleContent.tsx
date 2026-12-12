@@ -39,7 +39,7 @@ export default function ArticleContent() {
       },
     },
     "datePublished": "2026-05-18T00:00:00.000Z",
-    "dateModified": "2026-05-18T00:00:00.000Z",
+    "dateModified": "2026-12-12T00:00:00.000Z",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://kampaio.com/blog/why-google-ads-strategy-fails-at-scale"
@@ -186,7 +186,7 @@ export default function ArticleContent() {
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>May 18, 2026 · 13 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>May 18, 2026 · Updated December 12, 2026 · 12 min read</span>
                 </div>
               </div>
             </div>
@@ -298,7 +298,7 @@ export default function ArticleContent() {
             <section id="pattern-3">
               <h2 style={h2Style}>Pattern 3: Attribution Model Concealing Incrementality Decay</h2>
               <p style={paragraphStyle}>
-                Pattern 3 is the most expensive one to miss because the dashboards keep saying everything is fine. Google's Data-Driven Attribution model (default since 2023 for eligible accounts) credits last-touch heavily. At scale, retargeting and brand-keyword campaigns absorb credit that upper-funnel spend incrementally generated. Blended ROAS holds steady. New-customer ROAS quietly drops.
+                Pattern 3 is the most expensive one to miss because the dashboards keep saying everything is fine. Google's Data-Driven Attribution model (default since 2023 for eligible accounts) assigns credit from your account's own conversion paths. At scale, retargeting and brand-keyword campaigns, which sit closest to the conversion, still absorb credit that upper-funnel spend incrementally generated. Blended ROAS holds steady. New-customer ROAS quietly drops.
               </p>
               <p style={paragraphStyle}>
                 The threshold to watch: divergence between reported ROAS and customer-level cohort ROAS. Once that divergence exceeds 20%, you are subsidizing measurement noise with real budget. Another signal: new-customer ROAS declining 5+ percentage points quarter over quarter while blended ROAS is flat. That gap is incrementality decay hiding behind the attribution model.
@@ -364,7 +364,7 @@ export default function ArticleContent() {
             <section id="pattern-5">
               <h2 style={h2Style}>Pattern 5: Creative Fatigue Without Rotation Infrastructure</h2>
               <p style={paragraphStyle}>
-                Most agencies maintain 3 to 5 active Responsive Search Ad variants per ad group because human creative-writing capacity is the bottleneck. At scale you need 12 to 20 to keep the Google ML signal hot. More impressions per ad group means faster decay per variant, which means more variants in rotation just to maintain the same freshness curve.
+                Google allows up to 3 enabled responsive search ads per ad group, so the rotation happens inside them, in headline and description assets. Most agencies refresh those assets rarely because human creative-writing capacity is the bottleneck. More impressions per ad group means faster decay per asset, which means more new assets in rotation just to maintain the same freshness curve.
               </p>
               <p style={paragraphStyle}>
                 Threshold: median age of running ad assets. Once that crosses 45 days, CTR typically decays 0.3 to 0.6 percentage points over the following 30 days. <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={{ color: '#0A8294', textDecoration: 'underline' }}>Quality Score</a> drifts down with it. Smart Bidding then bids less aggressively on the same auctions, compounding the effect.

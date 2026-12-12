@@ -39,7 +39,7 @@ export default function ArticleContent() {
       },
     },
     datePublished: '2026-05-21T00:00:00.000Z',
-    dateModified: '2026-08-03T00:00:00.000Z',
+    dateModified: '2026-12-12T00:00:00.000Z',
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': 'https://kampaio.com/blog/ppc-audit-checklist',
@@ -203,7 +203,7 @@ export default function ArticleContent() {
     {
       n: 5,
       name: 'Creative',
-      sample: 'Ad Strength, asset rotation, extensions',
+      sample: 'Ad Strength, asset rotation, assets coverage',
       checks: '4 checks',
       color: '#ec4899',
       bg: '#fdf2f8',
@@ -308,7 +308,7 @@ export default function ArticleContent() {
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>
-                    May 21, 2026 &middot; Updated August 3, 2026 &middot; 11 min read
+                    May 21, 2026 &middot; Updated December 12, 2026 &middot; 13 min read
                   </span>
                 </div>
               </div>
@@ -620,7 +620,7 @@ export default function ArticleContent() {
               </h3>
               <ol style={olStyle} start={13}>
                 <li style={liStyle}>
-                  <strong>Bid strategy fits volume.</strong> Smart Bidding stabilizes at roughly 30 conversions per month per campaign. Below 30, switch to Maximize Conversions. Below 15, manual CPC is safer.
+                  <strong>Bid strategy fits volume.</strong> Target CPA and Target ROAS stabilize at roughly 30 conversions per month per campaign. Below 30, switch to Maximize Conversions without a target. Below 15, manual CPC is safer.
                 </li>
                 <li style={liStyle}>
                   <strong>Target ROAS or CPA realistic vs trailing 14-day baseline.</strong> Aspirational targets starve the algorithm. Use baseline times 0.9 as a floor.
@@ -652,7 +652,7 @@ export default function ArticleContent() {
                   <strong>Asset combinations rotating.</strong> Not stuck on one headline/description variant. If the rotation has frozen, ad fatigue is masked.
                 </li>
                 <li style={liStyle}>
-                  <strong>Extensions enabled on every campaign.</strong> Sitelink, callout, structured snippet baseline. Image, lead form, call where eligible. Missing extensions are the lowest-effort, highest-impact quick win we find in 90 percent of first-time audits.
+                  <strong>Assets enabled on every campaign.</strong> Sitelink, callout, structured snippet baseline. Image, lead form, call where eligible. Missing assets are the lowest-effort, highest-impact quick win we find in 90 percent of first-time audits.
                 </li>
                 <li style={liStyle}>
                   <strong>Creative refresh recency under 90 days.</strong> Top campaigns should see new headlines, descriptions, or images at least quarterly.
@@ -710,7 +710,7 @@ export default function ArticleContent() {
               </h3>
               <ol style={olStyle} start={22}>
                 <li style={liStyle}>
-                  <strong>LCP under 2.5 seconds on mobile.</strong> Top 5 landing pages. Anything over 4 seconds drops CVR 30 to 50 percent on{' '}
+                  <strong>LCP under 2.5 seconds on mobile.</strong> Top 5 landing pages. Anything over 4 seconds is rated poor in{' '}
                   <a
                     href="https://web.dev/articles/lcp"
                     style={linkStyle}
@@ -824,7 +824,7 @@ flowchart TD
                   </li>
                   <li>
                     <span style={{ color: '#10b981', fontWeight: 700, marginRight: '8px' }}>&#10003;</span>
-                    <strong>Monthly.</strong> Structure and naming audit, extensions completeness, Quality Score trend per ad group, creative refresh status.
+                    <strong>Monthly.</strong> Structure and naming audit, assets completeness, Quality Score trend per ad group, creative refresh status.
                   </li>
                   <li>
                     <span style={{ color: '#f59e0b', fontWeight: 700, marginRight: '8px' }}>&#9733;</span>
