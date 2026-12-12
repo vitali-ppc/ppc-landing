@@ -311,9 +311,10 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
               </p>
             </aside>
 
-            {/* Previous (older) / Next (newer) news by date (Koka, step 6, 12.12.2026). */}
+            {/* Previous (older) / Next (newer) news by date (Koka, step 6, 12.12.2026). KeepReading pulls itself
+                up with margin-top -40px, so the 56px bottom margin keeps its rule off the titles. */}
             {(older || newer) && (
-              <nav id="news-prev-next" aria-label="More news" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '16px', borderTop: '1px solid #e5e7eb', padding: '24px 0 8px', margin: '8px 0 0' }}>
+              <nav id="news-prev-next" aria-label="More news" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '16px', borderTop: '1px solid #e5e7eb', padding: '24px 0 8px', margin: '8px 0 56px' }}>
                 {older ? (
                   <a href={`/news/${older.slug}`} style={{ flex: '1 1 260px', minWidth: 0, textDecoration: 'none' }}>
                     <span style={{ display: 'block', fontSize: '14px', color: '#64748b', marginBottom: '4px' }}>← Previous</span>
