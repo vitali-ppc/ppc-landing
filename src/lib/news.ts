@@ -32,6 +32,17 @@ export type NewsItem = {
   published?: string;
   /** Short product label for the chip, e.g. "Merchant Center". */
   product: string;
+  /** Badge row above the H1 (Koka, 12.12.2026). official = Google announced it (Help page, release
+   *  notes, blog, official email); testing = Google is testing it, not every account sees it;
+   *  spotted = seen in accounts, Google has not confirmed it. */
+  status: 'official' | 'testing' | 'spotted';
+  /** Exact date (YYYY-MM-DD) the change takes effect, only when the news names one ("early 2027" or
+   *  "first half of 2027" is not exact: leave it out). After `published` it shows as "Deadline",
+   *  on or before it as "Effective". Never guessed. */
+  effective?: string;
+  /** Action needed: true when "What to do in your account" has something to do before the date or
+   *  right away; false when the steps only adjust reports or are optional. */
+  action: boolean;
   /** Opening paragraph. Must carry the link to the Google source. */
   lead: Rich;
   /** "What changed" paragraphs and optional bullet list. */
@@ -109,6 +120,9 @@ export const newsItems: NewsItem[] = [
     date: '2026-12-08',
     published: '2026-12-08T20:16:40+02:00',
     product: 'Merchant Center',
+    status: 'official',
+    effective: '2026-12-07',
+    action: false,
     lead: [
       'Google Merchant Center moved clicks from sale price and price drop badges out of the Promotions report on December 7, 2026, according to ',
       { label: "Google's Merchant Center announcement", href: MC_UPV },
@@ -206,6 +220,8 @@ export const newsItems: NewsItem[] = [
     date: '2026-12-08',
     published: '2026-12-08T22:58:47+02:00',
     product: 'Google Tag Manager',
+    status: 'official',
+    action: false,
     lead: [
       'Google Tag Manager web containers can now read the visitor\'s location without custom code, according to the ',
       { label: 'Google Tag Manager release notes for December 8, 2026', href: GTM_NOTES },
@@ -306,6 +322,9 @@ export const newsItems: NewsItem[] = [
     date: '2026-12-08',
     published: '2026-12-08T22:58:47+02:00',
     product: 'Google Ads',
+    status: 'official',
+    effective: '2026-12-16',
+    action: true,
     lead: [
       'Google will temporarily remove Shopping ads in Italy by the morning of December 16, 2026, according to a notice on the ',
       { label: 'About Shopping ads page in Google Ads Help', href: GA_SHOPPING },
@@ -409,6 +428,8 @@ export const newsItems: NewsItem[] = [
     date: '2026-12-08',
     published: '2026-12-08T23:26:57+02:00',
     product: 'Google Ads',
+    status: 'official',
+    action: true,
     lead: [
       'Google Ads will automatically upgrade every account that still uses text guidelines to AI Brief, targeted for the first half of 2027, according to ',
       { label: "Google's AI Brief help page", href: GA_AI_BRIEF },
@@ -511,6 +532,9 @@ export const newsItems: NewsItem[] = [
     date: '2026-12-09',
     published: '2026-12-09T11:40:17+02:00',
     product: 'Search Console',
+    status: 'official',
+    effective: '2026-12-05',
+    action: false,
     lead: [
       'Search Console may show fewer clicks and impressions under the branded queries filter starting December 5, 2026, according to ',
       { label: "Google's Search Console data anomalies page", href: GSC_ANOMALIES },
@@ -615,6 +639,8 @@ export const newsItems: NewsItem[] = [
     date: '2026-12-10',
     published: '2026-12-10T17:29:12+02:00',
     product: 'Google Ads',
+    status: 'official',
+    action: false,
     lead: [
       'Google Ads now says that changing a budget, Target CPA, Target ROAS or targeting never puts a campaign into "Learning" status, according to ',
       { label: "Google's About Smart Bidding learning page", href: GA_SB_LEARNING },
@@ -724,6 +750,9 @@ export const newsItems: NewsItem[] = [
     date: '2026-12-11',
     published: '2026-12-11T17:04:38+02:00',
     product: 'Merchant Center',
+    status: 'official',
+    effective: '2027-01-31',
+    action: true,
     lead: [
       'Google Merchant Center can now upscale low-resolution product images, not only remove promotional overlays, according to ',
       { label: "Google's About automatic image improvements page", href: MC_AUTO_IMAGES },
@@ -829,6 +858,8 @@ export const newsItems: NewsItem[] = [
     date: '2026-12-12',
     published: '2026-12-12T12:21:12+02:00',
     product: 'Merchant Center',
+    status: 'official',
+    action: true,
     lead: [
       'Google Merchant Center no longer generally permits promotion titles that only state a ceiling, such as "Up to 50% off", according to the updated ',
       { label: "Step 2: Create a promotion help page", href: MC_CREATE_PROMO },
@@ -939,6 +970,8 @@ export const newsItems: NewsItem[] = [
     date: '2026-12-12',
     published: '2026-12-12T12:57:29+02:00',
     product: 'GA4',
+    status: 'official',
+    action: true,
     lead: [
       'Google Analytics will store an empty string instead of "(not set)" for missing dimension values in early 2027, according to a mandatory email Google sent to Analytics users on December 12, 2026. Filters that match the text "(not set)" through the Data or Admin API need to switch to the ',
       { label: 'EmptyFilter type', href: GA_EMPTY_FILTER },
@@ -1037,6 +1070,19 @@ export const newsItems: NewsItem[] = [
 
 /** Exact publish time as ISO string (falls back to the date at 00:00 UTC). */
 export const newsPublished = (n: NewsItem) => n.published ?? `${n.date}T00:00:00Z`;
+
+/** "12:57" from `published` (stored in Kyiv time), or null when there is no exact time. */
+export const newsPublishedTime = (n: NewsItem) => n.published?.match(/T(\d{2}:\d{2})/)?.[1] ?? null;
+
+export const NEWS_STATUS_LABEL: Record<NewsItem['status'], string> = {
+  official: 'Official',
+  testing: 'Testing',
+  spotted: 'Spotted in accounts',
+};
+
+/** "Deadline" when the date is after the publish day, "Effective" when it already applied. */
+export const newsEffectiveLabel = (n: NewsItem) =>
+  n.effective ? `${n.effective > n.date ? 'Deadline' : 'Effective'}: ${formatNewsDate(n.effective)}` : null;
 
 export const newsBySlug = (slug: string) => newsItems.find((n) => n.slug === slug);
 
