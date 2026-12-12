@@ -57,7 +57,16 @@ export type NewsItem = {
    *  really have (Koka's sheet column C or the last line of Koka's LinkedIn post); never invented.
    *  Left out when the news was found by us (owner via Koka, 12.12.2026). */
   credit?: Rich;
+  /** Cover = the image of our LinkedIn post on this news (1080 x 1350, headline + the source
+   *  screenshot), copied from Koka's наши-посты/<date>-<topic>.png into public/news/<slug>/cover.png.
+   *  `of` names what the screenshot shows, for the alt text. Without it the page keeps the generated
+   *  card (owner via Koka, 12.12.2026). */
+  cover?: { src: string; of: string };
 };
+
+export const COVER_W = 1080;
+export const COVER_H = 1350;
+export const newsCoverAlt = (n: NewsItem) => (n.cover ? `${n.title}, screenshot of ${n.cover.of}` : '');
 
 const DASHBOARD = 'https://dashboard.kampaio.com/';
 const MC_UPV = 'https://support.google.com/merchants/answer/19029296?hl=en';
@@ -155,6 +164,7 @@ export const newsItems: NewsItem[] = [
         ],
       },
     ],
+    cover: { src: '/news/merchant-center-unified-pricing-view/cover.png', of: 'Google documentation' },
     screenshot: {
       src: '/news/merchant-center-unified-pricing-view/google-help-unified-pricing-view.png',
       alt: 'Google Merchant Center Help announcement "Introducing the Unified Pricing View in Merchant Center", dated December 7, 2026, listing the new scorecard metrics: Clicks, Sale prices, Promotions, Price changes and Automated discounts',
@@ -252,6 +262,7 @@ export const newsItems: NewsItem[] = [
         ],
       },
     ],
+    cover: { src: '/news/gtm-geographic-variables/cover.png', of: 'Google documentation' },
     screenshot: {
       src: '/news/gtm-geographic-variables/google-help-gtm-release-notes.png',
       alt: 'Google Tag Manager release notes, December 8, 2026: Geographic variables for web containers, describing Visitor Country, Visitor Region and Geographic Match',
@@ -354,6 +365,7 @@ export const newsItems: NewsItem[] = [
         ],
       },
     ],
+    cover: { src: '/news/italy-shopping-ads-pause-performance-max/cover.png', of: 'Search Engine Land' },
     screenshot: {
       src: '/news/italy-shopping-ads-pause-performance-max/google-help-shopping-ads-italy.png',
       alt: 'Google Ads Help page "About Shopping ads" with a notice that Merchant Shopping ads, CSS Shopping ads and local inventory ads in Italy are temporarily removed by the morning of 16 December 2026',
@@ -454,6 +466,7 @@ export const newsItems: NewsItem[] = [
         ],
       },
     ],
+    cover: { src: '/news/google-ads-text-guidelines-ai-brief/cover.png', of: 'Google documentation' },
     screenshot: {
       src: '/news/google-ads-text-guidelines-ai-brief/google-help-ai-brief-upgrade.png',
       alt: 'Google Ads Help page "About AI Brief in Google Ads (beta)", section "Upgrading from text guidelines to AI Brief", listing Stage 1 voluntary closed beta, Stage 2 automated open beta in the first half of 2027, and the behaviors after upgrade',
@@ -557,6 +570,7 @@ export const newsItems: NewsItem[] = [
         ],
       },
     ],
+    cover: { src: '/news/search-console-branded-queries-reclassified/cover.png', of: 'Google documentation' },
     screenshot: {
       src: '/news/search-console-branded-queries-reclassified/google-help-branded-queries.png',
       alt: 'Google Search Console Help page "Data anomalies in Search Console", Performance reports section, entry dated December 5, 2026 about precision improvements in branded query classification',
@@ -665,6 +679,7 @@ export const newsItems: NewsItem[] = [
         ],
       },
     ],
+    cover: { src: '/news/smart-bidding-learning-status-budget-changes/cover.png', of: 'Google documentation' },
     screenshot: {
       src: '/news/smart-bidding-learning-status-budget-changes/google-help-smart-bidding-learning.png',
       alt: 'Google Ads Help page "About Smart Bidding learning": updates to budgets, ROI targets or targeting settings take effect in the next auction but never trigger "Learning" status, which lasts up to 7 days after structural changes',
@@ -768,6 +783,7 @@ export const newsItems: NewsItem[] = [
         ],
       },
     ],
+    cover: { src: '/news/merchant-center-automatic-image-upscaling/cover.png', of: 'Google documentation' },
     screenshot: {
       src: '/news/merchant-center-automatic-image-upscaling/google-help-automatic-image-improvements.png',
       alt: 'Google Merchant Center Help page "About automatic image improvements": the setting is off by default, all product images must be at least 500 x 500 pixels from January 31, 2027, and the feature removes promotional overlays and upscales low-resolution images',
@@ -875,6 +891,7 @@ export const newsItems: NewsItem[] = [
         ],
       },
     ],
+    cover: { src: '/news/merchant-center-promotion-title-rules/cover.png', of: 'Google documentation' },
     screenshot: {
       src: '/news/merchant-center-promotion-title-rules/google-help-promotion-rules.png',
       alt: 'Google Merchant Center Help page "Step 2: Create a promotion", section "Use the promotion builder tool": free shipping must have a code, titles that only state a ceiling such as "Up to 50% off" are not generally permitted, and percentage cashback requires a minimum purchase',
@@ -981,6 +998,7 @@ export const newsItems: NewsItem[] = [
         ],
       },
     ],
+    cover: { src: '/news/ga4-not-set-empty-string/cover.png', of: 'Google documentation' },
     screenshot: {
       src: '/news/ga4-not-set-empty-string/google-data-api-emptyfilter.png',
       alt: 'Google Analytics Data API reference, EmptyFilter: a filter for empty values that matches dimension values that are "" or (not set), and can be combined with notExpression to exclude them',

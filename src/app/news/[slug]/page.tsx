@@ -6,7 +6,7 @@ import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading, { type KeepReadingCard } from '../../../components/blog/KeepReading';
 import { postBySlug, relatedPosts, CATEGORY_LABEL } from '../../../lib/posts';
 import NewsRich from '../../../components/news/NewsRich';
-import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount, newsPublished } from '../../../lib/news';
+import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount, newsPublished, newsCoverAlt, COVER_W, COVER_H } from '../../../lib/news';
 
 const BASE = 'https://www.kampaio.com';
 
@@ -46,7 +46,7 @@ const li: React.CSSProperties = { marginBottom: '12px' };
 function keepReadingCards(slug: string, guideSlugs: string[]): KeepReadingCard[] {
   const cards: KeepReadingCard[] = newsSorted()
     .filter((x) => x.slug !== slug)
-    .map((x) => ({ href: `/news/${x.slug}`, img: `/news/${x.slug}/opengraph-image?v=t2`, label: `News · ${x.product}`, title: x.title }));
+    .map((x) => ({ href: `/news/${x.slug}`, img: x.cover?.src ?? `/news/${x.slug}/opengraph-image?v=t2`, portrait: !!x.cover, label: `News · ${x.product}`, title: x.title }));
   const blog = [
     ...guideSlugs.map((g) => postBySlug(g)).filter((x): x is NonNullable<typeof x> => !!x),
     ...relatedPosts('', 'google-ads', 3),
@@ -122,7 +122,21 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
       <div style={{ minHeight: '100vh', background: 'white' }}>
         <Header />
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '20px 24px 0' }}>
-          <ArticleHero slug={n.slug} src={`/news/${n.slug}/opengraph-image?v=t2`} />
+          {n.cover ? (
+            // Cover = our LinkedIn post image (owner via Koka, 12.12.2026). Portrait 4:5, so it is
+            // capped at 520px wide to leave room for the headline; a click opens it full size.
+            <a href={n.cover.src} target="_blank" rel="noopener" style={{ display: 'block', maxWidth: '520px', margin: '0 auto' }}>
+              <img
+                src={n.cover.src}
+                alt={newsCoverAlt(n)}
+                width={COVER_W}
+                height={COVER_H}
+                style={{ display: 'block', width: '100%', height: 'auto', border: '1px solid #e5e7eb', borderRadius: '16px' }}
+              />
+            </a>
+          ) : (
+            <ArticleHero slug={n.slug} src={`/news/${n.slug}/opengraph-image?v=t2`} />
+          )}
         </div>
 
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 20px' }}>

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
-import { newsSorted, formatNewsDate } from '../../lib/news';
+import { newsSorted, formatNewsDate, newsCoverAlt, COVER_W, COVER_H } from '../../lib/news';
 
 const TITLE = 'Google Ads News: What Changed and What to Do';
 const DESCRIPTION =
@@ -61,7 +61,20 @@ export default function NewsHubPage() {
 
           <section style={{ maxWidth: '1000px', margin: '0 auto', padding: '24px 24px 80px' }}>
             {items.map((n) => (
-              <article key={n.slug} style={{ borderTop: '1px solid #e5e7eb', padding: '28px 0' }}>
+              <article key={n.slug} style={{ borderTop: '1px solid #e5e7eb', padding: '28px 0', display: 'flex', gap: '20px', alignItems: 'flex-start' }}>
+                {n.cover && (
+                  <a href={`/news/${n.slug}`} style={{ flex: '0 0 auto' }} tabIndex={-1} aria-hidden="true">
+                    <img
+                      src={n.cover.src}
+                      alt={newsCoverAlt(n)}
+                      width={COVER_W}
+                      height={COVER_H}
+                      loading="lazy"
+                      style={{ display: 'block', width: 'clamp(76px, 14vw, 120px)', height: 'auto', border: '1px solid #e5e7eb', borderRadius: '10px' }}
+                    />
+                  </a>
+                )}
+                <div style={{ minWidth: 0 }}>
                 <div style={{ display: 'flex', gap: '12px', alignItems: 'center', fontSize: '14px', color: '#64748b', marginBottom: '8px' }}>
                   <time dateTime={n.date}>{formatNewsDate(n.date)}</time>
                   <span aria-hidden="true">·</span>
@@ -73,6 +86,7 @@ export default function NewsHubPage() {
                   </a>
                 </h2>
                 <p style={{ fontSize: '17px', color: '#475569', lineHeight: 1.7, margin: 0 }}>{n.dek}</p>
+                </div>
               </article>
             ))}
           </section>

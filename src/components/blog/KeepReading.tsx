@@ -6,7 +6,8 @@ import { relatedPosts, CATEGORY_LABEL } from '../../lib/posts';
 
 // Optional `cards` and `back` let /news pages reuse the block (other news first, then blog
 // guides) with their own "All news" link (2026-12-08). Blog articles pass neither.
-export type KeepReadingCard = { href: string; img: string; label: string; title: string };
+// portrait: a 4:5 image (news covers); shown cropped from the top, where its headline is.
+export type KeepReadingCard = { href: string; img: string; label: string; title: string; portrait?: boolean };
 
 export default function KeepReading({
   slug,
@@ -74,7 +75,7 @@ export default function KeepReading({
               height={630}
               alt=""
               loading="lazy"
-              style={{ display: 'block', width: '100%', height: 'auto', aspectRatio: '1200 / 630' }}
+              style={{ display: 'block', width: '100%', height: 'auto', aspectRatio: '1200 / 630', ...(p.portrait ? { objectFit: 'cover', objectPosition: 'top' } : {}) }}
             />
             <div style={{ padding: '16px' }}>
               <div
