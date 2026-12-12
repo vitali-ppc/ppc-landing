@@ -26,6 +26,10 @@ export type NewsItem = {
   dek: string;
   /** ISO date (YYYY-MM-DD) the news page is published. */
   date: string;
+  /** Exact time the page went live, ISO with offset (e.g. 2026-12-12T12:57:29+02:00). Used for
+   *  datePublished, article:published_time, the sitemap lastmod and the RSS pubDate, so Google
+   *  sees how fresh the news is (owner, 12.12.2026). Falls back to `date` at midnight UTC. */
+  published?: string;
   /** Short product label for the chip, e.g. "Merchant Center". */
   product: string;
   /** Opening paragraph. Must carry the link to the Google source. */
@@ -87,6 +91,7 @@ export const newsItems: NewsItem[] = [
     seoTitle: 'Merchant Center Unified Pricing View: What Changed',
     dek: 'Google moved sale price and price drop clicks out of the Promotions report into a new Pricing scorecard. Mark December 7 before you compare months.',
     date: '2026-12-08',
+    published: '2026-12-08T20:16:40+02:00',
     product: 'Merchant Center',
     lead: [
       'Google Merchant Center moved clicks from sale price and price drop badges out of the Promotions report on December 7, 2026, according to ',
@@ -177,6 +182,7 @@ export const newsItems: NewsItem[] = [
     seoTitle: 'GTM Visitor Country, Region and Geographic Match',
     dek: 'Web containers get built-in Visitor Country and Visitor Region variables and a new Geographic Match variable. Test them against your current geo setup before you switch.',
     date: '2026-12-08',
+    published: '2026-12-08T22:58:47+02:00',
     product: 'Google Tag Manager',
     lead: [
       'Google Tag Manager web containers can now read the visitor\'s location without custom code, according to the ',
@@ -270,6 +276,7 @@ export const newsItems: NewsItem[] = [
     seoTitle: 'Italy Shopping Ads Pause: What Happens to PMax',
     dek: 'Google has no restart date for Shopping ads in Italy. Feed-only Performance Max campaigns lose the most reach, so add assets and a Search backup before the pause.',
     date: '2026-12-08',
+    published: '2026-12-08T22:58:47+02:00',
     product: 'Google Ads',
     lead: [
       'Google will temporarily remove Shopping ads in Italy by the morning of December 16, 2026, according to a notice on the ',
@@ -365,6 +372,7 @@ export const newsItems: NewsItem[] = [
     seoTitle: 'Google Ads Text Guidelines Move to AI Brief',
     dek: 'Accounts with text guidelines will be upgraded to AI Brief automatically in the first half of 2027, with no way back. Save your rules and check how you manage them first.',
     date: '2026-12-08',
+    published: '2026-12-08T23:26:57+02:00',
     product: 'Google Ads',
     lead: [
       'Google Ads will automatically upgrade every account that still uses text guidelines to AI Brief, targeted for the first half of 2027, according to ',
@@ -459,6 +467,7 @@ export const newsItems: NewsItem[] = [
     seoTitle: 'Search Console Branded Queries Drop After Dec 5',
     dek: 'Google tightened how Search Console classifies branded queries. Brand clicks and impressions can fall in your reports from December 5 while real Search traffic stays the same.',
     date: '2026-12-09',
+    published: '2026-12-09T11:40:17+02:00',
     product: 'Search Console',
     lead: [
       'Search Console may show fewer clicks and impressions under the branded queries filter starting December 5, 2026, according to ',
@@ -555,6 +564,7 @@ export const newsItems: NewsItem[] = [
     seoTitle: 'Budget and tROAS Edits No Longer Trigger Learning',
     dek: 'Google rewrote its Smart Bidding and Performance Max help pages. Budget, Target CPA, Target ROAS and targeting edits apply in the next auction, with no "Learning" status and no lost history.',
     date: '2026-12-10',
+    published: '2026-12-10T17:29:12+02:00',
     product: 'Google Ads',
     lead: [
       'Google Ads now says that changing a budget, Target CPA, Target ROAS or targeting never puts a campaign into "Learning" status, according to ',
@@ -656,6 +666,7 @@ export const newsItems: NewsItem[] = [
     seoTitle: 'Merchant Center Image Upscaling: What to Do',
     dek: 'Automatic image improvements in Merchant Center now also upscale low-resolution product photos. The setting is off by default, and the 500 x 500 pixel minimum starts January 31, 2027.',
     date: '2026-12-11',
+    published: '2026-12-11T17:04:38+02:00',
     product: 'Merchant Center',
     lead: [
       'Google Merchant Center can now upscale low-resolution product images, not only remove promotional overlays, according to ',
@@ -753,6 +764,7 @@ export const newsItems: NewsItem[] = [
     seoTitle: 'Merchant Center "Up to" Promotion Titles: New Rules',
     dek: 'Google\'s promotions help page now asks for the minimum discount in the title, a code for free shipping and a minimum purchase for percentage cashback. Check holiday promotions now.',
     date: '2026-12-12',
+    published: '2026-12-12T12:21:12+02:00',
     product: 'Merchant Center',
     lead: [
       'Google Merchant Center no longer generally permits promotion titles that only state a ceiling, such as "Up to 50% off", according to the updated ',
@@ -855,6 +867,7 @@ export const newsItems: NewsItem[] = [
     seoTitle: 'GA4 "(not set)" Becomes Empty: Fix API Filters',
     dek: 'Google emailed Analytics users: from early 2027, missing dimension values are stored as an empty string. Data API and Admin API filters on "(not set)" need EmptyFilter.',
     date: '2026-12-12',
+    published: '2026-12-12T12:57:29+02:00',
     product: 'GA4',
     lead: [
       'Google Analytics will store an empty string instead of "(not set)" for missing dimension values in early 2027, according to a mandatory email Google sent to Analytics users on December 12, 2026. Filters that match the text "(not set)" through the Data or Admin API need to switch to the ',
@@ -945,6 +958,9 @@ export const newsItems: NewsItem[] = [
     ],
   },
 ];
+
+/** Exact publish time as ISO string (falls back to the date at 00:00 UTC). */
+export const newsPublished = (n: NewsItem) => n.published ?? `${n.date}T00:00:00Z`;
 
 export const newsBySlug = (slug: string) => newsItems.find((n) => n.slug === slug);
 

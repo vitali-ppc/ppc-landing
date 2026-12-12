@@ -10,7 +10,10 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: 'https://www.kampaio.com/news' },
+  alternates: {
+    canonical: 'https://www.kampaio.com/news',
+    types: { 'application/rss+xml': [{ url: 'https://www.kampaio.com/news/feed.xml', title: 'Kampaio News' }] },
+  },
   openGraph: {
     title: 'Kampaio News',
     description: DESCRIPTION,

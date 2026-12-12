@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 import fs from 'fs';
 import path from 'path';
-import { newsItems } from '../lib/news';
+import { newsItems, newsPublished } from '../lib/news';
 
 /**
  * Dynamic sitemap for kampaio.com
@@ -108,10 +108,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  // News pages declare their own date in src/lib/news.ts; that date is the lastmod.
+  // News pages declare their exact publish time in src/lib/news.ts; that time is the lastmod.
   const newsEntries = newsItems.map((n) => ({
     url: `${BASE_URL}/news/${n.slug}`,
-    lastModified: new Date(`${n.date}T00:00:00Z`),
+    lastModified: new Date(newsPublished(n)),
     changeFrequency: 'monthly' as const,
     priority: 0.6,
   }));

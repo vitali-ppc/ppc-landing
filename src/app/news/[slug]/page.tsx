@@ -6,7 +6,7 @@ import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading, { type KeepReadingCard } from '../../../components/blog/KeepReading';
 import { postBySlug, relatedPosts, CATEGORY_LABEL } from '../../../lib/posts';
 import NewsRich from '../../../components/news/NewsRich';
-import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount } from '../../../lib/news';
+import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount, newsPublished } from '../../../lib/news';
 
 const BASE = 'https://www.kampaio.com';
 
@@ -24,8 +24,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: n.seoTitle,
     description: n.dek,
-    alternates: { canonical: url },
-    openGraph: { title: n.title, description: n.dek, url, type: 'article', publishedTime: n.date },
+    alternates: {
+      canonical: url,
+      types: { 'application/rss+xml': [{ url: `${BASE}/news/feed.xml`, title: 'Kampaio News' }] },
+    },
+    openGraph: { title: n.title, description: n.dek, url, type: 'article', publishedTime: newsPublished(n) },
     twitter: { card: 'summary_large_image', title: n.title, description: n.dek },
   };
 }
@@ -76,8 +79,8 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
     headline: n.title,
     description: n.dek,
     image: `${url}/opengraph-image`,
-    datePublished: n.date,
-    dateModified: n.date,
+    datePublished: newsPublished(n),
+    dateModified: newsPublished(n),
     author: {
       '@type': 'Person',
       '@id': `${BASE}/#person-vitalii-chornyi`,
@@ -128,7 +131,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitalii Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>
-                    <time dateTime={n.date}>{formatNewsDate(n.date)}</time> · {minutes} min read
+                    <time dateTime={newsPublished(n)}>{formatNewsDate(n.date)}</time> · {minutes} min read
                     {n.spottedBy && (
                       <>
                         {' '}· Spotted by{' '}
