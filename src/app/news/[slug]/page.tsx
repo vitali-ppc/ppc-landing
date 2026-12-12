@@ -282,6 +282,39 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
               <p style={p}><NewsRich parts={n.cta} /></p>
             </section>
 
+            {/* Optional end blocks (Koka, 13.12.2026): asides, so they stay out of the numbered sections,
+                the "On this page" rail and the word count. */}
+            {n.watchNext?.length ? (
+              <aside id="watch-next" style={{ margin: '8px 0 32px' }}>
+                <p style={{ fontSize: '20px', fontWeight: 700, color: '#1e293b', margin: '0 0 12px' }}>What to watch next</p>
+                <ul style={{ ...ul, marginBottom: 0 }}>
+                  {n.watchNext.map((r, i) => (
+                    <li key={i} style={li}><NewsRich parts={r} /></li>
+                  ))}
+                </ul>
+              </aside>
+            ) : null}
+            {n.api?.length ? (
+              <aside id="api-notes" style={{ background: '#F8FAFC', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '20px 24px', margin: '8px 0 32px' }}>
+                <p style={{ fontSize: '20px', fontWeight: 700, color: '#1e293b', margin: '0 0 12px' }}>For API and script users</p>
+                <ul style={{ ...ul, fontSize: '17px', marginBottom: 0 }}>
+                  {n.api.map((r, i) => (
+                    <li key={i} style={li}>
+                      {r.map((x, j) =>
+                        typeof x === 'string' ? (
+                          <span key={j}>{x}</span>
+                        ) : 'code' in x ? (
+                          <code key={j} style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: '0.92em', background: '#EEF2F6', borderRadius: '4px', padding: '1px 5px' }}>{x.code}</code>
+                        ) : (
+                          <a key={j} href={x.href} style={linkStyle} target="_blank" rel="noopener noreferrer">{x.label}</a>
+                        ),
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </aside>
+            ) : null}
+
             {n.faq?.length ? (
               <section id="faq">
                 <h2 style={h2}>FAQ</h2>

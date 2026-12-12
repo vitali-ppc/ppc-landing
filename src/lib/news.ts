@@ -15,6 +15,8 @@ export type NewsLink = { label: string; href: string };
 
 // A paragraph is a run of plain strings and links, so text and citations stay together.
 export type Rich = (string | NewsLink)[];
+/** Like Rich, plus inline code for API field and value names (shown in monospace). */
+export type CodeRich = (string | NewsLink | { code: string })[];
 
 export type NewsItem = {
   slug: string;
@@ -73,6 +75,14 @@ export type NewsItem = {
    *  "As of <date>, Google's <page> (link) does not yet mention this change." Only after really opening
    *  the page. When the page catches up, remove it and set `updated` (Koka, 13.12.2026; model: SEJ). */
   helpGap?: Rich;
+  /** "What to watch next" before the FAQ: 1-3 points, ONLY what Google itself promised or scheduled
+   *  (a launch date, "rolling out gradually", beta -> general launch), each with a link to that source.
+   *  No predictions of our own; nothing to say from the facts = no block (Koka, 13.12.2026; model: SEJ). */
+  watchNext?: Rich[];
+  /** "For API and script users" before the FAQ: only when the change touches an API or scripts. Field
+   *  and value names exactly as in Google's documentation (checked there), and Google's own way to find
+   *  affected items if it gives one, with a link to the docs. Otherwise no block (Koka, 13.12.2026). */
+  api?: CodeRich[];
   /** "Who it affects" bullets. */
   who: Rich[];
   /** Step-by-step: what to do in the account. */
@@ -397,6 +407,9 @@ export const newsItems: NewsItem[] = [
       ],
     },
     helpGap: ["As of December 13, 2026, Google's ", { label: 'About Shopping ads page', href: GA_SHOPPING }, ' does not yet mention the Performance Max split.'],
+    watchNext: [
+      ['Google expects to launch a new iteration of Shopping ads in the EEA, including Italy, in January 2027, Google Ads Liaison Ginny Marvin said (', { label: 'Search Engine Land, December 8, 2026', href: SEL_ITALY_PMAX }, '). Google has announced no restart date for the current Shopping ads in Italy.'],
+    ],
     who: [
       ['Stores that sell to Italy with Standard Shopping or Performance Max on a Merchant Center feed.'],
       ['Feed-only Performance Max campaigns targeting Italy: they are the most exposed.'],
@@ -512,6 +525,14 @@ export const newsItems: NewsItem[] = [
         ['After an early upgrade, Google Ads Editor and the API reject changes to AI Brief or old text guidelines. Editor and API support is planned for the first half of 2027.'],
       ],
     },
+    watchNext: [
+      ['Stage 2, the automatic upgrade of all remaining accounts with active text guidelines, is targeted for the first half of 2027 (', { label: "Google's AI Brief help page", href: GA_AI_BRIEF }, ').'],
+      ['Google Ads Editor and Google Ads API support for AI Brief is planned for the first half of 2027, according to the same page.'],
+    ],
+    api: [
+      ['Google Ads Editor and the Google Ads API do not yet support AI Brief. After an upgrade, a change to AI Brief or legacy text guidelines sent through the API or Editor is rejected with an error, so manage them in the Google Ads UI (', { label: "Google's AI Brief help page", href: GA_AI_BRIEF }, ').'],
+      ['Google gives no field names for AI Brief in the API yet. Support is planned for the first half of 2027.'],
+    ],
     who: [
       ['Advertisers running AI Max for Search or Performance Max with text guidelines switched on.'],
       ['Agencies and teams that bulk-edit campaigns in Google Ads Editor, or push changes through the Ads API and scripts.'],
@@ -854,6 +875,10 @@ export const newsItems: NewsItem[] = [
         ['Recommended for the best performance across listing formats: 1500 x 1500 pixels or larger.'],
       ],
     },
+    watchNext: [
+      ['Automatic upscaling is rolling out gradually. Google says image size issues decrease over time once automatic image improvements are on (', { label: 'About automatic image improvements', href: MC_AUTO_IMAGES }, ').'],
+      ['Enforcement of the 500 x 500 pixel minimum begins January 31, 2027, across all product categories (', { label: 'How to fix: Image too small', href: MC_IMAGE_TOO_SMALL }, ').'],
+    ],
     who: [
       ['Stores whose feeds use supplier or manufacturer photos, which often come in below 500 x 500 pixels.'],
       ['Merchants importing product data from marketplaces or old catalogues with small thumbnails.'],
@@ -967,6 +992,10 @@ export const newsItems: NewsItem[] = [
         ['Discount range promotions cannot be mapped to specific products.'],
       ],
     },
+    api: [
+      ['The newer conditions (subscribe and save, first order, sign up for email, text, custom) and incentives (discount range, cashback) are not yet supported in Merchant API (', { label: 'Step 2: Create a promotion, Use the Merchant API for promotions', href: 'https://support.google.com/merchants/answer/13422393?hl=en#use_content_API' }, ').'],
+      ['In Merchant API (beta), Google says you can add ', { code: 'audience' }, ' as ', { code: 'new_users' }, ' via ', { code: 'customAttributes' }, ' to create a 1st Order Promotion.'],
+    ],
     who: [
       ['Stores running holiday or January sale promotions in Merchant Center, especially with titles copied from site banners.'],
       ['Merchants that offer free shipping without a promo code as a standalone promotion.'],
@@ -1090,6 +1119,10 @@ export const newsItems: NewsItem[] = [
       ],
     },
     helpGap: ["As of December 13, 2026, Google's ", { label: 'What the value (not set) means in your reports', href: GA_NOT_SET }, ' page does not yet mention this change.'],
+    api: [
+      ['In the Data API, a ', { code: 'Filter' }, ' that matches the text "(not set)" with ', { code: 'stringFilter' }, ' should use ', { code: 'emptyFilter' }, ' on the same ', { code: 'fieldName' }, ' instead (', { label: 'FilterExpression reference', href: GA_EMPTY_FILTER }, ').'],
+      [{ code: 'EmptyFilter' }, ' has no fields and matches dimension values that are "" or "(not set)". Combine it with ', { code: 'notExpression' }, ' to exclude both from a report in one step.'],
+    ],
     who: [
       ['Teams that pull GA4 data into dashboards or spreadsheets through the Google Analytics Data API.'],
       ['Agencies with client reporting scripts that filter out or relabel "(not set)" rows.'],
