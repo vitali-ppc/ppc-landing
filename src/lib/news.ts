@@ -72,6 +72,11 @@ const MC_AUTO_IMAGES = 'https://support.google.com/merchants/answer/12724659?hl=
 const MC_IMAGE_TOO_SMALL = 'https://support.google.com/merchants/answer/12159030?hl=en';
 const MC_ITEMS = 'https://merchants.google.com/mc/items';
 const PPCT_MC_UPSCALING = 'https://ppctimes.com/news/merchant-center-automatic-image-upscaling';
+const MC_CREATE_PROMO = 'https://support.google.com/merchants/answer/13422393?hl=en';
+const MC_COMBINED_PROMO = 'https://support.google.com/merchants/answer/2877565?hl=en#combinedpromotion';
+const MC_EDIT_PROMO = 'https://support.google.com/merchants/answer/13506134?hl=en';
+const MC_PROMO_LIST = 'https://merchants.google.com/mc/promotions/list';
+const PPCT_MC_PROMO = 'https://ppctimes.com/news/merchant-center-promotions-up-to-titles-first-order-rules';
 
 export const newsItems: NewsItem[] = [
   {
@@ -738,6 +743,106 @@ export const newsItems: NewsItem[] = [
       { label: 'Google Merchant Center Help: About automatic image improvements', href: MC_AUTO_IMAGES },
       { label: 'Google Merchant Center Help: How to fix: Image too small', href: MC_IMAGE_TOO_SMALL },
       { label: 'The PPC Times: Merchant Center automatic image upscaling, December 10, 2026', href: PPCT_MC_UPSCALING },
+    ],
+  },
+  {
+    slug: 'merchant-center-promotion-title-rules',
+    title: 'Merchant Center promotion titles must now state the minimum discount',
+    seoTitle: 'Merchant Center "Up to" Promotion Titles: New Rules',
+    dek: 'Google\'s promotions help page now asks for the minimum discount in the title, a code for free shipping and a minimum purchase for percentage cashback. Check holiday promotions now.',
+    date: '2026-12-12',
+    product: 'Merchant Center',
+    lead: [
+      'Google Merchant Center no longer generally permits promotion titles that only state a ceiling, such as "Up to 50% off", according to the updated ',
+      { label: "Step 2: Create a promotion help page", href: MC_CREATE_PROMO },
+      ', checked on December 12, 2026. Titles now need the minimum discount. The same page adds rules for free shipping, cashback and first order promotions.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'The title rule sits under Discount range, the incentive for offers like "$15-$20 off" or "starting at $15". Google asks you to state the minimum discount floor in the title. A ceiling alone is allowed only when the promotion is submitted as an eligible sitewide event promotion.',
+        ],
+        [
+          'Google\'s help page gives no date for the edit. The PPC Times noticed the new wording on December 10, 2026, in the middle of holiday sales, when "Up to" copy from site banners and emails is most common.',
+        ],
+        [
+          'The Merchant API does not support the newer conditions and incentives yet, including first order, discount range and cashback, so stores that send promotions through an API should check how these offers are submitted. Three more notes now appear on the same page, next to the title rule:',
+        ],
+      ],
+      bullets: [
+        ['Free shipping must have a code, unless it is combined with another permissible promotion, for example "Free shipping + 10% off".'],
+        ['Percentage cashback requires a minimum purchase condition, for both ads and free listings.'],
+        ['First order promotions can show only on Shopping ads. Free listings are not supported.'],
+        ['Discount range promotions cannot be mapped to specific products.'],
+      ],
+    },
+    who: [
+      ['Stores running holiday or January sale promotions in Merchant Center, especially with titles copied from site banners.'],
+      ['Merchants that offer free shipping without a promo code as a standalone promotion.'],
+      ['Stores using percentage cashback or first order offers, including US merchants that pair a 1st Order Promotion with New Customer Acquisition goals in their campaigns.'],
+      ['Agencies that upload promotions in bulk through a promotions data source or an API.'],
+    ],
+    steps: [
+      {
+        title: 'List active and scheduled promotions',
+        body: [
+          'In Merchant Center open Marketing > ',
+          { label: 'Promotions', href: MC_PROMO_LIST },
+          '. Go through active and scheduled offers and note every title that starts with "Up to" or names only the top discount.',
+        ],
+      },
+      {
+        title: 'Rewrite ceiling-only titles',
+        body: [
+          'Put the minimum discount in the title, for example "20% to 50% off" or "starting at $15 off". Keep "Up to" only for an eligible sitewide event promotion. Google explains how to change a live offer in ',
+          { label: 'Edit a promotion or change promotion status', href: MC_EDIT_PROMO },
+          '.',
+        ],
+      },
+      {
+        title: 'Add a code to free shipping',
+        body: [
+          'A standalone free shipping promotion now needs a promo code. Add one, or combine free shipping with another permissible offer, as described in Google\'s ',
+          { label: 'combined promotions policies', href: MC_COMBINED_PROMO },
+          '.',
+        ],
+      },
+      {
+        title: 'Check cashback and first order offers',
+        body: [
+          'Give every percentage cashback promotion a minimum purchase amount. A first order promotion appears on Shopping ads only, so do not count on it for free listing traffic.',
+        ],
+      },
+    ],
+    screenshot: {
+      src: '/news/merchant-center-promotion-title-rules/google-help-promotion-rules.png',
+      alt: 'Google Merchant Center Help page "Step 2: Create a promotion", section "Use the promotion builder tool": free shipping must have a code, titles that only state a ceiling such as "Up to 50% off" are not generally permitted, and percentage cashback requires a minimum purchase',
+      caption: 'Screenshot: Google Merchant Center Help, Step 2: Create a promotion, December 12, 2026, cropped to the promotion builder incentives.',
+      width: 1050,
+      height: 630,
+    },
+    take: [
+      [
+        'A promotion that breaks these rules does not appear on Google. The product still shows, but without the promotion annotation, and Google\'s own page says products with promotion annotations often get more clicks and conversions. In December that annotation is part of why a shopper picks your listing over a store with the same product and price.',
+      ],
+      [
+        'Holiday promotions are usually written once for the site and copied everywhere, so one banner phrase can break every offer in the account. Promotions sit on top of product data, so start from a clean feed: see our ',
+        { label: 'Google Shopping feed optimization guide', href: '/blog/google-shopping-feed-optimization' },
+        ' and the wider ',
+        { label: 'Google Shopping optimization checklist', href: '/blog/google-shopping-optimization' },
+        '.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard audits Shopping and Performance Max products and flags campaigns with ROAS below target across all your accounts, so a holiday promotion that stopped showing is checked against real numbers. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    spottedBy: { label: 'Thomas Eccel, The PPC Times', href: PPCT_MC_PROMO },
+    sources: [
+      { label: 'Google Merchant Center Help: Step 2: Create a promotion', href: MC_CREATE_PROMO },
+      { label: 'Google Merchant Center Help: Combined promotions policies', href: MC_COMBINED_PROMO },
+      { label: 'The PPC Times: Merchant Center promotions, "Up to" titles and first order rules, December 10, 2026', href: PPCT_MC_PROMO },
     ],
   },
 ];
