@@ -258,7 +258,7 @@ export default function BlogPage() {
                 }}
               >
                 <img
-                  src={`/blog/${post.slug}/opengraph-image?v=t2`}
+                  src={`/blog/${post.slug}/opengraph-image?v=t3`}
                   width={1200}
                   height={630}
                   alt=""

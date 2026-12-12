@@ -11,7 +11,7 @@ export default function ArticleHero({ slug, src }: { slug: string; src?: string 
     // "On this page" ToC — matching the two-column article layout on sister sites.
     <div className="article-hero" style={{ maxWidth: '800px', margin: '0 auto' }}>
       <img
-        src={src ?? `/blog/${slug}/opengraph-image?v=t2`}
+        src={src ?? `/blog/${slug}/opengraph-image?v=t3`}
         width={1200}
         height={630}
         alt=""

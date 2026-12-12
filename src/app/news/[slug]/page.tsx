@@ -48,7 +48,7 @@ const li: React.CSSProperties = { marginBottom: '12px' };
 function keepReadingCards(slug: string, guideSlugs: string[]): KeepReadingCard[] {
   const cards: KeepReadingCard[] = newsSorted()
     .filter((x) => x.slug !== slug)
-    .map((x) => ({ href: `/news/${x.slug}`, img: x.cover?.src ?? `/news/${x.slug}/opengraph-image?v=t2`, portrait: !!x.cover, label: `News · ${x.product}`, title: x.title }));
+    .map((x) => ({ href: `/news/${x.slug}`, img: x.cover?.src ?? `/news/${x.slug}/opengraph-image?v=t3`, portrait: !!x.cover, label: `News · ${x.product}`, title: x.title }));
   const blog = [
     ...guideSlugs.map((g) => postBySlug(g)).filter((x): x is NonNullable<typeof x> => !!x),
     ...relatedPosts('', 'google-ads', 3),
@@ -56,7 +56,7 @@ function keepReadingCards(slug: string, guideSlugs: string[]): KeepReadingCard[]
   for (const b of blog) {
     if (cards.length >= 3) break;
     if (cards.some((c) => c.href === `/blog/${b.slug}`)) continue;
-    cards.push({ href: `/blog/${b.slug}`, img: `/blog/${b.slug}/opengraph-image?v=t2`, label: CATEGORY_LABEL[b.category] ?? b.category, title: b.title });
+    cards.push({ href: `/blog/${b.slug}`, img: `/blog/${b.slug}/opengraph-image?v=t3`, label: CATEGORY_LABEL[b.category] ?? b.category, title: b.title });
   }
   return cards.slice(0, 3);
 }
@@ -134,7 +134,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
             // header and hosts the breadcrumbs, so the H1 stays on the first screen (Koka, 12.12.2026).
             <div className="article-hero" style={{ maxWidth: '800px', margin: '0 auto' }} />
           ) : (
-            <ArticleHero slug={n.slug} src={`/news/${n.slug}/opengraph-image?v=t2`} />
+            <ArticleHero slug={n.slug} src={`/news/${n.slug}/opengraph-image?v=t3`} />
           )}
         </div>
 

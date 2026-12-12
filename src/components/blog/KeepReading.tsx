@@ -24,7 +24,7 @@ export default function KeepReading({
     cards ??
     relatedPosts(slug, category, 3).map((p) => ({
       href: `/blog/${p.slug}`,
-      img: `/blog/${p.slug}/opengraph-image?v=t2`,
+      img: `/blog/${p.slug}/opengraph-image?v=t3`,
       label: CATEGORY_LABEL[p.category] ?? p.category,
       title: p.title,
     }));

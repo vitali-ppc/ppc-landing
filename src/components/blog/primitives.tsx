@@ -710,7 +710,7 @@ export function KeyTakeaways({
   items: ReactNode[];
 }) {
   return (
-    <aside style={{ ...cardStyle, margin: '32px 0' }}>
+    <aside className="kp-short-version" style={{ ...cardStyle, margin: '32px 0' }}>
       <p
         style={{
           marginBottom: 16,

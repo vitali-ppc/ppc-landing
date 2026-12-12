@@ -37,6 +37,14 @@ html:has(.blog-shell main .article-hero) .blog-shell main section[id]:first-of-t
   padding-top: 0;
   margin-top: -48px !important;
 }
+/* 12.12.2026 (Koka): when "The short version" card (aside) sits right before the first section,
+   the -48px above pulled the "01" eyebrow onto the card's bottom edge (measured: H2 16px inside the
+   card on ppc-audit-checklist). After a card (also with the hidden inline ToC box between them) the first H2 gets 48px, as
+   under the card in the other articles. */
+html:has(.blog-shell main .article-hero) .blog-shell main aside ~ section[id]:first-of-type > h2:first-child,
+html:has(.blog-shell main .article-hero) .blog-shell main div:has(> div > aside.kp-short-version) + div section[id]:first-of-type > h2:first-child {
+  margin-top: 48px !important;
+}
 html:has(.blog-shell main .article-hero) .blog-shell main section[id] > h2::before {
   content: counter(kp-section, decimal-leading-zero);
   display: block;
