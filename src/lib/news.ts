@@ -53,6 +53,10 @@ export type NewsItem = {
   /** 2-3 short questions and answers on the news, only facts already in the article. Shown as an
    *  FAQ block before Sources and sent as FAQPage JSON-LD for AI search (owner via Koka, 12.12.2026). */
   faq?: { q: string; a: string }[];
+  /** Credit line before Sources, like "Spotted by Thomas Eccel, The PPC Times." Only a name we
+   *  really have (Koka's sheet column C or the last line of Koka's LinkedIn post); never invented.
+   *  Left out when the news was found by us (owner via Koka, 12.12.2026). */
+  credit?: Rich;
 };
 
 const DASHBOARD = 'https://dashboard.kampaio.com/';
@@ -379,6 +383,7 @@ export const newsItems: NewsItem[] = [
       { q: "Are free listings affected by the Italy Shopping pause?", a: "No. Free listings on Google Search keep running, and Shopping ads for other markets are not affected." },
       { q: "What happens to feed-only Performance Max campaigns in Italy?", a: "Campaigns without your own text, image or video assets cannot serve Search text ads or ads on YouTube and Discover, so they lose the most reach." },
     ],
+    credit: ['Spotted by Andrea Lombardi, answered by Google Ads Liaison Ginny Marvin, via ', { label: 'Search Engine Land', href: SEL_ITALY_PMAX }, '.'],
     sources: [
       { label: 'Google Ads Help: About Shopping ads (Italy notice), December 2026', href: GA_SHOPPING },
       { label: 'Search Engine Land: Google clarifies how Italy\'s Shopping ads suspension will impact PMax, December 8, 2026', href: SEL_ITALY_PMAX },
@@ -478,6 +483,7 @@ export const newsItems: NewsItem[] = [
       { q: "Can I switch back to text guidelines after the AI Brief upgrade?", a: "No. Google says you cannot switch back after the upgrade." },
       { q: "Where do my word exclusions go after the upgrade?", a: "Term exclusions and messaging restrictions move into Messaging guidelines inside the AI Brief panel." },
     ],
+    credit: ['Spotted by Thomas Eccel, ', { label: 'The PPC Times', href: PPCT_AI_BRIEF }, '.'],
     sources: [
       { label: 'Google Ads Help: About AI Brief in Google Ads (beta), upgrading from text guidelines', href: GA_AI_BRIEF },
       { label: 'Google Ads Help: Use text guidelines with Performance Max and Search campaigns (beta)', href: GA_TEXT_GUIDELINES },
@@ -580,6 +586,7 @@ export const newsItems: NewsItem[] = [
       { q: "Does the branded query change affect rankings or traffic?", a: "No. Google says the change is internal to Search Console and only changes how queries are labelled." },
       { q: "Which report is affected?", a: "The Performance report for Search results, when you filter queries by Branded or Non-branded." },
     ],
+    credit: ['Reported by Barry Schwartz, ', { label: 'Search Engine Roundtable', href: SER_GSC_BRAND }, '.'],
     sources: [
       { label: 'Google Search Console Help: Data anomalies in Search Console, December 5, 2026 entry', href: GSC_ANOMALIES },
       { label: 'Google Search Console Help: Performance report, measuring brand awareness', href: GSC_BRAND_FILTER },
@@ -687,6 +694,7 @@ export const newsItems: NewsItem[] = [
       { q: "What still triggers Smart Bidding Learning?", a: "A new or reactivated bid strategy, a composition change such as adding or removing campaigns, and a significant change to conversion goals. Learning lasts up to 7 days." },
       { q: "How often can I change a Target ROAS or Target CPA?", a: "Google advises against several target changes within a single conversion cycle." },
     ],
+    credit: ['Spotted by Thomas Eccel, ', { label: 'The PPC Times', href: PPCT_PMAX_LEARNING }, '.'],
     sources: [
       { label: 'Google Ads Help: About Smart Bidding learning', href: GA_SB_LEARNING },
       { label: 'Google Ads Help: Create a Performance Max campaign, Smart Bidding learning section', href: GA_PMAX_CREATE },
@@ -790,6 +798,7 @@ export const newsItems: NewsItem[] = [
       { q: "What is the new minimum product image size?", a: "From January 31, 2027, every product image must be at least 500 x 500 pixels." },
       { q: "What happens if an image cannot be upscaled?", a: "Merchant Center keeps the original image unchanged, and the product can still be disapproved for a small image." },
     ],
+    credit: ['Spotted by Thomas Eccel, ', { label: 'The PPC Times', href: PPCT_MC_UPSCALING }, '.'],
     sources: [
       { label: 'Google Merchant Center Help: About automatic image improvements', href: MC_AUTO_IMAGES },
       { label: 'Google Merchant Center Help: How to fix: Image too small', href: MC_IMAGE_TOO_SMALL },
@@ -896,6 +905,7 @@ export const newsItems: NewsItem[] = [
       { q: "Does a free shipping promotion need a code?", a: "Yes, unless free shipping is combined with another permissible promotion, for example \"Free shipping + 10% off\"." },
       { q: "Do first order promotions show in free listings?", a: "No. Google says first order promotions are eligible for Shopping ads only." },
     ],
+    credit: ['Spotted by Thomas Eccel, ', { label: 'The PPC Times', href: PPCT_MC_PROMO }, '.'],
     sources: [
       { label: 'Google Merchant Center Help: Step 2: Create a promotion', href: MC_CREATE_PROMO },
       { label: 'Google Merchant Center Help: Combined promotions policies', href: MC_COMBINED_PROMO },

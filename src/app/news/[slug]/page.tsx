@@ -226,6 +226,11 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
             ) : null}
 
             <section id="sources">
+              {n.credit && (
+                <p id="credit" style={{ fontSize: '16px', color: '#334155', marginBottom: '16px' }}>
+                  <NewsRich parts={n.credit} />
+                </p>
+              )}
               <p style={{ fontSize: '16px', fontWeight: 700, color: '#1e293b', marginBottom: '8px' }}>Sources:</p>
               <ol style={{ fontSize: '15px', color: '#64748b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '24px', overflowWrap: 'anywhere' }}>
                 {n.sources.map((s) => (
