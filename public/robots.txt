@@ -3,6 +3,7 @@ Allow: /
 
 # Sitemap
 Sitemap: https://www.kampaio.com/sitemap.xml
+Sitemap: https://www.kampaio.com/news-sitemap.xml
 
 # Crawl-delay
 Crawl-delay: 1
