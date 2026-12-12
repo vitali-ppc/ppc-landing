@@ -77,6 +77,8 @@ const MC_COMBINED_PROMO = 'https://support.google.com/merchants/answer/2877565?h
 const MC_EDIT_PROMO = 'https://support.google.com/merchants/answer/13506134?hl=en';
 const MC_PROMO_LIST = 'https://merchants.google.com/mc/promotions/list';
 const PPCT_MC_PROMO = 'https://ppctimes.com/news/merchant-center-promotions-up-to-titles-first-order-rules';
+const GA_EMPTY_FILTER = 'https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/FilterExpression#EmptyFilter';
+const GA_NOT_SET = 'https://support.google.com/analytics/answer/13504892?hl=en';
 
 export const newsItems: NewsItem[] = [
   {
@@ -843,6 +845,103 @@ export const newsItems: NewsItem[] = [
       { label: 'Google Merchant Center Help: Step 2: Create a promotion', href: MC_CREATE_PROMO },
       { label: 'Google Merchant Center Help: Combined promotions policies', href: MC_COMBINED_PROMO },
       { label: 'The PPC Times: Merchant Center promotions, "Up to" titles and first order rules, December 10, 2026', href: PPCT_MC_PROMO },
+    ],
+  },
+  {
+    // Owner exception to R6 (12.12.2026): the only source is Google's mandatory email to
+    // Analytics users; no public Google page lists the change yet. The text says so openly.
+    slug: 'ga4-not-set-empty-string',
+    title: 'Google Analytics will replace "(not set)" with an empty value in 2027',
+    seoTitle: 'GA4 "(not set)" Becomes Empty: Fix API Filters',
+    dek: 'Google emailed Analytics users: from early 2027, missing dimension values are stored as an empty string. Data API and Admin API filters on "(not set)" need EmptyFilter.',
+    date: '2026-12-12',
+    product: 'GA4',
+    lead: [
+      'Google Analytics will store an empty string instead of "(not set)" for missing dimension values in early 2027, according to a mandatory email Google sent to Analytics users on December 12, 2026. Filters that match the text "(not set)" through the Data or Admin API need to switch to the ',
+      { label: 'EmptyFilter type', href: GA_EMPTY_FILTER },
+      '.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'Google Analytics writes "(not set)" today when it receives no data for a dimension, as explained on ',
+          { label: 'What the value (not set) means in your reports', href: GA_NOT_SET },
+          '. After the change, the same field holds an empty string. Google gives no exact date, only "early 2027".',
+        ],
+        [
+          'The notice arrived by email from the Google Analytics team, marked as a mandatory service announcement, with the subject "[Action Required] Google Analytics Data and Admin APIs empty field changes". On December 12, 2026, the change was not yet listed in the Data API or Admin API changelogs, or on the (not set) help page.',
+        ],
+        [
+          'The EmptyFilter already exists in the Data API, so the fix can ship today. Google\'s email and API reference say:',
+        ],
+      ],
+      bullets: [
+        ['Automated reports or tools that look for the text "(not set)" to sort or filter data will stop working correctly.'],
+        ['Without an update, those reports may show incorrect or empty results.'],
+        ['Data API and Admin API filters that compare against "(not set)" should compare against a blank value with EmptyFilter instead.'],
+        ['EmptyFilter matches both "" and "(not set)", and combined with notExpression it excludes both in one step.'],
+      ],
+    },
+    who: [
+      ['Teams that pull GA4 data into dashboards or spreadsheets through the Google Analytics Data API.'],
+      ['Agencies with client reporting scripts that filter out or relabel "(not set)" rows.'],
+      ['Developers of tools that read GA4 property configuration through the Admin API.'],
+    ],
+    steps: [
+      {
+        title: 'Search your queries and code for "(not set)"',
+        body: [
+          'Look through API requests, scripts, SQL and spreadsheet formulas that use GA4 API data for the exact string "(not set)". Each match is a filter or a label that stops matching once the empty string arrives.',
+        ],
+      },
+      {
+        title: 'Switch those filters to EmptyFilter',
+        body: [
+          'In the Data API, replace a stringFilter on "(not set)" with an ',
+          { label: 'emptyFilter', href: GA_EMPTY_FILTER },
+          ' on the same field. To drop empty rows, wrap it in notExpression. Because the filter matches both values, the new version works before and after the switch.',
+        ],
+      },
+      {
+        title: 'Recheck labels, groups and counts',
+        body: [
+          'Rows that showed "(not set)" will come back blank. Update any formula, chart or lookup table that renames, groups or counts rows by that text.',
+        ],
+      },
+      {
+        title: 'Reduce (not set) values at the source',
+        body: [
+          'Google lists the usual causes on its (not set) help page, for example a missing session_start event when the Google tag does not fire on the Initialization trigger. Fewer empty values mean fewer rows that depend on this change.',
+        ],
+      },
+    ],
+    screenshot: {
+      src: '/news/ga4-not-set-empty-string/google-data-api-emptyfilter.png',
+      alt: 'Google Analytics Data API reference, EmptyFilter: a filter for empty values that matches dimension values that are "" or (not set), and can be combined with notExpression to exclude them',
+      caption: 'Screenshot: Google Analytics Data API reference, FilterExpression, December 12, 2026, cropped to the EmptyFilter section. The change itself was announced by email.',
+      width: 770,
+      height: 200,
+    },
+    take: [
+      [
+        'Reporting scripts rarely fail loudly. A filter that excluded "(not set)" will simply stop excluding anything, and a client table can gain a blank row nobody explains. Fixing it now costs one search and one filter swap, while finding it after a strange month costs a meeting.',
+      ],
+      [
+        'Reports that feed budget decisions deserve that check first. Our guides on ',
+        { label: 'what CEOs want from Google Ads reports', href: '/blog/what-ceos-want-google-ads-reports' },
+        ' and ',
+        { label: 'Google Ads conversion tracking that stopped working', href: '/blog/google-ads-conversion-tracking-not-working' },
+        ' cover how to keep reported numbers trustworthy.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard flags campaigns whose conversions disappeared or whose spend jumped across all your Google Ads accounts, so a broken GA4 report is not your only warning. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    sources: [
+      { label: 'Google Analytics Data API reference: FilterExpression, EmptyFilter', href: GA_EMPTY_FILTER },
+      { label: 'Google Analytics Help: What the value (not set) means in your reports', href: GA_NOT_SET },
     ],
   },
 ];
