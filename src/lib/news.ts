@@ -47,6 +47,12 @@ export type NewsItem = {
   /** Timing in the news's own words when there is no exact `effective` date, e.g. "Early 2027". Shown in
    *  the Date column of /news/tracker; only wording already in this news (Koka, 13.12.2026). */
   when?: string;
+  /** Sort key for `when` only, never shown: the latest date the wording can mean (e.g. "Early 2027" ->
+   *  2027-03-31, "First half of 2027" -> 2027-06-30), so the tracker orders rough dates correctly. */
+  whenSort?: string;
+  /** The change already applies, and the news text says so (e.g. "now asks", "no longer permits").
+   *  With `action` and no `effective`, the tracker shows "In effect now" first in Coming up. */
+  inEffect?: boolean;
   /** Action needed: true when "What to do in your account" has something to do before the date or
    *  right away; false when the steps only adjust reports or are optional. */
   action: boolean;
@@ -464,6 +470,7 @@ export const newsItems: NewsItem[] = [
     status: 'official',
     action: true,
     when: 'First half of 2027',
+    whenSort: '2027-06-30',
     summary: {
       changed: "Google Ads will move all text guidelines into AI Brief in the first half of 2027, with no way back.",
       who: "Advertisers using text guidelines in AI Max for Search or Performance Max, and teams working in Editor or the API.",
@@ -918,6 +925,7 @@ export const newsItems: NewsItem[] = [
     product: 'Merchant Center',
     status: 'official',
     action: true,
+    inEffect: true,
     summary: {
       changed: "Merchant Center promotion titles must state the minimum discount. \"Up to\" alone stays only for eligible sitewide events.",
       who: "Stores running holiday or January promotions, free shipping without a code, cashback or first order offers.",
@@ -1037,6 +1045,7 @@ export const newsItems: NewsItem[] = [
     status: 'official',
     action: true,
     when: 'Early 2027',
+    whenSort: '2027-03-31',
     summary: {
       changed: "Google Analytics will store an empty string instead of \"(not set)\" for missing dimension values in early 2027.",
       who: "Teams, agencies and tool developers that read GA4 data through the Data or Admin API.",

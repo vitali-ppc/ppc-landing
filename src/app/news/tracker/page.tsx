@@ -23,15 +23,23 @@ export const metadata: Metadata = {
 
 const todayKyiv = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Kyiv' }).format(new Date()); // YYYY-MM-DD
 
-/** Date column: the exact effective date, else the news's own wording, else "No fixed date". */
-const dateLabel = (n: NewsItem) => (n.effective ? formatNewsDate(n.effective) : n.when ?? 'No fixed date');
+/** Date column: the exact effective date; else "In effect now" for a change that already applies and
+ *  still needs action; else the news's own wording; else "In effect" in the second table and
+ *  "No fixed date" in the first (Koka, 13.12.2026). */
+const dateLabel = (n: NewsItem, inEffectTable: boolean) =>
+  n.effective ? formatNewsDate(n.effective) : n.inEffect && n.action && !inEffectTable ? 'In effect now' : n.when ?? (inEffectTable ? 'In effect' : 'No fixed date');
+
+/** Coming up order: In effect now, then exact dates (nearest first), then rough dates by whenSort,
+ *  then anything without a date. */
+const upcomingKey = (n: NewsItem) =>
+  n.inEffect && !n.effective ? '0' : n.effective ? `1${n.effective}` : n.whenSort ? `2${n.whenSort}` : '3';
 
 function split(today: string) {
   const all = newsSorted();
   const upcoming = all.filter((n) => (n.effective ? n.effective > today : n.action));
   const done = all.filter((n) => !upcoming.includes(n));
   // Coming up: dated rows by date, nearest first; rows without a date after them, newest news first.
-  upcoming.sort((a, b) => (a.effective && b.effective ? a.effective.localeCompare(b.effective) : a.effective ? -1 : b.effective ? 1 : 0));
+  upcoming.sort((a, b) => upcomingKey(a).localeCompare(upcomingKey(b)));
   // Already in effect: most recent date first; rows without a date by news date.
   done.sort((a, b) => (b.effective ?? b.date).localeCompare(a.effective ?? a.date));
   return { upcoming, done };
@@ -41,7 +49,7 @@ const th: React.CSSProperties = { textAlign: 'left', padding: '12px 14px', fontS
 const td: React.CSSProperties = { padding: '14px', fontSize: '16px', lineHeight: 1.55, color: '#1e293b', borderBottom: '1px solid #e5e7eb', verticalAlign: 'top' };
 const link: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline' };
 
-function Table({ rows, id }: { rows: NewsItem[]; id: string }) {
+function Table({ rows, id, inEffectTable }: { rows: NewsItem[]; id: string; inEffectTable: boolean }) {
   if (!rows.length) return <p style={{ fontSize: '16px', color: '#64748b' }}>Nothing here right now.</p>;
   return (
     <table className="tracker" id={id} style={{ width: '100%', borderCollapse: 'collapse', margin: '0 0 8px' }}>
@@ -58,7 +66,7 @@ function Table({ rows, id }: { rows: NewsItem[]; id: string }) {
         {rows.map((n) => (
           <tr key={n.slug}>
             <td style={{ ...td, whiteSpace: 'nowrap' }} data-label="Date">
-              {n.effective ? <time dateTime={n.effective}>{dateLabel(n)}</time> : dateLabel(n)}
+              {n.effective ? <time dateTime={n.effective}>{dateLabel(n, inEffectTable)}</time> : dateLabel(n, inEffectTable)}
             </td>
             <td style={{ ...td, whiteSpace: 'nowrap' }} data-label="Product">{n.product}</td>
             <td style={td} data-label="What changes">{n.summary.changed}</td>
@@ -133,13 +141,13 @@ export default function TrackerPage() {
 
           <h2 style={{ fontSize: '26px', fontWeight: 700, color: '#1e293b', margin: '0 0 6px' }}>Coming up</h2>
           <p style={{ fontSize: '15px', color: '#64748b', margin: '0 0 16px' }}>
-            Deadlines ahead, nearest first, and changes without a fixed date that still need action.
+            Changes that need action: already in effect first, then deadlines, nearest first.
           </p>
-          <Table rows={upcoming} id="coming-up" />
+          <Table rows={upcoming} id="coming-up" inEffectTable={false} />
 
           <h2 style={{ fontSize: '26px', fontWeight: 700, color: '#1e293b', margin: '48px 0 6px' }}>Already in effect</h2>
           <p style={{ fontSize: '15px', color: '#64748b', margin: '0 0 16px' }}>Changes that already apply, most recent first.</p>
-          <Table rows={done} id="in-effect" />
+          <Table rows={done} id="in-effect" inEffectTable={true} />
         </section>
         <Footer compact={true} />
       </div>
