@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
-import { newsSorted, formatNewsDate, newsCoverAlt, COVER_W, COVER_H } from '../../lib/news';
+import ActionBadge from '../../components/news/ActionBadge';
+import { newsSorted, formatNewsDate, formatNewsDateShort, newsCoverAlt, COVER_W, COVER_H } from '../../lib/news';
 
 const TITLE = 'Google Ads News: What Changed and What to Do';
 const DESCRIPTION =
@@ -59,6 +60,7 @@ export default function NewsHubPage() {
             </p>
           </section>
 
+          <style>{'.news-date-short { display: none; } @media (max-width: 480px) { .news-date-long { display: none; } .news-date-short { display: inline; } .news-action-badge { font-size: 11px !important; letter-spacing: .01em !important; padding: 3px 7px !important; } }'}</style>
           <section style={{ maxWidth: '1000px', margin: '0 auto', padding: '24px 24px 80px' }}>
             {items.map((n) => (
               <article key={n.slug} style={{ borderTop: '1px solid #e5e7eb', padding: '28px 0', display: 'flex', gap: '20px', alignItems: 'flex-start' }}>
@@ -75,10 +77,18 @@ export default function NewsHubPage() {
                   </a>
                 )}
                 <div style={{ minWidth: 0 }}>
-                <div style={{ display: 'flex', gap: '12px', alignItems: 'center', fontSize: '14px', color: '#64748b', marginBottom: '8px' }}>
-                  <time dateTime={n.date}>{formatNewsDate(n.date)}</time>
-                  <span aria-hidden="true">·</span>
-                  <span style={{ color: '#0A7C8C', fontWeight: 600 }}>{n.product}</span>
+                {/* Date, topic, then the same Action needed chip as on the news page (Koka, 12.12.2026).
+                    Phones get the short month so the row stays at most two lines. */}
+                <div style={{ display: 'flex', flexWrap: 'wrap', columnGap: '12px', rowGap: '6px', alignItems: 'center', fontSize: '14px', color: '#64748b', marginBottom: '8px' }}>
+                  <span style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
+                    <time dateTime={n.date}>
+                      <span className="news-date-long">{formatNewsDate(n.date)}</span>
+                      <span className="news-date-short">{formatNewsDateShort(n.date)}</span>
+                    </time>
+                    <span aria-hidden="true">·</span>
+                    <span style={{ color: '#0A7C8C', fontWeight: 600 }}>{n.product}</span>
+                  </span>
+                  <ActionBadge n={n} />
                 </div>
                 <h2 style={{ fontSize: '24px', fontWeight: 700, lineHeight: 1.35, margin: '0 0 8px' }}>
                   <a href={`/news/${n.slug}`} style={{ color: '#1e293b', textDecoration: 'none' }}>

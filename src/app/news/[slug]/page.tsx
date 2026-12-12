@@ -6,8 +6,9 @@ import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading, { type KeepReadingCard } from '../../../components/blog/KeepReading';
 import { postBySlug, relatedPosts, CATEGORY_LABEL } from '../../../lib/posts';
 import NewsRich from '../../../components/news/NewsRich';
+import ActionBadge, { NEWS_CHIP as chip } from '../../../components/news/ActionBadge';
 import { AUTHOR } from '../../../lib/author';
-import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount, newsPublished, newsPublishedTime, newsActionBadge, newsStatusBadge, newsCoverAlt, COVER_W, COVER_H } from '../../../lib/news';
+import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount, newsPublished, newsPublishedTime, newsStatusBadge, newsCoverAlt, COVER_W, COVER_H } from '../../../lib/news';
 
 const BASE = 'https://www.kampaio.com';
 
@@ -42,7 +43,6 @@ const p: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1
 const h2: React.CSSProperties = { fontSize: '30px', fontWeight: 700, color: '#1e293b', marginBottom: '24px', marginTop: '56px', scrollMarginTop: '24px' };
 const ul: React.CSSProperties = { fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px', paddingLeft: '24px' };
 const li: React.CSSProperties = { marginBottom: '12px' };
-const chip: React.CSSProperties = { display: 'inline-block', background: '#ECF5F6', color: '#075E6A', padding: '4px 10px', borderRadius: '6px', fontFamily: 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace', fontSize: '12px', letterSpacing: '.04em', textTransform: 'uppercase', fontWeight: 600 };
 
 /** Other news first, then the blog guides this news links to, then recent Google Ads guides: 3 cards. */
 function keepReadingCards(slug: string, guideSlugs: string[]): KeepReadingCard[] {
@@ -69,7 +69,6 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
   const url = `${BASE}/news/${n.slug}`;
   const words = newsWordCount(n);
   const time = newsPublishedTime(n);
-  const actionBadge = newsActionBadge(n);
   const statusBadge = newsStatusBadge(n);
   const minutes = Math.max(1, Math.round(words / 230));
   const guideSlugs = n.take
@@ -146,7 +145,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
             <style>{'@media (max-width: 480px) { #news-badges > span { font-size: 11px !important; letter-spacing: .01em !important; padding: 4px 7px !important; } }'}</style>
             <div id="news-badges" style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '20px' }}>
               <span style={chip}>News · {n.product}</span>
-              {actionBadge && <span style={{ ...chip, background: '#FEF3C7', color: '#92400E' }}>{actionBadge}</span>}
+              <ActionBadge n={n} />
               {statusBadge && <span style={{ ...chip, background: '#F1F5F9', color: '#334155' }}>{statusBadge}</span>}
             </div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '24px', lineHeight: '1.2' }}>{n.title}</h1>

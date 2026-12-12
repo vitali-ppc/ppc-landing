@@ -1109,5 +1109,9 @@ export const newsWordCount = (n: NewsItem) =>
     .split(/\s+/)
     .filter(Boolean).length;
 
+/** "Dec 12, 2026" for narrow screens in the /news list. */
+export const formatNewsDateShort = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+
 export const formatNewsDate = (iso: string) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
