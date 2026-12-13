@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import ActionBadge from '../../components/news/ActionBadge';
+import { AUTHOR } from '../../lib/author';
 import { newsSorted, formatNewsDate, formatNewsDateShort, newsCoverAlt, COVER_W, COVER_H } from '../../lib/news';
 
 const TITLE = 'Google Ads News: What Changed and What to Do';
@@ -99,6 +100,24 @@ export default function NewsHubPage() {
                 </div>
               </article>
             ))}
+
+            {/* End of the feed (owner via Koka, 13.12.2026): the same follow line and screenshot box as at
+                the bottom of every news page, plus the tracker link. No new copy. */}
+            <div id="news-hub-end" style={{ borderTop: '1px solid #e5e7eb', paddingTop: '32px' }}>
+              <p id="follow-line" style={{ fontSize: '16px', color: '#334155', margin: '0 0 16px' }}>
+                <a href={AUTHOR.linkedin} target="_blank" rel="noopener noreferrer" style={{ color: '#0A8294', textDecoration: 'underline' }}>Follow Vitali on LinkedIn</a> for Google Ads updates.
+              </p>
+              <aside id="send-screenshot" style={{ background: '#ECF5F6', borderRadius: '12px', padding: '20px 24px', margin: '8px 0 24px', maxWidth: '760px' }}>
+                <p style={{ fontSize: '18px', fontWeight: 700, color: '#1e293b', margin: '0 0 6px' }}>Seen something new in your Google Ads account?</p>
+                <p style={{ fontSize: '16px', color: '#334155', margin: 0, lineHeight: '1.6' }}>
+                  Send us a screenshot at{' '}
+                  <a href="mailto:vitalii@kampaio.com?subject=Kampaio%20News%20tip" style={{ color: '#0A8294', textDecoration: 'underline' }}>vitalii@kampaio.com</a>. We check it against Google&apos;s documentation before we write about it.
+                </p>
+              </aside>
+              <p id="tracker-link" style={{ fontSize: '16px', color: '#334155', margin: 0 }}>
+                See every Google deadline in one place: <a href="/news/tracker" style={{ color: '#0A8294', textDecoration: 'underline' }}>changes tracker</a>
+              </p>
+            </div>
           </section>
         </div>
         <Footer compact={true} />
