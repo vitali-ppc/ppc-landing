@@ -187,10 +187,23 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
               </div>
             </div>
 
+            {/* In short, like Axios (owner via Koka, 12.12.2026): the news in 10 seconds, right under the byline.
+                An aside, so it stays out of the word count and the "On this page" rail. */}
+            <aside id="in-short" style={{ borderLeft: '3px solid #0A8294', padding: '2px 0 2px 18px', margin: '28px 0 20px' }}>
+              <p style={{ fontSize: '16px', fontWeight: 700, color: '#1e293b', margin: '0 0 8px' }}>In short</p>
+              {([['What changed', n.summary.changed], ['Who it affects', n.summary.who], ['What to do', n.summary.todo]] as const).map(([k, v]) => (
+                <p key={k} style={{ fontSize: '17px', lineHeight: '1.6', color: '#1e293b', margin: '0 0 6px' }}>
+                  <strong>{k}:</strong> {v}
+                </p>
+              ))}
+            </aside>
+            <ShareButtons url={url} />
+
             {n.cover && (
-              // Our LinkedIn post image (owner via Koka, 12.12.2026), under the byline. Portrait 4:5, so
+              // Our LinkedIn post image (owner via Koka, 12.12.2026), under In short and the share buttons
+              // (Koka, 13.12.2026: In short on the first phone screen). Portrait 4:5, so
               // the height is capped; a click opens it full size.
-              <a href={n.cover.src} target="_blank" rel="noopener" style={{ display: 'block', margin: '28px 0 32px' }}>
+              <a href={n.cover.src} target="_blank" rel="noopener" style={{ display: 'block', margin: '0 0 32px' }}>
                 <img
                   src={n.cover.src}
                   alt={newsCoverAlt(n)}
@@ -200,18 +213,6 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                 />
               </a>
             )}
-
-            {/* In short, like Axios (owner via Koka, 12.12.2026): the news in 10 seconds, under the cover.
-                An aside, so it stays out of the word count and the "On this page" rail. */}
-            <aside id="in-short" style={{ borderLeft: '3px solid #0A8294', padding: '2px 0 2px 18px', margin: n.cover ? '0 0 20px' : '28px 0 20px' }}>
-              <p style={{ fontSize: '16px', fontWeight: 700, color: '#1e293b', margin: '0 0 8px' }}>In short</p>
-              {([['What changed', n.summary.changed], ['Who it affects', n.summary.who], ['What to do', n.summary.todo]] as const).map(([k, v]) => (
-                <p key={k} style={{ fontSize: '17px', lineHeight: '1.6', color: '#1e293b', margin: '0 0 6px' }}>
-                  <strong>{k}:</strong> {v}
-                </p>
-              ))}
-            </aside>
-            <ShareButtons url={url} />
 
             {/* Summary: no H2, so it is not numbered and not in the rail. */}
             <section id="summary">
