@@ -14,7 +14,7 @@ export default function ArticleBreadcrumbs() {
   const [title, setTitle] = useState('');
 
   useEffect(() => {
-    if (!pathname || !/^\/(blog\/[^/]+|news\/[^/]+|ads(\/[^/]+)?)\/?$/.test(pathname)) return;
+    if (!pathname || !/^\/(blog\/[^/]+|news\/[^/]+|glossary\/[^/]+|ads(\/[^/]+)?)\/?$/.test(pathname)) return;
     const h1 = document.querySelector('main h1');
     if (!h1) return;
     const t = (h1.textContent || '').trim().split(':')[0].trim();
@@ -39,6 +39,7 @@ export default function ArticleBreadcrumbs() {
   const isAds = !!pathname && pathname.startsWith('/ads');
   const isAdsHub = !!pathname && /^\/ads\/?$/.test(pathname);
   const isNews = !!pathname && pathname.startsWith('/news');
+  const isGlossary = !!pathname && pathname.startsWith('/glossary');
   const sep = <span aria-hidden style={{ margin: '0 10px', color: '#cbd5e1' }}>/</span>;
   return createPortal(
     <nav aria-label="Breadcrumb" style={{ fontSize: '15px', color: '#64748b', marginBottom: '20px', lineHeight: 1.5, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
@@ -48,7 +49,7 @@ export default function ArticleBreadcrumbs() {
         <span aria-current="page" style={{ color: '#1e293b' }}>Industries</span>
       ) : (
         <>
-          <a href={isAds ? '/ads' : isNews ? '/news' : '/blog'} style={link}>{isAds ? 'Industries' : isNews ? 'News' : 'Blog'}</a>
+          <a href={isAds ? '/ads' : isNews ? '/news' : isGlossary ? '/glossary' : '/blog'} style={link}>{isAds ? 'Industries' : isNews ? 'News' : isGlossary ? 'Glossary' : 'Blog'}</a>
           {sep}
           <span aria-current="page" style={{ color: '#1e293b' }}>{title}</span>
         </>

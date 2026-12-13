@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next';
 import fs from 'fs';
 import path from 'path';
 import { newsItems, newsModified } from '../lib/news';
+import { glossaryTerms } from '../lib/glossary';
 
 /**
  * Dynamic sitemap for kampaio.com
@@ -30,6 +31,8 @@ const STATIC_ROUTES: Array<{
   { path: '/news', changeFrequency: 'daily', priority: 0.8 },
   { path: '/news/how-we-check', changeFrequency: 'yearly', priority: 0.4 },
   { path: '/news/tracker', changeFrequency: 'daily', priority: 0.7 },
+  // Glossary (owner via Koka, 13.12.2026); term pages are added below from src/lib/glossary.ts.
+  { path: '/glossary', changeFrequency: 'weekly', priority: 0.7 },
   { path: '/tools/roas-calculator', changeFrequency: 'monthly', priority: 0.7 },
   // /b6 removed 2026-11-13: noindex until it has signed-out copy (flag O-3).
   { path: '/pricing', changeFrequency: 'monthly', priority: 0.7 },
@@ -118,5 +121,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticEntries, ...blogEntries, ...newsEntries];
+  // Glossary terms: lastmod = the day the term was last checked against Google's pages.
+  const glossaryEntries = glossaryTerms.map((t) => ({
+    url: `${BASE_URL}/glossary/${t.slug}`,
+    lastModified: new Date(t.updated),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }));
+
+  return [...staticEntries, ...blogEntries, ...newsEntries, ...glossaryEntries];
 }

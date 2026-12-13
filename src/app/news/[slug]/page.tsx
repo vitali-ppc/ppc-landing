@@ -9,6 +9,7 @@ import NewsRich from '../../../components/news/NewsRich';
 import ActionBadge, { NEWS_CHIP as chip } from '../../../components/news/ActionBadge';
 import { AUTHOR } from '../../../lib/author';
 import ShareButtons from '../../../components/news/ShareButtons';
+import { linkGlossaryTerms } from '../../../lib/glossary';
 import { newsItems, newsBySlug, newsSorted, formatNewsDate, newsWordCount, newsPublished, newsModified, newsPublishedTime, newsStatusBadge, newsCoverAlt, COVER_W, COVER_H } from '../../../lib/news';
 
 const BASE = 'https://www.kampaio.com';
@@ -64,8 +65,10 @@ function keepReadingCards(slug: string, guideSlugs: string[]): KeepReadingCard[]
 
 export default async function NewsArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const n = newsBySlug(slug);
-  if (!n) notFound();
+  const raw = newsBySlug(slug);
+  if (!raw) notFound();
+  // First mention of each glossary term links to its page, once per news (owner via Koka, 13.12.2026).
+  const n = linkGlossaryTerms(raw);
 
   const url = `${BASE}/news/${n.slug}`;
   const words = newsWordCount(n);

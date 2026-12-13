@@ -1,0 +1,96 @@
+// Kampaio Google Ads glossary (kampaio.com/glossary). Brief: Кока/adriaan-dekker/BRIEF-glossary-1312.md
+// (owner, 13.12.2026): 10 terms that appear in Kampaio News, one page each, checked against Google's
+// own pages. Term texts live in ./glossary-terms/<slug>.ts; this file lists them and ties them to the
+// news: the first mention of a term in a news page links to the term (once per news), and every term
+// page lists the news that mention it. Both are computed here, so new news link by themselves.
+import type { GlossaryTerm } from './glossary-types';
+import { newsSorted, type NewsItem, type Rich } from './news';
+import merchantCenter from './glossary-terms/merchant-center';
+import performanceMax from './glossary-terms/performance-max';
+import googleAdsApi from './glossary-terms/google-ads-api';
+import aiBrief from './glossary-terms/ai-brief';
+import ga4 from './glossary-terms/ga4';
+import roas from './glossary-terms/roas';
+import targetRoas from './glossary-terms/target-roas';
+import smartBidding from './glossary-terms/smart-bidding';
+import targetCpa from './glossary-terms/target-cpa';
+import aiMax from './glossary-terms/ai-max';
+
+export type { GlossaryTerm };
+
+export const GLOSSARY_URL = 'https://www.kampaio.com/glossary';
+export const GLOSSARY_NAME = 'Google Ads glossary';
+/** Day the glossary went live: datePublished of every term page. */
+export const GLOSSARY_PUBLISHED = '2026-12-13';
+
+export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, googleAdsApi, aiBrief, ga4, roas, targetRoas, smartBidding, targetCpa, aiMax];
+
+/** A to Z by term, ignoring case. */
+export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
+export const termBySlug = (slug: string) => glossaryTerms.find((t) => t.slug === slug);
+export const termUrl = (t: GlossaryTerm) => `${GLOSSARY_URL}/${t.slug}`;
+/** H1: "What is ROAS (return on ad spend)?". The full name goes in brackets only when it spells out an
+ *  abbreviation (not "Google Merchant Center" for Merchant Center); a common first word is lowercased,
+ *  a proper name ("Google Analytics 4", "AI Max ...") is kept as written. */
+export const termHeading = (t: GlossaryTerm) => {
+  if (!t.full || t.full.includes(t.term)) return `What is ${t.term}?`;
+  const proper = /^Google\b/.test(t.full) || /^.[A-Z]/.test(t.full);
+  return `What is ${t.term} (${proper ? t.full : t.full.charAt(0).toLowerCase() + t.full.slice(1)})?`;
+};
+/** Latest check date over all terms: dateModified of the glossary page. */
+export const glossaryModified = () => glossaryTerms.map((t) => t.updated).sort().slice(-1)[0] ?? GLOSSARY_PUBLISHED;
+
+const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+/** Whole-word, case-sensitive match of any alias, longest alias first. */
+const aliasRe = (t: GlossaryTerm) =>
+  new RegExp(`(?<![A-Za-z0-9])(${[...t.aliases].sort((a, b) => b.length - a.length).map(esc).join('|')})(?![A-Za-z0-9])`);
+
+/** Paragraphs of a news page in reading order (the body only: no headings, In short or call to action). */
+function newsRichParts(n: NewsItem): Rich[] {
+  return [n.lead, ...n.changed.paragraphs, ...(n.changed.bullets ?? []), ...(n.helpGap ? [n.helpGap] : []), ...n.who, ...n.steps.map((s) => s.body), ...n.take];
+}
+
+const richText = (r: Rich) => r.map((x) => (typeof x === 'string' ? x : x.label)).join('');
+
+/** News that mention the term anywhere in the title, dek or body, newest first. */
+export function newsForTerm(t: GlossaryTerm): NewsItem[] {
+  const re = aliasRe(t);
+  return newsSorted().filter((n) => re.test([n.title, n.dek, ...newsRichParts(n).map(richText)].join(' ')));
+}
+
+/**
+ * A copy of the news where the first mention of each glossary term in the body links to its term
+ * page, once per news (owner via Koka, 13.12.2026). Text inside existing links is never touched, and
+ * terms with longer names go first, so "Target ROAS" links to Target ROAS, not to ROAS.
+ */
+export function linkGlossaryTerms(n: NewsItem): NewsItem {
+  const copy: NewsItem = structuredClone(n);
+  const parts = newsRichParts(copy);
+  const terms = [...glossaryTerms].sort((a, b) => Math.max(...b.aliases.map((x) => x.length)) - Math.max(...a.aliases.map((x) => x.length)));
+  for (const t of terms) {
+    const re = new RegExp(aliasRe(t).source, 'g');
+    // Longer names of other terms that contain this one ("Target ROAS" for ROAS): a match inside them
+    // is not a mention of this term, even when that longer term was already linked earlier.
+    const longer = glossaryTerms.filter((o) => o !== t).flatMap((o) => o.aliases).filter((a) => t.aliases.some((x) => a !== x && a.includes(x)));
+    const inLonger = (s: string, at: number, len: number) =>
+      longer.some((a) => {
+        for (let k = s.indexOf(a); k !== -1; k = s.indexOf(a, k + 1)) if (k <= at && at + len <= k + a.length) return true;
+        return false;
+      });
+    outer: for (const r of parts) {
+      for (let i = 0; i < r.length; i++) {
+        const s = r[i];
+        if (typeof s !== 'string') continue;
+        re.lastIndex = 0;
+        let m: RegExpExecArray | null;
+        while ((m = re.exec(s)) && inLonger(s, m.index, m[0].length));
+        if (!m) continue;
+        const before = s.slice(0, m.index);
+        const after = s.slice(m.index + m[0].length);
+        r.splice(i, 1, ...[before, { label: m[0], href: `/glossary/${t.slug}` }, after].filter((x) => x !== ''));
+        break outer;
+      }
+    }
+  }
+  return copy;
+}

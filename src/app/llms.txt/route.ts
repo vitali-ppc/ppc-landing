@@ -1,5 +1,6 @@
 import { sortedPosts } from '../../lib/posts';
 import { newsSorted } from '../../lib/news';
+import { termsSorted } from '../../lib/glossary';
 
 // llms.txt (llmstxt.org) for AI assistants and AI search (owner via Koka, 12.12.2026). A short
 // map of what Kampaio is and where the useful pages are. Built at deploy time from the same
@@ -11,6 +12,9 @@ const BASE = 'https://www.kampaio.com';
 export function GET() {
   const news = newsSorted()
     .map((n) => `- [${n.title}](${BASE}/news/${n.slug}): ${n.dek}`)
+    .join('\n');
+  const terms = termsSorted()
+    .map((t) => `- [${t.term}](${BASE}/glossary/${t.slug}): ${t.short}`)
     .join('\n');
   const guides = sortedPosts()
     .map((p) => `- [${p.title}](${BASE}/blog/${p.slug}): ${p.excerpt}`)
@@ -32,6 +36,10 @@ Written by Vitali Chornyi, Google Ads specialist. Every news page links to the G
 
 ${news}
 
+## Google Ads glossary
+
+${terms}
+
 ## Guides
 
 ${guides}
@@ -41,6 +49,7 @@ ${guides}
 - [All news](${BASE}/news)
 - [How we check the news](${BASE}/news/how-we-check)
 - [Google Ads changes tracker](${BASE}/news/tracker): dates and deadlines from Kampaio News
+- [Google Ads glossary](${BASE}/glossary): every term with a one-line definition
 - [All guides](${BASE}/blog)
 - [News RSS feed](${BASE}/news/feed.xml)
 - [Sitemap](${BASE}/sitemap.xml)
