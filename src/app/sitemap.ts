@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { newsItems, newsModified } from '../lib/news';
 import { glossaryTerms } from '../lib/glossary';
+import { GIFTS, FREE_PUBLISHED } from '../lib/free-list';
 
 /**
  * Dynamic sitemap for kampaio.com
@@ -33,6 +34,8 @@ const STATIC_ROUTES: Array<{
   { path: '/news/tracker', changeFrequency: 'daily', priority: 0.7 },
   // Glossary (owner via Koka, 13.12.2026); term pages are added below from src/lib/glossary.ts.
   { path: '/glossary', changeFrequency: 'weekly', priority: 0.7 },
+  // Free checklists, script and prompt (chat «Подарки», 13.12.2026); gift pages are added below.
+  { path: '/free', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/tools/roas-calculator', changeFrequency: 'monthly', priority: 0.7 },
   // /b6 removed 2026-11-13: noindex until it has signed-out copy (flag O-3).
   { path: '/pricing', changeFrequency: 'monthly', priority: 0.7 },
@@ -129,5 +132,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticEntries, ...blogEntries, ...newsEntries, ...glossaryEntries];
+  // Free gifts: lastmod = the day the texts were checked against Google Ads Help.
+  const freeEntries = GIFTS.map((g) => ({
+    url: `${BASE_URL}/free/${g.slug}`,
+    lastModified: new Date(FREE_PUBLISHED),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }));
+
+  return [...staticEntries, ...blogEntries, ...newsEntries, ...glossaryEntries, ...freeEntries];
 }

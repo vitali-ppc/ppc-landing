@@ -1,6 +1,7 @@
 import { sortedPosts } from '../../lib/posts';
 import { newsSorted } from '../../lib/news';
 import { termsSorted } from '../../lib/glossary';
+import { GIFTS } from '../../lib/free-list';
 
 // llms.txt (llmstxt.org) for AI assistants and AI search (owner via Koka, 12.12.2026). A short
 // map of what Kampaio is and where the useful pages are. Built at deploy time from the same
@@ -16,6 +17,7 @@ export function GET() {
   const terms = termsSorted()
     .map((t) => `- [${t.term}](${BASE}/glossary/${t.slug}): ${t.short}`)
     .join('\n');
+  const free = GIFTS.map((g) => `- [${g.name}](${BASE}/free/${g.slug}): ${g.line} Free, open, no email.`).join('\n');
   const guides = sortedPosts()
     .map((p) => `- [${p.title}](${BASE}/blog/${p.slug}): ${p.excerpt}`)
     .join('\n');
@@ -40,6 +42,10 @@ ${news}
 
 ${terms}
 
+## Free checklists, scripts and prompts
+
+${free}
+
 ## Guides
 
 ${guides}
@@ -50,6 +56,7 @@ ${guides}
 - [How we check the news](${BASE}/news/how-we-check)
 - [Google Ads changes tracker](${BASE}/news/tracker): dates and deadlines from Kampaio News
 - [Google Ads glossary](${BASE}/glossary): every term with a one-line definition
+- [Free checklists, scripts and prompts](${BASE}/free): every check links to Google Ads Help
 - [All guides](${BASE}/blog)
 - [News RSS feed](${BASE}/news/feed.xml)
 - [Sitemap](${BASE}/sitemap.xml)

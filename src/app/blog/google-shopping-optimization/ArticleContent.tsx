@@ -6,6 +6,8 @@ import Footer from '../../../components/Footer';
 import Breadcrumbs from '../../../components/Breadcrumbs';
 import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading from '../../../components/blog/KeepReading';
+import FreeGiftBlock from '../../../components/free/FreeGiftBlock';
+import { ARTICLE_GIFTS } from '../../../lib/free-list';
 import MascotQuote from '../../../components/blog/MascotQuote';
 import {
   BigStat,
@@ -1013,6 +1015,7 @@ export default function ArticleContent() {
 
           </div>
         </div>
+        <FreeGiftBlock slugs={ARTICLE_GIFTS['google-shopping-optimization']} />
         <KeepReading slug="google-shopping-optimization" category="google-ads" />
         <Footer />
       </div>

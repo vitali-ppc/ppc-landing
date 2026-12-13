@@ -6,6 +6,8 @@ import Footer from '../../../components/Footer';
 import Breadcrumbs from '../../../components/Breadcrumbs';
 import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading from '../../../components/blog/KeepReading';
+import FreeGiftBlock from '../../../components/free/FreeGiftBlock';
+import { ARTICLE_GIFTS } from '../../../lib/free-list';
 import MascotQuote from '../../../components/blog/MascotQuote';
 import ComparisonTable from '../../../components/blog/ComparisonTable';
 import MermaidDiagram from '../../../components/blog/MermaidDiagram';
@@ -964,6 +966,7 @@ flowchart TD
       </div>
       {/* cluster-downlinks:END */}
 
+      <FreeGiftBlock slugs={ARTICLE_GIFTS['ppc-audit-checklist']} />
       <KeepReading slug="ppc-audit-checklist" category="ppc" />
       <Footer compact={true} />
       </div>

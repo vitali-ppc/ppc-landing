@@ -143,6 +143,7 @@ export default function Header({ variant = 'full' }: HeaderProps) {
               </div>
               <a href="/blog">Blog</a>
               <a href="/news">News</a>
+              <a href="/free">Free</a>
               <a href="/pricing">Pricing</a>
             </nav>
           </div>
@@ -150,7 +151,7 @@ export default function Header({ variant = 'full' }: HeaderProps) {
             <a href="https://dashboard.kampaio.com/" className="header-btn header-btn-login">Sign in</a>
             <a href="https://dashboard.kampaio.com/" className="header-btn header-btn-demo">Start free</a>
           </div>
-          <MobileMenu industries links={[{ href: '/blog', label: 'Blog' }, { href: '/news', label: 'News' }, { href: '/pricing', label: 'Pricing' }]} />
+          <MobileMenu industries links={[{ href: '/blog', label: 'Blog' }, { href: '/news', label: 'News' }, { href: '/free', label: 'Free' }, { href: '/pricing', label: 'Pricing' }]} />
         </div>
 
       </header>

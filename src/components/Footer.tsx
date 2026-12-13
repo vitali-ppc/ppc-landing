@@ -38,6 +38,7 @@ export default function Footer(_props: FooterProps) {
           <a href="https://dashboard.kampaio.com/" className="kp-foot-link" style={link}>Dashboard</a>
           <a href="/blog" className="kp-foot-link" style={link}>Blog</a>
           <a href="/news" className="kp-foot-link" style={link}>News</a>
+          <a href="/free" className="kp-foot-link" style={link}>Free checklists</a>
           <a href="/privacy-policy" className="kp-foot-link" style={link}>Privacy</a>
           <a href="/terms-of-service" className="kp-foot-link" style={link}>Terms</a>
         </nav>

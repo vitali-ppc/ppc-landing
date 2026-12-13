@@ -1,0 +1,113 @@
+// Free gifts list without file reading, so client components (blog articles) can import it.
+// Texts and parsing: ./free.ts. Background: see the header of ./free.ts.
+export const FREE_URL = 'https://www.kampaio.com/free';
+export const FREE_PUBLISHED = '2026-12-13';
+export const FREE_CHECKED = 'December 2026';
+/** Email form under each gift: built, switched off until there is a newsletter (task, point 7). */
+export const FREE_EMAIL_FORM_ON = false;
+
+export type GiftKind = 'Checklist' | 'Script' | 'Prompt';
+
+export type GiftDef = {
+  slug: string;
+  kind: GiftKind;
+  /** Source markdown in src/content/free/. */
+  file: string;
+  /** Short name for cards and breadcrumbs. */
+  name: string;
+  /** One line of benefit for cards (no facts that are not in the gift). */
+  line: string;
+  /** Under 50 characters: the root layout appends " | Kampaio". */
+  seoTitle: string;
+  description: string;
+  /** Label of the Copy button. */
+  copyLabel: string;
+};
+
+export const GIFTS: GiftDef[] = [
+  {
+    slug: 'google-ads-audit-checklist',
+    kind: 'Checklist',
+    file: 'google-ads-audit-checklist.md',
+    name: 'Google Ads account audit checklist',
+    line: 'Audit an account from tracking to policy, with the checks that move the most money first.',
+    seoTitle: 'Free Google Ads Audit Checklist (2026)',
+    description:
+      'A free Google Ads audit checklist: 25 checks in 8 sections, each with the click path, why it matters, a pass condition and the Google Ads Help page behind it.',
+    copyLabel: 'Copy checklist',
+  },
+  {
+    slug: 'conversion-tracking-checklist',
+    kind: 'Checklist',
+    file: 'conversion-tracking-checklist.md',
+    name: 'Conversion tracking checklist',
+    line: 'Check that Google Ads, GA4, Tag Manager and consent mode send Smart Bidding the right conversions.',
+    seoTitle: 'Conversion Tracking Checklist: Ads, GA4, GTM',
+    description:
+      'A free conversion tracking checklist for Google Ads, GA4 and Google Tag Manager: 25 checks with click paths, pass conditions and Google Help sources.',
+    copyLabel: 'Copy checklist',
+  },
+  {
+    slug: 'merchant-center-shopping-checklist',
+    kind: 'Checklist',
+    file: 'merchant-center-shopping-checklist.md',
+    name: 'Merchant Center and Shopping checklist',
+    line: 'Audit the account, feed, products and campaigns behind Shopping and Performance Max.',
+    seoTitle: 'Merchant Center and Shopping Checklist (Free)',
+    description:
+      'A free Merchant Center and Shopping checklist: 25 checks for the account, feed, products and campaigns, each with a click path and a Google Help source.',
+    copyLabel: 'Copy checklist',
+  },
+  {
+    slug: 'conversion-watchdog-script',
+    kind: 'Script',
+    file: 'conversion-watchdog-script.md',
+    name: 'Conversion Watchdog script',
+    line: 'A Google Ads script that emails you when a campaign keeps spending with zero conversions.',
+    seoTitle: 'Free Google Ads Script: Zero Conversions Alert',
+    description:
+      'Conversion Watchdog, a free Google Ads script: it emails you when a campaign that used to convert keeps spending with 0 conversions. Changes nothing.',
+    copyLabel: 'Copy code',
+  },
+  {
+    slug: 'search-terms-negatives-prompt',
+    kind: 'Prompt',
+    file: 'search-terms-negatives-prompt.md',
+    name: 'Search terms review prompt',
+    line: 'Paste your search terms report into Claude or ChatGPT and get negative keyword candidates.',
+    seoTitle: 'Search Terms Prompt: Find Negative Keywords',
+    description:
+      'A free prompt for Claude, ChatGPT or Gemini: paste your Google Ads search terms report and get negative keyword candidates with match type and level.',
+    copyLabel: 'Copy prompt',
+  },
+];
+
+export const startFreeUrl = (slug: string) =>
+  `https://dashboard.kampaio.com/?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
+
+/** Blog articles that end with a "Free checklist" card (task, part 3). */
+export const ARTICLE_GIFTS: Record<string, string[]> = {
+  'google-ads-conversion-tracking-not-working': ['conversion-tracking-checklist', 'conversion-watchdog-script'],
+  'ppc-audit-checklist': ['google-ads-audit-checklist'],
+  'google-ads-optimization': ['google-ads-audit-checklist'],
+  'google-ads-negative-keywords': ['search-terms-negatives-prompt'],
+  'google-ads-search-terms-report': ['search-terms-negatives-prompt'],
+  'performance-max-negative-keywords': ['search-terms-negatives-prompt'],
+  'google-ads-scripts': ['conversion-watchdog-script'],
+  'google-shopping-feed-optimization': ['merchant-center-shopping-checklist'],
+  'google-shopping-optimization': ['merchant-center-shopping-checklist'],
+};
+
+/** News get the card by their product chip; a news about search terms gets the prompt. */
+export function giftSlugsForNews(n: { product: string; title: string }): string[] {
+  if (n.product === 'Merchant Center') return ['merchant-center-shopping-checklist'];
+  if (n.product === 'GA4' || n.product === 'Google Tag Manager') return ['conversion-tracking-checklist'];
+  if (/search terms?\b/i.test(n.title)) return ['search-terms-negatives-prompt'];
+  return [];
+}
+
+
+/** What a card shows (kind, name, one line). */
+export const giftCards = (slugs: string[]) =>
+  slugs.map((s) => GIFTS.find((g) => g.slug === s)).filter((g): g is GiftDef => !!g).map((g) => ({ slug: g.slug, kind: g.kind, name: g.name, line: g.line }));
+export type GiftCard = ReturnType<typeof giftCards>[number];

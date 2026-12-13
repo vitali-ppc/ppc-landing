@@ -6,6 +6,8 @@ import Footer from '../../../components/Footer';
 import Breadcrumbs from '../../../components/Breadcrumbs';
 import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading from '../../../components/blog/KeepReading';
+import FreeGiftBlock from '../../../components/free/FreeGiftBlock';
+import { ARTICLE_GIFTS } from '../../../lib/free-list';
 import MascotQuote from '../../../components/blog/MascotQuote';
 import { BigStat, HubSpokes, KeyTakeaways, Steps, Step, Callout } from '../../../components/blog/primitives';
 
@@ -628,6 +630,7 @@ export default function ArticleContent() {
       </div>
       {/* cluster-downlinks:END */}
 
+      <FreeGiftBlock slugs={ARTICLE_GIFTS['google-ads-optimization']} />
       <KeepReading slug="google-ads-optimization" category="google-ads" />
         <Footer />
       </div>

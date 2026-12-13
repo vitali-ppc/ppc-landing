@@ -6,6 +6,8 @@ import Footer from '../../../components/Footer';
 import Breadcrumbs from '../../../components/Breadcrumbs';
 import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading from '../../../components/blog/KeepReading';
+import FreeGiftBlock from '../../../components/free/FreeGiftBlock';
+import { ARTICLE_GIFTS } from '../../../lib/free-list';
 import MascotQuote from '../../../components/blog/MascotQuote';
 import ResponsiveTable from '../../../components/blog/ResponsiveTable';
 import {
@@ -617,6 +619,7 @@ export default function ArticleContent() {
           </div>
         </div>
 
+        <FreeGiftBlock slugs={ARTICLE_GIFTS['performance-max-negative-keywords']} />
         <KeepReading slug="performance-max-negative-keywords" category="google-ads" />
         <Footer compact={true} />
       </div>

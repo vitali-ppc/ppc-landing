@@ -6,6 +6,8 @@ import Footer from '../../../components/Footer';
 import Breadcrumbs from '../../../components/Breadcrumbs';
 import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading from '../../../components/blog/KeepReading';
+import FreeGiftBlock from '../../../components/free/FreeGiftBlock';
+import { ARTICLE_GIFTS } from '../../../lib/free-list';
 import MascotQuote from '../../../components/blog/MascotQuote';
 import MermaidDiagram from '../../../components/blog/MermaidDiagram';
 import ComparisonTable from '../../../components/blog/ComparisonTable';
@@ -621,6 +623,7 @@ export default function ArticleContent() {
 
           </div>
         </div>
+        <FreeGiftBlock slugs={ARTICLE_GIFTS['google-ads-conversion-tracking-not-working']} />
         <KeepReading slug="google-ads-conversion-tracking-not-working" category="google-ads" />
       <Footer />
       </div>

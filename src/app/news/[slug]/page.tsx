@@ -4,6 +4,8 @@ import Header from '../../../components/Header';
 import Footer from '../../../components/Footer';
 import ArticleHero from '../../../components/blog/ArticleHero';
 import KeepReading, { type KeepReadingCard } from '../../../components/blog/KeepReading';
+import FreeGiftBlock from '../../../components/free/FreeGiftBlock';
+import { giftSlugsForNews } from '../../../lib/free-list';
 import { postBySlug, relatedPosts, CATEGORY_LABEL } from '../../../lib/posts';
 import NewsRich from '../../../components/news/NewsRich';
 import ActionBadge, { NEWS_CHIP as chip } from '../../../components/news/ActionBadge';
@@ -378,6 +380,9 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
             <p id="how-we-check-link" style={{ fontSize: '15px', color: '#64748b', margin: '0 0 24px' }}>
               <a href="/news/how-we-check" style={{ color: 'inherit', textDecoration: 'underline' }}>How we check the news</a>
             </p>
+
+            {/* Free checklist for tracking, Merchant Center or search terms news (chat «Подарки», 13.12.2026). */}
+            <FreeGiftBlock slugs={giftSlugsForNews(n)} id="news-free-gift" />
 
             {/* Previous (older) / Next (newer) news by date (Koka, step 6, 12.12.2026). KeepReading pulls itself
                 up with margin-top -40px, so the 56px bottom margin keeps its rule off the titles. */}
