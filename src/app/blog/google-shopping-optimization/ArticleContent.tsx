@@ -397,7 +397,7 @@ export default function ArticleContent() {
                 targeted fix. Before you touch a single product title, spend 5 minutes figuring out
                 which component is actually broken. The four primary levers are: feed quality, bid
                 strategy, campaign structure, and PMax signals. The grid below maps each one to its
-                symptoms.
+                symptoms. For a check-by-check pass over the account, feed, products and campaigns, use our free <a href="/free/merchant-center-shopping-checklist" style={linkStyle}>Merchant Center and Shopping checklist</a>.
               </p>
             </section>
 

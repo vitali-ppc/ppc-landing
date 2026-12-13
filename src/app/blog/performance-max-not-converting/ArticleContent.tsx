@@ -291,7 +291,7 @@ export default function ArticleContent() {
               {/* Step 1 */}
               <h3 id="verify-tracking" style={h3Style}>1. Verify conversion tracking from the page that actually converts</h3>
               <p style={pStyle}>
-                This is the single most common breakage. Open Google Ads → Goals → Conversions. Your primary conversion action should say &quot;Recording conversions&quot; and &quot;Tag fires correctly&quot;. If it says &quot;No recent conversions&quot; or &quot;Unverified&quot;, stop everything else.
+                This is the single most common breakage. Open Google Ads → Goals → Conversions. Your primary conversion action should say &quot;Recording conversions&quot; and &quot;Tag fires correctly&quot;. If it says &quot;No recent conversions&quot; or &quot;Unverified&quot;, stop everything else. Then work through our free <a href="/free/conversion-tracking-checklist" style={linkStyle}>conversion tracking checklist</a> to find where the signal breaks.
               </p>
               <p style={pStyle}>
                 Use Google Tag Assistant or Tag Manager Preview to confirm the tag fires only on the thank-you or order-confirmation page, never on &quot;All Pages&quot;. A tag firing on every pageview inflates conversions. A tag firing on /cart instead of /checkout-complete reports false positives. A tag missing entirely reports nothing.

@@ -478,7 +478,7 @@ export default function ArticleContent() {
                 <a href="/blog/google-ads-roas-dropped-suddenly" style={linkStyle}>
                   ROAS dropped suddenly diagnostic
                 </a>{' '}
-                covers the eight-step recovery path in depth.
+                covers the eight-step recovery path in depth. For a version you can copy, download or print, with a Google Ads Help source on every check, use our free <a href="/free/google-ads-audit-checklist" style={linkStyle}>Google Ads account audit checklist</a>.
               </p>
             </section>
 

@@ -441,7 +441,7 @@ export default function ArticleContent() {
             <section id="data-layer">
               <h2 style={h2Style}>Data Layer Fixes (When Tag Fires But Data Is Wrong)</h2>
               <p style={pStyle}>
-                The tag fires. Tag Assistant shows green. Something still does not add up. Either the data leaving the page is wrong, or two systems are sending the same conversion.
+                The tag fires. Tag Assistant shows green. Something still does not add up. Either the data leaving the page is wrong, or two systems are sending the same conversion. To check the whole setup in one pass, work through our free <a href="/free/conversion-tracking-checklist" style={linkStyle}>conversion tracking checklist</a>: 25 checks across Google Ads, GA4, Tag Manager and consent mode.
               </p>
 
               <h3 id="fix-4" style={h3Style}>Fix 4: Duplicate Conversions From GA4 Import + Direct gtag</h3>

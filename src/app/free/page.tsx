@@ -35,6 +35,7 @@ export default function FreePage() {
     url: FREE_URL,
     inLanguage: 'en',
     datePublished: FREE_PUBLISHED,
+    dateModified: FREE_PUBLISHED,
     author: { '@type': 'Person', '@id': AUTHOR.id, name: AUTHOR.name, url: AUTHOR.url },
     publisher: { '@id': 'https://www.kampaio.com/#organization' },
     mainEntity: {

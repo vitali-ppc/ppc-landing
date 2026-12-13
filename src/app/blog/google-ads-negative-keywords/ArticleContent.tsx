@@ -277,7 +277,7 @@ export default function ArticleContent() {
             <section id="weekly-method">
               <h2 style={h2Style}>The Weekly Method: Finding Negative Keywords in the Search Terms Report</h2>
               <p style={pStyle}>
-                The search terms report is the single most reliable source of negative keywords, because it shows the real queries that triggered your ads. Navigate to: Campaigns &gt; Insights and reports &gt; Search terms, or per-campaign via Keywords &gt; Search terms.
+                The search terms report is the single most reliable source of negative keywords, because it shows the real queries that triggered your ads. Navigate to: Campaigns &gt; Insights and reports &gt; Search terms, or per-campaign via Keywords &gt; Search terms. To sort a long export faster, paste it into our free <a href="/free/search-terms-negatives-prompt" style={linkStyle}>search terms review prompt</a> for Claude or ChatGPT, then check every suggestion before you add it.
               </p>
               <p style={{ ...pStyle, marginBottom: '20px', fontWeight: 600 }}>Run the scan in six steps:</p>
               <ol style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '32px' }}>

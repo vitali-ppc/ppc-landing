@@ -770,7 +770,7 @@ export default function ArticleContent() {
                   negative keyword
                 </a>{' '}
                 hygiene, since the feed decides what you match but negatives decide what you block.
-                The feed is the foundation, but it sits inside a system.
+                The feed is the foundation, but it sits inside a system. To audit the feed and the account around it in one pass, use our free <a href="/free/merchant-center-shopping-checklist" style={linkStyle}>Merchant Center and Shopping checklist</a>.
               </p>
 
               {/* VISUAL: build sequence */}

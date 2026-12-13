@@ -285,7 +285,7 @@ export default function ArticleContent() {
               />
 
               <p style={paragraphStyle}>
-                The most common leak: money still tied up in campaigns nobody has touched since launch. Run the 5-minute audit near the end of this guide. Most accounts that have gone six-plus months without a structure review are leaking budget in at least one of six predictable spots.
+                The most common leak: money still tied up in campaigns nobody has touched since launch. Run the 5-minute audit near the end of this guide. Most accounts that have gone six-plus months without a structure review are leaking budget in at least one of six predictable spots. For a full account review beyond structure, use our free <a href="/free/google-ads-audit-checklist" style={linkStyle}>Google Ads audit checklist</a>: 25 checks, each with the click path and the Google Help page behind it.
               </p>
             </section>
 

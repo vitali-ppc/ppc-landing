@@ -3,6 +3,7 @@
 import React from "react";
 import SiteFooter from "../components/Footer";
 import MobileMenu from "../components/MobileMenu";
+import { GIFTS } from "../lib/free-list";
 
 /* FAQ content, one source for both the visible section and the FAQPage schema */
 const FAQ_ITEMS: { q: string; a: string }[] = [
@@ -400,12 +401,13 @@ const TopBar: React.FC = () => (
       <nav className="kx-navlinks" aria-label="Primary">
         <a className="kx-navlink" href="/blog">Blog</a>
         <a className="kx-navlink" href="/news">News</a>
+        <a className="kx-navlink" href="/free">Free</a>
         <a className="kx-navlink" href="/pricing">Pricing</a>
       </nav>
       <div className="kx-bar-cta">
         <a className="kx-btn kx-btn-ghost kx-btn-sm" href="https://dashboard.kampaio.com/">Sign in</a>
         <a className="kx-btn kx-btn-primary kx-btn-sm" href="https://dashboard.kampaio.com/">Start free</a>
-        <MobileMenu showBelow={640} links={[{ href: "/blog", label: "Blog" }, { href: "/news", label: "News" }, { href: "/pricing", label: "Pricing" }]} />
+        <MobileMenu showBelow={640} links={[{ href: "/blog", label: "Blog" }, { href: "/news", label: "News" }, { href: "/free", label: "Free" }, { href: "/pricing", label: "Pricing" }]} />
       </div>
     </div>
   </header>
@@ -504,6 +506,28 @@ const HowItWorks: React.FC = () => (
           <div className="kx-mono-tag">every change · preview first · rollback after</div>
         </div>
       </div>
+    </div>
+  </section>
+);
+
+// Free tools (owner via chat «Подарки», 13.12.2026): the 5 free gifts from /free, open without email.
+const FreeTools: React.FC = () => (
+  <section className="kx-sec" id="free-tools">
+    <div className="kx-sec-in">
+      <h2 className="kx-h2">Free tools</h2>
+      <p className="kx-sec-sub">Checklists, a script and a prompt for Google Ads. Open, no email needed. Every check links to the Google Ads Help page behind it.</p>
+      <div className="kx-grid-auto">
+        {GIFTS.map((g) => (
+          <a key={g.slug} href={`/free/${g.slug}`} className="kx-card" style={{ textDecoration: "none", color: "inherit", display: "block" }}>
+            <div className="kx-mono-tag" style={{ marginTop: 0, marginBottom: 10 }}>{g.kind}</div>
+            <h3>{g.name}</h3>
+            <p>{g.line}</p>
+          </a>
+        ))}
+      </div>
+      <p style={{ margin: "24px 0 0", fontSize: 15 }}>
+        <a href="/free" style={{ color: "var(--accent, #0A8294)", textDecoration: "underline", fontWeight: 600 }}>All free checklists, scripts and prompts →</a>
+      </p>
     </div>
   </section>
 );
@@ -614,6 +638,7 @@ export default function HomeContent() {
       <TopBar />
       <Hero />
       <HowItWorks />
+      <FreeTools />
       <MeetTheTeam />
       <Pricing />
       <FAQ />

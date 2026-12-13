@@ -258,7 +258,7 @@ export default function ArticleContent() {
                 <li style={liStyle}><strong>The market genuinely changed.</strong> Seasonality, a competitor promo, a supply hit. Accept the new baseline and recalibrate Target ROAS.</li>
               </ol>
               <p style={pStyle}>
-                If you only try one thing, check conversion tracking first. It&apos;s the most common cause and the fastest fix. For the full chain of tag misfires, GA4 import gaps, and Consent Mode v2 traps, work the <a href="/blog/google-ads-conversion-tracking-not-working" style={linkStyle}>conversion tracking diagnostic</a> end to end before touching anything else.
+                If you only try one thing, check conversion tracking first. It&apos;s the most common cause and the fastest fix. For the full chain of tag misfires, GA4 import gaps, and Consent Mode v2 traps, work the <a href="/blog/google-ads-conversion-tracking-not-working" style={linkStyle}>conversion tracking diagnostic</a> end to end before touching anything else. To go through the setup check by check, use our free <a href="/free/conversion-tracking-checklist" style={linkStyle}>conversion tracking checklist</a>.
               </p>
             </section>
 
