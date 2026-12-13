@@ -14,7 +14,14 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: FREE_URL },
-  openGraph: { title: `${TITLE} | Kampaio`, description: DESCRIPTION, url: FREE_URL, type: 'website' },
+  openGraph: {
+    title: `${TITLE} | Kampaio`,
+    description: DESCRIPTION,
+    url: FREE_URL,
+    type: 'website',
+    images: [{ url: '/free/opengraph-image', width: 1200, height: 630, alt: 'Free Google Ads checklists, scripts and prompts, kampaio.com/free' }],
+  },
+  twitter: { card: 'summary_large_image', title: `${TITLE} | Kampaio`, description: DESCRIPTION, images: ['/free/opengraph-image'] },
 };
 
 export default function FreePage() {
