@@ -131,7 +131,7 @@ Numbers in "Pass if" come from the linked Google page. Where a number does not c
 - **Check:** Count campaigns and ad groups that get very few conversions.
 - **Where:** Campaigns > Campaigns and Campaigns > Ad groups, last 30 days, sorted by "Conversions".
 - **Why it matters:** Smart Bidding learns from conversions. Splitting the same demand by match type, device or near-identical themes spreads the data thin.
-- **Pass if:** Campaigns are split only by real differences: budget, target, location, language or product line. Thin campaigns with the same goal are merged. **Rule of thumb** (Google "Hagakure" method, from our notes in `knowledge/02-structure-match-rsa.md`): about 3,000 impressions per week per ad group.
+- **Pass if:** Campaigns are split only by real differences: budget, target, location, language or product line. Thin campaigns with the same goal are merged. **Rule of thumb** (Google "Hagakure" account structure method): about 3,000 impressions per week per ad group.
 - **Source:** https://support.google.com/google-ads/answer/6268637?hl=en
 
 ---
@@ -250,7 +250,7 @@ Numbers in "Pass if" come from the linked Google page. Where a number does not c
 
 ## Verification log
 
-Every Source URL above was fetched on 13 December 2026 with firecrawl-local. The quote next to each one is copied word for word from the fetched page.
+Every Source URL above was fetched on 13 December 2026. The quote next to each one is copied word for word from the fetched page.
 
 | Check | Source URL | Quote from the fetched page |
 |---|---|---|
@@ -287,4 +287,4 @@ Every Source URL above was fetched on 13 December 2026 with firecrawl-local. The
 
 Rule-of-thumb numbers that do not come from a Google Help page:
 
-- 4.3: about 3,000 impressions per week per ad group. Source: Google "Hagakure" deck, summarized in `knowledge/02-structure-match-rsa.md`.
+- 4.3: about 3,000 impressions per week per ad group. Source: Google "Hagakure" account structure deck (not a public Help page, so marked rule of thumb).

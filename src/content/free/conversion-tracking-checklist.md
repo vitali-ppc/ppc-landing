@@ -224,7 +224,7 @@ Last checked against Google's help pages: 13 December 2026.
 
 ## Verification log
 
-Every Source URL was fetched on 13 December 2026 with firecrawl-local. The quote is copied from the fetched page.
+Every Source URL was fetched on 13 December 2026. The quote is copied from the fetched page.
 
 | Source URL | Quote from the fetched page |
 | --- | --- |

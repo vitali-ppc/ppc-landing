@@ -50,5 +50,3 @@ Search terms export:
 - "Account list" negatives: put them in a negative keyword list in **Tools > Shared library > Exclusion lists**, then apply the list to your campaigns (a list does nothing until it is applied). "Campaign" negatives: add them in that campaign's negative keywords. Source: [Create and apply negative keyword lists](https://support.google.com/google-ads/answer/7449003).
 
 Source: [About negative keywords](https://support.google.com/google-ads/answer/2453972?hl=en). Key line from it: negative keywords don't match close variants, so you need to add singular, plural and synonyms yourself; casing and misspellings are handled for you.
-
-Checked against Google Ads Help: December 2026.
