@@ -482,7 +482,7 @@ export default function ArticleContent() {
             <section id="keep-kill-watch">
               <h2 style={h2Style}>6. The Keep / Kill / Watch Framework: Turning a Search Term Into an Action</h2>
               <p style={paragraphStyle}>
-                Knowing what&apos;s hidden matters, but most of your budget still sits in the terms you can see. A spreadsheet of queries doesn&apos;t do anything on its own, though. Keep / Kill / Watch gives every row one of three outcomes, based on two numbers you already have: cost and conversions. For a first pass over a large export, our free <a href="/free/search-terms-negatives-prompt" style={linkStyle}>search terms review prompt</a> sorts the rows with Claude or ChatGPT and never suggests excluding a term that has conversions.
+                Knowing what&apos;s hidden matters, but most of your budget still sits in the terms you can see. A spreadsheet of queries doesn&apos;t do anything on its own, though. Keep / Kill / Watch gives every row one of three outcomes, based on two numbers you already have: cost and conversions. For a first pass over a large export, our free <a href="/free/search-terms-negatives-prompt" style={linkStyle}>search terms review prompt</a> sorts the rows with Claude or <a href="/blog/chatgpt-google-ads" style={{ color: '#764ba2', textDecoration: 'underline' }}>ChatGPT</a> and never suggests excluding a term that has conversions.
               </p>
               <p style={paragraphStyle}>
                 <strong>Kill.</strong> Cost clears a meaningful threshold, roughly $40 to $50 for a mid-size account, scale for your own spend, with zero conversions over a lookback at least twice your typical conversion lag. Add it as a negative (

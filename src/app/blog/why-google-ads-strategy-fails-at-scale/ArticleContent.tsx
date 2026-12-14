@@ -364,7 +364,7 @@ export default function ArticleContent() {
             <section id="pattern-5">
               <h2 style={h2Style}>Pattern 5: Creative Fatigue Without Rotation Infrastructure</h2>
               <p style={paragraphStyle}>
-                Google allows up to 3 enabled responsive search ads per ad group, so the rotation happens inside them, in headline and description assets. Most agencies refresh those assets rarely because human creative-writing capacity is the bottleneck. More impressions per ad group means faster decay per asset, which means more new assets in rotation just to maintain the same freshness curve.
+                Google allows up to 3 enabled <a href="/blog/responsive-search-ads-best-practices" style={{ color: '#764ba2', textDecoration: 'underline' }}>responsive search ads</a> per ad group, so the rotation happens inside them, in headline and description assets. Most agencies refresh those assets rarely because human creative-writing capacity is the bottleneck. More impressions per ad group means faster decay per asset, which means more new assets in rotation just to maintain the same freshness curve.
               </p>
               <p style={paragraphStyle}>
                 Threshold: median age of running ad assets. Once that crosses 45 days, CTR typically decays 0.3 to 0.6 percentage points over the following 30 days. <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={{ color: '#0A8294', textDecoration: 'underline' }}>Quality Score</a> drifts down with it. Smart Bidding then bids less aggressively on the same auctions, compounding the effect.
