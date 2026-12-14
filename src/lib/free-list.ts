@@ -82,8 +82,12 @@ export const GIFTS: GiftDef[] = [
   },
 ];
 
+// 15.12.2026: the audit checklist button opens the automatic check of the same 25 items
+// (dashboard.kampaio.com/check: sign in with Google, pick an account, green / yellow / red).
 export const startFreeUrl = (slug: string) =>
-  `https://dashboard.kampaio.com/?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
+  slug === 'google-ads-audit-checklist'
+    ? `https://dashboard.kampaio.com/check?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`
+    : `https://dashboard.kampaio.com/?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
 
 /** Blog articles that end with a "Free checklist" card (task, part 3). */
 export const ARTICLE_GIFTS: Record<string, string[]> = {
