@@ -152,6 +152,10 @@ const MC_PROMO_LIST = 'https://merchants.google.com/mc/promotions/list';
 const PPCT_MC_PROMO = 'https://ppctimes.com/news/merchant-center-promotions-up-to-titles-first-order-rules';
 const GA_EMPTY_FILTER = 'https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/FilterExpression#EmptyFilter';
 const GA_NOT_SET = 'https://support.google.com/analytics/answer/13504892?hl=en';
+const API_LIFT_OUTCOME = 'https://developers.google.com/google-ads/api/reference/rpc/v26/LiftOutcomeEnum.LiftOutcome';
+const API_RELEASE_NOTES = 'https://developers.google.com/google-ads/api/docs/release-notes';
+const GA_CONVERSION_LIFT = 'https://support.google.com/google-ads/answer/12005564?hl=en';
+const PPCLAND_LIFT = 'https://ppc.land/eight-verdicts-on-googles-lift-tests-and-none-of-them-says-cut-spend/';
 
 export const newsItems: NewsItem[] = [
   {
@@ -1189,6 +1193,135 @@ export const newsItems: NewsItem[] = [
     sources: [
       { label: 'Google Analytics Data API reference: FilterExpression, EmptyFilter', href: GA_EMPTY_FILTER },
       { label: 'Google Analytics Help: What the value (not set) means in your reports', href: GA_NOT_SET },
+    ],
+  },
+  {
+    slug: 'google-ads-lift-study-outcomes',
+    title: 'Google Ads API now labels every Lift study with one of eight outcomes',
+    seoTitle: 'Google Ads Lift Study Outcomes: 8 Verdicts Explained',
+    dek: 'Google Ads API v26.3 adds a one-word outcome to Brand, Conversion, A/B and Search Lift results, each with Google\'s own advice on how to read it.',
+    date: '2026-12-14',
+    published: '2026-12-14T11:37:11+02:00',
+    product: 'Google Ads',
+    status: 'official',
+    action: false,
+    summary: {
+      changed: "Google Ads API v26.3 labels each Lift study result with one of eight outcomes, and none of them advises cutting spend.",
+      who: "Advertisers and agencies running Brand, Conversion, A/B or Search Lift studies on allowlisted accounts.",
+      todo: "Nothing required. Check study length and compare any A/B winner with the holdback before acting on a result.",
+    },
+    lead: [
+      'Google Ads API v26.3, released on December 9, 2026, gives Brand Lift, Conversion Lift, A/B + Lift and Search Lift results a one-word outcome, according to ',
+      { label: "Google's LiftOutcome reference", href: API_LIFT_OUTCOME },
+      '. The same page links each lift type to its own Google Ads Help article on statistical thresholds.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'Lift studies compare people who saw your ads with a holdback group that did not. Until now the API returned raw lift numbers and left the reading to you. Google Ads API v26.3 adds an outcome on top of those numbers, at the level of the whole study, an experiment arm, a keyword bundle or a single slice.',
+        ],
+        [
+          'Google attaches "Interpretation & Guardrails" text to every outcome. For the overall study, several outcomes repeat one line: do not pause campaigns or reduce budgets. Google keeps that advice even for a study that reached its precision thresholds and found no significant positive lift.',
+        ],
+        [
+          'Lift reporting stays in limited availability. ',
+          { label: "Google's API release notes", href: API_RELEASE_NOTES },
+          ' say the resources are restricted to accounts on the allowlist for each lift type. The eight outcomes are:',
+        ],
+      ],
+      bullets: [
+        ['Positive lift detected: a significant lift over the holdback group.'],
+        ['A/B winner with lift: one arm won head-to-head and also beat the holdback.'],
+        ['A/B winner at parity vs control: one arm won head-to-head, but neither arm drove significant extra conversions over the holdback.'],
+        ['No significant lift: the study met its thresholds and found no significant positive lift.'],
+        ['Not enough data: too few conversions, survey responses or searches to reach the thresholds.'],
+        ['Three in-progress outcomes: still collecting data, no lift yet, or early lift emerging.'],
+      ],
+    },
+    api: [
+      [
+        'Three new metrics return the ', { code: 'LiftOutcome' }, ' enum: ', { code: 'metrics.conversion_lift_outcome' }, ' for Conversion Lift and A/B + Lift queries on ', { code: 'lift_measurement_config' }, ', ', { code: 'metrics.brand_lift_outcome' }, ' for Brand Lift queries, and ', { code: 'metrics.search_lift_outcome' }, ' for Search Lift queries on ', { code: 'lift_measurement_config' }, '.',
+      ],
+      [
+        'Brand Lift outcomes also work on ', { code: 'lift_measurement_campaign' }, ', ', { code: 'lift_measurement_age_range' }, ', ', { code: 'lift_measurement_gender' }, ', ', { code: 'lift_measurement_device' }, ' and ', { code: 'lift_measurement_video' }, '. Values: ', { code: 'POSITIVE_LIFT_DETECTED' }, ', ', { code: 'AB_WINNER_WITH_LIFT' }, ', ', { code: 'AB_WINNER_PARITY_VS_CONTROL' }, ', ', { code: 'NO_SIGNIFICANT_LIFT' }, ', ', { code: 'NOT_ENOUGH_DATA' }, ', ', { code: 'STUDY_IN_PROGRESS_WITH_LIFT' }, ', ', { code: 'STUDY_IN_PROGRESS_NO_LIFT_YET' }, ' and ', { code: 'STUDY_IN_PROGRESS_COLLECTING_DATA' }, ' (', { label: 'LiftOutcome reference', href: API_LIFT_OUTCOME }, ').',
+      ],
+    ],
+    watchNext: [
+      [
+        'Google plans a live session on the December 2026 Google Ads API release, including v26.3, on December 17 at 10 AM EST on Discord and YouTube, as announced on the ',
+        { label: 'Google Ads API release notes', href: API_RELEASE_NOTES },
+        '.',
+      ],
+    ],
+    who: [
+      ['Advertisers whose accounts are allowlisted for Brand Lift, Conversion Lift or Search Lift, usually through a Google account representative.'],
+      ['Agencies that pull Lift results into client reports through the Google Ads API.'],
+      ['Teams that use Lift results to split budget between Video, Demand Gen, Performance Max and Search campaigns.'],
+    ],
+    steps: [
+      {
+        title: 'Check the study length first',
+        body: [
+          'For a Not enough data result, Google advises relaunching with a duration of at least twice the average conversion lag, in full-week intervals. The ',
+          { label: 'Conversion Lift Help page', href: GA_CONVERSION_LIFT },
+          ' adds that studies can run for 7 days, but more than 14 days is recommended.',
+        ],
+      },
+      {
+        title: 'Compare an A/B winner with the holdback',
+        body: [
+          'An A/B winner at parity vs control beat the other arm, yet neither arm drove significant incremental conversions. Before you scale the winning arm, Google suggests checking All Conversions and segment breakdowns for lift in specific cohorts.',
+        ],
+      },
+      {
+        title: 'Read slices with care',
+        body: [
+          'A single age range, device or keyword bundle marked Not enough data or No significant lift is not a reason to exclude an audience. Google says to check the overall result and other segments before moving budget away from one slice.',
+        ],
+      },
+      {
+        title: 'Fix the data before the next study',
+        body: [
+          'Google recommends enhanced conversions and, for campaigns targeting the EEA, advanced consent mode. In Google Ads, open Goals > Conversions > Summary > Diagnostics to see the Conversion Lift checks for web actions.',
+        ],
+      },
+    ],
+    cover: { src: '/news/google-ads-lift-study-outcomes/cover.png', of: 'Google documentation' },
+    screenshot: {
+      src: '/news/google-ads-lift-study-outcomes/google-ads-api-lift-outcome.png',
+      alt: 'Google Ads API reference page LiftOutcome: enum describing the statistical outcome and interpretation guidance of a Brand Lift, Conversion Lift, A/B + Lift or Search Lift study, with the first value AB_WINNER_PARITY_VS_CONTROL and its guidance',
+      caption: 'Screenshot: Google Ads API reference, LiftOutcome, December 14, 2026, cropped to the page header and the first outcome.',
+      width: 790,
+      height: 700,
+    },
+    take: [
+      [
+        'A one-word outcome is easy to paste into a client report and easy to misread. A study shorter than the conversion lag can come back as Not enough data, and a team that reads it as "Video does nothing" may cut a channel that works. The opposite mistake costs money too: scaling an A/B winner at parity buys a better arm, not extra sales.',
+      ],
+      [
+        'Google wrote the reading guide, and Google also sells the media, so weigh every outcome against your own margins and conversion data. Our guides on ',
+        { label: 'incrementality testing in Google Ads', href: '/blog/incrementality-testing-google-ads' },
+        ' and ',
+        { label: 'Google Ads experiments', href: '/blog/google-ads-experiments' },
+        ' explain how to set up tests whose result you can act on.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard flags campaigns whose conversions disappeared, whose spend jumped or whose ROAS fell below target across all your Google Ads accounts, so you have a signal between Lift studies. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    faq: [
+      { q: "What does \"no significant lift\" mean in a Google Ads Lift study?", a: "The study met its precision thresholds and found no statistically significant positive lift. Google still advises not to pause campaigns or reduce budgets based on that result." },
+      { q: "How long should a Conversion Lift study run?", a: "Google recommends more than 14 days, and at least twice the average conversion lag in full weeks when relaunching a study that lacked data." },
+      { q: "Who can see Lift outcomes in the Google Ads API?", a: "Only accounts on the allowlist for each lift type. Google lists Lift reporting as limited availability." },
+    ],
+    credit: ['Reported by ', { label: 'PPC Land', href: PPCLAND_LIFT }, '.'],
+    sources: [
+      { label: 'Google Ads API reference: LiftOutcome (v26)', href: API_LIFT_OUTCOME },
+      { label: 'Google Ads API release notes: v26.3, December 9, 2026', href: API_RELEASE_NOTES },
+      { label: 'Google Ads Help: Set up Conversion Lift based on users', href: GA_CONVERSION_LIFT },
+      { label: 'PPC Land: report on Google\'s Lift study outcomes', href: PPCLAND_LIFT },
     ],
   },
 ];
