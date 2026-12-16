@@ -156,6 +156,9 @@ const API_LIFT_OUTCOME = 'https://developers.google.com/google-ads/api/reference
 const API_RELEASE_NOTES = 'https://developers.google.com/google-ads/api/docs/release-notes';
 const GA_CONVERSION_LIFT = 'https://support.google.com/google-ads/answer/12005564?hl=en';
 const PPCLAND_LIFT = 'https://ppc.land/eight-verdicts-on-googles-lift-tests-and-none-of-them-says-cut-spend/';
+const MC_THIRD_PARTY = 'https://support.google.com/merchants/answer/12160276?hl=en';
+const MC_ACCESS = 'https://merchants.google.com/mc/users';
+const SER_MC_WOO = 'https://www.seroundtable.com/google-updates-connect-merchant-center-42758.html';
 
 export const newsItems: NewsItem[] = [
   {
@@ -1322,6 +1325,114 @@ export const newsItems: NewsItem[] = [
       { label: 'Google Ads API release notes: v26.3, December 9, 2026', href: API_RELEASE_NOTES },
       { label: 'Google Ads Help: Set up Conversion Lift based on users', href: GA_CONVERSION_LIFT },
       { label: 'PPC Land: report on Google\'s Lift study outcomes', href: PPCLAND_LIFT },
+    ],
+  },
+  {
+    slug: 'merchant-center-woocommerce-one-way-sync',
+    title: 'Merchant Center says WooCommerce product edits belong in the store',
+    seoTitle: 'WooCommerce and Merchant Center: Edit Products in the Store',
+    dek: 'Google now tells WooCommerce stores to manage synced products in WooCommerce, because edits made in Merchant Center can be overwritten by the plugin.',
+    date: '2026-12-16',
+    published: '2026-12-16T11:36:31+02:00',
+    product: 'Merchant Center',
+    status: 'official',
+    inEffect: true,
+    action: true,
+    summary: {
+      changed: "Merchant Center Help now calls WooCommerce the single source of truth and advises against editing synced products in Merchant Center.",
+      who: "Stores that sync WooCommerce products through the Google for WooCommerce plugin, and teams that patch those products in Merchant Center.",
+      todo: "Move manual Merchant Center edits of synced products into WooCommerce, then review your connections in Access and services.",
+    },
+    lead: [
+      'Google rewrote its Merchant Center Help page ',
+      { label: 'Connect Merchant Center to a third-party app', href: MC_THIRD_PARTY },
+      ', and Search Engine Roundtable reported the update on December 15, 2026. The new WooCommerce section says changes made in WooCommerce typically reach Merchant Center within 24 to 48 hours.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'Google now describes the Google for WooCommerce plugin as a one-way synchronization tool. Product data flows from WooCommerce to Merchant Center, never back, and WooCommerce is treated as the single source of truth for the catalog. Google recommends managing all store-synced product data directly in WooCommerce.',
+        ],
+        [
+          'The page also names the risk. A manual edit to a WooCommerce-synced product inside Merchant Center, or an override through a non-automatic method, can cause data discrepancies. Google warns that such edits may be overwritten during the next scheduled or incremental sync from the plugin.',
+        ],
+        [
+          'Connection rules are spelled out by platform. For WooCommerce, PrestaShop and BigCommerce, you start the connection from your platform by installing the official Google integration plugin. Google services, PayPal and the Google & YouTube app for Shopify are connected from the Discover services tab in Merchant Center instead.',
+        ],
+      ],
+      bullets: [
+        ['A connected store appears on the Connected services tab under Settings > Access and services.'],
+        ['A new section explains how to check a connection, approve a pending request and remove access.'],
+        ['Google advises removing a connection when a third-party partnership ends, because your data may still be available to that third party.'],
+        ['Some connections, such as providers that manage UCP services, can only be removed on the provider\'s platform.'],
+      ],
+    },
+    who: [
+      ['Stores that send products to Merchant Center through the Google for WooCommerce plugin.'],
+      ['Teams and agencies that fix titles, prices or images of synced products by hand in Merchant Center instead of in the store.'],
+      ['Merchants on PrestaShop or BigCommerce, and anyone who has given access to an agency, app or service provider in the past.'],
+    ],
+    steps: [
+      {
+        title: 'Check how your store is connected',
+        open: { href: MC_ACCESS, product: 'Merchant Center', from: MC_THIRD_PARTY },
+        body: [
+          'In Merchant Center open Settings > Access and services and go to the Connected services tab. Select the WooCommerce app to open its details panel and confirm the status and connection details.',
+        ],
+      },
+      {
+        title: 'List the hand edits made in Merchant Center',
+        body: [
+          'Ask whoever manages the account which synced products were changed directly in Merchant Center or overridden in another non-automatic way. Write down the product, the field and the value you want to keep.',
+        ],
+      },
+      {
+        title: 'Move every fix into WooCommerce',
+        body: [
+          'Make the same change on the product in WooCommerce, so the plugin sends the value you want. Allow 24 to 48 hours, then open the product in Merchant Center and confirm the value came through from the store.',
+        ],
+      },
+      {
+        title: 'Clean up pending and old connections',
+        body: [
+          'On the Connected services tab, an app with a Needs your approval badge waits for you: select Review under Pending services, then Accept or Decline. For a partner you no longer work with, select Remove access and confirm.',
+        ],
+      },
+    ],
+    cover: { src: '/news/merchant-center-woocommerce-one-way-sync/cover.png', of: 'Google documentation' },
+    screenshot: {
+      src: '/news/merchant-center-woocommerce-one-way-sync/google-help-woocommerce-sync.png',
+      alt: 'Google Merchant Center Help page "Connect Merchant Center to a third-party app" with the WooCommerce section: one-way sync, manage synced products in WooCommerce within 24 to 48 hours, and avoid editing WooCommerce-synced products in Merchant Center',
+      caption: 'Screenshot: Google Merchant Center Help, December 16, 2026, cropped to the page title and the WooCommerce section.',
+      width: 790,
+      height: 945,
+    },
+    take: [
+      [
+        'A fix made in the wrong place does not stay fixed. A store corrects a price or a title in Merchant Center, the plugin syncs again, and the old value comes back with no warning. Any problem the edit was meant to solve, from a mismatch with the landing page to a weak title, returns while the team believes it is closed.',
+      ],
+      [
+        'Old connections carry a quieter risk. Google says data may remain available to a third party until you remove its access, so an agency or app you stopped using years ago can still be linked. For product data that sells, start with our ',
+        { label: 'Google Shopping feed optimization guide', href: '/blog/google-shopping-feed-optimization' },
+        ' and the ',
+        { label: 'Google Shopping optimization checklist', href: '/blog/google-shopping-optimization' },
+        '.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard audits Shopping and Performance Max products and flags campaigns with ROAS below target, so a product fix that reverted after a sync shows up in your numbers. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    faq: [
+      { q: "Can I edit WooCommerce products directly in Merchant Center?", a: "Google advises against it. Manual edits to WooCommerce-synced products in Merchant Center can cause data discrepancies and may be overwritten at the next sync from the plugin." },
+      { q: "How long do WooCommerce changes take to reach Merchant Center?", a: "Typically 24 to 48 hours, according to Google's Merchant Center Help." },
+      { q: "Where do I see my WooCommerce connection in Merchant Center?", a: "In Settings > Access and services, on the Connected services tab." },
+    ],
+    credit: ['Reported by Barry Schwartz, ', { label: 'Search Engine Roundtable', href: SER_MC_WOO }, '.'],
+    sources: [
+      { label: 'Google Merchant Center Help: Connect Merchant Center to a third-party app', href: MC_THIRD_PARTY },
+      { label: 'Search Engine Roundtable: report on the updated Merchant Center help page', href: SER_MC_WOO },
     ],
   },
 ];
