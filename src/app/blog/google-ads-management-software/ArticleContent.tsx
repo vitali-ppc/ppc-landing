@@ -39,7 +39,7 @@ export default function ArticleContent() {
       },
     },
     datePublished: '2026-07-16T00:00:00.000Z',
-    dateModified: '2026-10-26T00:00:00.000Z',
+    dateModified: '2026-12-17T00:00:00.000Z',
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': 'https://www.kampaio.com/blog/google-ads-management-software',
@@ -178,7 +178,7 @@ export default function ArticleContent() {
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 16, 2026 &middot; Updated October 26, 2026 &middot; 11 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>July 16, 2026 &middot; Updated December 17, 2026 &middot; 11 min read</span>
                 </div>
               </div>
             </div>
@@ -278,7 +278,7 @@ export default function ArticleContent() {
 
               <h3 style={h3Style}>Native Google Tools (Free)</h3>
               <p style={paragraphStyle}>
-                Native Google tools are the free, first-party utilities Google ships inside the Ads platform: <a href="https://support.google.com/google-ads/topic/3121763" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Editor</a> for bulk offline edits, Google Ads <a href="/blog/google-ads-scripts" style={{ color: '#0A8294', textDecoration: 'underline' }}>scripts</a> for custom automation, the Recommendations tab, and the mobile app. Cost: $0. Fit: teams with dev capacity, or single-account advertisers. Tradeoff: no proactive alerting, no cross-account dashboard, and scripts need someone who can maintain JavaScript. The free layer also covers more ground than it did when this guide first ran: <a href="https://support.google.com/google-ads/editor/answer/17136249?hl=en" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Editor version 2.13</a> (July 2026) added channel performance reports, AI Max for Shopping, and a customer retention goal for Performance Max. For accounts under $5K/month, that strengthens the case for starting native before paying for a tool.
+                Native Google tools are the free, first-party utilities Google ships inside the Ads platform: <a href="https://support.google.com/google-ads/topic/3121763" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Editor</a> for bulk offline edits, Google Ads <a href="/blog/google-ads-scripts" style={{ color: '#0A8294', textDecoration: 'underline' }}>scripts</a> for custom automation, the Recommendations tab, and the mobile app. Cost: $0. Fit: teams with dev capacity, or single-account advertisers. Tradeoff: no proactive alerting, no cross-account dashboard, and scripts need someone who can maintain JavaScript. The free layer also covers more ground than it did when this guide first ran: <a href="https://support.google.com/google-ads/editor/answer/17136249?hl=en" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Editor version 2.13</a> (July 2026) added channel performance reports, AI Max for Shopping, and a customer retention goal for Performance Max. <a href="https://support.google.com/google-ads/editor/answer/18835571?hl=en" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Editor version 2.14</a> (November 2026) goes the other way on control: AI Max, text asset automation, and Final URL expansion are now switched on by default for every new Search campaign you create in Editor. If you build campaigns in the free native layer and want keyword-only control, turn those three off before you post. For accounts under $5K/month, the free layer still strengthens the case for starting native before paying for a tool.
               </p>
 
               <h3 style={h3Style}>Rules-and-Automation Layers</h3>
@@ -544,7 +544,7 @@ export default function ArticleContent() {
               </div>
 
               <p style={{ fontSize: '14px', color: '#64748b', fontStyle: 'italic', lineHeight: 1.7, marginTop: '8px' }}>
-                Sources: Google Ads Editor documentation, including the version 2.13 release notes (July 2026), and Google Ad Manager Help (2026); vendor pricing verified first-party as of July 2026 and subject to change; practitioner signal from 107 public discussions (Reddit, Hacker News, Stack Exchange) gathered 2026-07-16. This article is informational and does not constitute professional advertising advice.
+                Sources: Google Ads Editor documentation, including the version 2.13 (July 2026) and 2.14 (November 2026) release notes, and Google Ad Manager Help (2026); vendor pricing verified first-party as of July 2026 and subject to change; practitioner signal from 107 public discussions (Reddit, Hacker News, Stack Exchange) gathered 2026-07-16. This article is informational and does not constitute professional advertising advice.
               </p>
             </section>
           </div>
