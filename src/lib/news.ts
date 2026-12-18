@@ -159,6 +159,10 @@ const PPCLAND_LIFT = 'https://ppc.land/eight-verdicts-on-googles-lift-tests-and-
 const MC_THIRD_PARTY = 'https://support.google.com/merchants/answer/12160276?hl=en';
 const MC_ACCESS = 'https://merchants.google.com/mc/users';
 const SER_MC_WOO = 'https://www.seroundtable.com/google-updates-connect-merchant-center-42758.html';
+const MC_AUTO_TAGGING = 'https://support.google.com/merchants/answer/15191080?hl=en';
+const MC_HOME = 'https://merchants.google.com/';
+const BLOG_UNIVERSAL_CART = 'https://blog.google/products-and-platforms/products/shopping/google-shopping-cart/';
+const PPCT_UNIVERSAL_CART = 'https://ppctimes.com/news/merchant-center-auto-tagging-universal-cart-utm';
 
 export const newsItems: NewsItem[] = [
   {
@@ -1433,6 +1437,116 @@ export const newsItems: NewsItem[] = [
     sources: [
       { label: 'Google Merchant Center Help: Connect Merchant Center to a third-party app', href: MC_THIRD_PARTY },
       { label: 'Search Engine Roundtable: report on the updated Merchant Center help page', href: SER_MC_WOO },
+    ],
+  },
+  {
+    slug: 'merchant-center-universal-cart-utm-content',
+    title: 'Merchant Center auto-tagging now marks Universal Cart clicks with a UTM tag',
+    seoTitle: 'Merchant Center Tags Universal Cart Clicks With utm_content',
+    dek: 'With auto-tagging on, Google adds utm_content=universal_cart to Universal Cart product links, so stores can split that traffic in their own analytics.',
+    date: '2026-12-18',
+    published: '2026-12-18T11:36:05+02:00',
+    product: 'Merchant Center',
+    status: 'official',
+    inEffect: true,
+    action: true,
+    summary: {
+      changed: "Merchant Center auto-tagging now appends utm_content=universal_cart to Universal Cart product links.",
+      who: "Stores whose products show in Universal Cart, which Google is rolling out in the U.S., and teams that report on store traffic.",
+      todo: "Confirm auto-tagging is on, test a landing page with the parameter, then build a universal_cart filter in your reports.",
+    },
+    lead: [
+      'Google updated its Merchant Center Help page ',
+      { label: 'About auto-tagging', href: MC_AUTO_TAGGING },
+      ', and The PPC Times spotted the new text on December 16, 2026. The page gives a sample final URL for a Universal Cart click: www.example.com/?utm_content=universal_cart.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'Auto-tagging in Merchant Center already added a parameter called srsltid to clicks from Google Search to your store. When auto-tagging is turned on, Google now also appends utm_content=universal_cart to Universal Cart product links. Google says the purpose is to let you identify Universal Cart traffic in your own analytics or BI tools.',
+        ],
+        [
+          'Google also notes what you do not need for that filter. Neither Google Analytics 4 nor a Merchant Center key event source is required to filter utm_content=universal_cart traffic. Full key event tracking for free listings still needs auto-tagging plus a key event source, so the two setups are separate.',
+        ],
+        [
+          'Universal Cart is the shopping cart Google introduced in its ',
+          { label: 'Universal Cart announcement', href: BLOG_UNIVERSAL_CART },
+          '. Shoppers add products from several merchants while browsing Search or chatting with Gemini, then check out with Google Pay or move the items to the merchant\'s site. Google wrote that the cart is rolling out across Search and the Gemini app in the U.S., with YouTube and Gmail to follow.',
+        ],
+      ],
+      bullets: [
+        ['Auto-tagging is on by default for new Merchant Center accounts.'],
+        ['The Help page gives no start date for the new tag.'],
+        ['Google\'s page does not say what happens when a product link already carries its own utm_content value.'],
+      ],
+    },
+    who: [
+      ['Stores in the U.S. whose products can appear in Universal Cart on Search or in the Gemini app.'],
+      ['Merchant Center accounts where someone turned auto-tagging off, for example after a landing page error.'],
+      ['Analysts who report on store traffic in a tool other than GA4, or who already use utm_content on product links.'],
+    ],
+    steps: [
+      {
+        title: 'Confirm auto-tagging is on',
+        open: { href: MC_HOME, product: 'Merchant Center', from: MC_AUTO_TAGGING },
+        body: [
+          'In Merchant Center click Settings in the left menu, select General and open the Key event setup tab. Check the Auto-tagging switch. Without it, Universal Cart clicks reach your store with no universal_cart tag at all.',
+        ],
+      },
+      {
+        title: 'Test a landing page with the parameter',
+        body: [
+          'Open one of your product pages with ?utm_content=universal_cart added to the URL. Google warns that a small share of websites refuse unknown URL parameters and show an error page. If yours does, ask your developer to allow arbitrary parameters before you rely on the tag.',
+        ],
+      },
+      {
+        title: 'Check redirects keep the parameters',
+        body: [
+          'If product URLs redirect, follow one to the final page and confirm the parameters survive. Google says the GCLID must reach the final landing page to track key events, and a redirect that strips the query string drops the UTM tag too.',
+        ],
+      },
+      {
+        title: 'Build a universal_cart segment in your reports',
+        body: [
+          'In your analytics or BI tool, add a filter or segment where utm_content equals universal_cart. Keep it next to your existing Merchant Center traffic, so you can compare sessions, orders and revenue from Universal Cart with other Google traffic.',
+        ],
+      },
+    ],
+    cover: { src: '/news/merchant-center-universal-cart-utm-content/cover.png', of: 'Google documentation' },
+    screenshot: {
+      src: '/news/merchant-center-universal-cart-utm-content/google-help-auto-tagging-universal-cart.png',
+      alt: 'Google Merchant Center Help page "About auto-tagging" with the Why use it and How it works sections: Google appends utm_content=universal_cart to Universal Cart product links when auto-tagging is on',
+      caption: 'Screenshot: Google Merchant Center Help, December 18, 2026, cropped to the page title, Why use it and How it works.',
+      width: 800,
+      height: 1060,
+    },
+    take: [
+      [
+        'Universal Cart moves part of the shopping journey onto Google\'s own surfaces, and orders from it can look like ordinary Google traffic in your reports. Without the tag, a store cannot tell whether a cart built in Gemini brought new buyers or simply took sales that free listings or Shopping ads would have made anyway. Budget and feed decisions then rest on a blended number.',
+      ],
+      [
+        'A broken tag costs data quietly: an account with auto-tagging off, or a redirect that drops parameters, records nothing and raises no alert. Before you judge Universal Cart, make sure the basics are sound with our guide to ',
+        { label: 'fixing Google Ads conversion tracking', href: '/blog/google-ads-conversion-tracking-not-working' },
+        ' and the ',
+        { label: 'Google Shopping optimization checklist', href: '/blog/google-shopping-optimization' },
+        '.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard flags Shopping and Performance Max campaigns whose conversions suddenly disappear or whose ROAS falls below target, so a tracking gap after this change shows up fast. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    faq: [
+      { q: "Does Merchant Center add a UTM tag to Universal Cart clicks?", a: "Yes, when auto-tagging is turned on. Google appends utm_content=universal_cart to Universal Cart product links." },
+      { q: "Do I need GA4 to see Universal Cart traffic?", a: "No. Google says you can filter utm_content=universal_cart traffic in your own analytics or BI tools without Google Analytics 4 or a Merchant Center key event source." },
+      { q: "Where do I turn on auto-tagging in Merchant Center?", a: "In Settings > General, on the Key event setup tab, using the Auto-tagging switch." },
+    ],
+    credit: ['Spotted by Thomas Eccel, ', { label: 'The PPC Times', href: PPCT_UNIVERSAL_CART }, '.'],
+    sources: [
+      { label: 'Google Merchant Center Help: About auto-tagging', href: MC_AUTO_TAGGING },
+      { label: 'Google blog: Introducing the Universal Cart', href: BLOG_UNIVERSAL_CART },
+      { label: 'The PPC Times: report on the Universal Cart UTM tag', href: PPCT_UNIVERSAL_CART },
     ],
   },
 ];
