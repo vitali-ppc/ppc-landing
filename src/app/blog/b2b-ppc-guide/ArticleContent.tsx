@@ -572,7 +572,7 @@ export default function ArticleContent() {
             <section id="budgeting">
               <h2 style={h2}>Budgeting and CAC in B2B PPC</h2>
               <p style={para}>
-                A B2B PPC budget is set by the volume needed to feed Smart Bidding and by target CAC, not a flat monthly number picked in advance. A campaign that cannot clear roughly 30 conversions in a reasonable window will never generate enough signal for automated bidding to learn from, no matter how large the check.
+                A B2B PPC budget is set by the volume needed to feed Smart Bidding and by target CAC, not a flat monthly number picked in advance. A campaign that cannot clear roughly 30 conversions in a reasonable window will never generate enough signal for <a href="/blog/automated-bidding" style={{ color: '#0A8294', textDecoration: 'underline' }}>automated bidding</a> to learn from, no matter how large the check.
               </p>
 
               {/* VISUAL 8: BigStat - the 30-conversion signal threshold (bold-viz) */}

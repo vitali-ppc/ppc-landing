@@ -287,7 +287,7 @@ export default function ArticleContent() {
                 The Bid Strategy Statuses, Decoded
               </h2>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                Bid strategy status is an indicator in Google Ads that shows whether your automated bidding strategy can operate without obstruction. The full official list is short.
+                Bid strategy status is an indicator in Google Ads that shows whether your <a href="/blog/automated-bidding" style={{ color: '#0A8294', textDecoration: 'underline' }}>automated bidding</a> strategy can operate without obstruction. The full official list is short.
               </p>
 
               {/* Visual 1: Status legend row */}

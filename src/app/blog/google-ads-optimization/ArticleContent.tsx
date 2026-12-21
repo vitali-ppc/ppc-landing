@@ -627,6 +627,7 @@ export default function ArticleContent() {
           <li style={{ marginBottom: '0.4rem' }}><a href="/blog/google-ads-scripts" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Google Ads Scripts: Which Ones to Run, and When a Script Is the Wrong Tool</a></li>
           <li style={{ marginBottom: '0.4rem' }}><a href="/blog/target-cpa" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Target CPA in Google Ads: How to Set It, When to Loosen It, When to Drop It</a></li>
           <li style={{ marginBottom: '0.4rem' }}><a href="/blog/broad-match-modifier" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Broad Match Modifier in Google Ads: What It Was, What Replaced It, and What to Do With Old +Keywords</a></li>
+          <li style={{ marginBottom: '0.4rem' }}><a href="/blog/automated-bidding" style={{ color: 'var(--primary, #764ba2)', textDecoration: 'underline' }}>Automated Bidding in Google Ads: How It Works, When You're Ready, and What It Can't See</a></li>
         </ul>
       </div>
       {/* cluster-downlinks:END */}

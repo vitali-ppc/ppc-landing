@@ -610,7 +610,7 @@ export default function ArticleContent() {
                 </div>
               ))}
               <p style={{ ...paragraphStyle, fontSize: '15px', color: '#64748b', marginTop: '16px' }}>
-                Source for the official definition of automated bidding: <a href="https://support.google.com/google-ads/answer/2979071" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help: About automated bidding</a>.
+                Source for the official definition of <a href="/blog/automated-bidding" style={{ color: '#0A8294', textDecoration: 'underline' }}>automated bidding</a>: <a href="https://support.google.com/google-ads/answer/2979071" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help: About automated bidding</a>.
               </p>
             </section>
 

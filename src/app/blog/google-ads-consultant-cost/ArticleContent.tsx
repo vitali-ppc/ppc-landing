@@ -463,7 +463,7 @@ export default function ArticleContent() {
               <div style={{ marginBottom: '24px' }}>
                 <p style={{ fontSize: '18px', fontWeight: 700, color: '#1e293b', marginBottom: '8px', lineHeight: 1.5 }}>Is a Google Ads consultant worth it for a small budget, like $100/month or $10-20/day?</p>
                 <p style={{ fontSize: '17px', color: '#475569', lineHeight: 1.75, margin: 0 }}>
-                  No. Below roughly $5,000/month, a retainer eats too much of the budget (the fee-to-media-spend inversion), and at $100/month conversion volume is too thin for automated bidding to learn well. <a href="/blog/google-ads-without-agency" style={linkStyle}>Running Google Ads without an agency</a>, or on software, plus maybe a one-time audit, is the realistic path.
+                  No. Below roughly $5,000/month, a retainer eats too much of the budget (the fee-to-media-spend inversion), and at $100/month conversion volume is too thin for <a href="/blog/automated-bidding" style={{ color: '#0A8294', textDecoration: 'underline' }}>automated bidding</a> to learn well. <a href="/blog/google-ads-without-agency" style={linkStyle}>Running Google Ads without an agency</a>, or on software, plus maybe a one-time audit, is the realistic path.
                 </p>
               </div>
               <div style={{ marginBottom: '24px' }}>
