@@ -163,6 +163,11 @@ const MC_AUTO_TAGGING = 'https://support.google.com/merchants/answer/15191080?hl
 const MC_HOME = 'https://merchants.google.com/';
 const BLOG_UNIVERSAL_CART = 'https://blog.google/products-and-platforms/products/shopping/google-shopping-cart/';
 const PPCT_UNIVERSAL_CART = 'https://ppctimes.com/news/merchant-center-auto-tagging-universal-cart-utm';
+const GA_COMMERCE_POLICY = 'https://support.google.com/adspolicy/answer/19048431?hl=en';
+const GA_COMMERCE_SHARING = 'https://support.google.com/google-ads/answer/16966242?hl=en';
+const GA_AUDIENCE_MANAGER = 'https://ads.google.com/aw/audiences/management';
+const GA_DATA_MANAGER = 'https://ads.google.com/aw/datamanager';
+const PPCNF_COMMERCE = 'https://ppcnewsfeed.com/ppc-news/2026-12/update-to-google-commerce-audiences-policy/';
 
 export const newsItems: NewsItem[] = [
   {
@@ -1547,6 +1552,117 @@ export const newsItems: NewsItem[] = [
       { label: 'Google Merchant Center Help: About auto-tagging', href: MC_AUTO_TAGGING },
       { label: 'Google blog: Introducing the Universal Cart', href: BLOG_UNIVERSAL_CART },
       { label: 'The PPC Times: report on the Universal Cart UTM tag', href: PPCT_UNIVERSAL_CART },
+    ],
+  },
+  {
+    slug: 'google-ads-commerce-audiences-policy',
+    title: 'Google Ads makes Commerce Audiences a standalone policy on January 18',
+    seoTitle: 'Google Ads Commerce Audiences Policy From January 18, 2027',
+    dek: "Ads that use an audience shared by a retailer or marketplace must send people to that partner's domain, now under one Google Ads and DV360 policy.",
+    date: '2026-12-21',
+    published: '2026-12-21T11:36:40+02:00',
+    product: 'Google Ads',
+    status: 'official',
+    effective: '2027-01-18',
+    action: true,
+    summary: {
+      changed: "Google turns the Commerce Audiences domain rule into a standalone Google Ads and Display & Video 360 policy on January 18, 2027.",
+      who: "Brands and sellers that target audiences shared by retailers or marketplaces, and the commerce partners that share them.",
+      todo: "Find every campaign using a Shared segment and confirm it sends clicks to the partner's approved domain by January 18.",
+    },
+    lead: [
+      'Google posted an ',
+      { label: 'update to its Commerce Audiences policy', href: GA_COMMERCE_POLICY },
+      ' in the Advertising Policies Help Center on December 18, 2026. Google says advertisers already in the program are not expected to change their active campaigns, but asks them to review the full policy before it takes effect.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'Commerce Audiences lets a commerce partner, such as a retailer or a marketplace, share its first-party data segments with the brands and sellers whose products it sells. The brand then targets those segments in its own Google Ads campaigns. Google explains the setup on its help page ',
+          { label: 'About commerce audience sharing through Google Ads', href: GA_COMMERCE_SHARING },
+          '.',
+        ],
+        [
+          "The core rule stays the same. All ads served on Google's owned and operated inventory with commerce audiences must send users to that commerce partner's domains. Until now the rule lived in the program requirements; from January 18, 2027, it becomes a standalone policy for Google Ads and Display & Video 360. Google adds that the policy clarifies eligibility for new advertisers that sell through commerce partners.",
+        ],
+        [
+          "Google's program page gives more detail on the domain. When a commerce partner invites a brand to link to its advertising data sharing account, the partner can specify the approved domain for shared audiences. A brand may combine a shared audience with its own first-party data, but every campaign using a shared audience must still direct traffic back to that approved domain.",
+        ],
+      ],
+      bullets: [
+        ['Commerce Audiences are not available in the European Economic Area, Switzerland or the United Kingdom.'],
+        ['Shared audiences work only with eligible commerce media network campaigns.'],
+        ['Accepting a data sharing link creates new conversion actions, such as a purchase reported by the partner.'],
+      ],
+    },
+    who: [
+      ['Brands and sellers that run commerce media campaigns in Google Ads with audiences shared by a retailer or marketplace.'],
+      ['Retailers and marketplaces that share first-party segments with their advertising partners through Google Ads or Display & Video 360.'],
+      ['New advertisers planning to join the program in 2027, since the policy spells out who is eligible.'],
+    ],
+    steps: [
+      {
+        title: 'Find segments with a Shared badge',
+        open: { href: GA_AUDIENCE_MANAGER, product: 'Google Ads', from: GA_COMMERCE_SHARING },
+        body: [
+          'In Google Ads open Tools > Audience Manager and scan the list for segments with a "Shared" badge under the name. Hover over each badge to see which commerce partner shares it.',
+        ],
+      },
+      {
+        title: 'Check which campaigns use them',
+        body: [
+          "For every shared segment, note the campaigns and ad groups it is added to. A shared segment inside a campaign that sends clicks to your own store breaks the domain rule.",
+        ],
+      },
+      {
+        title: 'Compare final URLs with the approved domain',
+        body: [
+          'Open the ads in those campaigns and read the final URLs. Every click must land on the domain the commerce partner approved when it invited you to link accounts. If you are unsure which domain that is, ask the partner before January 18.',
+        ],
+      },
+      {
+        title: 'Confirm the links in Data Manager',
+        open: { href: GA_DATA_MANAGER, product: 'Google Ads', from: GA_COMMERCE_SHARING },
+        body: [
+          "Go to Tools > Data Manager and, under Connected Products, check that the Advertising partners and Google Merchant Center entries are actively linked to the commerce partner's accounts. Google lists both links as a requirement for using shared audiences.",
+        ],
+      },
+    ],
+    cover: { src: '/news/google-ads-commerce-audiences-policy/cover.png', of: 'Google documentation' },
+    screenshot: {
+      src: '/news/google-ads-commerce-audiences-policy/google-help-commerce-audiences-policy.png',
+      alt: 'Google Advertising Policies Help page "Update to our Commerce Audiences policy (December 2026)": from January 18, 2027, ads using commerce audiences on Google-owned inventory must direct users to the commerce partner\'s domains',
+      caption: 'Screenshot: Google Advertising Policies Help, December 21, 2026, cropped to the title and the first two paragraphs.',
+      width: 800,
+      height: 560,
+    },
+    take: [
+      [
+        "A rule buried in program requirements is easy to miss. A standalone policy sits in the Advertising Policies Help Center next to every other Google Ads policy. Ignoring it means paying for clicks bought with a retailer's data that land on your own site, plus a compliance problem in the account.",
+      ],
+      [
+        'Shared segments also bring partner purchase data into your conversion settings, since accepting a data sharing link creates new conversion actions. Check which goals your Smart Bidding campaigns optimize toward with our ',
+        { label: 'guide to Google Ads Smart Bidding strategies', href: '/blog/google-ads-smart-bidding-strategies' },
+        ', and if retail sales look wrong in reports, start with ',
+        { label: 'fixing Google Ads conversion tracking', href: '/blog/google-ads-conversion-tracking-not-working' },
+        '.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard flags campaigns whose spend jumps or whose conversions suddenly disappear across all your accounts, so a commerce media campaign that changes after January 18 shows up fast. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    faq: [
+      { q: "When does the Google Ads Commerce Audiences policy take effect?", a: "On January 18, 2027, according to the update Google posted in its Advertising Policies Help Center on December 18, 2026." },
+      { q: "Where must ads using commerce audiences send users?", a: "To the commerce partner's domains. Google says all ads on its owned and operated inventory that use commerce audiences must direct users there." },
+      { q: "Is Commerce Audiences available in the EU or the UK?", a: "No. Google says Commerce Audiences are not available in the European Economic Area, Switzerland and the United Kingdom." },
+    ],
+    credit: ['Reported by ', { label: 'PPC News Feed', href: PPCNF_COMMERCE }, '.'],
+    sources: [
+      { label: 'Google Advertising Policies Help: Update to our Commerce Audiences policy (December 2026)', href: GA_COMMERCE_POLICY },
+      { label: 'Google Ads Help: About commerce audience sharing through Google Ads', href: GA_COMMERCE_SHARING },
+      { label: 'PPC News Feed: report on the Commerce Audiences policy update', href: PPCNF_COMMERCE },
     ],
   },
 ];
