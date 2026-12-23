@@ -1,25 +1,22 @@
 import { newsSorted, newsPublished } from '../../lib/news';
+import { pickNewsForSitemap } from '../../lib/news-sitemap-pick';
 
 // Google News sitemap (owner via Koka, 13.12.2026), format per
 // https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap :
-// only news pages published in the last two days; an empty <urlset> when there are none is valid
-// ("It won't cause any problems with Google Search if the file is empty"). Listed in public/robots.txt.
+// only news pages published in the last two days. When there are none, the latest published news
+// stays in (src/lib/news-sitemap-pick.ts): Search Console flagged the empty <urlset> as an error
+// (24.12.2026). Listed in public/robots.txt.
 // The general /sitemap.xml stays as it is. Revalidated hourly, so the two-day window moves even
 // without a deploy; a deploy rebuilds it at once.
 export const revalidate = 3600;
 
 const BASE = 'https://www.kampaio.com';
-const TWO_DAYS_MS = 2 * 24 * 60 * 60 * 1000;
 
 const esc = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 
 export function GET() {
-  const now = Date.now();
-  const recent = newsSorted().filter((n) => {
-    const t = new Date(newsPublished(n)).getTime();
-    return t <= now && now - t <= TWO_DAYS_MS;
-  });
+  const recent = pickNewsForSitemap(newsSorted(), newsPublished, Date.now());
   const urls = recent
     .map(
       (n) => `  <url>
