@@ -108,7 +108,15 @@ export const ARTICLE_GIFTS: Record<string, string[]> = {
 };
 
 /** News get the card by their product chip; a news about search terms gets the prompt. */
-export function giftSlugsForNews(n: { product: string; title: string }): string[] {
+/** News whose topic matches a gift but not by product chip (owner "давай" 24.12.2026, Search Console 2.0, stage 1). */
+const NEWS_GIFTS: Record<string, string[]> = {
+  'italy-shopping-ads-pause-performance-max': ['merchant-center-shopping-checklist'],
+  'smart-bidding-learning-status-budget-changes': ['google-ads-audit-checklist'],
+  'google-ads-smart-campaigns-performance-max': ['google-ads-audit-checklist'],
+};
+
+export function giftSlugsForNews(n: { slug?: string; product: string; title: string }): string[] {
+  if (n.slug && NEWS_GIFTS[n.slug]) return NEWS_GIFTS[n.slug];
   if (n.product === 'Merchant Center') return ['merchant-center-shopping-checklist'];
   if (n.product === 'GA4' || n.product === 'Google Tag Manager') return ['conversion-tracking-checklist'];
   if (/search terms?\b/i.test(n.title)) return ['search-terms-negatives-prompt'];
