@@ -168,6 +168,11 @@ const GA_COMMERCE_SHARING = 'https://support.google.com/google-ads/answer/169662
 const GA_AUDIENCE_MANAGER = 'https://ads.google.com/aw/audiences/management';
 const GA_DATA_MANAGER = 'https://ads.google.com/aw/datamanager';
 const PPCNF_COMMERCE = 'https://ppcnewsfeed.com/ppc-news/2026-12/update-to-google-commerce-audiences-policy/';
+const GA_SMART_FEATURES = 'https://support.google.com/google-ads/answer/7457632?hl=en';
+const GA_SMART_HOW = 'https://support.google.com/google-ads/answer/7652860?hl=en';
+const GA_PMAX_CREATE_10724896 = 'https://support.google.com/google-ads/answer/10724896?hl=en';
+const GA_CAMPAIGNS = 'https://ads.google.com/aw/campaigns';
+const PPCNF_SMART_PMAX = 'https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-upgrades-smart-campaigns-to-performance-max/';
 
 export const newsItems: NewsItem[] = [
   {
@@ -1663,6 +1668,123 @@ export const newsItems: NewsItem[] = [
       { label: 'Google Advertising Policies Help: Update to our Commerce Audiences policy (December 2026)', href: GA_COMMERCE_POLICY },
       { label: 'Google Ads Help: About commerce audience sharing through Google Ads', href: GA_COMMERCE_SHARING },
       { label: 'PPC News Feed: report on the Commerce Audiences policy update', href: PPCNF_COMMERCE },
+    ],
+  },
+  {
+    slug: 'google-ads-smart-campaigns-performance-max',
+    title: 'Google Ads now sends new Smart campaign setups to Performance Max',
+    seoTitle: 'Google Ads Smart Campaigns Upgraded to Performance Max',
+    dek: 'Existing Smart campaigns can still be managed as before, while Google Ads Help points every new campaign to Performance Max setup.',
+    date: '2026-12-23',
+    published: '2026-12-23T14:10:31+02:00',
+    product: 'Google Ads',
+    status: 'official',
+    action: true,
+    summary: {
+      changed: 'Google Ads Help now says Smart campaigns have been upgraded to Performance Max and points new campaigns to Performance Max setup.',
+      who: 'Small businesses and agencies that run Smart campaigns or planned to launch new ones for local clients.',
+      todo: 'Build new campaigns in Performance Max, and first confirm calls, forms and direction clicks count as conversions.',
+    },
+    lead: [
+      'Google added a note to its ',
+      { label: 'About Smart campaigns benefits and features', href: GA_SMART_FEATURES },
+      ' help page, live on December 23, 2026, saying Smart campaigns "have been upgraded to Performance Max." The same note now opens ',
+      { label: 'How Smart campaigns work', href: GA_SMART_HOW },
+      ', so both main guides for the campaign type carry it.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'Google Ads Help keeps its Smart campaign guides online, but each now starts with the same short note. Advertisers with an existing Smart campaign "can still manage it using these instructions." For new campaigns, the note links to ',
+          { label: 'Create a Performance Max campaign', href: GA_PMAX_CREATE_10724896 },
+          ' instead of the Smart campaign signup.',
+        ],
+        [
+          'Google describes Smart campaigns as a campaign type that shows ads on Google Search, Google Maps, YouTube and partner websites, aimed at a goal such as customer calls, visits to your location, or website sales and leads. The Smart campaign dashboard reports calls and location actions, meaning clicks on your Maps pin or requests for directions.',
+        ],
+        [
+          'Performance Max works on different inputs. Google says Performance Max automates bidding, budget, audiences and creatives, and that Google AI maximizes the conversion events and conversion value you track. You can create a campaign without conversion tracking, but Google warns that its spend may be limited.',
+        ],
+      ],
+      bullets: [
+        ['Existing Smart campaigns can still be managed with the current help instructions.'],
+        ['In campaign creation, Performance Max appears when the objective is Sales, Leads, or Local store visits and promotions.'],
+      ],
+    },
+    who: [
+      ['Local businesses that run Smart campaigns for calls, store visits or leads and plan to launch another campaign.'],
+      ['Agencies and freelancers who set up Smart campaigns for small clients and now need a different setup routine for new accounts.'],
+    ],
+    steps: [
+      {
+        title: 'List your Smart campaigns',
+        open: { href: GA_CAMPAIGNS, product: 'Google Ads', from: GA_PMAX_CREATE_10724896 },
+        body: [
+          'In Google Ads open Campaigns and filter by campaign type to find every Smart campaign, with its goal and budget.',
+        ],
+      },
+      {
+        title: 'Turn calls, forms and directions into conversion actions',
+        body: [
+          'Before you build a Performance Max campaign, open the list of conversion actions in Google Ads. Phone calls, lead or contact form submissions, and directions or store visits each need a conversion action, because Google asks you to add the relevant conversion actions as goals to the campaign.',
+        ],
+      },
+      {
+        title: 'Pick the objective in campaign creation',
+        body: [
+          "Click New campaign and choose Sales, Leads, or Local store visits and promotions to see Performance Max as a campaign type. If the option does not appear, Google suggests Create a campaign without a goal's guidance, which shows every campaign type.",
+        ],
+      },
+      {
+        title: 'Check the Business Profile link and brand assets',
+        body: [
+          'If you use location assets, confirm that your Google Business Profile is linked and the locations are approved. Add the business name and logo to brand guidelines, where Performance Max now manages them, using your verified legal name or domain.',
+        ],
+      },
+      {
+        title: 'Judge the new campaign after two weeks',
+        body: [
+          'Expect 24 to 48 hours before data fills in and a Learning status for up to 7 days. Google advises evaluating over 2 conversion cycles or 2 weeks, whichever is longer, before you compare results with the old Smart campaign.',
+        ],
+      },
+    ],
+    cover: { src: '/news/google-ads-smart-campaigns-performance-max/cover.png', of: 'Google documentation' },
+    screenshot: {
+      src: '/news/google-ads-smart-campaigns-performance-max/google-help-smart-campaigns-pmax.png',
+      alt: 'Google Ads Help page "About Smart campaigns benefits and features" with a note that Smart campaigns have been upgraded to Performance Max and new campaigns should use Performance Max',
+      caption: 'Screenshot: Google Ads Help, December 23, 2026, cropped to the title, the note and the first paragraphs.',
+      width: 800,
+      height: 400,
+    },
+    take: [
+      [
+        'Smart campaigns counted calls and Maps actions in their own dashboard, so many small accounts never created conversion actions. A Performance Max campaign launched on such an account can only optimize toward the conversion actions it is given, and Google says spend may be limited without tracking. Clicks keep costing money while the phone calls that pay the bills stay unmeasured.',
+      ],
+      [
+        'If conversion numbers look wrong after the switch, start with our ',
+        { label: 'guide to fixing Google Ads conversion tracking', href: '/blog/google-ads-conversion-tracking-not-working' },
+        ', and read ',
+        { label: 'why Performance Max is not converting', href: '/blog/performance-max-not-converting' },
+        ' before you judge the first weeks.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard flags campaigns that spend without conversions and campaigns whose conversions suddenly disappear, so a new Performance Max campaign with broken call tracking shows up within days. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    faq: [
+      { q: 'Can I still run my existing Smart campaign?', a: 'Yes. Google Ads Help says that if you have an existing Smart campaign, you can still manage it using the current instructions.' },
+      { q: 'What should I use for a new campaign instead of a Smart campaign?', a: 'Performance Max. The note on the Smart campaign help pages sends new campaigns to the guide Create a Performance Max campaign.' },
+      { q: 'Does Performance Max need conversion tracking?', a: 'Google recommends it. You can create a Performance Max campaign without conversion tracking, but Google says its spend may be limited.' },
+    ],
+    spottedBy: { label: 'Hana Kobzová, PPC News Feed', href: PPCNF_SMART_PMAX },
+    credit: ['Spotted by Hana Kobzová, ', { label: 'PPC News Feed', href: PPCNF_SMART_PMAX }, '.'],
+    sources: [
+      { label: 'Google Ads Help: About Smart campaigns benefits and features', href: GA_SMART_FEATURES },
+      { label: 'Google Ads Help: How Smart campaigns work', href: GA_SMART_HOW },
+      { label: 'Google Ads Help: Create a Performance Max campaign', href: GA_PMAX_CREATE_10724896 },
+      { label: 'PPC News Feed: report on Smart campaigns and Performance Max', href: PPCNF_SMART_PMAX },
     ],
   },
 ];
