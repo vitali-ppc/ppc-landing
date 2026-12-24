@@ -90,6 +90,7 @@ const CHECK_PAGES: Record<string, string> = {
   'google-ads-audit-checklist': 'check',
   'conversion-tracking-checklist': 'check/conversions',
   'merchant-center-shopping-checklist': 'check/merchant',
+  'search-terms-negatives-prompt': 'check/negatives',
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
