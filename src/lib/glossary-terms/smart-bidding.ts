@@ -64,6 +64,34 @@ const term: GlossaryTerm = {
     height: 500,
     alt: 'How Smart Bidding works: you set the goal, someone searches, Google sets a bid for that auction, and the result improves the next bid',
   },
+  share: 'A new bid for every single auction',
+  tables: [
+    {
+      id: 'what-restarts-learning',
+      title: 'Which changes restart Smart Bidding learning?',
+      intro: [
+        [
+          'Many people are afraid to touch a campaign because of "learning". Only big changes to its structure show that status.',
+        ],
+      ],
+      head: ['What you change', '"Learning" status', 'What happens'],
+      rows: [
+        ['New or reactivated strategy', 'Yes, up to 7 days', 'Google adjusts your bids'],
+        ['Campaigns or keywords added to the strategy', 'Yes, up to 7 days', 'Google adjusts to the new mix'],
+        ['Conversion goals, a big change', 'Yes, up to 7 days', 'Bidding learns a new goal'],
+        ['Budget', 'No', 'Works from the next auction'],
+        ['Target CPA or ROAS', 'No', 'Results settle in 1 to 2 cycles'],
+        ['New ads', 'No', 'They show after policy review'],
+      ],
+      outro: [
+        [
+          'Ads keep running during "Learning". The full list is on ',
+          { label: 'Google\'s page about Smart Bidding learning', href: SB_LEARNING },
+          '.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does Smart Bidding work in Google Ads now?',
     paragraphs: [
@@ -222,7 +250,7 @@ const term: GlossaryTerm = {
     { label: 'Google Ads Help: About Target CPA bidding', href: TCPA_ABOUT },
     { label: 'Google Ads Developers blog: Updates to Smart Bidding strategy naming (June 16, 2026)', href: DEV_BLOG },
   ],
-  updated: '2026-12-13',
+  updated: '2026-12-25',
 };
 
 export default term;

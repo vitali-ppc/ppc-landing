@@ -72,6 +72,35 @@ const term: GlossaryTerm = {
     height: 410,
     alt: 'AI Max setup: replace Manual CPC with Maximize conversions, turn off Final URL expansion to keep pinned headlines, add banned words as term exclusions',
   },
+  share: 'Your keywords + searches Google finds',
+  tables: [
+    {
+      id: 'ai-max-vs-pmax',
+      title: 'What is the difference between AI Max and Performance Max?',
+      intro: [
+        [
+          'The names sound alike, but one is a switch inside a campaign and the other is a campaign of its own.',
+        ],
+      ],
+      head: ['What you compare', 'AI Max', 'Performance Max'],
+      rows: [
+        ['What it is', 'Features inside a Search campaign', 'A separate campaign type'],
+        ['Where ads show', 'Google Search', 'All Google channels'],
+        ['Your keywords', 'Stay, Google adds more searches', 'None, only search themes'],
+        ['Negative keywords', 'Yes', 'Yes, for Search and Shopping'],
+        ['Images and video', 'Not needed', 'Part of every asset group'],
+      ],
+      outro: [
+        [
+          'When one search fits both, ',
+          { label: 'the ad with the highest Ad Rank shows', href: FAQ },
+          '. If you have a Search campaign that already sells, AI Max is the smaller step. If you want YouTube, Gmail and Display too, you need ',
+          { label: 'Performance Max', href: '/glossary/performance-max' },
+          '.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does AI Max work in a Search campaign?',
     paragraphs: [
@@ -208,8 +237,8 @@ const term: GlossaryTerm = {
       a: 'Yes. Negative keywords are still respected with AI Max turned on.',
     },
     {
-      q: 'What is the difference between AI Max and Performance Max?',
-      a: 'AI Max upgrades a Search campaign, while Performance Max is a separate campaign type across all Google channels. When a query fits both, the candidate with the highest Ad Rank serves.',
+      q: 'Is AI Max on by default?',
+      a: 'Yes, in new Search campaigns it is selected when you create them. In existing campaigns you turn it on yourself, and you can switch it off for each campaign.',
     },
   ],
   bottomLine:
@@ -225,7 +254,7 @@ const term: GlossaryTerm = {
     { label: 'Google Ads & Commerce Blog: We\'re upgrading Dynamic Search Ads to AI Max (April 15, 2026, updated June 11, 2026)', href: DSA_BLOG },
     { label: 'Google Ads & Commerce Blog: Unlock next-level performance with AI Max for Search campaigns (May 6, 2025)', href: LAUNCH_BLOG },
   ],
-  updated: '2026-12-13',
+  updated: '2026-12-25',
 };
 
 export default term;

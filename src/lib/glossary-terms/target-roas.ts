@@ -66,6 +66,58 @@ const term: GlossaryTerm = {
     height: 424,
     alt: 'Target ROAS compared with an actual 400%: 300% enters more auctions, 400% keeps the level, 600% skips more auctions',
   },
+  share: 'Target ROAS = conversion value / ad cost',
+  tables: [
+    {
+      id: 'good-target-roas',
+      title: 'What is a good Target ROAS?',
+      intro: [
+        [
+          'A good target sits above your break-even ROAS and close to what the campaign already achieves. Break-even = 1 / margin. To also keep 10% of sales as profit, use 1 / (margin - 10%).',
+        ],
+      ],
+      head: ['Gross margin', 'Break-even ROAS', 'Target to keep 10%'],
+      rows: [
+        ['25%', '400%', '667%'],
+        ['30%', '333%', '500%'],
+        ['40%', '250%', '333%'],
+        ['50%', '200%', '250%'],
+      ],
+      outro: [
+        [
+          'Check it with the 40% row: at 333% ROAS, $100 of sales costs $30 in ads. The margin is $40, so $10 stays. If your campaign runs far below the target you need, do not jump there at once. Google advises a target ',
+          { label: 'at or below your historical ROAS', href: G.measuring },
+          ', so fix the feed, the prices or the search terms first.',
+        ],
+      ],
+    },
+    {
+      id: 'target-roas-vs-target-cpa',
+      title: 'Target ROAS or Target CPA: which one fits?',
+      intro: [
+        [
+          'Both aim at an average you set. One looks at the money a conversion brings, the other at what it costs.',
+        ],
+      ],
+      head: ['What you compare', 'Target ROAS', 'Target CPA'],
+      rows: [
+        ['What you set', 'A return, such as 400%', 'A cost, such as $50'],
+        ['What Google looks for', 'Conversion value', 'Number of conversions'],
+        ['What you need', 'Real, different order values', 'Conversion tracking'],
+        ['Conversion history', '15 in 30 days for Search and Shopping', 'Can start without it'],
+        ['Best for', 'Stores with cheap and costly items', 'Leads worth about the same'],
+      ],
+      outro: [
+        [
+          'The minimum is from ',
+          { label: 'Google\'s Target ROAS page', href: G.troas },
+          '. If every sale brings about the same amount, both lead to similar results, and ',
+          { label: 'Target CPA', href: '/glossary/target-cpa' },
+          ' is easier to explain.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does Target ROAS work in Google Ads?',
     paragraphs: [
@@ -225,7 +277,7 @@ const term: GlossaryTerm = {
     { label: 'Google Ads Help: About Performance Max campaigns', href: G.pmax },
     { label: 'Kampaio: Break-even and Target ROAS calculator', href: 'https://www.kampaio.com/tools/roas-calculator' },
   ],
-  updated: '2026-12-13',
+  updated: '2026-12-25',
 };
 
 export default term;

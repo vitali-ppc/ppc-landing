@@ -61,6 +61,37 @@ const term: GlossaryTerm = {
     height: 456,
     alt: 'Google Ads bid strategies by goal: Target CPA for leads of similar value, Target ROAS for orders of different size, Maximize clicks for visits, Target impression share for visibility',
   },
+  share: 'You set the goal, Google sets the bid',
+  tables: [
+    {
+      id: 'strategies-compared',
+      title: 'How do the bid strategies compare?',
+      intro: [
+        [
+          'One line for each strategy: what it tries to get, and when it fits.',
+        ],
+      ],
+      head: ['Strategy', 'What it tries to get', 'Choose it when'],
+      rows: [
+        ['Maximize conversions', 'Most conversions for the budget', 'You start, leads are alike'],
+        ['Target CPA', 'Conversions at your cost', 'You know what a lead may cost'],
+        ['Maximize conversion value', 'Most value for the budget', 'Orders differ in size'],
+        ['Target ROAS', 'Value at your return', 'You know your margin'],
+        ['Maximize clicks', 'Most clicks for the budget', 'There is no conversion data yet'],
+        ['Target impression share', 'A share of impressions you set', 'You protect your brand name'],
+        ['Manual CPC', 'The bid you type', 'You want to set each bid'],
+      ],
+      outro: [
+        [
+          'The first four are ',
+          { label: 'Smart Bidding', href: '/glossary/smart-bidding' },
+          ' and need conversion tracking. The goals come from ',
+          { label: 'Google\'s guide to choosing a strategy', href: G.goals },
+          '.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How do bid strategies work in Google Ads?',
     paragraphs: [

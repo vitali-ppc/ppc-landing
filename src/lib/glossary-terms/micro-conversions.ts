@@ -60,6 +60,33 @@ const term: GlossaryTerm = {
     height: 520,
     alt: 'Micro conversion funnel: 1,000 clicks, 80 add to cart, 40 start checkout, 12 purchases',
   },
+  share: 'Click > cart > checkout > sale',
+  tables: [
+    {
+      id: 'micro-vs-macro',
+      title: 'What is the difference between micro and macro conversions?',
+      intro: [
+        [
+          'Ask one question about any action: does it bring money by itself? If yes, it is macro. If it only leads there, it is micro.',
+        ],
+      ],
+      head: ['What you compare', 'Micro conversion', 'Macro conversion'],
+      rows: [
+        ['What it is', 'A step on the way', 'The result you sell for'],
+        ['Online store', 'Add to cart, start checkout', 'Paid order'],
+        ['Services', 'Price list download, form started', 'Booked job, signed contract'],
+        ['In Google Ads', 'Secondary: only observed', 'Primary: used for bidding'],
+        ['Good for', 'Finding where people stop', 'Deciding where money goes'],
+      ],
+      outro: [
+        [
+          'The same action can be either. A newsletter signup is a small step for a shoe store and the main result for a paid newsletter. The setting behind it is always ',
+          { label: 'primary or secondary', href: G.primary },
+          '.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How do micro conversions work in Google Ads?',
     paragraphs: [
@@ -156,10 +183,6 @@ const term: GlossaryTerm = {
     {
       q: 'Should micro conversions be primary or secondary in Google Ads?',
       a: 'Usually secondary, so they are visible in "All conversions" but do not steer bidding. Make one primary only while real conversions are too rare to learn from.',
-    },
-    {
-      q: 'What is the difference between micro and macro conversions?',
-      a: 'A macro conversion is the result that earns money, such as a sale. A micro conversion is a step that often comes before it.',
     },
     {
       q: 'Is a newsletter signup a micro conversion?',

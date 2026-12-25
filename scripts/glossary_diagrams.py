@@ -178,7 +178,30 @@ D["google-ads-api"] = (350, head("Explorer access: 2,880 operations a day")
 
 
 # slug: (question = H1 of the page, `share` line of the term)
-SHARE = {"roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "$4,000 / $1,000 = 400%")}
+SHARE = {  # slug: (question, main line, example)
+    "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
+    "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
+    "target-cpa": ("What is Target CPA?", "CPA = ad cost / conversions", "Example: $2,000 / 40 orders = $50"),
+    "smart-bidding": ("What is Smart Bidding?", "A new bid for every single auction", "You set the goal, Google sets the bid"),
+    "bid-strategy": ("What is a bid strategy?", "You set the goal, Google sets the bid", "Goals: conversions, value, clicks, visibility"),
+    "performance-max": ("What is Performance Max?", "One campaign, all Google channels", "Search, YouTube, Display, Gmail, Maps"),
+    "ai-max": ("What is AI Max?", "Your keywords + searches Google finds", "It works inside your Search campaign"),
+    "ai-brief": ("What is AI Brief?", "Your ad rules, in plain words", "Example: never use the word \"cheap\""),
+    "merchant-center": ("What is Merchant Center?", "Your products > Shopping ads", "New image minimum: 500 x 500 pixels"),
+    "shopping-ads": ("What are Shopping ads?", "Photo + price + store name", "Built from your product feed, no keywords"),
+    "ga4": ("What is GA4?", "Event > key event > conversion", "Example: visit > order > Google Ads bids"),
+    "gclid": ("What is GCLID?", "example.com/?gclid=123xyz", "It links an ad click to a later sale"),
+    "conversion-tracking": ("What is conversion tracking?", "Ad click > action on your site > conversion", "Example: 2 orders + 1 quote request = 3"),
+    "attribution-modeling": ("What is attribution modeling?", "Which ad gets the credit for a sale?", "Google Ads: data-driven or last click"),
+    "micro-conversions": ("What are micro conversions?", "Click > cart > checkout > sale", "Small steps on the way to a sale"),
+    "quality-score": ("What is Quality Score?", "A score from 1 to 10 for each keyword", "Click rate + ad relevance + landing page"),
+    "demand-gen": ("What is Demand Gen?", "Daily budget = target CPA x 10", "Example: $20 x 10 = $200 a day"),
+    "google-ads-api": ("What is the Google Ads API?", "Software works with Google Ads for you", "Reports and bid changes in bulk"),
+}
+
+
+def fit(s, size, width=1000):  # bold Helvetica is about 0.56 em per character
+    return min(size, int(width / (0.56 * len(s))))
 
 
 def share(slug):
@@ -186,9 +209,9 @@ def share(slug):
     return ('<rect width="1200" height="630" fill="#fff"/><rect width="1200" height="14" fill="#0A8294"/>'
             '<circle cx="92" cy="92" r="12" fill="#0A8294"/>' + text(118, 92, "kampaio", 36, "#1e293b", True, "start")
             + text(1120, 92, "Google Ads glossary", 30, "#475569", False, "end")
-            + text(80, 235, q, 92, "#1e293b", True, "start")
-            + '<rect x="80" y="335" width="1040" height="130" rx="20" fill="#075E6A"/>' + text(600, 400, line, 50, "#fff", True)
-            + text(80, 535, "Example: " + ex, 40, "#075E6A", True, "start"))
+            + text(80, 235, q, fit(q, 92, 1040), "#1e293b", True, "start")
+            + '<rect x="80" y="335" width="1040" height="130" rx="20" fill="#075E6A"/>' + text(600, 400, line, fit(line, 50), "#fff", True)
+            + text(80, 535, ex, 40, "#075E6A", True, "start"))
 
 
 def render(job):

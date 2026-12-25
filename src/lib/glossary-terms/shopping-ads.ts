@@ -64,6 +64,33 @@ const term: GlossaryTerm = {
     height: 500,
     alt: 'Google Shopping campaign priority: Summer sale with High priority and a $0.60 bid bids first, All furniture with Low priority and a $1.10 bid waits until the budget runs out',
   },
+  share: 'Photo + price + store, from your product feed',
+  tables: [
+    {
+      id: 'shopping-vs-search',
+      title: 'How are Shopping ads different from Search ads?',
+      intro: [
+        [
+          'Both can appear for the same search, side by side. They are built and steered in different ways.',
+        ],
+      ],
+      head: ['What you compare', 'Shopping ads', 'Search ads'],
+      rows: [
+        ['What triggers them', 'Product data in your feed', 'Keywords you choose'],
+        ['What people see', 'Photo, title, price, store name', 'Headlines and descriptions'],
+        ['Who writes the ad', 'Google, from your feed', 'You, from your own text'],
+        ['What you need', 'Merchant Center account', 'Keywords, ad text, a landing page'],
+        ['How you steer', 'Product groups, negatives', 'Keywords, negatives, ad text'],
+      ],
+      outro: [
+        [
+          'Shopping suits products people recognize by photo and price. Search suits services, and products that need an explanation first. A store can run both, because Shopping ads show ',
+          { label: 'separately from text ads', href: G.about },
+          '.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How do Shopping ads work in Google Ads?',
     paragraphs: [

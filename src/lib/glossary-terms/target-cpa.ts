@@ -65,6 +65,31 @@ const term: GlossaryTerm = {
     height: 450,
     alt: 'Target CPA in a budget-limited campaign with a real CPA of $50: a $60 target lets CPA drift to $60, a $50 target keeps it near $50',
   },
+  share: 'CPA = ad cost / conversions',
+  tables: [
+    {
+      id: 'good-target-cpa',
+      title: 'What is a good Target CPA?',
+      intro: [
+        [
+          'A good Target CPA is lower than the profit one conversion brings. The table shows the break-even point for three businesses with made-up numbers.',
+        ],
+      ],
+      head: ['What you count', 'Profit before ads', 'Break-even CPA'],
+      rows: [
+        ['Order of $120, margin 40%', '$120 x 0.40 = $48', '$48'],
+        ['Lead, 1 in 10 buys', '$900 per customer', '$900 / 10 = $90'],
+        ['Lead, 1 in 4 buys', '$900 per customer', '$900 / 4 = $225'],
+      ],
+      outro: [
+        [
+          'At the break-even CPA you earn nothing, so aim below it. But do not type a wish: Google recommends starting near ',
+          { label: 'your average CPA of the last 30 days', href: TCPA_ABOUT },
+          ' and warns that a target set too low can cost you conversions. If your real CPA is above break-even, the page, the price or the searches need work, not only the target.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does Target CPA work in Google Ads now?',
     paragraphs: [
@@ -200,7 +225,7 @@ const term: GlossaryTerm = {
     { label: 'Google Ads Help: Bid strategies to help you meet your goals', href: SB_CHOOSER },
     { label: 'Google Ads Developers blog: Updates to Smart Bidding strategy naming (June 16, 2026)', href: DEV_BLOG },
   ],
-  updated: '2026-12-13',
+  updated: '2026-12-25',
 };
 
 export default term;

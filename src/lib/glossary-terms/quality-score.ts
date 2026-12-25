@@ -53,6 +53,56 @@ const term: GlossaryTerm = {
     height: 522,
     alt: 'Two keywords with Quality Score 4: one has below average ad relevance and needs a better ad, the other has a below average landing page and needs a better page',
   },
+  share: 'Expected CTR + ad relevance + landing page',
+  tables: [
+    {
+      id: 'good-quality-score',
+      title: 'What is a good Quality Score?',
+      intro: [
+        [
+          'Google sets no official "good" number and calls the score a diagnostic tool. So read it together with the money the keyword brings, as in this table.',
+        ],
+      ],
+      head: ['What you see', 'What it means', 'What to do'],
+      rows: [
+        ['Low score, high cost, few sales', 'The ad or page may not fit the search', 'Fix the part rated "Below average"'],
+        ['Score 5, profitable orders', 'The keyword works', 'Leave it, improve calmly'],
+        ['Score 9, no sales', 'People click but do not buy', 'Check the offer and search terms'],
+        ['A dash, no number', 'Too few exact searches', 'Judge it by conversions'],
+      ],
+      outro: [
+        [
+          'A higher number is a hint that ads and pages fit, not a goal. Google says it is ',
+          { label: 'not a key performance indicator', href: G.about },
+          '.',
+        ],
+      ],
+    },
+    {
+      id: 'quality-score-vs-ad-rank',
+      title: 'What is the difference between Quality Score and Ad Rank?',
+      intro: [
+        [
+          'People mix these two up because both talk about ad quality. Only one of them takes part in the auction.',
+        ],
+      ],
+      head: ['What you compare', 'Quality Score', 'Ad Rank'],
+      rows: [
+        ['What it is', 'A diagnostic number, 1 to 10', 'Decides if and where the ad shows'],
+        ['Used in the auction', 'No', 'Yes'],
+        ['When it is counted', 'From past exact searches', 'Again for every search'],
+        ['Includes your bid', 'No', 'Yes'],
+        ['Includes your assets', 'No', 'Yes'],
+      ],
+      outro: [
+        [
+          'Google lists all six factors in ',
+          { label: 'its Ad Rank guide', href: G.rank },
+          '. To move an ad up, work on the bid, the ad, the page and the assets, not on the score.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does Quality Score work in Google Ads?',
     paragraphs: [
@@ -151,10 +201,6 @@ const term: GlossaryTerm = {
       'Our free account check does not read Quality Score. It looks at what usually sits behind a weak one: search terms that waste money, ad groups without strong responsive search ads, missing sitelinks and disapproved ads.',
   },
   faq: [
-    {
-      q: 'What is a good Quality Score?',
-      a: 'Google sets no official "good" number and calls the score a diagnostic tool, not a performance indicator. Use the component ratings: anything "Below average" on a keyword that matters to you is worth fixing.',
-    },
     {
       q: 'Does Quality Score affect cost per click?',
       a: 'Not directly. The score is not used in the auction, but the live quality of your ad and landing page is one of the six factors of Ad Rank, so the problems behind a low score can cost you position or money.',

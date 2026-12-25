@@ -57,6 +57,32 @@ const term: GlossaryTerm = {
     height: 430,
     alt: 'Google Ads conversion counting: 2 orders counted as Every plus 3 forms counted as One are reported as 3 conversions',
   },
+  share: 'Ad click > action on your site > conversion',
+  tables: [
+    {
+      id: 'sale-vs-lead-settings',
+      title: 'Which settings fit a sale and which fit a lead?',
+      intro: [
+        [
+          'The same three settings need different answers for a store and for a business that collects requests.',
+        ],
+      ],
+      head: ['Setting', 'Online order', 'Quote form'],
+      rows: [
+        ['Count', 'Every', 'One'],
+        ['Value', 'The real order total', 'Your estimate, for example $90'],
+        ['Status', 'Primary', 'Primary'],
+        ['Compare with', 'Orders in your shop', 'Leads in your CRM'],
+      ],
+      outro: [
+        [
+          'The $90 is a simple calculation: if 1 of 10 requests becomes a customer who leaves $900 of profit, one request is worth $900 / 10 = $90. Check the count on every form, because Google sets ',
+          { label: '"Every" by default for website actions', href: G.count },
+          ', and then one person who sends a form twice becomes two leads.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does conversion tracking work in Google Ads?',
     paragraphs: [

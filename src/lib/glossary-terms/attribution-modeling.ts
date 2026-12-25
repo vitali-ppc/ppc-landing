@@ -57,6 +57,33 @@ const term: GlossaryTerm = {
     height: 410,
     alt: 'Attribution models compared on one $600 sale with three ad clicks: last click gives $600 to the brand ad, data-driven splits it into $240, $210 and $150',
   },
+  share: 'Which ad gets the credit for a sale?',
+  tables: [
+    {
+      id: 'last-click-vs-data-driven',
+      title: 'Data-driven or last click: what is the difference?',
+      intro: [
+        [
+          'These are the only two models left in Google Ads, so the choice comes down to one table.',
+        ],
+      ],
+      head: ['What you compare', 'Data-driven', 'Last click'],
+      rows: [
+        ['Who gets credit', 'Each click or video view that helped', 'Only the final click'],
+        ['How it decides', 'From your own account data', 'Fixed rule'],
+        ['Data it needs', 'Works at any volume, best from 200 conversions in 30 days', 'None'],
+        ['Status', 'Default for most actions', 'You switch to it yourself'],
+        ['Fits when', 'People click several ads before buying', 'Almost everyone buys after one click'],
+      ],
+      outro: [
+        [
+          'Not sure which one describes your customers? Open ',
+          { label: 'the attribution reports', href: G.reports },
+          ' and look at how many interactions come before a conversion.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does attribution work in Google Ads?',
     paragraphs: [

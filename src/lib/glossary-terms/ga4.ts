@@ -69,6 +69,33 @@ const term: GlossaryTerm = {
     height: 400,
     alt: 'GA4 counting methods: 520 form submissions in 400 sessions give 520 key events once per event or 400 once per session',
   },
+  share: 'Event > key event > Google Ads conversion',
+  tables: [
+    {
+      id: 'key-event-vs-conversion',
+      title: 'What is the difference between a GA4 key event and a Google Ads conversion?',
+      intro: [
+        [
+          'Both can describe the same purchase. They live in different tools and answer different questions.',
+        ],
+      ],
+      head: ['What you compare', 'GA4 key event', 'Google Ads conversion'],
+      rows: [
+        ['Question it answers', 'What people do on my site', 'What my ads bring'],
+        ['Traffic it covers', 'All sources', 'Your Google ads'],
+        ['Used for bidding', 'Only after you import it', 'Yes, if it is primary'],
+        ['View-through conversions', 'No', 'Yes, with the Google Ads tag'],
+        ['Where you set it up', 'Admin > Events', 'Goals > Summary'],
+      ],
+      outro: [
+        [
+          'An imported key event becomes a Google Ads conversion, but it still ',
+          { label: 'cannot show view-through conversions', href: ADS_GA_CONV },
+          '. Use one source as primary for each action, otherwise the same sale is counted twice.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does GA4 work with Google Ads?',
     paragraphs: [
@@ -212,7 +239,7 @@ const term: GlossaryTerm = {
     { label: 'Google Ads Help: Create Google Ads conversions based on Google Analytics key events', href: ADS_GA_CONV },
     { label: "Google Analytics Help: What's new in Google Analytics, December 11, 2026", href: GA_NEW },
   ],
-  updated: '2026-12-13',
+  updated: '2026-12-25',
 };
 
 export default term;

@@ -47,6 +47,33 @@ const term: GlossaryTerm = {
     height: 400,
     alt: 'AI Brief timing: saved Monday 9:00, ad copy rules work within 4 hours, search matching rules within 48 hours',
   },
+  share: 'Your rules in plain words > Google AI writes the ads',
+  tables: [
+    {
+      id: 'ai-brief-vs-text-guidelines',
+      title: 'What is the difference between AI Brief and text guidelines?',
+      intro: [
+        [
+          'AI Brief replaces text guidelines. The limits stay the same, and control over searches is new.',
+        ],
+      ],
+      head: ['What you compare', 'Text guidelines', 'AI Brief'],
+      rows: [
+        ['Words to avoid', 'Up to 25', 'Up to 25'],
+        ['Rules for ad text', 'Up to 40', 'Up to 40'],
+        ['Rules for searches', 'No', 'Yes, matching guidelines'],
+        ['How you write them', 'One rule at a time', 'A prompt or single rules'],
+        ['Editor and API', 'Yes', 'Not yet, planned for 2027'],
+      ],
+      outro: [
+        [
+          'If your team manages ',
+          { label: 'text guidelines', href: TEXT_GUIDELINES },
+          ' in Google Ads Editor or through the API, the last line is the reason not to hurry with a voluntary upgrade.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does AI Brief work?',
     paragraphs: [
@@ -175,7 +202,7 @@ const term: GlossaryTerm = {
     { label: 'Google Ads Help: Best practices for writing an AI brief prompt', href: BEST },
     { label: 'Google Ads Help: Use text guidelines with Performance Max and Search campaigns (beta)', href: TEXT_GUIDELINES },
   ],
-  updated: '2026-12-13',
+  updated: '2026-12-25',
 };
 
 export default term;

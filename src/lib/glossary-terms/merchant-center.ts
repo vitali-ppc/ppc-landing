@@ -68,6 +68,33 @@ const term: GlossaryTerm = {
     height: 440,
     alt: 'Merchant Center image sizes: 400 x 400 gets a warning and is disapproved after January 31, 2027, 3000 x 3000 passes, 9000 x 8000 is over 64 megapixels',
   },
+  share: 'Product data > Merchant Center > Shopping ads',
+  tables: [
+    {
+      id: 'merchant-center-vs-google-ads',
+      title: 'What is the difference between Merchant Center and Google Ads?',
+      intro: [
+        [
+          'You need both to run Shopping ads, and each one does its own half of the work.',
+        ],
+      ],
+      head: ['What you compare', 'Merchant Center', 'Google Ads'],
+      rows: [
+        ['What it holds', 'Products, prices, photos, stock', 'Campaigns, budgets, bids'],
+        ['What it costs', 'Free', 'You pay for the ads'],
+        ['Rejected product', 'You fix it here', 'It cannot show until fixed'],
+        ['Wrong price or photo', 'You change it here', 'It takes the data from the feed'],
+        ['Where products show', 'Free listings', 'Paid Shopping ads'],
+      ],
+      outro: [
+        [
+          'The two talk only after you ',
+          { label: 'link the accounts', href: MC_LINK },
+          '. So when a product disappears from your ads, look in Merchant Center first and in the campaign second.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does Merchant Center work with Google Ads?',
     paragraphs: [
@@ -215,7 +242,7 @@ const term: GlossaryTerm = {
     { label: 'Google Ads Help: Create a Performance Max campaign with products from Merchant Center', href: ADS_PMAX_FEED },
     { label: 'Google Merchant Center Help: Introducing the Unified Pricing View in Merchant Center, December 7, 2026', href: MC_UPV },
   ],
-  updated: '2026-12-13',
+  updated: '2026-12-25',
 };
 
 export default term;

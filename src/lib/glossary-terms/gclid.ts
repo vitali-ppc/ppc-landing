@@ -64,6 +64,31 @@ const term: GlossaryTerm = {
     height: 596,
     alt: 'How GCLID works: ad click, gclid added to the URL, ID saved with the quote form, contract signed offline, ID sent back to Google Ads',
   },
+  share: 'example.com/?gclid=123xyz',
+  tables: [
+    {
+      id: 'gclid-gbraid-wbraid',
+      title: 'What is the difference between GCLID, GBRAID and WBRAID?',
+      intro: [
+        [
+          'All three are parameters that Google adds to your page address after an ad click. They differ in how much they can say about that click.',
+        ],
+      ],
+      head: ['Parameter', 'When you see it', 'What it tells Google'],
+      rows: [
+        ['gclid', 'Most ad clicks, with auto-tagging on', 'The exact click'],
+        ['wbraid', 'Some iPhone clicks from Google apps', 'The campaign, for web conversions'],
+        ['gbraid', 'iPhone clicks, iOS 14.5 and later', 'The campaign, for app conversions'],
+      ],
+      outro: [
+        [
+          'The last two exist because of ',
+          { label: 'Apple\'s tracking rules', href: G.ios },
+          '. If your website drops unknown parameters, it loses all three, so ask your developer to allow gclid, wbraid and gbraid together.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does GCLID work in Google Ads?',
     paragraphs: [
@@ -184,10 +209,6 @@ const term: GlossaryTerm = {
     {
       q: 'How long can I use a GCLID for offline conversions?',
       a: 'Google says GCLIDs in an offline import must be within 90 days, so upload sales regularly instead of once a quarter.',
-    },
-    {
-      q: 'What is the difference between GCLID and WBRAID?',
-      a: "A GCLID identifies one click. WBRAID is sent instead for some iPhone traffic from a few Google apps, because of Apple's tracking rules, and helps attribute conversions to a campaign rather than to a single click.",
     },
   ],
   bottomLine:

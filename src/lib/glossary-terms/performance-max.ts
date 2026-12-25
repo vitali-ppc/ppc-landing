@@ -76,6 +76,33 @@ const term: GlossaryTerm = {
     height: 470,
     alt: 'Performance Max asset group compared with the counts Google recommends: 5 of 11 headlines, 1 of 2 long headlines, 2 of 4 descriptions, 1 of 4 horizontal and 4 of 4 square images',
   },
+  share: 'One campaign, all Google channels',
+  tables: [
+    {
+      id: 'pmax-vs-search',
+      title: 'How is Performance Max different from a Search campaign?',
+      intro: [
+        [
+          'A Search campaign answers people who type a query. Performance Max does that too, and also shows ads where nobody is searching.',
+        ],
+      ],
+      head: ['What you compare', 'Performance Max', 'Search campaign'],
+      rows: [
+        ['Where ads show', 'All Google channels', 'Google Search results'],
+        ['Targeting', 'Signals and search themes', 'Keywords you choose'],
+        ['Ads', 'Text, images, logos, video', 'Mostly text'],
+        ['Bidding', 'Conversions or value', 'Also clicks and impression share'],
+        ['Identical exact keyword', 'Steps back', 'Goes first'],
+      ],
+      outro: [
+        [
+          'The last line matters most when you run both: ',
+          { label: 'an exact match keyword identical to the search', href: PRIORITY },
+          ' goes before Performance Max. Keep your brand and your best searches in a Search campaign as exact keywords, and let Performance Max look for the rest.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does Performance Max work in Google Ads?',
     paragraphs: [
@@ -244,7 +271,7 @@ const term: GlossaryTerm = {
     { label: 'Google Ads Help: Frequently asked questions about AI Max for Search campaigns', href: AI_MAX_FAQ },
     { label: 'Google Ads API: Release notes (v26.1, October 28, 2026)', href: API_NOTES },
   ],
-  updated: '2026-12-13',
+  updated: '2026-12-25',
 };
 
 export default term;

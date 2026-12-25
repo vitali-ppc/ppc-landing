@@ -53,6 +53,35 @@ const term: GlossaryTerm = {
     height: 330,
     alt: 'Demand Gen budget: a $20 target CPA needs $200 a day, a $4 add to cart target needs $40, and the store can spend $50',
   },
+  share: 'Daily budget = target CPA x 10',
+  tables: [
+    {
+      id: 'demand-gen-vs-pmax',
+      title: 'How is Demand Gen different from Performance Max?',
+      intro: [
+        [
+          'Both use Google AI and both can show images and video. The difference is where the ads appear and how much you decide yourself.',
+        ],
+      ],
+      head: ['What you compare', 'Demand Gen', 'Performance Max'],
+      rows: [
+        ['Main job', 'Create demand', 'Get conversions on every channel'],
+        ['Google Search', 'No', 'Yes'],
+        ['Channels', 'You choose them', 'Mostly Google chooses'],
+        ['Audience', 'You target it', 'Only a signal for Google'],
+        ['Bidding', 'Clicks, conversions or value', 'Conversions or value'],
+      ],
+      outro: [
+        [
+          'This follows ',
+          { label: 'Google\'s own comparison', href: G.about },
+          '. Choose Demand Gen when you have strong pictures or video and know whom you want to reach. Choose ',
+          { label: 'Performance Max', href: '/glossary/performance-max' },
+          ' when you want sales from any Google channel and accept less control.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does Demand Gen work in Google Ads?',
     paragraphs: [
@@ -162,10 +191,6 @@ const term: GlossaryTerm = {
       'Our free account check has no separate item for Demand Gen. It does show what Demand Gen depends on: whether your conversion actions record, which ones are used for bidding, and whether any bid strategy is limited or misconfigured.',
   },
   faq: [
-    {
-      q: 'What is the difference between Demand Gen and Performance Max?',
-      a: 'Performance Max covers all Google channels, including Search and Shopping, with little direct control. Demand Gen runs only on visual surfaces and lets you choose audiences, channels and creative tests.',
-    },
     {
       q: 'What is the minimum budget for Demand Gen?',
       a: 'Google enforces an average daily budget of at least $5. For Target CPA bidding it recommends at least 10 times your target CPA per day.',

@@ -58,6 +58,32 @@ const term: GlossaryTerm = {
     height: 350,
     alt: 'Google Ads API daily limit for Explorer access is 2,880 operations: 40 clients use 2,120 and fit, 80 clients use 4,240 and exceed it',
   },
+  share: 'Software instead of clicks in Google Ads',
+  tables: [
+    {
+      id: 'access-levels',
+      title: 'What are the Google Ads API access levels?',
+      intro: [
+        [
+          'Every project starts at the top row and moves down when it needs more.',
+        ],
+      ],
+      head: ['Level', 'Real accounts, per day', 'How you get it'],
+      rows: [
+        ['Test', 'None, test accounts only', 'Automatic when you enable the API'],
+        ['Explorer', '2,880 operations', 'Apply, automated review in most cases'],
+        ['Basic', '15,000 operations', 'Brand verification, review in minutes'],
+        ['Standard', 'No daily limit', 'Brand verification, about 10 business days'],
+      ],
+      outro: [
+        [
+          'The limits come from ',
+          { label: 'Google\'s access levels page', href: ACCESS },
+          '. One changed bid is one operation, so count changes, not logins, when you choose a level.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does the Google Ads API work?',
     paragraphs: [
@@ -185,7 +211,7 @@ const term: GlossaryTerm = {
     { label: 'Google Ads API: API limits and quotas', href: QUOTAS },
     { label: 'Google Ads API: Introduction', href: INTRO },
   ],
-  updated: '2026-12-13',
+  updated: '2026-12-25',
 };
 
 export default term;
