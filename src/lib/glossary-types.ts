@@ -5,6 +5,7 @@ import type { NewsLink, Rich } from './news';
 // Google's own Help Center or developer documentation and links to it; nothing invented. Page body
 // (definition + takeaways + rule + how + mistakes + steps + faq) is 900 to 1,500 words. English, no
 // em dashes, Hermes rules from seo-agent-team/GUIDELINE.md.
+// Required parts are checked on every build by ./glossary-check.ts: a term without them stops the deploy.
 export type GlossaryTerm = {
   /** URL part: /glossary/<slug>. Lowercase, hyphens. */
   slug: string;
@@ -44,14 +45,14 @@ export type GlossaryTerm = {
    *  shown as numbered steps "how it works, step by step" (Cloudflare style): 3-6 plain steps. */
   /** Diagram of the example: public/glossary/img/<slug>.png, 1280 px wide, made by scripts/glossary_diagrams.py.
    *  `height` is in CSS px at 640 wide. `alt` says what the picture shows, with the same numbers as the example. */
-  diagram?: { height: number; alt: string };
+  diagram: { height: number; alt: string };
   how: { title: string; paragraphs: Rich[]; bullets?: Rich[] };
   /** Table sections right after the rule: "What is a good X?" and "X vs Y" (owner, 25.12.2026). A number is
    *  either Google's, with a link, or calculated in the text. No industry averages without a source. */
-  tables?: { id: string; title: string; intro: Rich[]; head: string[]; rows: string[][]; outro?: Rich[] }[];
+  tables: { id: string; title: string; intro: Rich[]; head: string[]; rows: string[][]; outro?: Rich[] }[];
   /** Formula or main point for the share picture public/glossary/og/<slug>.png (1200 x 630, same script).
    *  Also lets Google show a large image preview for the page. */
-  share?: string;
+  share: string;
   /** Section 03: common mistakes. */
   mistakes: { title: string; body: Rich }[];
   /** Section 04: what to do, concrete steps in the account. */

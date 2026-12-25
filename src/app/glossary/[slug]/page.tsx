@@ -7,6 +7,7 @@ import { KeyTakeaways } from '../../../components/blog/primitives';
 import { AUTHOR } from '../../../lib/author';
 import { formatNewsDate } from '../../../lib/news';
 import { glossaryTerms, termBySlug, termUrl, termHeading, termInline, checkUrl, newsForTerm, GLOSSARY_URL, GLOSSARY_NAME, GLOSSARY_PUBLISHED } from '../../../lib/glossary';
+import { assertGlossary } from '../../../lib/glossary-check';
 import type { GlossaryTerm } from '../../../lib/glossary-types';
 
 // Term page (owner via Koka, 13.12.2026; brief Кока/adriaan-dekker/BRIEF-glossary-1312.md), in the
@@ -16,6 +17,7 @@ import type { GlossaryTerm } from '../../../lib/glossary-types';
 const BASE = 'https://www.kampaio.com';
 
 export function generateStaticParams() {
+  assertGlossary(); // stops the build when a term lacks a required part
   return glossaryTerms.map((t) => ({ slug: t.slug }));
 }
 
