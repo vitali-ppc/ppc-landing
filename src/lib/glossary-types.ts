@@ -46,6 +46,12 @@ export type GlossaryTerm = {
    *  `height` is in CSS px at 640 wide. `alt` says what the picture shows, with the same numbers as the example. */
   diagram?: { height: number; alt: string };
   how: { title: string; paragraphs: Rich[]; bullets?: Rich[] };
+  /** Table sections right after the rule: "What is a good X?" and "X vs Y" (owner, 25.12.2026). A number is
+   *  either Google's, with a link, or calculated in the text. No industry averages without a source. */
+  tables?: { id: string; title: string; intro: Rich[]; head: string[]; rows: string[][]; outro?: Rich[] }[];
+  /** Formula or main point for the share picture public/glossary/og/<slug>.png (1200 x 630, same script).
+   *  Also lets Google show a large image preview for the page. */
+  share?: string;
   /** Section 03: common mistakes. */
   mistakes: { title: string; body: Rich }[];
   /** Section 04: what to do, concrete steps in the account. */

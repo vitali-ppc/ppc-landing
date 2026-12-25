@@ -3,6 +3,7 @@
 
 Numbers must match the example text in src/lib/glossary-terms/<slug>.ts.
 Canvas is 640 wide with large type, so it stays readable on a 375 px phone.
+Share pictures (Open Graph, 1200 x 630) go to public/glossary/og/ from the SHARE list.
 Run: python3 scripts/glossary_diagrams.py [slug ...]   (needs Google Chrome)
 """
 import html, os, subprocess, sys, tempfile
@@ -176,22 +177,41 @@ D["google-ads-api"] = (350, head("Explorer access: 2,880 operations a day")
     + text(427, 80, "limit 2,880", 22, "#1e293b", True) + note("Above the limit, calls fail. Basic access allows 15,000.", 318))
 
 
-def render(slug):
-    h, body = D[slug]
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="640" height="{h}" viewBox="0 0 640 {h}" font-family="Helvetica Neue, Arial, sans-serif">'
+# slug: (question = H1 of the page, `share` line of the term)
+SHARE = {"roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "$4,000 / $1,000 = 400%")}
+
+
+def share(slug):
+    q, line, ex = SHARE[slug]
+    return ('<rect width="1200" height="630" fill="#fff"/><rect width="1200" height="14" fill="#0A8294"/>'
+            '<circle cx="92" cy="92" r="12" fill="#0A8294"/>' + text(118, 92, "kampaio", 36, "#1e293b", True, "start")
+            + text(1120, 92, "Google Ads glossary", 30, "#475569", False, "end")
+            + text(80, 235, q, 92, "#1e293b", True, "start")
+            + '<rect x="80" y="335" width="1040" height="130" rx="20" fill="#075E6A"/>' + text(600, 400, line, 50, "#fff", True)
+            + text(80, 535, "Example: " + ex, 40, "#075E6A", True, "start"))
+
+
+def render(job):
+    kind, slug = job
+    W, scale = (1200, 1) if kind == "og" else (640, 2)
+    h, body = (630, share(slug)) if kind == "og" else D[slug]
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" viewBox="0 0 {W} {h}" font-family="Helvetica Neue, Arial, sans-serif">'
            '<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>'
-           f'<rect width="640" height="{h}" fill="#fff"/>{body}</svg>')
+           f'<rect width="{W}" height="{h}" fill="#fff"/>{body}</svg>')
     with tempfile.TemporaryDirectory() as t:
         page = os.path.join(t, "p.html")
         open(page, "w").write(f'<meta charset="utf-8"><style>body{{margin:0}}svg{{display:block}}</style>{svg}')
-        out = os.path.join(OUT, slug + ".png")
-        subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={t}/u", "--force-device-scale-factor=2",
-                        f"--window-size=640,{h}", f"--screenshot={out}", "file://" + page], capture_output=True, timeout=50)
-        return slug, h, os.path.getsize(out) // 1024
+        out = os.path.join(OUT, "..", kind, slug + ".png")
+        subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={t}/u", f"--force-device-scale-factor={scale}",
+                        f"--window-size={W},{h}", f"--screenshot={out}", "file://" + page], capture_output=True, timeout=50)
+        return f"{kind}/{slug}", W, h, os.path.getsize(out) // 1024
 
 
 if __name__ == "__main__":
-    os.makedirs(OUT, exist_ok=True)
+    for d in ("img", "og"):
+        os.makedirs(os.path.join(OUT, "..", d), exist_ok=True)
+    slugs = sys.argv[1:] or list(D)
+    jobs = [("img", s) for s in slugs] + [("og", s) for s in slugs if s in SHARE]
     with ThreadPoolExecutor(4) as ex:
-        for r in ex.map(render, sys.argv[1:] or list(D)):
-            print("%s 640x%d %d KB" % r)
+        for r in ex.map(render, jobs):
+            print("%s %dx%d %d KB" % r)

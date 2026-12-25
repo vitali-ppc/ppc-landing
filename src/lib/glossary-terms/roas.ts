@@ -10,6 +10,7 @@ const G = {
   valueRules: 'https://support.google.com/google-ads/answer/10518330',
   goals: 'https://support.google.com/google-ads/answer/4677036',
   roi: 'https://support.google.com/google-ads/answer/14090',
+  roiCosts: 'https://support.google.com/google-ads/answer/1722066',
 };
 
 const term: GlossaryTerm = {
@@ -59,6 +60,57 @@ const term: GlossaryTerm = {
     height: 430,
     alt: 'ROAS example: $4,000 in sales divided by $1,000 ad cost is 400%, and with a 25% margin the store only breaks even',
   },
+  share: 'ROAS = conversion value / ad cost',
+  tables: [
+    {
+      id: 'good-roas',
+      title: 'What is a good ROAS?',
+      intro: [
+        [
+          'A good ROAS is any ROAS above your break-even point, and that point depends on your margin. Break-even ROAS = 1 / gross margin. The table shows what the same 400% ROAS leaves after $1,000 of ad spend and $4,000 in sales.',
+        ],
+      ],
+      head: ['Gross margin', 'Break-even ROAS', 'Left at 400% ROAS'],
+      rows: [
+        ['20%', '500%', '-$200'],
+        ['25%', '400%', '$0'],
+        ['30%', '333%', '+$200'],
+        ['40%', '250%', '+$600'],
+        ['50%', '200%', '+$1,000'],
+      ],
+      outro: [
+        [
+          'So 400% loses money for one store and earns well for another. Higher is not always better either: Google says a target that is ',
+          { label: 'set too high may limit your traffic', href: G.troas },
+          ', so watch total profit next to the ratio.',
+        ],
+      ],
+    },
+    {
+      id: 'roas-vs-roi-cpa',
+      title: 'How is ROAS different from ROI and CPA?',
+      intro: [
+        [
+          'All three describe the same campaign from different sides. Here it spends $1,000, brings 40 orders worth $4,000, and the goods cost the store $3,000, so all costs together are $4,000.',
+        ],
+      ],
+      head: ['Metric', 'What it tells you', 'This campaign'],
+      rows: [
+        ['ROAS', 'Sales per ad dollar: conversion value / ad cost', '400%'],
+        ['ROI', 'Profit after all costs: (revenue - costs) / costs', '0%'],
+        ['CPA', 'Price of one order: ad cost / conversions', '$25'],
+      ],
+      outro: [
+        [
+          'For physical products Google counts ',
+          { label: 'both the goods and the ads as costs', href: G.roiCosts },
+          ' in ROI, which is why a 400% ROAS can sit next to a 0% ROI. Use ROAS when orders differ in value, and ',
+          { label: 'Target CPA', href: '/glossary/target-cpa' },
+          ' when every conversion is worth about the same.',
+        ],
+      ],
+    },
+  ],
   how: {
     title: 'How does ROAS work in Google Ads?',
     paragraphs: [
@@ -181,12 +233,12 @@ const term: GlossaryTerm = {
       a: 'Divide total conversion value by total ad cost; Google Ads shows the result in the "Conv. value / cost" column. Multiply it by 100 for a percent, so 4.00 equals 400%.',
     },
     {
-      q: 'What is a good ROAS?',
-      a: 'Google gives no single good ROAS. A useful floor is your break-even ROAS, 1 divided by your gross margin, so a 25% margin needs at least 400% just to cover ad cost.',
+      q: 'What does a ROAS of 4 mean?',
+      a: 'Every $1 of ad spend brought $4 in conversion value, the same as 400%. It is revenue, not profit: with a 25% margin a ROAS of 4 only covers the ads.',
     },
     {
-      q: 'Is ROAS the same as ROI?',
-      a: 'No. ROAS compares conversion value with ad cost only, while Google defines ROI as profit after your overall costs, so a campaign can show a high ROAS and still lose money.',
+      q: 'Is a higher ROAS always better?',
+      a: 'No. Google says a target set too high may limit your traffic, so sales and total profit can fall while the ratio looks better.',
     },
   ],
   bottomLine:
@@ -202,9 +254,10 @@ const term: GlossaryTerm = {
     { label: 'Google Ads Help: About conversion value rules', href: G.valueRules },
     { label: 'Google Ads Help: About account-default conversion goals', href: G.goals },
     { label: 'Google Ads Help: Return on investment (ROI)', href: G.roi },
+    { label: 'Google Ads Help: What counts as cost in ROI', href: G.roiCosts },
     { label: 'Kampaio: Break-even and Target ROAS calculator', href: 'https://www.kampaio.com/tools/roas-calculator' },
   ],
-  updated: '2026-12-13',
+  updated: '2026-12-25',
 };
 
 export default term;

@@ -26,11 +26,16 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const t = termBySlug(slug);
   if (!t) return {};
   const url = termUrl(t);
+  const share = t.share && { url: `${BASE}/glossary/og/${t.slug}.png`, width: 1200, height: 630, alt: `${termHeading(t)} ${t.share}` };
   return {
     title: t.seoTitle,
     description: t.description,
     alternates: { canonical: url },
-    openGraph: { title: termHeading(t), description: t.description, url, type: 'article', modifiedTime: t.updated },
+    openGraph: { title: termHeading(t), description: t.description, url, type: 'article', modifiedTime: t.updated, ...(share && { images: [share] }) },
+    ...(share && {
+      twitter: { card: 'summary_large_image' as const, title: termHeading(t), description: t.description, images: [share.url] },
+      robots: 'index, follow, max-image-preview:large',
+    }),
   };
 }
 
@@ -47,6 +52,7 @@ const wordCount = (t: GlossaryTerm) => {
     ...t.takeaways,
     t.simple,
     ...t.rule.paragraphs.map(rich), ...t.rule.example.map(rich),
+    ...(t.tables ?? []).flatMap((x) => [x.title, ...x.intro.map(rich), ...x.head, ...x.rows.flat(), ...(x.outro ?? []).map(rich)]),
     ...t.how.paragraphs.map(rich), ...(t.how.bullets ?? []).map(rich),
     ...t.mistakes.map((m) => `${m.title} ${rich(m.body)}`),
     ...t.steps.map((s) => `${s.title} ${rich(s.body)}`),
@@ -181,6 +187,41 @@ export default async function GlossaryTermPage({ params }: { params: Promise<{ s
                 ))}
               </div>
             </section>
+
+            {/* "What is a good X?" and "X vs Y": the tables AppsFlyer and Zendesk have (owner, 25.12.2026). */}
+            {t.tables?.map((x) => (
+              <section key={x.id} id={x.id}>
+                <h2 style={h2}>{x.title}</h2>
+                {x.intro.map((r, i) => (
+                  <p key={i} style={p}><NewsRich parts={r} /></p>
+                ))}
+                <div style={{ overflowX: 'auto', border: '1px solid #e5e7eb', borderRadius: '12px', margin: '0 0 28px' }}>
+                  <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '16px', lineHeight: 1.5, color: '#1e293b' }}>
+                    <thead>
+                      <tr>
+                        {x.head.map((c) => (
+                          <th key={c} scope="col" style={{ textAlign: 'left', minWidth: 0, padding: '12px clamp(8px, 1.4vw, 14px)', background: '#ECF5F6', color: '#075E6A', fontWeight: 700 }}>{c}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {x.rows.map((row) => (
+                        <tr key={row[0]}>
+                          {row.map((c, i) =>
+                            i === 0
+                              ? <th key={i} scope="row" style={{ textAlign: 'left', minWidth: 0, padding: '12px clamp(8px, 1.4vw, 14px)', borderTop: '1px solid #e5e7eb', fontWeight: 700, verticalAlign: 'top' }}>{c}</th>
+                              : <td key={i} style={{ minWidth: 0, padding: '12px clamp(8px, 1.4vw, 14px)', borderTop: '1px solid #e5e7eb', verticalAlign: 'top' }}>{c}</td>
+                          )}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                {x.outro?.map((r, i) => (
+                  <p key={i} style={p}><NewsRich parts={r} /></p>
+                ))}
+              </section>
+            ))}
 
             <section id="how-it-works">
               <h2 style={h2}>{t.how.title}</h2>
