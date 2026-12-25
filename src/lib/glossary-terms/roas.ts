@@ -55,6 +55,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 430,
+    alt: 'ROAS example: $4,000 in sales divided by $1,000 ad cost is 400%, and with a 25% margin the store only breaks even',
+  },
   how: {
     title: 'How does ROAS work in Google Ads?',
     paragraphs: [

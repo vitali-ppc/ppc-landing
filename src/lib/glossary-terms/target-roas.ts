@@ -62,6 +62,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 424,
+    alt: 'Target ROAS compared with an actual 400%: 300% enters more auctions, 400% keeps the level, 600% skips more auctions',
+  },
   how: {
     title: 'How does Target ROAS work in Google Ads?',
     paragraphs: [

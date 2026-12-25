@@ -65,6 +65,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 400,
+    alt: 'GA4 counting methods: 520 form submissions in 400 sessions give 520 key events once per event or 400 once per session',
+  },
   how: {
     title: 'How does GA4 work with Google Ads?',
     paragraphs: [

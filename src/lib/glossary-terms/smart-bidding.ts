@@ -60,6 +60,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 500,
+    alt: 'How Smart Bidding works: you set the goal, someone searches, Google sets a bid for that auction, and the result improves the next bid',
+  },
   how: {
     title: 'How does Smart Bidding work in Google Ads now?',
     paragraphs: [

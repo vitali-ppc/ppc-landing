@@ -43,6 +43,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 400,
+    alt: 'AI Brief timing: saved Monday 9:00, ad copy rules work within 4 hours, search matching rules within 48 hours',
+  },
   how: {
     title: 'How does AI Brief work?',
     paragraphs: [

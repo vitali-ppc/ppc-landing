@@ -106,6 +106,75 @@ D["quality-score"] = (522, head("Same score, different work")
         for x, v in ((190, a), (410, b))) for i, (n, a, b) in enumerate(qs))
     + text(20, 464, "Fix", 24, "#1e293b", True, "start") + box(190, 430, 210, 68, "The ad", k="full") + box(410, 430, 210, 68, "The page", k="full"))
 
+D["roas"] = (430, head("ROAS 400%: good or bad? Ask the margin")
+    + box(20, 66, 180, 84, "$4,000", "sales value") + text(222, 108, "/", 34, "#1e293b", True)
+    + box(244, 66, 180, 84, "$1,000", "ad cost") + text(442, 108, "=", 30, "#1e293b", True)
+    + box(460, 66, 160, 84, "400%", "ROAS 4.00", "on") + arrow(320, 158, 320, 192)
+    + text(320, 218, "The store keeps 25% of every sale", 23, "#1e293b", True)
+    + box(20, 246, 180, 84, "$1,000", "gross profit") + text(222, 288, "-", 34, "#1e293b", True)
+    + box(244, 246, 180, 84, "$1,000", "ad cost") + text(442, 288, "=", 30, "#1e293b", True)
+    + box(460, 246, 160, 84, "$0", "break-even", "full")
+    + note("Break-even ROAS = 1 / margin. Here 1 / 0.25 = 4.", 380))
+D["target-roas"] = (424, head("Today's ROAS is 400%. What if you change it?")
+    + text(95, 82, "Target", 21) + text(410, 82, "What bidding does", 21)
+    + "".join(box(20, 106 + i * 88, 150, 72, a, k=k) + arrow(175, 142 + i * 88, 200, 142 + i * 88)
+              + box(210, 106 + i * 88, 410, 72, b, c, k, 23)
+              for i, (a, b, c, k) in enumerate([("300%", "Enters more auctions", "likely more sales, lower return", "off"),
+                  ("400%", "Keeps today's level", "$4 back for every $1", "full"),
+                  ("600%", "Skips more auctions", "may spend less and sell less", "off")]))
+    + note("The target is an average, not a floor for each click.", 392))
+D["target-cpa"] = (450, head("Budget-limited campaign: target vs real CPA")
+    + box(130, 66, 380, 80, "Real CPA is $50", "$2,000 / 40 conversions")
+    + arrow(230, 150, 170, 188) + arrow(410, 150, 470, 188)
+    + box(20, 196, 290, 72, "Target $60") + box(330, 196, 290, 72, "Target $50", k="on")
+    + arrow(165, 272, 165, 298) + arrow(475, 272, 475, 298)
+    + box(20, 306, 290, 80, "Can drift to $60", "$10 more per conversion", "bad") + box(330, 306, 290, 80, "Stays near $50", "target = real CPA", "full")
+    + note("Google's behavior since August 17, 2026.", 418))
+sb = [("1. You set the goal", "conversions or value, with or without a target", "off"), ("2. Someone searches", "device, place, time, query, audience list", "off"),
+      ("3. Google sets a bid", "a new one for every auction", "on"), ("4. Sale or no sale", "the result teaches the next bid", "full")]
+D["smart-bidding"] = (500, head("Smart Bidding: one bid per auction")
+    + "".join(box(20, 66 + i * 104, 500, 78, a, b, k) + (arrow(270, 147 + i * 104, 270, 163 + i * 104) if i < 3 else "") for i, (a, b, k) in enumerate(sb))
+    + '<path d="M524 417 H580 V209 H532" fill="none" stroke="#64748b" stroke-width="3" marker-end="url(#a)"/>')
+pm = [("Headlines", "5", "11", 0), ("Long headlines", "1", "2", 0), ("Descriptions", "2", "4", 0), ("Horizontal images", "1", "4", 0), ("Square images", "4", "4", 1)]
+D["performance-max"] = (470, head("Asset group: allowed to run, but not full")
+    + text(300, 82, "Has", 21) + text(420, 82, "Google advises", 21) + text(560, 82, "Missing", 21)
+    + "".join(text(20, 133 + i * 66, n, 22, "#1e293b", True, "start") + box(250, 106 + i * 66, 100, 54, a) + box(370, 106 + i * 66, 100, 54, b)
+              + (box(510, 106 + i * 66, 100, 54, "0", k="on") if ok else box(510, 106 + i * 66, 100, 54, str(int(b) - int(a)), k="bad")) for i, (n, a, b, ok) in enumerate(pm)))
+am = [("Manual CPC", "blocks new queries", "Maximize", "conversions"), ("Final URL expansion", "ignores pinned headline", "Turn it off", "the pin holds"),
+      ("12 banned words", "must never appear", "Term exclusions", "12 of 25 slots used")]
+D["ai-max"] = (410, head("Three things to fix before AI Max")
+    + text(165, 82, "In the account", 21) + text(480, 82, "Fix", 21)
+    + "".join(box(20, 106 + i * 94, 290, 78, a, b, "bad" if i < 2 else "off", 23) + arrow(316, 145 + i * 94, 340, 145 + i * 94)
+              + (box(350, 106, 270, 78, "Maximize conversions", k="on", size=22) if i == 0 else box(350, 106 + i * 94, 270, 78, c, d, "on", 23)) for i, (a, b, c, d) in enumerate(am)))
+D["ai-brief"] = (400, head("When does a saved AI Brief start to work?")
+    + "".join(box(20, 66 + i * 104, 210, 78, a, b, "off", 24) + arrow(236, 105 + i * 104, 262, 105 + i * 104) + box(272, 66 + i * 104, 348, 78, c, d, k, 23)
+              for i, (a, b, c, d, k) in enumerate([("Mon 9:00", "0 hours", "You save the brief", "old rules still work", "off"),
+                  ("Mon 13:00", "up to 4 hours", "New ad copy rules", "messaging guidelines apply", "on"),
+                  ("Wed 9:00", "up to 48 hours", "New search matching", "now check search terms", "full")])))
+mc = [("400 x 400", "too small", "Warning now", "disapproved after Jan 31, 2027", "bad"), ("3000 x 3000", "9 megapixels", "Passes", "both limits are fine", "on"), ("9000 x 8000", "72 megapixels", "Too large", "limit is 64 megapixels", "bad")]
+D["merchant-center"] = (440, head("Will this product photo pass?")
+    + text(125, 82, "Image, pixels", 21) + text(440, 82, "Merchant Center", 21)
+    + "".join(box(20, 106 + i * 94, 210, 78, a, b, "off", 24) + arrow(236, 145 + i * 94, 252, 145 + i * 94) + box(260, 106 + i * 94, 360, 78, c, d, k, 24) for i, (a, b, c, d, k) in enumerate(mc))
+    + note("New minimum: 500 x 500 pixels.", 412))
+D["ga4"] = (400, head("Same month, two different numbers")
+    + box(100, 66, 440, 84, "520 form submissions", "in 400 sessions, some sent twice")
+    + arrow(230, 154, 170, 192) + arrow(410, 154, 470, 192)
+    + box(20, 200, 290, 72, "Once per event") + box(330, 200, 290, 72, "Once per session")
+    + arrow(165, 276, 165, 302) + arrow(475, 276, 475, 302)
+    + box(20, 310, 290, 66, "520 key events", k="full") + box(330, 310, 290, 66, "400 key events", k="on"))
+
+
+def bar(y, w, label, k):
+    f, st, a, _ = C[k]
+    return f'<rect x="20" y="{y}" width="{w}" height="56" rx="8" fill="{f}" stroke="{st}" stroke-width="2"/>' + text(36, y + 28, label, 23, a, True, "start")
+
+
+D["google-ads-api"] = (350, head("Explorer access: 2,880 operations a day")
+    + text(20, 88, "40 clients", 23, "#1e293b", True, "start") + bar(108, 300, "2,120: fits", "full")
+    + text(20, 198, "80 clients", 23, "#1e293b", True, "start") + bar(218, 600, "4,240: over the limit", "bad")
+    + '<line x1="427" y1="96" x2="427" y2="286" stroke="#1e293b" stroke-width="3" stroke-dasharray="8 6"/>'
+    + text(427, 80, "limit 2,880", 22, "#1e293b", True) + note("Above the limit, calls fail. Basic access allows 15,000.", 318))
+
 
 def render(slug):
     h, body = D[slug]

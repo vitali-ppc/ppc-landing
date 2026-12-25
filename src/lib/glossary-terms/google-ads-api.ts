@@ -54,6 +54,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 350,
+    alt: 'Google Ads API daily limit for Explorer access is 2,880 operations: 40 clients use 2,120 and fit, 80 clients use 4,240 and exceed it',
+  },
   how: {
     title: 'How does the Google Ads API work?',
     paragraphs: [

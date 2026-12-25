@@ -68,6 +68,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 410,
+    alt: 'AI Max setup: replace Manual CPC with Maximize conversions, turn off Final URL expansion to keep pinned headlines, add banned words as term exclusions',
+  },
   how: {
     title: 'How does AI Max work in a Search campaign?',
     paragraphs: [

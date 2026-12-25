@@ -61,6 +61,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 450,
+    alt: 'Target CPA in a budget-limited campaign with a real CPA of $50: a $60 target lets CPA drift to $60, a $50 target keeps it near $50',
+  },
   how: {
     title: 'How does Target CPA work in Google Ads now?',
     paragraphs: [

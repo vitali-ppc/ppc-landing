@@ -64,6 +64,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 440,
+    alt: 'Merchant Center image sizes: 400 x 400 gets a warning and is disapproved after January 31, 2027, 3000 x 3000 passes, 9000 x 8000 is over 64 megapixels',
+  },
   how: {
     title: 'How does Merchant Center work with Google Ads?',
     paragraphs: [

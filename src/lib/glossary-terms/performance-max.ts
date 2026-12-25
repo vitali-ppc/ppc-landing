@@ -62,15 +62,19 @@ const term: GlossaryTerm = {
     ],
     example: [
       [
-        'Example (made-up numbers): a garden tools store builds an asset group for pruning shears with 5 headlines, 1 long headline, 2 descriptions, 4 square images and no video.',
+        'Example (made-up numbers): a garden tools store builds an asset group for pruning shears with 5 headlines, 1 long headline, 2 descriptions, 4 square images, 1 horizontal image, a square logo and no video.',
       ],
       [
-        'The group passes Google\'s minimums (3 headlines, 1 long headline, 2 descriptions), so the campaign can run. Against the recommended counts it is short by 6 headlines (11 minus 5), 1 long headline (2 minus 1), 2 descriptions (4 minus 2) and 4 horizontal images, and Google may generate a video for it from the existing assets.',
+        'The group passes Google\'s minimums (3 headlines, 1 long headline, 2 descriptions, one square and one horizontal image, a logo), so the campaign can run. Against the recommended counts it is short by 6 headlines (11 minus 5), 1 long headline (2 minus 1), 2 descriptions (4 minus 2) and 3 horizontal images (4 minus 1), and Google may generate a video for it from the existing assets.',
       ],
       [
-        'Closing those gaps means writing 9 more text lines, uploading 4 horizontal images and one vertical video of 10 to 60 seconds, which Google recommends for YouTube Shorts eligibility.',
+        'Closing those gaps means writing 9 more text lines, uploading 3 horizontal images and one vertical video of 10 to 60 seconds, which Google recommends for YouTube Shorts eligibility.',
       ],
     ],
+  },
+  diagram: {
+    height: 470,
+    alt: 'Performance Max asset group compared with the counts Google recommends: 5 of 11 headlines, 1 of 2 long headlines, 2 of 4 descriptions, 1 of 4 horizontal and 4 of 4 square images',
   },
   how: {
     title: 'How does Performance Max work in Google Ads?',
