@@ -173,6 +173,9 @@ const GA_SMART_HOW = 'https://support.google.com/google-ads/answer/7652860?hl=en
 const GA_PMAX_CREATE_10724896 = 'https://support.google.com/google-ads/answer/10724896?hl=en';
 const GA_CAMPAIGNS = 'https://ads.google.com/aw/campaigns';
 const PPCNF_SMART_PMAX = 'https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-upgrades-smart-campaigns-to-performance-max/';
+const GA_AI_TRANSLATION = 'https://support.google.com/google-ads/answer/17218209?hl=en';
+const GA_TRANSLATION_TOOL = 'https://ads.google.com/aw/campaignlocalizer/opportunity';
+const SER_AI_TRANSLATION = 'https://www.seroundtable.com/google-ads-expands-ai-campaign-translation-42840.html';
 
 export const newsItems: NewsItem[] = [
   {
@@ -1785,6 +1788,118 @@ export const newsItems: NewsItem[] = [
       { label: 'Google Ads Help: How Smart campaigns work', href: GA_SMART_HOW },
       { label: 'Google Ads Help: Create a Performance Max campaign', href: GA_PMAX_CREATE_10724896 },
       { label: 'PPC News Feed: report on Smart campaigns and Performance Max', href: PPCNF_SMART_PMAX },
+    ],
+  },
+  {
+    slug: 'google-ads-ai-campaign-translation-32-languages',
+    title: 'Google Ads AI campaign translation tool now covers 32 languages',
+    seoTitle: 'Google Ads AI Translation Tool Now Supports 32 Languages',
+    dek: 'The beta tool turns an English (US) Search campaign into a paused copy in Polish, Japanese, Arabic and 29 other languages.',
+    date: '2026-12-25',
+    published: '2026-12-25T11:37:07+02:00',
+    product: 'Google Ads',
+    status: 'official',
+    action: false,
+    summary: {
+      changed: 'Google Ads Help now lists 32 target languages for the AI campaign translation tool, a beta for Search campaigns.',
+      who: 'Advertisers with English (US) Search campaigns who want to reach new countries or speakers of other languages.',
+      todo: 'Nothing required. Before publishing a translated campaign, read the back-translation and reset the copied budget.',
+    },
+    lead: [
+      'Google rewrote its help page ',
+      { label: 'About the AI campaign translation tool for Search campaigns (beta)', href: GA_AI_TRANSLATION },
+      ', first reported on December 23, 2026, and the page now lists 32 target languages. The tool never edits your original campaign: each translation becomes a brand new, independent Search campaign.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'Google Ads Help describes the tool as a way to translate entire Search campaigns for new languages and locations with generative AI, instead of manual translation and spreadsheet uploads. The source campaign must be in English (US), and only Search campaigns are supported.',
+        ],
+        [
+          'The translation covers headlines, descriptions, sitelinks, callouts and keywords. For images with text overlays, Google AI can remove the text and add the translated message as supplemental text assets. Landing pages are handled either by a JavaScript snippet that translates the page when someone clicks the ad, or by a bulk find-and-replace rule for your URLs.',
+        ],
+        [
+          'Budgets and bids are copied exactly, with no currency conversion. Google gives the example of a $100 USD budget that stays a $100 USD budget in the translated campaign. By default the new campaign is published in a Paused state.',
+        ],
+      ],
+      bullets: [
+        ['European targets include Polish, Czech, Romanian, Hungarian, Bulgarian, Croatian, Estonian, Latvian, Lithuanian, Danish, Finnish, Norwegian and Swedish.'],
+        ['Outside Europe, the list includes Arabic, Hindi, Japanese, Korean, Thai, Indonesian, Malay, Turkish, and Simplified and Traditional Chinese.'],
+        ['Removed, draft, experimental and shadow campaigns cannot be translated, and election-verified advertisers are not eligible.'],
+      ],
+    },
+    who: [
+      ['Advertisers who run English (US) Search campaigns and want to test a new country without building the account from scratch.'],
+      ['Businesses that want to reach people who speak other languages inside the markets where they already advertise.'],
+      ['Agencies that translate client campaigns by hand or through spreadsheet uploads today.'],
+    ],
+    steps: [
+      {
+        title: 'Open the translation tool',
+        open: { href: GA_TRANSLATION_TOOL, product: 'Google Ads', from: GA_AI_TRANSLATION },
+        body: [
+          'In Google Ads go to Tools and select Translation, or tick an eligible campaign in the Campaigns table and choose the translation option. Check that every asset and keyword in the source campaign is in English (US), because a campaign with unsupported languages cannot be translated.',
+        ],
+      },
+      {
+        title: 'Write global instructions first',
+        body: [
+          'Set the location and budget, then use the free-form instructions field before you click Translate. Google gives examples such as "Don\'t translate the brand name" and "Keep the tone formal". Add the product names and legal terms you want kept as they are.',
+        ],
+      },
+      {
+        title: 'Review with the Translation back column',
+        body: [
+          'The review table shows the original asset, the translated asset, a translation back into English and translation notes. Read the back-translation of every headline and keyword, and fix any line whose meaning has shifted with the inline edit pencil.',
+        ],
+      },
+      {
+        title: 'Pick a landing page strategy',
+        body: [
+          'Choose AI translation, which needs a code snippet on your site (the Google tag is installed once per account), or Bulk domain update, a find-and-replace rule such as example.com/en to example.com/fr. Pick the second option if you already have pages in the target language.',
+        ],
+      },
+      {
+        title: 'Reset the budget before you unpause',
+        body: [
+          'Keep the default Paused state when you publish. Then set the budget and bids for the new market by hand, since Google copies the original figures with no currency conversion.',
+        ],
+      },
+    ],
+    cover: { src: '/news/google-ads-ai-campaign-translation-32-languages/cover.png', of: 'Search Engine Roundtable' },
+    screenshot: {
+      src: '/news/google-ads-ai-campaign-translation-32-languages/google-help-ai-campaign-translation.png',
+      alt: 'Google Ads Help page "About the AI campaign translation tool for Search campaigns (beta)" with its introduction and table of contents',
+      caption: 'Screenshot: Google Ads Help, December 25, 2026, cropped to the title, the introduction and the page contents.',
+      width: 800,
+      height: 520,
+    },
+    take: [
+      [
+        'Google copies the budget and bids figure for figure, so a translated campaign for a smaller market starts with the spend level of your main English campaign. Ads in a language nobody on the team reads can also run with a wrong keyword or an awkward headline for weeks, and every click on them is paid.',
+      ],
+      [
+        'Before you expand, check the setup against our ',
+        { label: 'Google Ads account structure guide', href: '/blog/google-ads-account-structure' },
+        ', and make sure the translated pages can convert with our ',
+        { label: 'landing page optimization guide', href: '/blog/landing-page-optimization-for-google-ads' },
+        '.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard flags campaigns that spend without conversions, sudden spend spikes and CPA above your target, so a translated campaign that burns budget in a new market shows up early. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    faq: [
+      { q: 'How many languages does the Google Ads AI campaign translation tool support?', a: 'Google Ads Help lists 32 target languages, including Polish, Czech, Japanese, Arabic and Hindi. The source campaign must be in English (US).' },
+      { q: 'Does the translation tool change my original campaign?', a: 'No. Google says the tool creates a brand new, independent campaign and the original campaign is not modified.' },
+      { q: 'Are budgets converted to the local currency?', a: 'No. Google copies budgets and bids exactly, with no currency conversion, and publishes the new campaign paused by default.' },
+    ],
+    credit: ['Reported by Barry Schwartz, ', { label: 'Search Engine Roundtable', href: SER_AI_TRANSLATION }, '.'],
+    sources: [
+      { label: 'Google Ads Help: About the AI campaign translation tool for Search campaigns (beta)', href: GA_AI_TRANSLATION },
+      { label: 'Search Engine Roundtable: Google Ads expands AI campaign translation', href: SER_AI_TRANSLATION },
     ],
   },
 ];
