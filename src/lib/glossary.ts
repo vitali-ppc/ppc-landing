@@ -23,6 +23,14 @@ import demandGen from './glossary-terms/demand-gen';
 import bidStrategy from './glossary-terms/bid-strategy';
 import microConversions from './glossary-terms/micro-conversions';
 import qualityScore from './glossary-terms/quality-score';
+import responsiveSearchAds from './glossary-terms/responsive-search-ads';
+import negativeKeywords from './glossary-terms/negative-keywords';
+import auctionInsights from './glossary-terms/auction-insights';
+import customerMatch from './glossary-terms/customer-match';
+import bidAdjustments from './glossary-terms/bid-adjustments';
+import mer from './glossary-terms/mer';
+import frequencyCapping from './glossary-terms/frequency-capping';
+import supplementalFeed from './glossary-terms/supplemental-feed';
 
 export type { GlossaryTerm };
 
@@ -33,7 +41,9 @@ export const GLOSSARY_PUBLISHED = '2026-12-13';
 
 export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, googleAdsApi, aiBrief, ga4, roas, targetRoas, smartBidding, targetCpa, aiMax,
   // 25.12.2026, set 1 of BRIEF-glossary-lider-2512.md
-  shoppingAds, gclid, attributionModeling, conversionTracking, demandGen, bidStrategy, microConversions, qualityScore];
+  shoppingAds, gclid, attributionModeling, conversionTracking, demandGen, bidStrategy, microConversions, qualityScore,
+  // 25.12.2026, set 2 of BRIEF-glossary-lider-2512.md
+  responsiveSearchAds, negativeKeywords, auctionInsights, customerMatch, bidAdjustments, mer, frequencyCapping, supplementalFeed];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));

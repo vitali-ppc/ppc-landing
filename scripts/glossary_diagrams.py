@@ -178,6 +178,61 @@ D["google-ads-api"] = (350, head("Explorer access: 2,880 operations a day")
 
 
 # slug: (question = H1 of the page, `share` line of the term)
+D["responsive-search-ads"] = (470, head("One pin: 32,760 versions become 2,184")
+    + box(20, 66, 280, 84, "15 headlines", "30 characters each") + box(340, 66, 280, 84, "4 descriptions", "90 characters each")
+    + arrow(160, 154, 260, 190) + arrow(480, 154, 380, 190)
+    + box(130, 198, 380, 84, "Google picks the mix", "3 headlines + 2 descriptions", "on")
+    + arrow(260, 286, 160, 320) + arrow(380, 286, 480, 320)
+    + box(20, 328, 280, 84, "32,760", "versions, no pins", "full") + box(340, 328, 280, 84, "2,184", "with 1 headline pinned", "bad")
+    + note("Pin only what must always be visible.", 446))
+neg = [("leather boots", "Ad shows", "on"), ("boot repair near me", "Blocked", "bad"), ("fix my boots", "Ad shows: synonym", "off")]
+D["negative-keywords"] = (450, head("What does the negative \"repair\" stop?")
+    + box(170, 66, 300, 66, "Negative: repair", k="full")
+    + "".join(box(20, 160 + i * 84, 290, 68, a, size=23) + arrow(316, 194 + i * 84, 348, 194 + i * 84) + box(356, 160 + i * 84, 264, 68, b, k=k, size=23)
+              for i, (a, b, k) in enumerate(neg))
+    + note("Add \"fix\" too: synonyms are not covered.", 426))
+D["auction-insights"] = (470, head("1,000 auctions: you against one rival")
+    + box(20, 66, 280, 84, "You show: 400", "impression share 40%", "on") + box(340, 66, 280, 84, "You do not: 600", "budget or Ad Rank", "off")
+    + arrow(120, 154, 120, 190) + arrow(220, 154, 460, 190)
+    + box(20, 198, 280, 84, "Rival there: 240", "overlap rate 60%") + box(340, 198, 280, 84, "You alone: 160", "you win", "on")
+    + arrow(100, 286, 100, 322) + arrow(230, 286, 440, 322)
+    + box(20, 330, 280, 84, "Rival higher: 120", "position above 50%", "bad") + box(340, 330, 280, 84, "You higher: 120", "you win", "on")
+    + note("Outranking share = (160 + 120) / 1,000 = 28%.", 446))
+D["customer-match"] = (460, head("From your buyer list to Google Ads")
+    + box(120, 66, 400, 78, "5,000 buyers", "emails, phones, addresses") + arrow(320, 148, 320, 172)
+    + box(120, 180, 400, 78, "2,250 found", "match rate 45%", "on")
+    + arrow(200, 262, 115, 298) + arrow(320, 262, 320, 298) + arrow(440, 262, 525, 298)
+    + box(20, 306, 190, 84, "Exclude", "any account", "full") + box(225, 306, 190, 84, "Observe", "any account", "full") + box(430, 306, 190, 84, "Target", "$50,000 spent")
+    + note("Any account = clean policy and payment history.", 430))
+D["bid-adjustments"] = (470, head("Multiply, do not add")
+    + "".join(box(x, 66, 128, 84, a, b, k) + (text(x + 142, 108, "x", 26, "#1e293b", True) if i < 3 else "")
+              for i, (x, a, b, k) in enumerate([(20, "$2.00", "your bid", "on"), (177, "0.7", "phone -30%", "off"), (334, "1.2", "city +20%", "off"), (492, "1.25", "Sat. +25%", "off")]))
+    + arrow(320, 158, 320, 196) + box(170, 204, 300, 84, "$2.10", "bid in this auction", "full")
+    + box(20, 324, 290, 84, "Manual CPC", "uses all of them", "on") + box(330, 324, 290, 84, "Smart Bidding", "only -100% for a device", "bad")
+    + note("Target CPA: a device change moves the target.", 442))
+D["mer"] = (470, head("Two platforms claim more than you sold")
+    + box(20, 66, 290, 84, "Google: $36,000", "ROAS 4.5") + box(330, 66, 290, 84, "Meta: $30,000", "ROAS 6")
+    + arrow(165, 154, 260, 186) + arrow(475, 154, 380, 186)
+    + box(120, 194, 400, 78, "Claimed: $66,000", "some orders counted twice", "bad")
+    + text(320, 306, "What the shop really sold", 23, "#1e293b", True)
+    + box(20, 332, 180, 84, "$60,000", "all sales") + text(222, 374, "/", 34, "#1e293b", True)
+    + box(244, 332, 180, 84, "$15,000", "all marketing") + text(442, 374, "=", 30, "#1e293b", True)
+    + box(460, 332, 160, 84, "4", "MER", "full")
+    + note("$15,000 = Google $8,000, Meta $5,000, agency $2,000.", 446))
+D["frequency-capping"] = (450, head("Same 120,000 impressions, two results")
+    + box(20, 66, 290, 60, "No cap", k="off") + box(330, 66, 290, 60, "Cap: 4 a month", k="on")
+    + arrow(165, 130, 165, 156) + arrow(475, 130, 475, 156)
+    + box(20, 164, 290, 92, "10,000 people", "reached", "off") + box(330, 164, 290, 92, "30,000 people", "needed for the budget", "on")
+    + arrow(165, 260, 165, 286) + arrow(475, 260, 475, 286)
+    + box(20, 294, 290, 92, "12 times each", "on average", "bad") + box(330, 294, 290, 92, "4 times each", "at most", "full")
+    + note("Small audience + strict cap = budget not spent.", 422))
+D["supplemental-feed"] = (470, head("Small sheet, matched by product ID")
+    + box(20, 66, 290, 84, "Primary feed", "500 products") + box(330, 66, 290, 84, "Supplemental feed", "120 rows: id + label", "on")
+    + arrow(165, 154, 260, 190) + arrow(475, 154, 380, 190)
+    + box(150, 198, 340, 78, "Same product ID?", "feed label and language too")
+    + arrow(250, 280, 165, 318) + arrow(390, 280, 475, 318)
+    + box(20, 326, 290, 84, "Yes: 114 rows", "label \"high_margin\" added", "full") + box(330, 326, 290, 84, "No: 6 rows", "ignored without a warning", "bad")
+    + note("Always count how many rows really worked.", 444))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -197,6 +252,14 @@ SHARE = {  # slug: (question, main line, example)
     "quality-score": ("What is Quality Score?", "A score from 1 to 10 for each keyword", "Click rate + ad relevance + landing page"),
     "demand-gen": ("What is Demand Gen?", "Daily budget = target CPA x 10", "Example: $20 x 10 = $200 a day"),
     "google-ads-api": ("What is the Google Ads API?", "Software works with Google Ads for you", "Reports and bid changes in bulk"),
+    "responsive-search-ads": ("What are responsive search ads?", "15 headlines + 4 descriptions, mixed", "Google picks the mix for every search"),
+    "negative-keywords": ("What are negative keywords?", "Words you refuse to pay for", "Example: \"repair\" when you sell new boots"),
+    "auction-insights": ("What is auction insights?", "Who you meet in auctions, and who wins", "Overlap 60% = there in 6 of 10 impressions"),
+    "customer-match": ("What is Customer Match?", "Your customer list > Google users", "Typical match rate: 29% to 62%"),
+    "bid-adjustments": ("What are bid adjustments?", "Bid x device x location x time", "Example: $2.00 x 0.7 x 1.2 x 1.25 = $2.10"),
+    "mer": ("What is MER?", "MER = total revenue / marketing spend", "Example: $60,000 / $15,000 = 4"),
+    "frequency-capping": ("What is frequency capping?", "Frequency = impressions / people", "Example: 120,000 / 10,000 = 12 times"),
+    "supplemental-feed": ("What is a supplemental feed?", "Main feed + extra data, matched by ID", "Example: id + custom_label_0"),
 }
 
 
