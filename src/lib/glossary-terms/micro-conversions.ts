@@ -56,6 +56,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 520,
+    alt: 'Micro conversion funnel: 1,000 clicks, 80 add to cart, 40 start checkout, 12 purchases',
+  },
   how: {
     title: 'How do micro conversions work in Google Ads?',
     paragraphs: [

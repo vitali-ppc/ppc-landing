@@ -42,12 +42,16 @@ const term: GlossaryTerm = {
     ],
     example: [
       [
-        'Example (made-up numbers): a shoe store runs two keywords. "Leather hiking boots" has a Quality Score of 4 with expected CTR "Average", ad relevance "Below average" and landing page experience "Above average". "Waterproof trail shoes" also has a 4, with ad relevance "Above average" and landing page experience "Below average".',
+        'Example (made-up numbers): a shoe store runs two keywords. "Leather hiking boots" has a Quality Score of 4 with expected CTR "Average", ad relevance "Below average" and landing page experience "Above average". "Waterproof trail shoes" also has a 4, with expected CTR "Average", ad relevance "Above average" and landing page experience "Below average".',
       ],
       [
         'The number is the same, the work is not. The first keyword needs an ad that talks about leather hiking boots, probably in its own ad group. The second one needs a page that shows waterproof trail shoes instead of the full shoe catalog. Looking only at "4 and 4" would hide both answers.',
       ],
     ],
+  },
+  diagram: {
+    height: 522,
+    alt: 'Two keywords with Quality Score 4: one has below average ad relevance and needs a better ad, the other has a below average landing page and needs a better page',
   },
   how: {
     title: 'How does Quality Score work in Google Ads?',

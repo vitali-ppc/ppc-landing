@@ -53,6 +53,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 430,
+    alt: 'Google Ads conversion counting: 2 orders counted as Every plus 3 forms counted as One are reported as 3 conversions',
+  },
   how: {
     title: 'How does conversion tracking work in Google Ads?',
     paragraphs: [

@@ -60,6 +60,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 500,
+    alt: 'Google Shopping campaign priority: Summer sale with High priority and a $0.60 bid bids first, All furniture with Low priority and a $1.10 bid waits until the budget runs out',
+  },
   how: {
     title: 'How do Shopping ads work in Google Ads?',
     paragraphs: [

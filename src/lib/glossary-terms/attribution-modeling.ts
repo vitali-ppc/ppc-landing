@@ -53,6 +53,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 410,
+    alt: 'Attribution models compared on one $600 sale with three ad clicks: last click gives $600 to the brand ad, data-driven splits it into $240, $210 and $150',
+  },
   how: {
     title: 'How does attribution work in Google Ads?',
     paragraphs: [

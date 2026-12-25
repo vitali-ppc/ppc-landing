@@ -49,6 +49,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 330,
+    alt: 'Demand Gen budget: a $20 target CPA needs $200 a day, a $4 add to cart target needs $40, and the store can spend $50',
+  },
   how: {
     title: 'How does Demand Gen work in Google Ads?',
     paragraphs: [

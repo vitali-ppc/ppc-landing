@@ -42,6 +42,9 @@ export type GlossaryTerm = {
   rule: { title: string; paragraphs: Rich[]; example: Rich[] };
   /** Section 02: how it works in Google Ads now, each fact with a link to Google's page. `bullets` are
    *  shown as numbered steps "how it works, step by step" (Cloudflare style): 3-6 plain steps. */
+  /** Diagram of the example: public/glossary/img/<slug>.png, 1280 px wide, made by scripts/glossary_diagrams.py.
+   *  `height` is in CSS px at 640 wide. `alt` says what the picture shows, with the same numbers as the example. */
+  diagram?: { height: number; alt: string };
   how: { title: string; paragraphs: Rich[]; bullets?: Rich[] };
   /** Section 03: common mistakes. */
   mistakes: { title: string; body: Rich }[];

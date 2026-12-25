@@ -95,6 +95,7 @@ export default async function GlossaryTermPage({ params }: { params: Promise<{ s
     publisher: { '@type': 'Organization', '@id': `${BASE}/#organization`, name: 'Kampaio', url: BASE, logo: { '@type': 'ImageObject', url: `${BASE}/logo.png` } },
     isPartOf: { '@id': `${GLOSSARY_URL}#set` },
     isBasedOn: t.sources.map((s) => s.href),
+    ...(t.diagram && { image: `${BASE}/glossary/img/${t.slug}.png` }),
     wordCount: words,
     inLanguage: 'en',
   };
@@ -161,6 +162,18 @@ export default async function GlossaryTermPage({ params }: { params: Promise<{ s
               {t.rule.paragraphs.map((r, i) => (
                 <p key={i} style={p}><NewsRich parts={r} /></p>
               ))}
+              {t.diagram && (
+                // Plain <img>: a stable, descriptive address for Google Images. Files are 70-110 KB.
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={`/glossary/img/${t.slug}.png`}
+                  alt={t.diagram.alt}
+                  width={640}
+                  height={t.diagram.height}
+                  loading="lazy"
+                  style={{ display: 'block', width: '100%', maxWidth: '640px', height: 'auto', margin: '0 auto 24px', border: '1px solid #e5e7eb', borderRadius: '12px' }}
+                />
+              )}
               <div id="example" style={{ background: '#F8FAFC', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '20px 24px', margin: '0 0 28px' }}>
                 <p style={{ fontSize: '14px', fontWeight: 700, color: '#475569', textTransform: 'uppercase', letterSpacing: '.06em', margin: '0 0 10px' }}>Example</p>
                 {t.rule.example.map((r, i) => (

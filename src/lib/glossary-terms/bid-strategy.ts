@@ -57,6 +57,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 456,
+    alt: 'Google Ads bid strategies by goal: Target CPA for leads of similar value, Target ROAS for orders of different size, Maximize clicks for visits, Target impression share for visibility',
+  },
   how: {
     title: 'How do bid strategies work in Google Ads?',
     paragraphs: [

@@ -60,6 +60,10 @@ const term: GlossaryTerm = {
       ],
     ],
   },
+  diagram: {
+    height: 596,
+    alt: 'How GCLID works: ad click, gclid added to the URL, ID saved with the quote form, contract signed offline, ID sent back to Google Ads',
+  },
   how: {
     title: 'How does GCLID work in Google Ads?',
     paragraphs: [
