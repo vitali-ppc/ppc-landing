@@ -233,6 +233,46 @@ D["supplemental-feed"] = (470, head("Small sheet, matched by product ID")
     + arrow(250, 280, 165, 318) + arrow(390, 280, 475, 318)
     + box(20, 326, 290, 84, "Yes: 114 rows", "label \"high_margin\" added", "full") + box(330, 326, 290, 84, "No: 6 rows", "ignored without a warning", "bad")
     + note("Always count how many rows really worked.", 444))
+D["listing-group"] = (470, head("500 products: which ones may show?")
+    + box(170, 66, 300, 66, "Custom label 0", k="full") + arrow(250, 136, 165, 168) + arrow(390, 136, 475, 168)
+    + box(20, 176, 290, 84, "best: 60", "asset group A", "on") + box(330, 176, 290, 84, "regular: 340", "asset group B", "on")
+    + box(20, 300, 290, 84, "clearance: 80", "excluded on purpose") + box(330, 300, 290, 84, "no label: 20", "new items, forgotten", "bad")
+    + note("400 products show. Fix: let group B include", 418) + note("everything except best and clearance.", 444))
+D["dynamic-search-ads"] = (470, head("Same 3 orders, one rule about pages")
+    + box(120, 66, 400, 78, "90 clicks = $45", "ads without keywords") + arrow(250, 148, 165, 184) + arrow(390, 148, 475, 184)
+    + box(20, 192, 290, 84, "60 on products", "$30, 3 orders of $40", "on") + box(330, 192, 290, 84, "30 on blog, jobs", "$15, no orders", "bad")
+    + box(20, 320, 290, 84, "ROAS 2.67", "$120 / $45, all pages") + arrow(314, 362, 328, 362) + box(336, 320, 284, 84, "ROAS 4", "$120 / $30, products only", "full")
+    + note("From February 2027 Google moves DSA to AI Max.", 440))
+D["break-even-roas"] = (470, head("What is left from a $100 order?")
+    + "".join(box(x, 66, 141, 84, a, b) for x, a, b in [(20, "$45", "goods"), (173, "$8", "shipping"), (326, "$4", "packaging"), (479, "$3", "payment")])
+    + arrow(320, 156, 320, 188) + box(120, 196, 400, 78, "You keep $40", "margin 40%", "on") + arrow(320, 278, 320, 310)
+    + box(120, 318, 400, 84, "Break-even ROAS 2.5", "$100 / $40", "full")
+    + note("Count only the goods and you get 1.82: a loss.", 440))
+D["value-based-bidding"] = (470, head("Same $1,000, two ways to bid")
+    + box(20, 66, 290, 60, "For conversions") + box(330, 66, 290, 60, "For value", k="on")
+    + arrow(165, 130, 165, 156) + arrow(475, 130, 475, 156)
+    + box(20, 164, 290, 92, "50 orders", "45 cases + 5 phones") + box(330, 164, 290, 92, "30 orders", "20 cases + 10 phones", "on")
+    + arrow(165, 260, 165, 286) + arrow(475, 260, 475, 286)
+    + box(20, 294, 290, 92, "$2,900", "ROAS 2.9") + box(330, 294, 290, 92, "$4,400", "ROAS 4.4", "full")
+    + note("A case costs $20, a phone $400.", 422) + note("Fewer orders, more money.", 448))
+D["enhanced-conversions"] = (470, head("100 orders came from ads. Who sees them?")
+    + box(120, 66, 400, 78, "100 real orders", "in your shop") + arrow(220, 148, 115, 184) + arrow(320, 148, 320, 184) + arrow(420, 148, 525, 184)
+    + box(20, 192, 190, 92, "82", "normal tag", "on") + box(225, 192, 190, 92, "+11", "hashed email", "on") + box(430, 192, 190, 92, "7", "not matched", "bad")
+    + arrow(115, 288, 200, 320) + arrow(320, 288, 320, 320)
+    + box(120, 328, 400, 84, "Google Ads shows 93", "before: 82", "full")
+    + note("Better counting, not more sales.", 444))
+D["impression-share"] = (450, head("1,000 times your ad could have shown")
+    + box(20, 66, 240, 92, "400 shown", "40%", "full") + box(260, 66, 150, 92, "250", "25%", "off") + box(410, 66, 210, 92, "350", "35%", "bad")
+    + arrow(140, 162, 140, 204) + arrow(335, 162, 335, 204) + arrow(515, 162, 515, 204)
+    + box(20, 212, 200, 92, "Your share", "impression share", "on") + box(235, 212, 185, 92, "Budget", "money ran out") + box(435, 212, 185, 92, "Ad Rank", "bid or quality", "bad")
+    + arrow(327, 308, 327, 334) + arrow(527, 308, 527, 334)
+    + box(235, 342, 185, 60, "More budget", k="off", size=23) + box(435, 342, 185, 60, "Better ad", k="off", size=23)
+    + note("More budget will not bring back the 350.", 428))
+D["search-terms-report"] = (470, head("Where did the $500 go?")
+    + "".join(box(20, 66 + i * 88, 330, 74, a, b, k) + arrow(356, 103 + i * 88, 388, 103 + i * 88) + box(396, 66 + i * 88, 224, 74, c, k=k)
+              for i, (a, b, c, k) in enumerate([("$260", "searches with orders", "Keep, add", "on"), ("$110", "shoe repair, horse shoes", "Block", "bad"),
+                                                ("$50", "one or two clicks", "Wait", "off"), ("$80", "not in the report", "You cannot see", "off")]))
+    + note("$110 is 22% of the spend, stopped by a few negatives.", 440))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -260,6 +300,13 @@ SHARE = {  # slug: (question, main line, example)
     "mer": ("What is MER?", "MER = total revenue / marketing spend", "Example: $60,000 / $15,000 = 4"),
     "frequency-capping": ("What is frequency capping?", "Frequency = impressions / people", "Example: 120,000 / 10,000 = 12 times"),
     "supplemental-feed": ("What is a supplemental feed?", "Main feed + extra data, matched by ID", "Example: id + custom_label_0"),
+    "listing-group": ("What is a listing group?", "Which products may show, yes or no", "Up to 1,000 per asset group, no bids"),
+    "dynamic-search-ads": ("What are Dynamic Search Ads?", "Your website instead of keywords", "They move to AI Max from February 2027"),
+    "break-even-roas": ("What is break-even ROAS?", "Break-even ROAS = 1 / margin", "Example: 1 / 0.40 = 2.5 = 250%"),
+    "value-based-bidding": ("What is value-based bidding?", "Bid for money, not for order count", "Example: 30 orders for $4,400 beat 50 for $2,900"),
+    "enhanced-conversions": ("What are enhanced conversions?", "Email > secret code > matched ad click", "Example: 82 orders seen > 93 orders seen"),
+    "impression-share": ("What is impression share?", "Impressions / possible impressions", "Example: 400 / 1,000 = 40%"),
+    "search-terms-report": ("What is the search terms report?", "What people really typed before the click", "Keyword: shoes. Search term: shoe repair"),
 }
 
 

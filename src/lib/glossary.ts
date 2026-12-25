@@ -31,6 +31,13 @@ import bidAdjustments from './glossary-terms/bid-adjustments';
 import mer from './glossary-terms/mer';
 import frequencyCapping from './glossary-terms/frequency-capping';
 import supplementalFeed from './glossary-terms/supplemental-feed';
+import listingGroup from './glossary-terms/listing-group';
+import dynamicSearchAds from './glossary-terms/dynamic-search-ads';
+import breakEvenRoas from './glossary-terms/break-even-roas';
+import valueBasedBidding from './glossary-terms/value-based-bidding';
+import enhancedConversions from './glossary-terms/enhanced-conversions';
+import impressionShare from './glossary-terms/impression-share';
+import searchTermsReport from './glossary-terms/search-terms-report';
 
 export type { GlossaryTerm };
 
@@ -43,7 +50,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 25.12.2026, set 1 of BRIEF-glossary-lider-2512.md
   shoppingAds, gclid, attributionModeling, conversionTracking, demandGen, bidStrategy, microConversions, qualityScore,
   // 25.12.2026, set 2 of BRIEF-glossary-lider-2512.md
-  responsiveSearchAds, negativeKeywords, auctionInsights, customerMatch, bidAdjustments, mer, frequencyCapping, supplementalFeed];
+  responsiveSearchAds, negativeKeywords, auctionInsights, customerMatch, bidAdjustments, mer, frequencyCapping, supplementalFeed,
+  // 25.12.2026, set 3 of BRIEF-glossary-lider-2512.md
+  listingGroup, dynamicSearchAds, breakEvenRoas, valueBasedBidding, enhancedConversions, impressionShare, searchTermsReport];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
