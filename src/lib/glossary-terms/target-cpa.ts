@@ -185,7 +185,7 @@ const term: GlossaryTerm = {
   ],
   bottomLine:
     'Target CPA is an average you ask Google to hold, not a price cap per conversion. Set it from your real CPA over the last month, compare results with "Avg. target CPA", and recheck budget-limited campaigns, because since August 2026 they deliver close to whatever target you typed.',
-  related: ['smart-bidding', 'target-roas', 'roas'],
+  related: ['smart-bidding', 'target-roas', 'roas', 'bid-strategy', 'micro-conversions'],
   sources: [
     { label: 'Google Ads Help: About Target CPA bidding', href: TCPA_ABOUT },
     { label: 'Google Ads Help: Changes to target based bid strategies', href: TARGET_CHANGES },

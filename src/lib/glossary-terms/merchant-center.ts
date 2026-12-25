@@ -199,7 +199,7 @@ const term: GlossaryTerm = {
   ],
   bottomLine:
     'Merchant Center decides which of your products Google Ads can show at all, so feed quality comes before bids and budgets. Check the Needs attention tab every week, fix required attributes first, and replace images under 500 x 500 pixels before January 31, 2027.',
-  related: ['performance-max', 'roas', 'target-roas'],
+  related: ['performance-max', 'roas', 'target-roas', 'shopping-ads'],
   sources: [
     { label: 'Google Merchant Center Help: Get started with Merchant Center', href: MC_START },
     { label: 'Google Merchant Center Help: Product data specification', href: MC_SPEC },

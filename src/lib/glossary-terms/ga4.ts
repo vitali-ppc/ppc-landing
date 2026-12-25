@@ -197,7 +197,7 @@ const term: GlossaryTerm = {
   ],
   bottomLine:
     'GA4 is where the actions behind your ad spend get counted, and Google Ads bids on whatever key events you send it. Set retention to the longest period your property allows, keep one counting method per type of key event, and import each sale into Google Ads only once.',
-  related: ['smart-bidding', 'target-cpa', 'roas'],
+  related: ['smart-bidding', 'target-cpa', 'roas', 'conversion-tracking', 'gclid'],
   sources: [
     { label: 'Google Analytics Help: Introducing the next generation of Google Analytics', href: GA_INTRO },
     { label: 'Google Analytics Help: Key event', href: GA_KEY_EVENT },

@@ -206,7 +206,7 @@ const term: GlossaryTerm = {
   ],
   bottomLine:
     'Smart Bidding hands the bid to Google and leaves you the goal and the conversion data. Count only real business results as conversions, change budgets when demand moves, and judge results over at least 30 conversions and 2 conversion cycles, not over a few days.',
-  related: ['target-cpa', 'target-roas', 'roas', 'performance-max'],
+  related: ['target-cpa', 'target-roas', 'roas', 'performance-max', 'bid-strategy'],
   sources: [
     { label: 'Google Ads Help: About Smart Bidding', href: SB_ABOUT },
     { label: 'Google Ads Help: About Smart Bidding learning', href: SB_LEARNING },

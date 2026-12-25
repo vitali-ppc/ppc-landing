@@ -15,15 +15,25 @@ import targetRoas from './glossary-terms/target-roas';
 import smartBidding from './glossary-terms/smart-bidding';
 import targetCpa from './glossary-terms/target-cpa';
 import aiMax from './glossary-terms/ai-max';
+import shoppingAds from './glossary-terms/shopping-ads';
+import gclid from './glossary-terms/gclid';
+import attributionModeling from './glossary-terms/attribution-modeling';
+import conversionTracking from './glossary-terms/conversion-tracking';
+import demandGen from './glossary-terms/demand-gen';
+import bidStrategy from './glossary-terms/bid-strategy';
+import microConversions from './glossary-terms/micro-conversions';
+import qualityScore from './glossary-terms/quality-score';
 
 export type { GlossaryTerm };
 
 export const GLOSSARY_URL = 'https://www.kampaio.com/glossary';
 export const GLOSSARY_NAME = 'Google Ads glossary';
-/** Day the glossary went live: datePublished of every term page. */
+/** Day the glossary went live: datePublished of the terms without their own `published`. */
 export const GLOSSARY_PUBLISHED = '2026-12-13';
 
-export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, googleAdsApi, aiBrief, ga4, roas, targetRoas, smartBidding, targetCpa, aiMax];
+export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, googleAdsApi, aiBrief, ga4, roas, targetRoas, smartBidding, targetCpa, aiMax,
+  // 25.12.2026, set 1 of BRIEF-glossary-lider-2512.md
+  shoppingAds, gclid, attributionModeling, conversionTracking, demandGen, bidStrategy, microConversions, qualityScore];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
@@ -33,10 +43,16 @@ export const termUrl = (t: GlossaryTerm) => `${GLOSSARY_URL}/${t.slug}`;
  *  abbreviation (not "Google Merchant Center" for Merchant Center); a common first word is lowercased,
  *  a proper name ("Google Analytics 4", "AI Max ...") is kept as written. */
 export const termHeading = (t: GlossaryTerm) => {
+  if (t.heading) return t.heading;
   if (!t.full || t.full.includes(t.term)) return `What is ${t.term}?`;
   const proper = /^Google\b/.test(t.full) || /^.[A-Z]/.test(t.full);
   return `What is ${t.term} (${proper ? t.full : t.full.charAt(0).toLowerCase() + t.full.slice(1)})?`;
 };
+/** The term as it reads inside a sentence. */
+export const termInline = (t: GlossaryTerm) => t.inline ?? t.term;
+/** Link to the free automatic check of the term, tagged like startFreeUrl in free-list.ts. */
+export const checkUrl = (t: GlossaryTerm) =>
+  t.check && `https://dashboard.kampaio.com/${t.check.page}?utm_source=website&utm_medium=glossary&utm_campaign=${t.slug}`;
 /** Latest check date over all terms: dateModified of the glossary page. */
 export const glossaryModified = () => glossaryTerms.map((t) => t.updated).sort().slice(-1)[0] ?? GLOSSARY_PUBLISHED;
 

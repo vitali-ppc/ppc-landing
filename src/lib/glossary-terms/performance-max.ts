@@ -222,7 +222,7 @@ const term: GlossaryTerm = {
   ],
   bottomLine:
     'Performance Max trades keyword-level control for reach across every Google channel from one campaign. Fill each asset group to Google\'s recommended counts, protect brand traffic with brand exclusions, and check the channel performance report before you change targets.',
-  related: ['ai-max', 'smart-bidding', 'merchant-center', 'target-roas'],
+  related: ['ai-max', 'smart-bidding', 'merchant-center', 'target-roas', 'demand-gen'],
   sources: [
     { label: 'Google Ads Help: About Performance Max campaigns', href: ABOUT },
     { label: 'Google Ads Help: How asset groups work', href: ASSET_GROUPS },

@@ -6,7 +6,7 @@ import NewsRich from '../../../components/news/NewsRich';
 import { KeyTakeaways } from '../../../components/blog/primitives';
 import { AUTHOR } from '../../../lib/author';
 import { formatNewsDate } from '../../../lib/news';
-import { glossaryTerms, termBySlug, termUrl, termHeading, newsForTerm, GLOSSARY_URL, GLOSSARY_NAME, GLOSSARY_PUBLISHED } from '../../../lib/glossary';
+import { glossaryTerms, termBySlug, termUrl, termHeading, termInline, checkUrl, newsForTerm, GLOSSARY_URL, GLOSSARY_NAME, GLOSSARY_PUBLISHED } from '../../../lib/glossary';
 import type { GlossaryTerm } from '../../../lib/glossary-types';
 
 // Term page (owner via Koka, 13.12.2026; brief Кока/adriaan-dekker/BRIEF-glossary-1312.md), in the
@@ -64,6 +64,8 @@ export default async function GlossaryTermPage({ params }: { params: Promise<{ s
   const heading = termHeading(t);
   const news = newsForTerm(t);
   const related = t.related.map((s) => termBySlug(s)).filter((x): x is GlossaryTerm => !!x);
+  const inline = termInline(t);
+  const check = checkUrl(t);
   const words = wordCount(t);
   const minutes = Math.max(1, Math.round(words / 230));
 
@@ -87,7 +89,7 @@ export default async function GlossaryTermPage({ params }: { params: Promise<{ s
     url,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     about: { '@id': `${url}#term` },
-    datePublished: GLOSSARY_PUBLISHED,
+    datePublished: t.published ?? GLOSSARY_PUBLISHED,
     dateModified: t.updated,
     author,
     publisher: { '@type': 'Organization', '@id': `${BASE}/#organization`, name: 'Kampaio', url: BASE, logo: { '@type': 'ImageObject', url: `${BASE}/logo.png` } },
@@ -185,7 +187,7 @@ export default async function GlossaryTermPage({ params }: { params: Promise<{ s
             </section>
 
             <section id="common-mistakes">
-              <h2 style={h2}>What mistakes do advertisers make with {t.term}?</h2>
+              <h2 style={h2}>What mistakes do advertisers make with {inline}?</h2>
               <ul style={ul}>
                 {t.mistakes.map((m, i) => (
                   <li key={i} style={li}><strong>{m.title}.</strong> <NewsRich parts={m.body} /></li>
@@ -202,10 +204,22 @@ export default async function GlossaryTermPage({ params }: { params: Promise<{ s
               </ol>
             </section>
 
+            {/* R3 of BRIEF-glossary-lider-2512.md (owner, 25.12.2026): what other glossaries do not have. */}
+            {t.check && (
+              <aside id="check-your-account" style={{ background: '#ECF5F6', borderRadius: '12px', padding: '22px 24px', margin: '8px 0 28px' }}>
+                <p style={{ fontSize: '19px', fontWeight: 700, color: '#1e293b', margin: '0 0 8px' }}>Check it in your own account</p>
+                <p style={{ fontSize: '17px', lineHeight: '1.7', color: '#1e293b', margin: '0 0 16px' }}>{t.check.covers}</p>
+                <a href={check} target="_blank" rel="noopener" style={{ display: 'inline-block', background: '#075E6A', color: 'white', fontWeight: 700, fontSize: '16px', padding: '12px 20px', borderRadius: '8px', textDecoration: 'none' }}>
+                  Run the free check
+                </a>
+                <p style={{ fontSize: '14px', color: '#475569', margin: '10px 0 0' }}>Sign in with Google and pick an account. The check only reads your data.</p>
+              </aside>
+            )}
+
             {news.length > 0 && (
               <section id="news">
-                <h2 style={h2}>What is new with {t.term}?</h2>
-                <p style={p}>Kampaio News on {t.term}, newest first. Each news links to Google&apos;s source.</p>
+                <h2 style={h2}>What is new with {inline}?</h2>
+                <p style={p}>Kampaio News on {inline}, newest first. Each news links to Google&apos;s source.</p>
                 <ul style={ul}>
                   {news.map((n) => (
                     <li key={n.slug} style={li}>

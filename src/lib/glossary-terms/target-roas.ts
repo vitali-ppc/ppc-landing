@@ -207,7 +207,7 @@ const term: GlossaryTerm = {
   ],
   bottomLine:
     'Target ROAS bids for conversion value at the average return you choose, so the target is only as good as your conversion values and your margin math. Start from your actual ROAS, test the change as an experiment, and move the target in small steps with 1-2 conversion cycles between them.',
-  related: ['roas', 'smart-bidding', 'target-cpa', 'performance-max'],
+  related: ['roas', 'smart-bidding', 'target-cpa', 'performance-max', 'shopping-ads'],
   sources: [
     { label: 'Google Ads Help: About Target ROAS bidding', href: G.troas },
     { label: 'Google Ads Help: Changes to how Smart Bidding strategies are organized for Search campaigns', href: G.labels },

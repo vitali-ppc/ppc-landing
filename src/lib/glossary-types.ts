@@ -10,6 +10,10 @@ export type GlossaryTerm = {
   slug: string;
   /** Term as Google writes it, e.g. "Target ROAS". H1 is "What is <term>?". */
   term: string;
+  /** H1 when "What is <term>?" does not read right, e.g. "What are Google Shopping ads?". */
+  heading?: string;
+  /** The term inside a sentence when it is not a proper name, e.g. "conversion tracking". */
+  inline?: string;
   /** Full name when the term is an abbreviation, e.g. "Return on ad spend". */
   full?: string;
   /** Exact, case-sensitive strings that name this term in news text, longest first, e.g.
@@ -43,14 +47,20 @@ export type GlossaryTerm = {
   mistakes: { title: string; body: Rich }[];
   /** Section 04: what to do, concrete steps in the account. */
   steps: { title: string; body: Rich }[];
-  /** 2-3 questions a searcher would ask; answers 1-2 sentences, only facts already on the page. */
+  /** "Check it in your account" (R3 of BRIEF-glossary-lider-2512.md): link to one of our free automatic
+   *  checks. `covers` says only what that check really looks at (code: Kontra backend/checklist_*.py),
+   *  and says so when the check does not cover the term itself. */
+  check?: { page: 'check' | 'check/conversions' | 'check/merchant' | 'check/negatives' | 'check/watchdog'; covers: string };
+  /** 2-4 questions a searcher would ask; answers 1-2 sentences, only facts already on the page. */
   faq: { q: string; a: string }[];
   /** "The bottom line" at the end (Investopedia): 2-3 sentences, what to remember and do. */
   bottomLine: string;
-  /** Slugs of 2-4 neighbouring glossary terms. */
+  /** Slugs of 3-5 neighbouring glossary terms. */
   related: string[];
   /** Google pages first. */
   sources: NewsLink[];
+  /** ISO date the page went live; without it the page is from the first set (GLOSSARY_PUBLISHED). */
+  published?: string;
   /** ISO date (YYYY-MM-DD) the facts were last checked against Google's pages. */
   updated: string;
 };

@@ -210,7 +210,7 @@ const term: GlossaryTerm = {
   ],
   bottomLine:
     'AI Max turns a keyword-based Search campaign into one where Google also picks queries, ad text and landing pages. Put the campaign on conversion-based Smart Bidding, set URL exclusions, brand lists and text guidelines first, and test with an experiment before you roll it out.',
-  related: ['performance-max', 'smart-bidding', 'target-cpa', 'target-roas'],
+  related: ['performance-max', 'smart-bidding', 'target-cpa', 'target-roas', 'quality-score'],
   sources: [
     { label: 'Google Ads Help: About AI Max for Search campaigns', href: ABOUT },
     { label: 'Google Ads Help: How AI Max for Search campaigns works', href: HOW },

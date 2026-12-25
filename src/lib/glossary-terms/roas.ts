@@ -187,7 +187,7 @@ const term: GlossaryTerm = {
   ],
   bottomLine:
     'ROAS tells you how much conversion value each ad dollar brings back, and Google Ads shows it as "Conv. value / cost". Make sure real values flow in, judge it over full conversion cycles, and compare it with the break-even ROAS your margin allows before you cut or scale a campaign.',
-  related: ['target-roas', 'smart-bidding', 'target-cpa', 'performance-max'],
+  related: ['target-roas', 'smart-bidding', 'target-cpa', 'performance-max', 'attribution-modeling'],
   sources: [
     { label: 'Google Ads Help: Understanding your conversion tracking data (Conv. value / cost)', href: G.metrics },
     { label: 'Google Ads Help: About conversion values', href: G.convValue },
