@@ -528,6 +528,59 @@ D["macro-conversions"] = (470, head("Online shop, one month")
     + two(184, 84, ("Add-to-cart 600", "secondary", "off"), ("Sign-ups 300", "secondary", "off")) + down(272, 296)
     + box(120, 304, 400, 88, "All primary = 940 conversions", "bidding chases sign-ups", "bad")
     + note("Bid on the money action.", 436))
+D["location-targeting"] = (470, head("Hotel in Spain (Google's example)")
+    + two(66, 84, ("Target Spain only", "where the hotel is", "off"), ("Target England", "where guests live", "on")) + down(154, 178)
+    + two(186, 84, ("Misses travellers", "planning from home", "bad"), ("English ads", "for English speakers", "on")) + down(274, 298)
+    + box(120, 306, 400, 88, "Target customers, not office", "radius at least 1 km", "full")
+    + note("Presence or Interest: Search best practice.", 436))
+D["incremental-roas"] = (470, head("Lift study (Google's example)")
+    + two(66, 84, ("With ads", "revenue $20,000", "on"), ("Without ads", "revenue $10,000", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "Incremental revenue $10,000", "spend $5,000", "on") + arrow(240, 274, 165, 302) + arrow(400, 274, 475, 302)
+    + two(310, 88, ("iROAS 200%", "$10,000 / $5,000", "full", 28), ("ROAS 400%", "if all $20,000 credited", "bad", 28))
+    + note("Only the revenue the ads caused.", 440))
+D["ad-customizers"] = (470, head("One ad template (Google's example)")
+    + box(120, 66, 400, 70, "{Model} Stand Mixer, {Price}") + arrow(320, 140, 320, 168)
+    + box(120, 176, 400, 76, "Search: prowhip 300", "keyword value wins", "on") + arrow(320, 256, 320, 284)
+    + box(120, 292, 400, 100, "ProWhip 300 Stand Mixer", "5 quart tilt-head, $199", "full")
+    + note("Order: keyword, ad group, campaign, account.", 436))
+D["non-skippable-ads"] = (470, head("Non-skippable formats (Google)")
+    + box(20, 66, 190, 110, "Bumper", "up to 6 sec", "on") + box(225, 66, 190, 110, "Standard", "7 to 15 sec", "on") + box(430, 66, 190, 110, "TV ad", "16 to 30 sec", "on")
+    + arrow(115, 180, 250, 226) + arrow(320, 180, 320, 226) + arrow(525, 180, 390, 226)
+    + box(120, 234, 400, 76, "No skip button", "full message", "off") + arrow(320, 314, 320, 336)
+    + box(120, 344, 400, 66, "Pay per impression (Target CPM)", k="full")
+    + note("Short spots, brand first.", 446))
+D["budget-pacing"] = (470, head("$10 average daily budget (Google)")
+    + two(66, 84, ("Quiet day", "spends less", "off"), ("Busy day", "up to $20 (2x)", "on")) + down(154, 178)
+    + box(120, 186, 400, 84, "Spend moves between days", "more on busier days", "on") + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 88, "Month: never over $304", "$10 x 30.4", "full")
+    + note("Plan from the monthly amount.", 440))
+D["assisted-conversions"] = (470, head("Path to a sale (Google's example)")
+    + box(20, 66, 135, 90, "YouTube", "assist", "on") + box(170, 66, 135, 90, "Search", "assist", "off") + box(320, 66, 135, 90, "YouTube", "assist", "on") + box(470, 66, 150, 90, "YouTube", "last click", "full")
+    + arrow(155, 111, 170, 111) + arrow(305, 111, 320, 111) + arrow(455, 111, 470, 111) + arrow(320, 160, 320, 196)
+    + box(120, 204, 400, 84, "YouTube: 2 assists + 1 last click", "in the Assisted conversions report", "on") + arrow(320, 292, 320, 318)
+    + box(120, 326, 400, 76, "Last click alone hides 2 touches", k="bad")
+    + note("Credit the pass, not only the goal.", 440))
+D["unique-reach"] = (470, head("7 days of a campaign (Google)")
+    + two(66, 84, ("Impressions", "1,000 shown", "off"), ("Unique users", "200 people", "on")) + down(154, 178)
+    + box(120, 186, 400, 84, "1,000 / 200 = 5", "average frequency", "full") + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 88, "Ranges up to 92 days", "not Search, Shopping, PMax", "off")
+    + note("People, not impressions.", 440))
+D["skippable-in-stream-ads"] = (470, head("45-second ad on CPV (made-up)")
+    + box(20, 66, 190, 100, "Skip at 6 sec", "free", "off") + box(225, 66, 190, 100, "Watch 32 sec", "paid view", "on") + box(430, 66, 190, 100, "Click at 10 sec", "paid view", "on")
+    + arrow(320, 170, 320, 206) + box(120, 214, 400, 80, "You pay for 2 views", "30 sec, full ad or click", "full")
+    + arrow(320, 298, 320, 322) + box(120, 330, 400, 76, "Skip button after 5 seconds", k="bad")
+    + note("Hook and brand in 5 seconds.", 446))
+D["offline-conversion-imports"] = (470, head("B2B lead (made-up dates)")
+    + box(120, 66, 400, 70, "March 1: click, GCLID saved") + arrow(240, 140, 165, 176) + arrow(400, 140, 475, 176)
+    + two(184, 84, ("March 10", "qualified lead", "on"), ("May 20", "closed deal", "on")) + down(272, 296)
+    + box(120, 304, 400, 88, "Both within 90 days: upload", "via Data Manager", "full")
+    + note("Upload at least daily.", 436))
+D["custom-segments"] = (470, head("Running shoe brand (Google's example)")
+    + box(20, 66, 190, 96, "Keywords", "5K runs", "on") + box(225, 66, 190, 96, "URLs", "training sites", "on") + box(430, 66, 190, 96, "Apps", "Google Fit", "on")
+    + arrow(115, 166, 250, 206) + arrow(320, 166, 320, 206) + arrow(525, 166, 390, 206)
+    + box(120, 214, 400, 80, "Avid Marathon Runners", "your own segment", "full") + arrow(320, 298, 320, 322)
+    + box(120, 330, 400, 76, "Instead of Sports Fans", "too broad", "off")
+    + note("URLs describe people, not placements.", 446))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -612,6 +665,16 @@ SHARE = {  # slug: (question, main line, example)
     "smart-bidding-exploration": ("What is Smart Bidding Exploration?", "5% to 30% less ROAS, new searches", "Google: 200% target becomes 180%"),
     "modeled-conversions": ("What are modeled conversions?", "The ad link is estimated", "Stable after up to 5 days"),
     "macro-conversions": ("What are macro conversions?", "The action that makes money", "Primary for bidding, micro secondary"),
+    "location-targeting": ("What is location targeting?", "Where your ads can show", "Radius at least 1 km"),
+    "incremental-roas": ("What is incremental ROAS?", "Only revenue the ads caused", "Google: $10,000 / $5,000 = 200%"),
+    "ad-customizers": ("What are ad customizers?", "One ad, many versions", "{Model} for {Price}"),
+    "non-skippable-ads": ("What are non-skippable ads?", "No skip, pay per impression", "6, 15 or 30 seconds"),
+    "budget-pacing": ("What is budget pacing?", "2x a day, 30.4x a month", "$10 a day: at most $304 a month"),
+    "assisted-conversions": ("What are assisted conversions?", "The pass before the goal", "Google: YouTube 2 assists"),
+    "unique-reach": ("What is unique reach?", "People, not impressions", "1,000 / 200 = frequency 5"),
+    "skippable-in-stream-ads": ("What are skippable in-stream ads?", "Skip after 5 seconds", "CPV: pay at 30 sec or a click"),
+    "offline-conversion-imports": ("What are offline conversion imports?", "CRM sales back to Google Ads", "Within 90 days of the click"),
+    "custom-segments": ("What are custom segments?", "Keywords, URLs and apps", "Describe your customer"),
 }
 
 
