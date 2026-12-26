@@ -118,8 +118,8 @@ const term: GlossaryTerm = {
       [
         { label: 'Smart Bidding', href: '/glossary/smart-bidding' },
         ' looks at device, place, time and audience in every auction, so your fixed percentages would only repeat its work with less information. That is why Google ',
-        { label: 'does not use them', href: G.smart },
-        '. If you want it to value some customers more, tell it through conversion values, not through bids.',
+        { label: 'does not use them', href: G.about },
+        '. It does respect your ad schedule.',
       ],
     ],
     bullets: [

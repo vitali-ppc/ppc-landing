@@ -115,7 +115,7 @@ const term: GlossaryTerm = {
     paragraphs: [
       [
         'A DSA ad group sits in a Search campaign. It cannot contain normal keywords, but ',
-        { label: 'negative keywords, audiences and page targets are allowed', href: G.create },
+        { label: 'negative keywords and page targets are allowed', href: G.create },
         '. Google describes it as a "catch-all": your keyword ad groups do the main work and DSA pick up what is left.',
       ],
       [
@@ -126,7 +126,7 @@ const term: GlossaryTerm = {
       [
         'Now the calendar. Google announced the end of DSA on April 15, 2026 with a start in September. After feedback from advertisers it ',
         { label: 'moved the automatic upgrade to February 2027', href: G.blog },
-        '. When the upgrades begin, new campaigns with DSA can no longer be created. You can also upgrade by hand earlier, with tools that copy your settings and history.',
+        '. When the upgrades begin, new campaigns with DSA can no longer be created. You can switch to AI Max earlier yourself; Google offers one-click experiments to test it.',
       ],
     ],
     bullets: [

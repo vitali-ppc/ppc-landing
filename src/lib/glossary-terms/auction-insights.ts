@@ -45,13 +45,13 @@ const term: GlossaryTerm = {
         'Example (made-up numbers): in one week you take part in 1,000 auctions, and your ad shows in 400 of them. Your impression share is 400 / 1,000 = 40%. A rival appears in 240 of those 400, so the overlap rate is 240 / 400 = 60%. In 120 of the 240 the rival stands above you: position above rate 120 / 240 = 50%.',
       ],
       [
-        'You beat the rival in the other 120, and in 400 - 240 = 160 auctions you showed and they did not. Outranking share = (120 + 160) / 1,000 = 28%. The number looks low, but the main reason is not the rival. In 600 auctions you did not show at all, so the first job is your own impression share.',
+        'You beat the rival in the other 120, and in 400 - 240 = 160 auctions you showed and they did not. Both count toward your outranking share against this rival. In 600 auctions you did not show at all, so the first job is your own impression share.',
       ],
     ],
   },
   diagram: {
     height: 470,
-    alt: 'Auction insights example: 1,000 auctions, you show in 400, the rival overlaps in 240 and is above you in 120; your outranking share is 28%',
+    alt: 'Auction insights example: 1,000 auctions, you show in 400, the rival overlaps in 240 and is above you in 120',
   },
   share: 'Who you meet in the auction, and who wins',
   tables: [
@@ -158,7 +158,7 @@ const term: GlossaryTerm = {
       title: 'Check your own losses',
       body: [
         'Add the columns for ',
-        { label: 'impression share lost to budget and to rank', href: G.is },
+        { label: 'impression share lost to budget and to rank', href: G.shop },
         '. Lost to budget means the campaign runs out of money, lost to rank means bid or quality.',
       ],
     },

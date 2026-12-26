@@ -37,8 +37,8 @@ const term: GlossaryTerm = {
       [
         'Google takes the product from the primary source and looks for ',
         { label: 'the same product ID', href: G.create },
-        ' in the supplemental one. Where it finds a match, it adds the new attributes. If both have the same attribute, the order of sources decides: the value comes from ',
-        { label: 'the first source in the list that has it', href: G.api },
+        ' in the supplemental one. Where it finds a match, it adds the new attributes. If both have the same attribute, the order of sources decides: ',
+        { label: 'the source with the higher priority in the default rule wins', href: G.api },
         '.',
       ],
       [
@@ -92,7 +92,6 @@ const term: GlossaryTerm = {
         ['Better titles', 'id, title', 'Match what people search'],
         ['Sale prices', 'id, sale_price', 'Show the discount'],
         ['Hide a product', 'id, excluded_destination', 'Keep it out of ads'],
-        ['Promotions', 'id, promotion_id', 'Link it to an offer'],
       ],
       outro: [
         [
@@ -194,7 +193,7 @@ const term: GlossaryTerm = {
     },
     {
       q: 'Does a supplemental feed override the main feed?',
-      a: 'It can. The order of sources in the attribute rules decides, and the value is taken from the first source in that order which has it.',
+      a: 'It can. The order of sources in the attribute rules decides, and the source with the higher priority wins.',
     },
     {
       q: 'What happens if I delete it?',

@@ -24,7 +24,7 @@ const term: GlossaryTerm = {
     'The search terms report is a list in Google Ads of the real searches people typed before they saw your ad, with impressions, clicks, cost and conversions for each one. You choose keywords, but people type what they want, and this report shows the difference.',
   takeaways: [
     'A keyword is what you bid on. A search term is what a person really typed. One keyword can match hundreds of search terms.',
-    'The report is not complete: searches made by very few people are left out, but you still pay for their clicks.',
+    'The report is not complete: searches with too little activity are left out for privacy.',
     'Every row leads to one of three decisions: add it as a keyword, block it as a negative, or leave it alone.',
   ],
   simple:
@@ -73,7 +73,7 @@ const term: GlossaryTerm = {
       outro: [
         [
           'Google explains the two words ',
-          { label: 'on its definition page', href: G.def },
+          { label: 'in its help article', href: G.about },
           ' in the same way: the term is typed by a person, the keyword is chosen by an advertiser.',
         ],
       ],
@@ -103,7 +103,7 @@ const term: GlossaryTerm = {
       [
         'You find it under ',
         { label: 'Campaigns > Insights and reports > Search terms', href: G.about },
-        '. It works for Search and Shopping campaigns. A search can appear several times, once for each ad group it reached.',
+        '. It works for Search and Shopping campaigns.',
       ],
       [
         'Performance Max has ',
@@ -188,7 +188,7 @@ const term: GlossaryTerm = {
     },
     {
       q: 'Why does the report not show all searches?',
-      a: 'Google lists only searches used by a significant number of people. You pay for clicks from the hidden ones too, so the rows add up to less than the campaign cost.',
+      a: 'Google lists only searches used by a significant number of people. Searches with too little activity are left out for privacy; search terms insights groups some of them as "other search terms".',
     },
     {
       q: 'Is there a search terms report for Performance Max?',

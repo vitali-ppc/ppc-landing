@@ -19,10 +19,10 @@ const term: GlossaryTerm = {
   description:
     'Custom labels are up to 5 private tags per product in your feed. See what to put in them, the limits, and how a margin label finds hidden losses.',
   definition:
-    'Custom labels are your own tags for products in Merchant Center. Each product has five free fields, custom_label_0 to custom_label_4, where you write things Google does not know, such as margin, season or best seller. You then use them in Google Ads to split products, set targets and read reports. Shoppers do not see them.',
+    'Custom labels are your own tags for products in Merchant Center. Each product has five free fields, custom_label_0 to custom_label_4, where you write things Google does not bid on, such as margin, season or best seller. You then use them in Google Ads to split products, set targets and read reports. Shoppers do not see them.',
   takeaways: [
     'You have 5 labels per product, and each holds one value.',
-    'The most useful label for profit is margin, because Google Ads does not know your costs.',
+    'The most useful label for profit is margin, because Google Ads does not bid on your costs.',
     'Labels change nothing by themselves. They work only when you split product groups or campaigns by them.',
   ],
   simple:
@@ -95,7 +95,7 @@ const term: GlossaryTerm = {
         { label: 'Performance Max', href: '/glossary/performance-max' },
         ' you do it with ',
         { label: 'listing groups', href: '/glossary/listing-group' },
-        ', which only decide what may show. For different targets there you need separate campaigns.',
+        ', which decide which products may show. For different targets there, our advice is separate campaigns.',
       ],
       [
         'You can add labels in your main feed, in a ',
@@ -145,7 +145,7 @@ const term: GlossaryTerm = {
   },
   faq: [
     { q: 'Can shoppers see custom labels?', a: 'No. They are only for your campaigns and reports.' },
-    { q: 'Do custom labels improve my ranking?', a: 'No. Google does not use them to match searches. They help you decide where the money goes.' },
+    { q: 'Do custom labels improve my ranking?', a: 'No. Google says they are for your internal campaign management. They help you decide where the money goes.' },
     { q: 'Are custom labels required?', a: 'No. They are optional, and a product can have none, one or all five.' },
     { q: 'What is the difference between custom labels and product type?', a: 'Product type describes what the product is, in your own categories. Custom labels describe how you want to treat it, for example by margin or season.' },
   ],

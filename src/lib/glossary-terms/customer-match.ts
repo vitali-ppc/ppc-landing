@@ -111,7 +111,7 @@ const term: GlossaryTerm = {
       [
         'With ',
         { label: 'Smart Bidding', href: '/glossary/smart-bidding' },
-        ' and optimized targeting Google can use all Customer Match lists in the account by itself, even those you never added to a campaign. You can switch this off in the account settings. With manual bidding the lists ',
+        ' and optimized targeting in YouTube campaigns (Google says in-feed and Search ads will follow), Google can use all Customer Match lists in the account by itself, even those you never added to a campaign. You can switch this off in the account settings. With manual bidding the lists ',
         { label: 'are not used this way', href: G.guide },
         '.',
       ],
@@ -164,7 +164,7 @@ const term: GlossaryTerm = {
       body: ['Emails in lower case without spaces, phones with the country code, names and addresses in separate columns. Remove people who refused marketing.'],
     },
     {
-      title: 'Upload it in Audience manager',
+      title: 'Upload it as a customer list in Google Ads',
       body: ['Create a customer list, choose the file, confirm the policy, wait up to two days and read the match rate.'],
     },
     {

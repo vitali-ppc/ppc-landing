@@ -105,7 +105,7 @@ const term: GlossaryTerm = {
     title: 'How do negative keywords work in Google Ads?',
     paragraphs: [
       [
-        'A negative is checked before the auction. If the search contains it, your ad does not take part, so there is no impression and no cost. This also protects your click-through rate, because people who would never click no longer see the ad.',
+        'If the search contains your negative keyword terms, your ad won\'t show, so there is no impression and no cost.',
       ],
       [
         'In ',
@@ -126,7 +126,7 @@ const term: GlossaryTerm = {
       ['Someone types a search that matches one of your keywords or products.'],
       ['Google Ads compares it with your negatives at ad group, campaign, list and account level.'],
       ['If one of them matches, your ad stays out of the auction.'],
-      ['If none matches, the ad competes as usual and the search lands in the search terms report.'],
+      ['If none matches, the ad competes as usual. If it shows, the search can appear in the search terms report.'],
       ['You read the report and add the next negatives.'],
     ],
   },

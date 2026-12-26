@@ -75,7 +75,7 @@ const term: GlossaryTerm = {
       rows: [
         ['One product', 'Products, Needs attention', 'Wrong price'],
         ['Whole account', 'View setup and policy issues', 'Missing return policy'],
-        ['File or feed', 'Data sources', 'File cannot be read'],
+        ['Biggest impact first', 'Needs attention, Priority fixes on', 'Hides low-impact issues'],
       ],
     },
   ],
@@ -97,7 +97,7 @@ const term: GlossaryTerm = {
       [
         'After a fix some problems disappear when Google reads the new data. For others you ',
         { label: 'ask for a review', href: G.review },
-        '. Google\'s help pages give different times for it, from a few business days to two weeks, so do not plan a sale on the exact day. After failed reviews the button is locked for a week: check everything before you click.',
+        '. Google\'s help pages give different times for it, from a few business days to two weeks, so do not plan a sale on the exact day. If the second review fails, a cool-down of one week may begin, and it can grow with each failed review. Check everything before you click.',
       ],
     ],
     bullets: [
@@ -111,7 +111,7 @@ const term: GlossaryTerm = {
   mistakes: [
     { title: 'Looking for the word "Diagnostics"', body: ['Many guides still say "Products, then Diagnostics". In the new version the tab has another name, but it does the same job.'] },
     { title: 'Reading only the product list', body: ['A problem of the account can stop all products and is not in this list. Open "View setup and policy issues" first.'] },
-    { title: 'Asking for a review without a fix', body: ['Each failed try brings you closer to a week of waiting. Fix all products with the same reason, then ask once.'] },
+    { title: 'Asking for a review without a fix', body: ['Each failed try can start or lengthen a cool-down. Fix all products with the same reason, then ask once.'] },
     {
       title: 'Correcting products by hand',
       body: ['If the feed is wrong, the next upload brings the error back. Repair the source: the shop, the feed rule or the ', { label: 'supplemental feed', href: '/glossary/supplemental-feed' }, '.'],

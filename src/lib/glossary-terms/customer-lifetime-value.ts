@@ -60,7 +60,7 @@ const term: GlossaryTerm = {
       intro: [
         [
           'CAC is what a new customer costs you. Shopify puts a good ratio for online shops at ',
-          { label: 'about 3:1 to 4:1', href: G.ratio },
+          { label: 'about 3:1', href: G.ratio },
           '. In our example it is $144 / $50 = 2.9.',
         ],
       ],
@@ -68,8 +68,8 @@ const term: GlossaryTerm = {
       rows: [
         ['Below 1', 'Each new customer loses money', 'Stop or repair'],
         ['1 to 3', 'Little stays for fixed costs', 'Lower CAC or raise orders'],
-        ['3 to 4', 'Healthy for most shops', 'Keep going'],
-        ['Well above 4', 'Maybe you spend too little', 'Test more budget'],
+        ['About 3', 'The usual benchmark', 'Keep going'],
+        ['Far above 3', 'Maybe you spend too little', 'Test more budget'],
       ],
     },
     {
@@ -90,14 +90,14 @@ const term: GlossaryTerm = {
     title: 'How do you use LTV in Google Ads?',
     paragraphs: [
       [
-        'Google Ads does not calculate LTV for you. It has a goal for new customers. In the mode Google recommends for most advertisers, it ',
+        'Google Ads does not calculate LTV for you. It has a goal for new customers. In the mode "Bid higher for new customers", it ',
         { label: 'adds an extra value to the first purchase of a new customer', href: G.nca },
-        ', so bidding pays more for them. The other mode bids only for new customers.',
+        ', so bidding pays more for them. The other mode, "Bid only for new customers", targets only new customers.',
       ],
       [
-        'How big should this extra value be? Google says: ',
-        { label: 'together with the first purchase it should come close to what a typical new customer brings over time', href: G.lifecycle },
-        '. In sales our example gives $360 - $60 = $300. Start lower if you are not sure that customers come back.',
+        'How big should this extra value be? Google suggests ',
+        { label: 'adding a fraction of the average order value to the first purchase', href: G.nca },
+        ', chosen with your purchase frequency in mind. Start lower if you are not sure that customers come back.',
       ],
       [
         'Be careful with reports after that. The extra value goes into conversion value, so ',

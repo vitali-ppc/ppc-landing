@@ -9,7 +9,7 @@ const G = {
   avg: 'https://support.google.com/google-ads/answer/14074',
   rank: 'https://support.google.com/google-ads/answer/1722122',
   strategies: 'https://support.google.com/google-ads/answer/2472725',
-  ecpc: 'https://support.google.com/google-ads/answer/2464964',
+  ecpc: 'https://support.google.com/google-ads/answer/2390590',
 };
 
 const term: GlossaryTerm = {
@@ -197,7 +197,7 @@ const term: GlossaryTerm = {
     { label: 'Google Ads Help: Maximum CPC bid', href: G.max },
     { label: 'Google Ads Help: Average CPC', href: G.avg },
     { label: 'Google Ads Help: About Ad Rank', href: G.rank },
-    { label: 'Google Ads Help: About Enhanced CPC', href: G.ecpc },
+    { label: 'Google Ads Help: Enhanced CPC (ECPC): Definition', href: G.ecpc },
   ],
   published: '2026-12-26',
   updated: '2026-12-26',

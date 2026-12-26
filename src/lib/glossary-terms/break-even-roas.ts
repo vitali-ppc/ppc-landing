@@ -38,7 +38,7 @@ const term: GlossaryTerm = {
       ],
       [
         'The common error is a margin that contains only the purchase price. Shopify lists what belongs in it: ',
-        { label: 'goods, shipping and packaging, payment fees, and picking and packing', href: G.shopify },
+        { label: 'production, shipping and fulfillment', href: G.shopify },
         '. Rent and salaries stay out, because they do not grow with each order.',
       ],
     ],

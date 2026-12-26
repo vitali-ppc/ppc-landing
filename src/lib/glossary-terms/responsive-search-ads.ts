@@ -61,7 +61,7 @@ const term: GlossaryTerm = {
     {
       id: 'rsa-limits',
       title: 'What are the limits of a responsive search ad?',
-      intro: [['Google cuts nothing for you: a headline of 31 characters cannot be saved. Spaces count.']],
+      intro: [['Headlines take up to 30 characters, descriptions up to 90. In Korean, Japanese or Chinese every character counts as 2.']],
       head: ['Part', 'How many', 'Length'],
       rows: [
         ['Headlines', '3 to 15', '30 characters'],
@@ -108,7 +108,7 @@ const term: GlossaryTerm = {
       ],
       [
         { label: 'Ad Strength', href: G.strength },
-        ' is the rating next to the ad: Incomplete, Poor, Average, Good or Excellent. It looks at how many texts you gave and how different they are. Google says advertisers who improve an ad from Poor to Excellent see 15% more conversions on average. That is an average over many accounts, not a promise for yours, so judge the ad by conversions.',
+        ' is the rating next to the ad: Incomplete, Poor, Average, Good or Excellent. It mainly looks at how well your texts relate to your keywords, then at how many texts you gave, how different they are, and how many sitelinks you have. Google says advertisers who improve an ad from Poor to Excellent see 15% more conversions on average. That is an average over many accounts, not a promise for yours, so judge the ad by conversions.',
       ],
     ],
     bullets: [

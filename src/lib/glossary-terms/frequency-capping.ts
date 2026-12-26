@@ -35,7 +35,7 @@ const term: GlossaryTerm = {
         'The number behind it is average frequency: impressions / people reached. The average hides a lot. Eight views on average can mean that most people saw the ad twice and a small group saw it forty times.',
       ],
       [
-        'A cap removes that tail. The budget does not disappear: the campaign looks for other people instead. If your audience is small, there may be no other people, and then the campaign simply spends less. So the cap and the size of the audience always belong together.',
+        'A cap removes that tail. Google stops showing the campaign to that person, so the budget can go to other people. If your audience is small, there may be no other people, and then the campaign simply spends less. So the cap and the size of the audience always belong together.',
       ],
     ],
     example: [
@@ -87,7 +87,7 @@ const term: GlossaryTerm = {
         [
           'The range is from the ',
           { label: 'Video reach campaign page', href: G.vrc },
-          ', and for some ad formats it is narrower. For groups of video campaigns Google recommends ',
+          '. For groups of video campaigns Google recommends ',
           { label: 'a target of 3 a week', href: G.groups },
           '.',
         ],
@@ -103,19 +103,19 @@ const term: GlossaryTerm = {
         ', which Google recommends, or set your own limit per day, week or month. In a Video campaign you set the limit for the whole campaign.',
       ],
       [
-        'To count, Google has to recognise the person. By default it uses third-party cookies, and where they are missing it ',
+        'To count, Google has to recognise the person. In Video the cap applies to signed-in users, or to devices when the user is signed out. In Display it uses third-party cookies by default, and where they are missing it ',
         { label: 'estimates with first-party cookies', href: G.def },
         '. Someone who clears cookies or uses another browser can be counted as a new person, so a cap of 3 is close to 3 and not exact.',
       ],
       [
-        'Caps also do not know about each other. Two campaigns with 3 a week each can show the same person six ads. If you run several campaigns to one audience, add the caps up before you decide.',
+        'In Display, caps of separate campaigns do not add up: two campaigns with 3 a week each can show the same person six ads. In Video, impressions of the same videos in other Video campaigns count toward the cap.',
       ],
     ],
     bullets: [
       ['You choose a number, a period and, in Display, the level.'],
       ['Google Ads counts viewable impressions, or views, for each person.'],
       ['When a person reaches the limit, the ad skips them.'],
-      ['The budget goes to other people in the audience.'],
+      ['Google stops showing it to them, so the budget can go to others.'],
       ['When the period ends, the count starts again.'],
     ],
   },
@@ -139,7 +139,7 @@ const term: GlossaryTerm = {
       body: [
         'Google gives reach and frequency for ',
         { label: '92 days at most', href: G.reach },
-        ', and only for campaigns with more than 10,000 impressions. A zero or an empty cell for a longer period is not a real result.',
+        ' for most metrics, and frequency distribution for 31 days at most. A zero or an empty cell for a longer period is not a real result.',
       ],
     },
   ],
@@ -147,7 +147,7 @@ const term: GlossaryTerm = {
     {
       title: 'Read the current frequency',
       body: [
-        'Add the columns for unique users and average impression frequency per user, for the last 30 days. For video Google prefers ',
+        'Add the columns for unique users and average impression frequency per user, for the last 30 days. For target frequency campaigns Google prefers ',
         { label: 'the 7-day average and the distribution', href: G.reach },
         ' (1+, 2+, 3+ and so on).',
       ],
@@ -176,7 +176,7 @@ const term: GlossaryTerm = {
     },
     {
       q: 'Is frequency capping exact?',
-      a: 'No. It depends on recognising the same person, mostly through cookies, so some people will see the ad more often than the cap says.',
+      a: 'No. It depends on recognising the same person, through sign-in or cookies, so some people will see the ad more often than the cap says.',
     },
     {
       q: 'Does a frequency cap save money?',

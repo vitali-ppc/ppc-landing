@@ -6,6 +6,7 @@ const G = {
   asset: 'https://support.google.com/google-ads/answer/10724748',
   product: 'https://support.google.com/google-ads/answer/6275317',
   labels: 'https://support.google.com/google-ads/answer/6275295',
+  editor: 'https://support.google.com/google-ads/answer/14001432',
   api: 'https://developers.google.com/google-ads/api/performance-max/listing-groups',
 };
 
@@ -23,7 +24,7 @@ const term: GlossaryTerm = {
     'A listing group is the product filter inside a Performance Max asset group. It says which items from your Merchant Center feed that asset group may advertise, for example only the brand "Nordic" or only products with the label "bestseller". In standard Shopping campaigns the same idea is called a product group.',
   takeaways: [
     'A listing group in Performance Max only includes or excludes products. You cannot set a bid on it.',
-    'Every split leaves a row called "Everything else". If you exclude it, new products without the right label never show.',
+    'Every split also has a row called "Everything else". If you exclude it, new products without the right label never show.',
     'Google allows up to 1,000 listing groups per asset group, but a few groups built on custom labels work better.',
   ],
   simple:
@@ -37,7 +38,9 @@ const term: GlossaryTerm = {
         '. To combine two of them, for example brand and then price level, you split once and then split the result again.',
       ],
       [
-        'Each split creates the values you ticked plus one more row, "Everything else". It catches all products that match none of the values. For every row you choose one thing: included or excluded.',
+        'Each split creates the values you ticked plus one more row, ',
+        { label: '"Everything else"', href: G.editor },
+        '. It catches all products that match none of the values. For every row you choose one thing: included or excluded.',
       ],
     ],
     example: [
@@ -119,7 +122,7 @@ const term: GlossaryTerm = {
     ],
     bullets: [
       ['Merchant Center sends approved products with their attributes to Google Ads.'],
-      ['The listing group compares each product with your splits, from the top row down.'],
+      ['The listing group compares each product with your splits.'],
       ['The product lands in exactly one row, or in "Everything else".'],
       ['If that row is included, the asset group may show the product.'],
       ['Bidding follows the target of the campaign, not the listing group.'],
@@ -205,6 +208,7 @@ const term: GlossaryTerm = {
     { label: 'Google Ads Help: Manage a Shopping campaign with product groups', href: G.product },
     { label: 'Google Ads Help: Use custom labels for Shopping ads', href: G.labels },
     { label: 'Google for Developers: Listing groups for retail', href: G.api },
+    { label: 'Google Ads Help: About product groups and listing groups in Google Ads Editor', href: G.editor },
   ],
   published: '2026-12-25',
   updated: '2026-12-25',

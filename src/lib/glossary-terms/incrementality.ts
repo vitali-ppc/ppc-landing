@@ -35,7 +35,7 @@ const term: GlossaryTerm = {
       [
         'Google calculates incremental conversions as ',
         { label: 'conversions of the group with ads minus conversions of the control group', href: G.users },
-        '. The groups must be the same size and similar, otherwise you compare different people.',
+        '. The control group is a holdback of 1% to 50% of the audience that does not see the ads. A bigger holdback gives more data but costs more lost sales.',
       ],
       ['Two more numbers follow. Lift = extra orders / orders without ads. Cost per extra order = ad cost / extra orders.'],
     ],
@@ -100,9 +100,9 @@ const term: GlossaryTerm = {
       [
         'Do not mix the results with your normal columns. A lift test counts all conversions in both groups, while your reports follow ',
         { label: 'conversion windows and attribution rules', href: G.users },
-        '. Google recommends ',
-        { label: 'using tests together with attribution', href: G.think },
-        ', not instead of it.',
+        '. Google calls attribution reports helpful for ',
+        { label: 'day-to-day optimisation, while tests show incremental impact', href: G.think },
+        '.',
       ],
     ],
     bullets: [

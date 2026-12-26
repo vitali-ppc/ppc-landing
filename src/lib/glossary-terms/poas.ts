@@ -126,7 +126,7 @@ const term: GlossaryTerm = {
   mistakes: [
     { title: 'Subtracting the ads twice', body: ['Profit in POAS is before ads. If you already took the ad cost off, break-even is 0, not 1, and all targets are wrong.'] },
     { title: 'Counting only the goods', body: ['An order of $40 with $20 of goods looks like 50% margin. With $6 for delivery and $2 for the payment it is 30%. POAS falls from 2 to 1.2 at an ad cost of $10.'] },
-    { title: 'Changing the value without the target', body: ['When values drop from sales to profit, an old ROAS target tells the campaign to stop. It will spend almost nothing.'] },
+    { title: 'Changing the value without the target', body: ['When values drop from sales to profit, the old ROAS target is far too high. Google warns that a target that is too high may limit the traffic your ads get.'] },
     { title: 'Forgetting returns', body: ['In clothes and shoes many orders come back. Take the usual return rate off the profit, or POAS is too nice.'] },
   ],
   steps: [
@@ -138,7 +138,7 @@ const term: GlossaryTerm = {
     { title: 'Add costs to the feed', body: ['Send the cost of goods in Merchant Center and turn on cart data to see gross profit in Google Ads.'] },
     {
       title: 'Only then bid on profit',
-      body: ['Record profit as a second, secondary conversion for a few weeks. When the numbers match your books, make it the main one and set a new target.'],
+      body: ['Google recommends reporting the new values for 4 weeks or 1-2 conversion cycles, whichever is longer, before you set a Target ROAS on them.'],
     },
   ],
   check: {

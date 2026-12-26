@@ -35,7 +35,7 @@ const term: GlossaryTerm = {
         { label: 'the number of clicks your ad gets divided by the number of times it is shown', href: G.ctr },
         '. Ads, keywords and product listings each have their own CTR.',
       ],
-      ['Google counts an impression each time your ad is shown, so one person who searches three times can give you three impressions.'],
+      ['Impressions are the number of times your ad is shown, so the same person can add more than one.'],
     ],
     example: [
       [
@@ -87,7 +87,7 @@ const term: GlossaryTerm = {
     title: 'How does CTR work in Google Ads?',
     paragraphs: [
       [
-        'You see CTR as a column for campaigns, ad groups, keywords and ads. Google also uses a relative of it: ',
+        'You see CTR in your account for each ad, keyword and product listing. Google also uses a relative of it: ',
         { label: 'expected clickthrough rate', href: G.qs },
         ', the likelihood that your ad will be clicked when shown. It is one of the three parts of ',
         { label: 'Quality Score', href: '/glossary/quality-score' },

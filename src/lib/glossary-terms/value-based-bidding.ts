@@ -150,7 +150,7 @@ const term: GlossaryTerm = {
   steps: [
     {
       title: 'Check the values you send today',
-      body: ['Add the columns "Conv. value" and "Value / conv." to the campaign table. If the value per conversion is the same everywhere, fix the tag first.'],
+      body: ['Add the columns "Conv. value" and "Conv. value/cost" to the campaign table. If the value per conversion is the same everywhere, fix the tag first.'],
     },
     {
       title: 'Set or calculate the values',

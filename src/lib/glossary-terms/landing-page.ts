@@ -26,7 +26,7 @@ const term: GlossaryTerm = {
     'A landing page is the web page people reach after they click your ad. In Google Ads you choose it with the final URL. It can be a product, a category, a form or a special page for one campaign. It should show exactly what the ad promised, because the click is already paid.',
   takeaways: [
     'Send each click to the page closest to the search, not to the home page.',
-    'Google rates landing page experience as one of the three parts of Quality Score, so the page also affects your price and place.',
+    'Landing page experience is one of the three parts of Quality Score, and landing page quality also counts in Ad Rank, so the page affects your price and place.',
     'The same ad money can bring three times more orders only because of the page.',
   ],
   simple:
@@ -86,7 +86,7 @@ const term: GlossaryTerm = {
     title: 'How does Google Ads use your landing page?',
     paragraphs: [
       [
-        'You enter a final URL for the ad, and Google sends the click there. In Performance Max and AI Max, Google can also ',
+        'You enter a final URL for the ad, and Google sends the click there. With Final URL expansion turned on, Google can also ',
         { label: 'choose another page of your site when it fits the search better', href: G.expansion },
         '. Exclude pages that should never get paid clicks, such as jobs or the blog.',
       ],
@@ -101,7 +101,7 @@ const term: GlossaryTerm = {
         'The ',
         { label: 'Landing pages report', href: G.report },
         ' in "Insights and reports" lists every page that got paid clicks. Google also names speed as ',
-        { label: 'one of the easiest ways to get more from mobile ads', href: G.optimize },
+        { label: 'one of the easiest ways to get more from mobile ads', href: G.report },
         '.',
       ],
     ],

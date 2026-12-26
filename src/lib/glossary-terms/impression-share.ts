@@ -103,7 +103,7 @@ const term: GlossaryTerm = {
       [
         'You add it as a column: Columns, Modify columns, Competitive metrics. The numbers are ',
         { label: 'updated within one to two days', href: G.data },
-        ', so yesterday may still be incomplete. They cover the Google Search Network without search partners, and there are separate columns for Shopping and Display.',
+        ', so yesterday may still be incomplete. They cover the Google Search Network without search partners, and Display has its own columns.',
       ],
       [
         'There are also stricter versions. ',
@@ -135,7 +135,7 @@ const term: GlossaryTerm = {
     },
     {
       title: 'Averaging the percentages of campaigns',
-      body: ['20% of a million impressions and 80% of a hundred are not 50%. Select the campaigns and let Google calculate the total row.'],
+      body: ['20% of a million impressions and 80% of a hundred are not 50%. Google does not add impression share up across the account. Compare campaigns one by one, or weight each share by its eligible impressions.'],
     },
     {
       title: 'Taking a drop for a competitor',

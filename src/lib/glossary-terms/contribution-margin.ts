@@ -61,7 +61,7 @@ const term: GlossaryTerm = {
       intro: [
         [
           'Gross margin takes off ',
-          { label: 'only the cost of the goods', href: G.shopify },
+          { label: 'only the costs of making the product', href: G.shopify },
           '. Many shops use it for ads by mistake. Here is the same $80 order in three steps.',
         ],
       ],

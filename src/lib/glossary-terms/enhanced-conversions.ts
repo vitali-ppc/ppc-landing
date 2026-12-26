@@ -111,7 +111,7 @@ const term: GlossaryTerm = {
       [
         'You will not see a jump the next morning. Google needs ',
         { label: 'up to 30 days', href: G.impact },
-        ' before the effect shows in your reports. There is an impact table with the match rate and the uplift. If you compare months later on, remember that part of the growth is better counting and not better sales.',
+        ' before the effect shows in your reports. Then the Status of the conversion action shows, on hover, when enhanced conversions started counting and what share of reported conversions they added. That card stays for 30 days. If you compare months later on, remember that part of the growth is better counting and not better sales.',
       ],
       [
         'Two conditions are not technical. You have to ',
@@ -173,7 +173,7 @@ const term: GlossaryTerm = {
       ],
     },
     {
-      title: 'Look at diagnostics after two or three days',
+      title: 'Look at diagnostics after about three days',
       body: ['Open the conversion action and its Diagnostics tab. Then wait for a full month before you compare results or change targets.'],
     },
   ],
@@ -184,8 +184,8 @@ const term: GlossaryTerm = {
   },
   faq: [
     {
-      q: 'Are enhanced conversions free?',
-      a: 'Yes. It is a setting of Google Ads conversion tracking. You only pay if a developer sets it up for you.',
+      q: 'Where do I turn on enhanced conversions?',
+      a: 'It is a setting inside Google Ads conversion tracking, under Goals, Settings.',
     },
     {
       q: 'Can Google read my customers\' emails?',
