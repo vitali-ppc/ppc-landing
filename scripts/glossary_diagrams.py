@@ -273,6 +273,59 @@ D["search-terms-report"] = (470, head("Where did the $500 go?")
               for i, (a, b, c, k) in enumerate([("$260", "searches with orders", "Keep, add", "on"), ("$110", "shoe repair, horse shoes", "Block", "bad"),
                                                 ("$50", "one or two clicks", "Wait", "off"), ("$80", "not in the report", "You cannot see", "off")]))
     + note("$110 is 22% of the spend, stopped by a few negatives.", 440))
+two = lambda y, h, a, b: box(20, y, 290, h, *a) + box(330, y, 290, h, *b)
+down = lambda y, y2: arrow(165, y, 165, y2) + arrow(475, y, 475, y2)
+D["cost-per-click"] = (470, head("Is $1.50 per click too much?")
+    + box(120, 66, 400, 78, "$300 for 200 clicks", "CPC $1.50") + arrow(320, 148, 320, 178)
+    + box(120, 186, 400, 78, "4 orders", "2% of the clicks") + arrow(240, 268, 165, 304) + arrow(400, 268, 475, 304)
+    + two(312, 88, ("$75", "ads for one order", "bad", 30), ("$40", "you keep per order", "on", 30))
+    + note("This shop can pay at most $0.80 per click.", 440))
+D["click-through-rate"] = (470, head("5,000 views each: which ad is better?")
+    + two(66, 78, ("Made in Italy", "ad A", "on"), ("From $9", "ad B", "off")) + down(148, 172)
+    + two(180, 84, ("CTR 4%", "200 clicks, $200", "off"), ("CTR 8%", "400 clicks, $400", "on")) + down(268, 292)
+    + two(300, 92, ("$20 per order", "10 orders", "full"), ("$50 per order", "8 orders", "bad"))
+    + note("Twice the clicks, fewer orders.", 436))
+D["conversion-rate"] = (470, head("30 orders from 1,000 clicks")
+    + box(120, 66, 400, 84, "3%", "the average", "off", 32) + arrow(240, 154, 165, 190) + arrow(400, 154, 475, 190)
+    + two(198, 84, ("Computer", "400 clicks", "off"), ("Phone", "600 clicks", "off")) + down(286, 310)
+    + two(318, 88, ("5%", "20 orders", "full", 32), ("1.7%", "10 orders", "bad", 32))
+    + note("Repair the phone checkout first.", 442))
+D["landing-page"] = (470, head("Same ad, same $500, two pages")
+    + two(66, 78, ("Home page", "find it yourself", "off"), ("Flannel shirts", "exactly the search", "on")) + down(148, 172)
+    + two(180, 84, ("5 orders", "1% of 500 clicks", "off"), ("15 orders", "3% of 500 clicks", "on")) + down(268, 292)
+    + two(300, 92, ("$100", "per order", "bad", 30), ("$33", "per order", "full", 30))
+    + note("Only the final URL changed.", 436))
+D["custom-labels"] = (470, head("ROAS 4.5 for all. Who earns the money?")
+    + box(120, 66, 400, 78, "$1,000 ads, $4,500 sales", "no labels: all looks fine") + arrow(240, 148, 165, 184) + arrow(400, 148, 475, 184)
+    + two(192, 84, ("High margin 50%", "$500 ads, ROAS 5", "on"), ("Low margin 15%", "$500 ads, ROAS 4", "off")) + down(280, 304)
+    + two(312, 88, ("+$750", "after ads", "full", 32), ("-$200", "after ads", "bad", 32))
+    + note("The label shows what the average hides.", 440))
+D["poas"] = (470, head("$1,000 of ads each: who wins?")
+    + two(66, 78, ("Phones", "ROAS 5, margin 20%", "off"), ("Phone cases", "ROAS 4, margin 50%", "off")) + down(148, 172)
+    + two(180, 84, ("POAS 1", "$1,000 profit", "bad"), ("POAS 2", "$2,000 profit", "on")) + down(268, 292)
+    + two(300, 92, ("$0", "left after ads", "bad", 32), ("$1,000", "left after ads", "full", 32))
+    + note("The higher ROAS earns nothing.", 436))
+D["contribution-margin"] = (470, head("What does an $80 order leave?")
+    + "".join(box(x, 66, 141, 84, a, b) for x, a, b in [(20, "$32", "goods"), (173, "$7", "shipping"), (326, "$2", "packaging"), (479, "$3", "payment")])
+    + arrow(320, 156, 320, 188) + box(120, 196, 400, 84, "$36 stays", "contribution margin 45%", "full") + arrow(320, 284, 320, 310)
+    + two(318, 84, ("-$20", "ads for this order", "off"), ("$16", "for rent and profit", "on"))
+    + note("More than $36 of ads per order is a loss.", 440))
+D["customer-lifetime-value"] = (470, head("A new customer costs $50. Too much?")
+    + two(66, 78, ("First order", "you keep $24", "off"), ("All 6 orders", "you keep $144", "on")) + down(148, 172)
+    + two(180, 78, ("- $50 ads", "", "off"), ("- $50 ads", "", "off")) + down(262, 286)
+    + two(294, 98, ("-$26", "today", "bad", 32), ("+$94", "after 2 years", "full", 32))
+    + note("True only if people really come back.", 436))
+D["incrementality"] = (470, head("Which orders did the ads cause?")
+    + two(66, 84, ("150 orders", "10,000 people, with ads", "on"), ("120 orders", "10,000 people, no ads", "off"))
+    + arrow(240, 154, 290, 186) + arrow(400, 154, 350, 186)
+    + box(120, 194, 400, 84, "30 extra orders", "150 - 120", "full") + arrow(320, 282, 320, 308)
+    + two(316, 84, ("$50", "per extra order", "bad", 30), ("$15", "what the report says", "off", 30))
+    + note("120 people would have bought anyway.", 440))
+D["merchant-center-diagnostics"] = (470, head("Two problems. Which one first?")
+    + two(66, 84, ("60 products", "no GTIN: a warning", "off"), ("5 products", "wrong price: off", "bad")) + down(154, 178)
+    + two(186, 84, ("90 clicks", "last month", "off"), ("700 clicks", "last month", "bad")) + down(274, 298)
+    + two(306, 88, ("Next week", "they still show", "off"), ("Today", "70% of all clicks", "full"))
+    + note("Count lost clicks, not products.", 436))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -307,6 +360,16 @@ SHARE = {  # slug: (question, main line, example)
     "enhanced-conversions": ("What are enhanced conversions?", "Email > secret code > matched ad click", "Example: 82 orders seen > 93 orders seen"),
     "impression-share": ("What is impression share?", "Impressions / possible impressions", "Example: 400 / 1,000 = 40%"),
     "search-terms-report": ("What is the search terms report?", "What people really typed before the click", "Keyword: shoes. Search term: shoe repair"),
+    "cost-per-click": ("What is CPC?", "CPC = ad cost / clicks", "Example: $300 / 200 = $1.50"),
+    "click-through-rate": ("What is CTR?", "CTR = clicks / impressions", "Example: 250 / 5,000 = 5%"),
+    "conversion-rate": ("What is conversion rate?", "Conversions / clicks", "Example: 30 / 1,000 = 3%"),
+    "landing-page": ("What is a landing page?", "Ad promise = first thing on the page", "Same ad, better page: 15 orders, not 5"),
+    "custom-labels": ("What are custom labels?", "Your private tags for products in the feed", "Example: custom_label_0 = high margin"),
+    "poas": ("What is POAS?", "POAS = profit before ads / ad cost", "Example: $2,000 / $1,000 = 2"),
+    "contribution-margin": ("What is contribution margin?", "Price - variable costs", "Example: $80 - $44 = $36 (45%)"),
+    "customer-lifetime-value": ("What is LTV?", "Order value x orders per year x years", "Example: $60 x 3 x 2 = $360"),
+    "incrementality": ("What is incrementality?", "Orders with ads - orders without ads", "Example: 150 - 120 = 30 extra orders"),
+    "merchant-center-diagnostics": ("Merchant Center diagnostics", "Now it is the \"Needs attention\" tab", "Products > Needs attention"),
 }
 
 

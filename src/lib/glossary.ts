@@ -38,6 +38,16 @@ import valueBasedBidding from './glossary-terms/value-based-bidding';
 import enhancedConversions from './glossary-terms/enhanced-conversions';
 import impressionShare from './glossary-terms/impression-share';
 import searchTermsReport from './glossary-terms/search-terms-report';
+import costPerClick from './glossary-terms/cost-per-click';
+import clickThroughRate from './glossary-terms/click-through-rate';
+import incrementality from './glossary-terms/incrementality';
+import merchantCenterDiagnostics from './glossary-terms/merchant-center-diagnostics';
+import customerLifetimeValue from './glossary-terms/customer-lifetime-value';
+import contributionMargin from './glossary-terms/contribution-margin';
+import landingPage from './glossary-terms/landing-page';
+import poas from './glossary-terms/poas';
+import customLabels from './glossary-terms/custom-labels';
+import conversionRate from './glossary-terms/conversion-rate';
 
 export type { GlossaryTerm };
 
@@ -52,7 +62,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 25.12.2026, set 2 of BRIEF-glossary-lider-2512.md
   responsiveSearchAds, negativeKeywords, auctionInsights, customerMatch, bidAdjustments, mer, frequencyCapping, supplementalFeed,
   // 25.12.2026, set 3 of BRIEF-glossary-lider-2512.md
-  listingGroup, dynamicSearchAds, breakEvenRoas, valueBasedBidding, enhancedConversions, impressionShare, searchTermsReport];
+  listingGroup, dynamicSearchAds, breakEvenRoas, valueBasedBidding, enhancedConversions, impressionShare, searchTermsReport,
+  // 26.12.2026, stage 1 of PLAN-glossary-88.md
+  costPerClick, clickThroughRate, incrementality, merchantCenterDiagnostics, customerLifetimeValue, contributionMargin, landingPage, poas, customLabels, conversionRate];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
