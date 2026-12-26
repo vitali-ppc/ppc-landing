@@ -326,6 +326,58 @@ D["merchant-center-diagnostics"] = (470, head("Two problems. Which one first?")
     + two(186, 84, ("90 clicks", "last month", "off"), ("700 clicks", "last month", "bad")) + down(274, 298)
     + two(306, 88, ("Next week", "they still show", "off"), ("Today", "70% of all clicks", "full"))
     + note("Count lost clicks, not products.", 436))
+D["conversion-value"] = (470, head("Same 3 orders, $100 of ads")
+    + box(120, 66, 400, 78, "$40 + $120 + $240", "three real orders") + arrow(240, 148, 165, 184) + arrow(400, 148, 475, 184)
+    + two(192, 84, ("Static $50 each", "records $150", "off"), ("Real totals", "records $400", "on")) + down(280, 304)
+    + two(312, 88, ("ROAS 150%", "report is wrong", "bad", 30), ("ROAS 400%", "true", "full", 30))
+    + note("Bidding cannot see the big order.", 440))
+D["local-ads"] = (470, head("LSA moves to Google Ads: the budget")
+    + box(120, 66, 400, 78, "$350 a week", "old Local Services Ads budget") + arrow(320, 148, 320, 180)
+    + box(120, 188, 400, 78, "$50 a day", "$350 / 7") + arrow(320, 270, 320, 302)
+    + two(310, 88, ("$1,520", "monthly maximum", "full", 30), ("40 leads", "at $38 per lead", "on", 30))
+    + note("Daily budget x 30.4 = monthly maximum.", 436))
+D["key-events"] = (470, head("50 orders, 3,450 key events")
+    + "".join(box(x, 66, 192, 84, a, b) for x, a, b in [(20, "50", "purchase"), (224, "400", "add_to_cart"), (428, "3,000", "view_item")])
+    + arrow(320, 156, 320, 188) + box(120, 196, 400, 84, "3,450 key events", "69 x the orders", "bad") + arrow(320, 284, 320, 310)
+    + two(318, 84, ("purchase", "Google Ads conversion", "full"), ("the rest", "key events only", "off"))
+    + note("Bid only on the real action.", 440))
+D["viewability"] = (470, head("10,000 impressions: how many viewable?")
+    + box(120, 66, 400, 70, "10,000 impressions") + arrow(240, 140, 165, 176) + arrow(400, 140, 475, 176)
+    + two(184, 80, ("8,000", "measurable", "on"), ("2,000", "not measurable", "off")) + arrow(165, 268, 165, 296)
+    + box(20, 304, 290, 80, "5,600", "viewable", "full")
+    + box(330, 304, 290, 80, "Rate 70%", "5,600 / 8,000", "on")
+    + note("Distribution: 5,600 / 10,000 = 56%. Not the rate.", 430))
+D["contextual-targeting"] = (470, head("Add a topic to narrow it down?")
+    + two(66, 84, ("Keyword", "running shoes: 40,000 pages", "off"), ("+ Topic", "Fitness: 900,000 pages", "off"))
+    + arrow(240, 154, 290, 186) + arrow(400, 154, 350, 186)
+    + box(120, 194, 400, 84, "Up to 940,000 pages", "keyword OR topic", "bad") + arrow(320, 282, 320, 308)
+    + two(316, 84, ("More than 20x", "wider, not narrower", "bad"), ("Fix", "separate ad groups", "full"))
+    + note("Content types add up. Exclusions cut.", 440))
+D["brand-exclusions"] = (470, head("Performance Max: ROAS 800%. Really?")
+    + box(120, 66, 400, 78, "$1,000 cost, $8,000 value", "ROAS 800%") + arrow(240, 148, 165, 184) + arrow(400, 148, 475, 184)
+    + two(192, 84, ("Brand searches", "$200 for $5,000", "off"), ("Everything else", "$800 for $3,000", "on")) + down(280, 304)
+    + two(312, 88, ("Brand campaign", "takes these", "off"), ("ROAS 375%", "what PMax adds", "full", 30))
+    + note("Exclude your brand to see the real number.", 440))
+D["learning-phase"] = (470, head("Conversion cycle 5 days: when to judge?")
+    + box(20, 66, 600, 64, "Day 0: you change the goal", k="off") + arrow(320, 134, 320, 160)
+    + two(168, 84, ("Day 7", "Learning label gone", "on"), ("Day 10", "settled: 2 cycles", "on")) + down(256, 282)
+    + box(20, 290, 600, 88, "Judge days 11 to 24", "2 weeks, longer than 2 cycles", "full")
+    + note("The label goes before the results settle.", 420))
+D["bid-landscape"] = (470, head("Raise the bid from $1.00 to $1.50?")
+    + two(66, 84, ("Bid $1.00", "10 conv., $150", "off"), ("Bid $1.50", "12 conv., $270", "off")) + down(154, 178)
+    + two(186, 84, ("$15", "per conversion", "on"), ("$22.50", "per conversion", "on")) + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 88, "+2 conv. for +$120", "$60 each extra conversion", "bad")
+    + note("The average hides the price of the extra.", 440))
+D["new-customer-acquisition"] = (470, head("Same $80 order, two buyers")
+    + two(66, 84, ("Returning", "worth $80", "off"), ("New", "$80 + $40 extra", "on")) + down(154, 178)
+    + two(186, 84, ("$80 value", "", "off"), ("$120 value", "", "on")) + down(274, 298)
+    + two(306, 88, ("Up to $20", "at ROAS 400%", "off", 30), ("Up to $30", "at ROAS 400%", "full", 30))
+    + note("Reports include the extra $40 as value.", 436))
+D["bumper-ads"] = (470, head("$4,000 of bumper ads at $8 CPM")
+    + box(120, 66, 400, 78, "$4,000 / $8 x 1,000", "target CPM") + arrow(320, 148, 320, 180)
+    + box(120, 188, 400, 78, "500,000 impressions", "6 seconds each, no skip", "on") + arrow(320, 270, 320, 302)
+    + two(310, 88, ("200,000", "people at 2.5 views", "full", 30), ("2 cents", "per person", "on", 30))
+    + note("Bumpers buy reach, not clicks.", 436))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -370,6 +422,16 @@ SHARE = {  # slug: (question, main line, example)
     "customer-lifetime-value": ("What is LTV?", "Order value x orders per year x years", "Example: $60 x 3 x 2 = $360"),
     "incrementality": ("What is incrementality?", "Orders with ads - orders without ads", "Example: 150 - 120 = 30 extra orders"),
     "merchant-center-diagnostics": ("Merchant Center diagnostics", "Now it is the \"Needs attention\" tab", "Products > Needs attention"),
+    "conversion-value": ("What is conversion value?", "What one conversion is worth to you", "Example: $40 + $120 + $240 = $400"),
+    "local-ads": ("What are local ads?", "Ads that bring nearby customers to you", "LSA budget: $350 a week = $50 a day"),
+    "key-events": ("What are key events in GA4?", "Event > key event > conversion", "Example: 50 orders, 3,450 key events"),
+    "viewability": ("What is viewability?", "Viewable rate = viewable / measurable", "Example: 5,600 / 8,000 = 70%"),
+    "contextual-targeting": ("What is contextual targeting?", "Keyword OR topic OR placement", "Example: 40,000 + 900,000 pages"),
+    "brand-exclusions": ("What are brand exclusions?", "Keep Performance Max off your own name", "Example: ROAS 800% is 375% without brand"),
+    "learning-phase": ("What is the learning phase?", "Label: up to 7 days. Results: 1-2 cycles", "Example: 5-day cycle, judge days 11-24"),
+    "bid-landscape": ("What is a bid landscape?", "Extra cost / extra conversions", "Example: $120 / 2 = $60 each"),
+    "new-customer-acquisition": ("New customer acquisition", "First orders count for more", "Example: $80 order + $40 extra = $120"),
+    "bumper-ads": ("What are bumper ads?", "6 seconds, no skip, paid per 1,000", "Example: $4,000 / $8 x 1,000 = 500,000"),
 }
 
 

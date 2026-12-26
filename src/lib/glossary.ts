@@ -48,6 +48,16 @@ import landingPage from './glossary-terms/landing-page';
 import poas from './glossary-terms/poas';
 import customLabels from './glossary-terms/custom-labels';
 import conversionRate from './glossary-terms/conversion-rate';
+import conversionValue from './glossary-terms/conversion-value';
+import localAds from './glossary-terms/local-ads';
+import keyEvents from './glossary-terms/key-events';
+import viewability from './glossary-terms/viewability';
+import contextualTargeting from './glossary-terms/contextual-targeting';
+import brandExclusions from './glossary-terms/brand-exclusions';
+import learningPhase from './glossary-terms/learning-phase';
+import bidLandscape from './glossary-terms/bid-landscape';
+import newCustomerAcquisition from './glossary-terms/new-customer-acquisition';
+import bumperAds from './glossary-terms/bumper-ads';
 
 export type { GlossaryTerm };
 
@@ -64,7 +74,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 25.12.2026, set 3 of BRIEF-glossary-lider-2512.md
   listingGroup, dynamicSearchAds, breakEvenRoas, valueBasedBidding, enhancedConversions, impressionShare, searchTermsReport,
   // 26.12.2026, stage 1 of PLAN-glossary-88.md
-  costPerClick, clickThroughRate, incrementality, merchantCenterDiagnostics, customerLifetimeValue, contributionMargin, landingPage, poas, customLabels, conversionRate];
+  costPerClick, clickThroughRate, incrementality, merchantCenterDiagnostics, customerLifetimeValue, contributionMargin, landingPage, poas, customLabels, conversionRate,
+  // 26.12.2026, stage 2 of PLAN-glossary-88.md
+  conversionValue, localAds, keyEvents, viewability, contextualTargeting, brandExclusions, learningPhase, bidLandscape, newCustomerAcquisition, bumperAds];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
