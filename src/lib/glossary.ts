@@ -68,6 +68,16 @@ import adAuction from './glossary-terms/ad-auction';
 import searchThemes from './glossary-terms/search-themes';
 import firstPartyData from './glossary-terms/first-party-data';
 import enhancedCpc from './glossary-terms/enhanced-cpc';
+import assetGroup from './glossary-terms/asset-group';
+import activeView from './glossary-terms/active-view';
+import maximizeConversions from './glossary-terms/maximize-conversions';
+import demographicTargeting from './glossary-terms/demographic-targeting';
+import cookielessTracking from './glossary-terms/cookieless-tracking';
+import adStrength from './glossary-terms/ad-strength';
+import trueviewAds from './glossary-terms/trueview-ads';
+import targetImpressionShare from './glossary-terms/target-impression-share';
+import sharedBudgets from './glossary-terms/shared-budgets';
+import inMarketAudiences from './glossary-terms/in-market-audiences';
 
 export type { GlossaryTerm };
 
@@ -88,7 +98,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 26.12.2026, stage 2 of PLAN-glossary-88.md
   conversionValue, localAds, keyEvents, viewability, contextualTargeting, brandExclusions, learningPhase, bidLandscape, newCustomerAcquisition, bumperAds,
   // 26.12.2026, stage 3 of PLAN-glossary-88.md
-  viewThroughConversions, textAd, serverSideTagging, adRank, adFormats, creativeFatigue, adAuction, searchThemes, firstPartyData, enhancedCpc];
+  viewThroughConversions, textAd, serverSideTagging, adRank, adFormats, creativeFatigue, adAuction, searchThemes, firstPartyData, enhancedCpc,
+  // 26.12.2026, stage 4 of PLAN-glossary-88.md
+  assetGroup, activeView, maximizeConversions, demographicTargeting, cookielessTracking, adStrength, trueviewAds, targetImpressionShare, sharedBudgets, inMarketAudiences];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));

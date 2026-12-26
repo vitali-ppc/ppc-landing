@@ -428,6 +428,56 @@ D["enhanced-cpc"] = (470, head("A $1.00 bid before and after March 2025")
     + two(184, 84, ("ECPC (before)", "$1.30 likely / $0.70 weak", "off"), ("Now (Manual CPC)", "$1.00 for every click", "bad")) + down(272, 296)
     + box(120, 304, 400, 88, "Move to Smart Bidding", "Target CPA or Target ROAS", "full")
     + note("ECPC is gone from Search and Display.", 436))
+D["asset-group"] = (470, head("One campaign, three website sections")
+    + box(120, 66, 400, 70, "Performance Max campaign") + arrow(165, 140, 95, 172) + arrow(320, 140, 320, 172) + arrow(475, 140, 545, 172)
+    + box(20, 180, 190, 96, "Running", "own assets", "on") + box(225, 180, 190, 96, "Hiking", "own assets", "on") + box(430, 180, 190, 96, "Kids", "own assets", "on")
+    + arrow(320, 280, 320, 306) + box(120, 314, 400, 80, "15 headlines, 20 images, 5 videos", "per asset group", "full")
+    + note("One theme per asset group.", 436))
+D["active-view"] = (470, head("2,000 impressions, three buckets")
+    + box(120, 66, 400, 70, "2,000 impressions") + arrow(165, 140, 95, 172) + arrow(320, 140, 320, 172) + arrow(475, 140, 545, 172)
+    + box(20, 180, 190, 96, "1,200", "viewable", "on") + box(225, 180, 190, 96, "500", "non-viewable", "bad") + box(430, 180, 190, 96, "300", "non-measurable", "off")
+    + arrow(320, 280, 320, 306) + box(120, 314, 400, 80, "1,200 / 1,700 = 70.6%", "viewable rate", "full")
+    + note("Non-measurable is unknown, not unseen.", 436))
+D["maximize-conversions"] = (470, head("$100 daily budget, before and after")
+    + two(66, 84, ("Manual CPC", "spent $60", "off"), ("Maximize conversions", "spends toward $100", "on")) + down(154, 178)
+    + two(186, 84, ("3 conversions", "$20 each", "off"), ("4 conversions", "$25 each", "on")) + down(274, 298)
+    + box(120, 306, 400, 88, "More conversions, each dearer", "watch both numbers", "full")
+    + note("It tries to spend the whole budget.", 436))
+D["demographic-targeting"] = (470, head("Fitness studio for women")
+    + two(66, 84, ("Exclude Unknown", "keep Female only", "bad"), ("Exclude Male", "keep Female + Unknown", "on")) + down(154, 178)
+    + two(186, 84, ("Small audience", "many women lost", "bad"), ("Wider audience", "unidentified women stay", "on")) + down(274, 298)
+    + box(120, 306, 400, 88, "Keep Unknown switched on", "Google selects it by default", "full")
+    + note("Exclude the wrong group, keep the rest.", 436))
+D["cookieless-tracking"] = (470, head("Consent rate 50% (Google's example)")
+    + box(120, 66, 400, 70, "Half of visitors refuse cookies") + arrow(320, 140, 320, 168)
+    + box(120, 176, 400, 76, "Conversions drop 12 of 62 = 19%", "not 50%: consenting users buy more", "bad") + arrow(320, 256, 320, 284)
+    + box(120, 292, 400, 92, "Modeling: +18% conversion rate", "links ads to real conversions", "full")
+    + note("Modeling estimates the link, not the sale.", 436))
+D["ad-strength"] = (470, head("Keyword: trail running shoes")
+    + two(66, 84, ("Before: Poor", "6 headlines, no keyword", "bad"), ("After: Excellent", "keyword in a headline", "on")) + down(154, 178)
+    + two(186, 84, ("2 sitelinks", "too few", "bad"), ("15 + 4 assets", "and 6 sitelinks", "on")) + down(274, 298)
+    + box(120, 306, 400, 88, "Feedback, not a ranking factor", "not in Ad Rank or Quality Score", "full")
+    + note("Judge the ad by conversions, not the rating.", 436))
+D["trueview-ads"] = (470, head("45-second ad, 10,000 impressions")
+    + box(120, 66, 400, 70, "10,000 impressions") + arrow(165, 140, 95, 172) + arrow(320, 140, 320, 172) + arrow(475, 140, 545, 172)
+    + box(20, 180, 190, 96, "7,000", "skip before 30 s", "off") + box(225, 180, 190, 96, "2,600", "watch 30 s", "on") + box(430, 180, 190, 96, "400", "click", "on")
+    + arrow(320, 280, 320, 306) + box(120, 314, 400, 80, "3,000 views x $0.05 = $150", "you pay for views only", "full")
+    + note("A skip before 30 seconds costs nothing.", 436))
+D["target-impression-share"] = (470, head("Target: 65% on absolute top (Google)")
+    + box(120, 66, 400, 70, "1,000 eligible searches") + arrow(320, 140, 320, 168)
+    + box(120, 176, 400, 76, "Goal: about 650 first places", "Google sets CPC bids", "on") + arrow(240, 256, 165, 288) + arrow(400, 256, 475, 288)
+    + two(296, 92, ("Max CPC fair", "goal reachable", "full", 28), ("Max CPC too low", "goal missed", "bad", 28))
+    + note("It buys a place on the page, not a sale.", 436))
+D["shared-budgets"] = (470, head("$100 a day, two campaigns (Google)")
+    + box(120, 66, 400, 70, "Shared budget: $100") + arrow(240, 140, 165, 176) + arrow(400, 140, 475, 176)
+    + two(184, 84, ("Campaign A", "spends only $40", "off"), ("Campaign B", "limited by budget", "bad")) + down(272, 296)
+    + box(120, 304, 400, 88, "Leftover $10 moves to B", "total stays $100", "full")
+    + note("One wallet for campaigns with one goal.", 436))
+D["in-market-audiences"] = (470, head("Search campaign, segment on observation")
+    + box(120, 66, 400, 70, "In-market: Running shoes") + arrow(240, 140, 165, 176) + arrow(400, 140, 475, 176)
+    + two(184, 84, ("In the segment", "6% convert", "on"), ("Everyone else", "3% convert", "off")) + down(272, 296)
+    + box(120, 304, 400, 88, "2x better: bid more or split it", "after 4 weeks of data", "full")
+    + note("Observe first, then target.", 436))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -492,6 +542,16 @@ SHARE = {  # slug: (question, main line, example)
     "server-side-tagging": ("What is server-side tagging?", "Browser to your server, server to vendors", "Example: 1 request instead of 4"),
     "first-party-data": ("What is a first-party data strategy?", "Collect, connect, use your own data", "Example: 1 CRM link, 2 uses"),
     "enhanced-cpc": ("What is Enhanced CPC?", "Retired from Search and Display in 2025", "Now: $1.00 for every click"),
+    "asset-group": ("What is an asset group?", "One theme, its own texts, images, videos", "Up to 15 headlines and 20 images"),
+    "active-view": ("What is Active View?", "Viewable, non-viewable, non-measurable", "Example: 1,200 / 1,700 = 70.6%"),
+    "maximize-conversions": ("What is Maximize conversions?", "Most conversions, full budget", "Example: $60 to $100, 3 to 4 sales"),
+    "demographic-targeting": ("What is demographic targeting?", "Age, gender, parent, income", "Keep Unknown switched on"),
+    "cookieless-tracking": ("What is cookieless tracking?", "Consent mode, modeling, own data", "Google: 50% consent, -19% conversions"),
+    "ad-strength": ("What is Ad Strength?", "Keywords, variety, 6+ sitelinks", "Not part of Ad Rank or Quality Score"),
+    "trueview-ads": ("What are TrueView ads?", "Pay for 30 seconds, full ad or a click", "Example: 3,000 views x $0.05 = $150"),
+    "target-impression-share": ("What is Target impression share?", "A set share of the top spots", "Google: 65% on absolute top"),
+    "shared-budgets": ("What is a shared budget?", "One wallet for several campaigns", "Google: leftover $10 moves over"),
+    "in-market-audiences": ("What are in-market audiences?", "People researching to buy now", "Example: 6% vs 3% conversion rate"),
 }
 
 
