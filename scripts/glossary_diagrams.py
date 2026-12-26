@@ -378,6 +378,56 @@ D["bumper-ads"] = (470, head("$4,000 of bumper ads at $8 CPM")
     + box(120, 188, 400, 78, "500,000 impressions", "6 seconds each, no skip", "on") + arrow(320, 270, 320, 302)
     + two(310, 88, ("200,000", "people at 2.5 views", "full", 30), ("2 cents", "per person", "on", 30))
     + note("Bumpers buy reach, not clicks.", 436))
+D["view-through-conversions"] = (470, head("Display campaign, $600: which number?")
+    + two(66, 84, ("4 click conversions", "$150 each", "off"), ("20 view-through", "saw, did not click", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "24 conversions = $25 each", "if you count all of them", "bad") + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 88, "Real cost: between $25 and $150", "a test with and without ads tells", "full")
+    + note("View-through conversions are a hint, not proof.", 440))
+D["text-ad"] = (470, head("Old text ad vs responsive search ad")
+    + two(66, 84, ("Expanded text ad", "3 x 30 + 2 x 90", "off"), ("Responsive search ad", "15 x 30 + 4 x 90", "on")) + down(154, 178)
+    + two(186, 84, ("270 characters", "one fixed ad", "off"), ("810 characters", "Google combines", "on")) + down(274, 298)
+    + two(306, 88, ("No new ones", "since June 2022", "bad", 30), ("Every line", "must stand alone", "full", 30))
+    + note("Today's text ad is a responsive search ad.", 436))
+D["ad-rank"] = (470, head("Seven ads, one search (Google's example)")
+    + box(20, 66, 600, 70, "Ad Rank: 80, 50, 30, 10, -10, -30, -35") + arrow(110, 140, 110, 172) + arrow(320, 140, 320, 172) + arrow(530, 140, 530, 172)
+    + box(20, 180, 190, 96, "80, 50", "over 40: top", "full") + box(225, 180, 190, 96, "30, 10", "over 0: below", "on") + box(430, 180, 190, 96, "-10 to -35", "do not show", "bad")
+    + arrow(320, 280, 320, 306) + box(120, 314, 400, 80, "4 of 7 show, 2 on top", "thresholds decide who shows")
+    + note("Ad Rank is recalculated for every search.", 436))
+D["ad-auction"] = (470, head("What does the top ad pay?")
+    + box(20, 66, 600, 70, "Ad Rank: 80, 50, 30, 10, 5") + arrow(165, 140, 165, 172) + arrow(475, 140, 475, 172)
+    + two(180, 84, ("Top: 80 and 50", "clear 40", "on"), ("Below: 30 and 10", "clear 8", "on")) + down(268, 292)
+    + two(300, 92, ("80 pays", "just enough to beat 50", "full", 28), ("5 shows nowhere", "pays nothing", "off", 28))
+    + note("You pay to beat the ad below, not your full bid.", 440))
+D["search-themes"] = (470, head("Exact keyword vs search theme")
+    + two(66, 84, ("Search campaign", "[trail running shoes]", "off"), ("Performance Max", "theme: trail running shoes", "off")) + down(154, 178)
+    + two(186, 84, ("trail running shoes", "exact search", "on"), ("Similar search", "best shoes for trail running", "on")) + down(274, 298)
+    + two(306, 88, ("Search wins", "exact match first", "full", 30), ("Either can win", "like phrase or broad", "on", 30))
+    + note("Search themes add reach, they do not fence it.", 436))
+D["ad-formats"] = (470, head("Two goals, four ad formats")
+    + two(66, 78, ("Goal: sales", "people searching", "off"), ("Goal: awareness", "people who do not know you", "off")) + down(148, 172)
+    + "".join(box(x, 180, 135, 96, a, b, "on") for x, a, b in [(20, "Search", "text ads"), (175, "Shopping", "product ads"), (330, "Video", "video ads"), (485, "Display", "image ads")])
+    + arrow(320, 280, 320, 306) + box(120, 314, 400, 80, "Campaign type", "decides the format", "full")
+    + note("Pick the goal first, the format follows.", 436))
+D["creative-fatigue"] = (470, head("Refresh 10 assets without a restart")
+    + box(120, 66, 400, 70, "10 assets, 2 are tired", k="bad") + arrow(320, 140, 320, 168)
+    + box(120, 176, 400, 76, "Week 1: add 2 new", "12 assets", "on") + arrow(320, 256, 320, 284)
+    + two(292, 92, ("Week 3: remove 2", "after 14 days", "on", 28), ("20% changed", "8 best kept running", "full", 28))
+    + note("Add first, wait, then remove.", 436))
+D["server-side-tagging"] = (470, head("One purchase, four vendors")
+    + two(66, 84, ("Client-side", "browser sends 4", "off"), ("Server-side", "browser sends 1", "on")) + down(154, 178)
+    + two(186, 84, ("4 requests", "from the shopper's browser", "bad"), ("Your server", "checks, cleans, sends 4", "on")) + down(274, 298)
+    + two(306, 88, ("No control", "data goes straight out", "off", 28), ("Full control", "before data leaves", "full", 28))
+    + note("Your server sits between the browser and vendors.", 436))
+D["first-party-data"] = (470, head("One CRM connection, two uses")
+    + box(120, 66, 400, 78, "CRM: 12,000 customers", "your own data, with consent") + arrow(320, 148, 320, 176)
+    + box(120, 184, 400, 76, "Data Manager", "connect once", "on") + arrow(240, 264, 165, 296) + arrow(400, 264, 475, 296)
+    + two(304, 88, ("Customer Match", "reach or exclude", "full", 28), ("Offline sales", "conversions after calls", "full", 28))
+    + note("Collect, connect, use.", 436))
+D["enhanced-cpc"] = (470, head("A $1.00 bid before and after March 2025")
+    + box(120, 66, 400, 70, "Max CPC $1.00") + arrow(240, 140, 165, 176) + arrow(400, 140, 475, 176)
+    + two(184, 84, ("ECPC (before)", "$1.30 likely / $0.70 weak", "off"), ("Now (Manual CPC)", "$1.00 for every click", "bad")) + down(272, 296)
+    + box(120, 304, 400, 88, "Move to Smart Bidding", "Target CPA or Target ROAS", "full")
+    + note("ECPC is gone from Search and Display.", 436))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -432,6 +482,16 @@ SHARE = {  # slug: (question, main line, example)
     "bid-landscape": ("What is a bid landscape?", "Extra cost / extra conversions", "Example: $120 / 2 = $60 each"),
     "new-customer-acquisition": ("New customer acquisition", "First orders count for more", "Example: $80 order + $40 extra = $120"),
     "bumper-ads": ("What are bumper ads?", "6 seconds, no skip, paid per 1,000", "Example: $4,000 / $8 x 1,000 = 500,000"),
+    "view-through-conversions": ("What are view-through conversions?", "Saw the ad, no click, converted later", "Example: 4 click + 20 view-through"),
+    "text-ad": ("What is a text ad?", "Headlines, display URL, descriptions", "RSA: 15 x 30 + 4 x 90 = 810 characters"),
+    "ad-rank": ("What is Ad Rank?", "Decides if and where your ad shows", "Google: 80 and 50 top, 30 and 10 below"),
+    "ad-auction": ("What is the Google Ads auction?", "Pay just enough to beat the ad below", "Example: 80 pays to beat 50"),
+    "search-themes": ("What are search themes?", "A hint to Performance Max, not a fence", "Up to 50 per asset group"),
+    "ad-formats": ("What are ad formats?", "Campaign type decides the format", "Text, image, video, Shopping and more"),
+    "creative-fatigue": ("What is creative fatigue?", "Add new first, then remove tired ones", "Example: 10 + 2 new, wait 14 days, - 2"),
+    "server-side-tagging": ("What is server-side tagging?", "Browser to your server, server to vendors", "Example: 1 request instead of 4"),
+    "first-party-data": ("What is a first-party data strategy?", "Collect, connect, use your own data", "Example: 1 CRM link, 2 uses"),
+    "enhanced-cpc": ("What is Enhanced CPC?", "Retired from Search and Display in 2025", "Now: $1.00 for every click"),
 }
 
 

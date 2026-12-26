@@ -58,6 +58,16 @@ import learningPhase from './glossary-terms/learning-phase';
 import bidLandscape from './glossary-terms/bid-landscape';
 import newCustomerAcquisition from './glossary-terms/new-customer-acquisition';
 import bumperAds from './glossary-terms/bumper-ads';
+import viewThroughConversions from './glossary-terms/view-through-conversions';
+import textAd from './glossary-terms/text-ad';
+import serverSideTagging from './glossary-terms/server-side-tagging';
+import adRank from './glossary-terms/ad-rank';
+import adFormats from './glossary-terms/ad-formats';
+import creativeFatigue from './glossary-terms/creative-fatigue';
+import adAuction from './glossary-terms/ad-auction';
+import searchThemes from './glossary-terms/search-themes';
+import firstPartyData from './glossary-terms/first-party-data';
+import enhancedCpc from './glossary-terms/enhanced-cpc';
 
 export type { GlossaryTerm };
 
@@ -76,7 +86,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 26.12.2026, stage 1 of PLAN-glossary-88.md
   costPerClick, clickThroughRate, incrementality, merchantCenterDiagnostics, customerLifetimeValue, contributionMargin, landingPage, poas, customLabels, conversionRate,
   // 26.12.2026, stage 2 of PLAN-glossary-88.md
-  conversionValue, localAds, keyEvents, viewability, contextualTargeting, brandExclusions, learningPhase, bidLandscape, newCustomerAcquisition, bumperAds];
+  conversionValue, localAds, keyEvents, viewability, contextualTargeting, brandExclusions, learningPhase, bidLandscape, newCustomerAcquisition, bumperAds,
+  // 26.12.2026, stage 3 of PLAN-glossary-88.md
+  viewThroughConversions, textAd, serverSideTagging, adRank, adFormats, creativeFatigue, adAuction, searchThemes, firstPartyData, enhancedCpc];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
