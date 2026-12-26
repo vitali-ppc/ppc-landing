@@ -581,6 +581,57 @@ D["custom-segments"] = (470, head("Running shoe brand (Google's example)")
     + box(120, 214, 400, 80, "Avid Marathon Runners", "your own segment", "full") + arrow(320, 298, 320, 322)
     + box(120, 330, 400, 76, "Instead of Sports Fans", "too broad", "off")
     + note("URLs describe people, not placements.", 446))
+D["top-of-page-rate"] = (470, head("100 impressions (Google's example)")
+    + two(66, 84, ("20 above organic", "any top position", "on"), ("10 as first ad", "very first position", "on")) + down(154, 178)
+    + two(186, 84, ("Top rate 20%", "Impr. (Top) %", "full"), ("Abs. top rate 10%", "Impr. (Abs. Top) %", "full")) + down(274, 298)
+    + box(120, 306, 400, 84, "Do not bid to the rate", "bid on top impression share", "bad")
+    + note("Rates show where ads appeared.", 440))
+D["audience-signals"] = (470, head("Performance Max with signals")
+    + two(66, 84, ("Your data", "customer list", "on"), ("Custom segment", "real searches", "on")) + down(154, 178)
+    + box(120, 186, 400, 84, "Google AI starts here", "learns faster", "full") + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 84, "Also reaches likely buyers", "outside the signals", "on")
+    + note("A signal is a hint, not a fence.", 440))
+D["ad-relevance"] = (470, head("Ring shop (Google's example)")
+    + box(120, 66, 400, 84, "One mixed ad group", "engagement rings + wedding bands", "bad") + down(154, 178)
+    + two(186, 84, ("Engagement rings", "own ad group", "on"), ("Wedding bands", "own ad group", "on")) + down(274, 298)
+    + box(120, 306, 400, 84, "Each ad matches its searches", "better ad relevance", "full")
+    + note("One theme per ad group.", 440))
+D["video-action-campaigns"] = (470, head("Video action campaigns (Google)")
+    + two(66, 84, ("April 2025", "no new VAC", "off"), ("July 2025", "auto upgrades start", "on")) + down(154, 178)
+    + box(120, 186, 400, 84, "April 2026", "final campaigns upgraded", "on") + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 84, "Now: Demand Gen", "YouTube, Discover, Gmail, Display", "full")
+    + note("Build conversion video in Demand Gen.", 440))
+D["search-partners"] = (470, head("Search campaign, partners on")
+    + two(66, 84, ("Google Search", "Google's own sites", "on"), ("Search partners", "other sites, YouTube", "on")) + down(154, 178)
+    + two(186, 84, ("In impression share", "Google Search only", "off"), ("Partner sites", "not named", "bad")) + down(274, 298)
+    + box(120, 306, 400, 84, "Judge by network segment", "cost per conversion", "full")
+    + note("On by default in Search campaigns.", 440))
+D["portfolio-bid-strategy"] = (470, head("One portfolio (made-up numbers)")
+    + box(20, 66, 190, 96, "Campaign A", "8 conversions", "on") + box(225, 66, 190, 96, "Campaign B", "8 conversions", "on") + box(430, 66, 190, 96, "Campaign C", "8 conversions", "on")
+    + arrow(115, 166, 250, 206) + arrow(320, 166, 320, 206) + arrow(525, 166, 390, 206)
+    + box(120, 214, 400, 80, "One Target CPA goal", "24 conversions of data", "full") + arrow(320, 298, 320, 322)
+    + box(120, 330, 400, 76, "Not for Performance Max", k="bad")
+    + note("Type cannot change after creation.", 446))
+D["feed-rules"] = (470, head("Merchant Center attribute rules")
+    + box(120, 66, 400, 84, "Primary data source", "shop feed as it is", "off") + arrow(320, 154, 320, 182)
+    + box(120, 190, 400, 84, "Rules run in order", "Set to, Extract, Find & Replace", "on") + arrow(320, 278, 320, 306)
+    + box(120, 314, 400, 84, "Clean product data", "meets Google spec", "full")
+    + note("Draft, test, apply, reprocess.", 440))
+D["conversion-value-rules"] = (470, head("Leads business (Google's example)")
+    + two(66, 84, ("Every lead", "$5", "off"), ("California lead", "worth $10", "on")) + down(154, 178)
+    + box(120, 186, 400, 84, "Rule: California x 2", "Multiply, 0.5 to 10", "on") + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 84, "Reports $10 for California", "value bidding favors them", "full")
+    + note("Only one rule applies per conversion.", 440))
+D["campaign-status"] = (470, head("Campaign statuses (Google)")
+    + two(66, 84, ("Eligible", "can show ads", "full"), ("Eligible (limited)", "budget or bidding", "on")) + down(154, 178)
+    + two(186, 84, ("Paused", "no ads, no cost", "off"), ("Not eligible", "nothing active", "off")) + down(274, 298)
+    + box(120, 306, 400, 84, "Removed", "cannot be resumed", "bad")
+    + note("Pause rather than remove.", 440))
+D["ad-rotation"] = (470, head("Two ads in one ad group")
+    + two(66, 84, ("Optimize", "better ad shows more", "full"), ("Do not optimize", "even auction entry", "off")) + down(154, 178)
+    + two(186, 84, ("Smart Bidding", "always Optimize", "on"), ("Quality still counts", "impressions uneven", "bad")) + down(274, 298)
+    + box(120, 306, 400, 84, "Google: Optimize for most", "Do not optimize: not advised", "on")
+    + note("Even entry is not even serving.", 440))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -675,6 +726,16 @@ SHARE = {  # slug: (question, main line, example)
     "skippable-in-stream-ads": ("What are skippable in-stream ads?", "Skip after 5 seconds", "CPV: pay at 30 sec or a click"),
     "offline-conversion-imports": ("What are offline conversion imports?", "CRM sales back to Google Ads", "Within 90 days of the click"),
     "custom-segments": ("What are custom segments?", "Keywords, URLs and apps", "Describe your customer"),
+    "top-of-page-rate": ("What is top of page rate?", "Impressions above organic / all impressions", "Example: 20 / 100 = 20%"),
+    "audience-signals": ("What are audience signals?", "Hints for Performance Max, not limits", "Your data + custom segments"),
+    "ad-relevance": ("What is ad relevance?", "Does your ad match the search intent?", "Above average, Average, Below average"),
+    "video-action-campaigns": ("What are video action campaigns?", "Conversion video campaigns, now Demand Gen", "Final upgrades by April 2026"),
+    "search-partners": ("What are search partners?", "Non-Google sites and YouTube", "On by default in Search"),
+    "portfolio-bid-strategy": ("What is a portfolio bid strategy?", "One bid goal, many campaigns", "Not for Performance Max"),
+    "feed-rules": ("What are feed rules?", "Fix product data in Merchant Center", "Now called attribute rules"),
+    "conversion-value-rules": ("What are conversion value rules?", "Adjust value by audience, place, device", "Example: $5 lead x 2 = $10"),
+    "campaign-status": ("What is campaign status?", "Can your campaign show ads?", "Eligible, limited, paused, removed"),
+    "ad-rotation": ("What is ad rotation?", "Which ad in the group gets shown", "Optimize vs Do not optimize"),
 }
 
 

@@ -98,6 +98,16 @@ import uniqueReach from './glossary-terms/unique-reach';
 import skippableInStreamAds from './glossary-terms/skippable-in-stream-ads';
 import offlineConversionImports from './glossary-terms/offline-conversion-imports';
 import customSegments from './glossary-terms/custom-segments';
+import topOfPageRate from './glossary-terms/top-of-page-rate';
+import audienceSignals from './glossary-terms/audience-signals';
+import adRelevance from './glossary-terms/ad-relevance';
+import videoActionCampaigns from './glossary-terms/video-action-campaigns';
+import searchPartners from './glossary-terms/search-partners';
+import portfolioBidStrategy from './glossary-terms/portfolio-bid-strategy';
+import feedRules from './glossary-terms/feed-rules';
+import conversionValueRules from './glossary-terms/conversion-value-rules';
+import campaignStatus from './glossary-terms/campaign-status';
+import adRotation from './glossary-terms/ad-rotation';
 
 export type { GlossaryTerm };
 
@@ -124,7 +134,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 26.12.2026, stage 5 of PLAN-glossary-88.md
   conversionWindow, conversionLift, consentMode, companionBanner, audienceExpansion, affinityAudiences, adAssets, smartBiddingExploration, modeledConversions, macroConversions,
   // 26.12.2026, stage 6 of PLAN-glossary-88.md
-  locationTargeting, incrementalRoas, adCustomizers, nonSkippableAds, budgetPacing, assistedConversions, uniqueReach, skippableInStreamAds, offlineConversionImports, customSegments];
+  locationTargeting, incrementalRoas, adCustomizers, nonSkippableAds, budgetPacing, assistedConversions, uniqueReach, skippableInStreamAds, offlineConversionImports, customSegments,
+  // 26.12.2026, stage 7 of PLAN-glossary-88.md
+  topOfPageRate, audienceSignals, adRelevance, videoActionCampaigns, searchPartners, portfolioBidStrategy, feedRules, conversionValueRules, campaignStatus, adRotation];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
