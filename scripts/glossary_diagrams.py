@@ -478,6 +478,56 @@ D["in-market-audiences"] = (470, head("Search campaign, segment on observation")
     + two(184, 84, ("In the segment", "6% convert", "on"), ("Everyone else", "3% convert", "off")) + down(272, 296)
     + box(120, 304, 400, 88, "2x better: bid more or split it", "after 4 weeks of data", "full")
     + note("Observe first, then target.", 436))
+D["conversion-window"] = (470, head("Click on March 1 (Google's example)")
+    + box(120, 66, 400, 70, "March 1: window 30 days") + arrow(320, 140, 320, 168)
+    + box(120, 176, 400, 76, "March 7: set to 10 days", "counts until March 10", "on") + arrow(320, 256, 320, 284)
+    + two(292, 92, ("March 13 sale", "not counted back", "bad", 28), ("March 16: 20 days", "new sales to March 20", "full", 28))
+    + note("A change never rewrites the past.", 436))
+D["conversion-lift"] = (470, head("Lift study (Google's example)")
+    + two(66, 84, ("Treatment", "sees ads: $20,000", "on"), ("Control", "no ads: $10,000", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "Incremental revenue $10,000", "the difference", "on") + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 88, "$10,000 / $5,000 spend = 200%", "incremental ROAS", "full")
+    + note("With ads minus without ads.", 440))
+D["consent-mode"] = (470, head("Visitor says no to cookies")
+    + two(66, 84, ("Basic mode", "tags wait for choice", "off"), ("Advanced mode", "tags load at once", "on")) + down(154, 178)
+    + two(186, 84, ("Nothing sent", "not even the refusal", "bad"), ("Cookieless pings", "no identifiers", "on")) + down(274, 298)
+    + two(306, 88, ("General model", "for all advertisers", "off", 28), ("Your own model", "advertiser-specific", "full", 28))
+    + note("Consent mode carries the choice, it is not a banner.", 436))
+D["companion-banner"] = (470, head("Desktop YouTube watch page")
+    + box(20, 66, 400, 230, "Video ad", "skippable, non-skippable, bumper", "off") + box(440, 66, 180, 80, "Banner", "300 x 60", "on")
+    + arrow(530, 150, 530, 300) + box(440, 304, 180, 90, "Click = view", "to your site", "full")
+    + box(20, 314, 400, 80, "Desktop only", "not mobile or TV", "bad")
+    + note("Auto-build it from your channel banner.", 436))
+D["audience-expansion"] = (470, head("Running shoe launch (Google's example)")
+    + box(120, 66, 400, 70, "Custom + in-market segment") + arrow(240, 140, 165, 176) + arrow(400, 140, 475, 176)
+    + two(184, 84, ("Audience expansion", "adds similar segments", "on"), ("Optimized targeting", "finds likely buyers", "on")) + down(272, 296)
+    + two(304, 88, ("trainers sale", "Sporting Goods", "full", 26), ("Brand searchers", "from conversion data", "full", 26))
+    + note("Expansion for reach, optimized for conversions.", 436))
+D["affinity-audiences"] = (470, head("A new running watch")
+    + two(66, 84, ("Affinity", "running enthusiasts", "on"), ("In-market", "shopping for watches", "on")) + down(154, 178)
+    + two(186, 84, ("Love running", "not shopping now", "off"), ("Buying soon", "runners or not", "off")) + down(274, 298)
+    + two(306, 88, ("Awareness", "build the brand", "full", 30), ("Demand", "catch the sale", "full", 30))
+    + note("Who people are vs what they buy now.", 436))
+D["ad-assets"] = (470, head("One Search ad, more to click")
+    + box(120, 66, 400, 70, "Headlines + descriptions") + arrow(165, 140, 95, 172) + arrow(320, 140, 320, 172) + arrow(475, 140, 545, 172)
+    + box(20, 180, 190, 96, "4 sitelinks", "Sale, Returns", "on") + box(225, 180, 190, 96, "3 images", "product photos", "on") + box(430, 180, 190, 96, "Callouts", "Free delivery", "on")
+    + arrow(320, 280, 320, 306) + box(120, 314, 400, 80, "Free to add, clicks charged", "formerly extensions", "full")
+    + note("Add 4 or more asset types.", 436))
+D["smart-bidding-exploration"] = (470, head("Target ROAS 200% (Google's example)")
+    + box(120, 66, 400, 70, "Tolerance 10%") + arrow(320, 140, 320, 168)
+    + box(120, 176, 400, 76, "Effective target 180%", "room to bid higher", "on") + arrow(240, 256, 165, 288) + arrow(400, 256, 475, 288)
+    + two(296, 92, ("New searches", "selective bids", "full", 28), ("Judge in 6+ weeks", "traffic diversity", "full", 28))
+    + note("A little less ROAS for new kinds of searches.", 436))
+D["modeled-conversions"] = (470, head("One browser hides the path (Google)")
+    + two(66, 84, ("Browsers A and B", "click to sale visible", "on"), ("Browser C", "path hidden", "bad")) + down(154, 178)
+    + box(120, 186, 400, 84, "Learn how A, B and C differ", "conversion rates by browser", "on") + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 88, "Estimate C's conversions", "in the Conversions column", "full")
+    + note("The link is estimated, the sale is real.", 440))
+D["macro-conversions"] = (470, head("Online shop, one month")
+    + box(120, 66, 400, 70, "Purchases 40: primary", k="full") + arrow(240, 140, 165, 176) + arrow(400, 140, 475, 176)
+    + two(184, 84, ("Add-to-cart 600", "secondary", "off"), ("Sign-ups 300", "secondary", "off")) + down(272, 296)
+    + box(120, 304, 400, 88, "All primary = 940 conversions", "bidding chases sign-ups", "bad")
+    + note("Bid on the money action.", 436))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -552,6 +602,16 @@ SHARE = {  # slug: (question, main line, example)
     "target-impression-share": ("What is Target impression share?", "A set share of the top spots", "Google: 65% on absolute top"),
     "shared-budgets": ("What is a shared budget?", "One wallet for several campaigns", "Google: leftover $10 moves over"),
     "in-market-audiences": ("What are in-market audiences?", "People researching to buy now", "Example: 6% vs 3% conversion rate"),
+    "conversion-window": ("What is a conversion window?", "Days after a click that still count", "Default: 30 days click, 1 day view"),
+    "conversion-lift": ("What is Conversion Lift?", "With ads minus without ads", "Google: $10,000 / $5,000 = 200%"),
+    "consent-mode": ("What is consent mode?", "Basic waits, advanced sends pings", "Not a banner: it carries the choice"),
+    "companion-banner": ("What is a companion banner?", "Image next to a YouTube ad", "300 x 60, desktop only"),
+    "audience-expansion": ("What is audience expansion?", "More people like your audience", "Optimized targeting: likely buyers"),
+    "affinity-audiences": ("What are affinity audiences?", "Lasting interests, not buying now", "Use for awareness"),
+    "ad-assets": ("What are ad assets?", "Sitelinks, callouts, images, calls", "Formerly ad extensions"),
+    "smart-bidding-exploration": ("What is Smart Bidding Exploration?", "5% to 30% less ROAS, new searches", "Google: 200% target becomes 180%"),
+    "modeled-conversions": ("What are modeled conversions?", "The ad link is estimated", "Stable after up to 5 days"),
+    "macro-conversions": ("What are macro conversions?", "The action that makes money", "Primary for bidding, micro secondary"),
 }
 
 

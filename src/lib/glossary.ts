@@ -78,6 +78,16 @@ import trueviewAds from './glossary-terms/trueview-ads';
 import targetImpressionShare from './glossary-terms/target-impression-share';
 import sharedBudgets from './glossary-terms/shared-budgets';
 import inMarketAudiences from './glossary-terms/in-market-audiences';
+import conversionWindow from './glossary-terms/conversion-window';
+import conversionLift from './glossary-terms/conversion-lift';
+import consentMode from './glossary-terms/consent-mode';
+import companionBanner from './glossary-terms/companion-banner';
+import audienceExpansion from './glossary-terms/audience-expansion';
+import affinityAudiences from './glossary-terms/affinity-audiences';
+import adAssets from './glossary-terms/ad-assets';
+import smartBiddingExploration from './glossary-terms/smart-bidding-exploration';
+import modeledConversions from './glossary-terms/modeled-conversions';
+import macroConversions from './glossary-terms/macro-conversions';
 
 export type { GlossaryTerm };
 
@@ -100,7 +110,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 26.12.2026, stage 3 of PLAN-glossary-88.md
   viewThroughConversions, textAd, serverSideTagging, adRank, adFormats, creativeFatigue, adAuction, searchThemes, firstPartyData, enhancedCpc,
   // 26.12.2026, stage 4 of PLAN-glossary-88.md
-  assetGroup, activeView, maximizeConversions, demographicTargeting, cookielessTracking, adStrength, trueviewAds, targetImpressionShare, sharedBudgets, inMarketAudiences];
+  assetGroup, activeView, maximizeConversions, demographicTargeting, cookielessTracking, adStrength, trueviewAds, targetImpressionShare, sharedBudgets, inMarketAudiences,
+  // 26.12.2026, stage 5 of PLAN-glossary-88.md
+  conversionWindow, conversionLift, consentMode, companionBanner, audienceExpansion, affinityAudiences, adAssets, smartBiddingExploration, modeledConversions, macroConversions];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
