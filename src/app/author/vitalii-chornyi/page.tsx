@@ -90,13 +90,17 @@ export default function AuthorPage() {
             <a href={AUTHOR.linkedin} target="_blank" rel="noopener me" style={{ color: '#0A8294', fontWeight: 600, textDecoration: 'none' }}>LinkedIn profile →</a>
           </header>
           <section aria-labelledby="certifications" style={{ marginTop: '40px' }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '20px 32px', marginBottom: '20px' }}>
+            <div style={{ flex: '1 1 320px' }}>
             <h2 id="certifications" style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: '12px', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#64748b', margin: '0 0 12px' }}>
               Google Ads certifications
             </h2>
-            <p style={{ fontSize: '16px', lineHeight: 1.6, color: '#475569', margin: '0 0 20px' }}>
+            <p style={{ fontSize: '16px', lineHeight: 1.6, color: '#475569', margin: 0 }}>
               Certified Google Ads specialist (Search, Shopping, Display, Video, AI-Powered Performance Ads). Personal certifications of the founder, Vitaly Chornyi, issued by Google through Skillshop.
             </p>
-            <div style={{ marginBottom: '20px' }}><PartnerBadge /></div>
+            </div>
+            <div style={{ flex: '0 0 auto' }}><PartnerBadge /></div>
+            </div>
             <ul className="kp-cert-grid" style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: '12px' }}>
               {CERTS.map((c) => (
                 <li key={c.href} style={{ border: '1px solid #e5e7eb', borderRadius: '12px', padding: '16px 18px' }}>
