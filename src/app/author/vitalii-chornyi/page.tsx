@@ -21,6 +21,7 @@ const CERTS = [
   { name: 'AI-Powered Shopping ads', issued: '2026-12-26', expires: '2027-12-26', until: 'Dec 26, 2027', href: 'https://skillshop.credential.net/ed659f24-08e7-4350-a24b-951b6046e8f7' },
   { name: 'Google Ads Display', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/06fc3007-598a-4f04-b810-42f0865bd632' },
   { name: 'Google Ads Video', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/5c285f63-ef87-4726-b881-b0cbf58f5af8' },
+  { name: 'AI-Powered Performance Ads', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/775611ec-4607-4335-b105-2fc88db8258c' },
 ];
 
 const jsonLd = [
@@ -93,7 +94,7 @@ export default function AuthorPage() {
               Google Ads certifications
             </h2>
             <p style={{ fontSize: '16px', lineHeight: 1.6, color: '#475569', margin: '0 0 20px' }}>
-              Certified Google Ads specialist (Search, Shopping, Display, Video). Personal certifications of the founder, Vitaly Chornyi, issued by Google through Skillshop.
+              Certified Google Ads specialist (Search, Shopping, Display, Video, AI-Powered Performance Ads). Personal certifications of the founder, Vitaly Chornyi, issued by Google through Skillshop.
             </p>
             <div style={{ marginBottom: '20px' }}><PartnerBadge /></div>
             <ul className="kp-cert-grid" style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: '12px' }}>
