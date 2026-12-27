@@ -26,7 +26,7 @@ const term: GlossaryTerm = {
   takeaways: [
     'A conversion is any action you decide is valuable. A Google tag, a phone number from Google, an app store or an upload from your CRM can report it.',
     'Three settings change the number you see: the counting method (one or every), the conversion window (30 days by default for clicks) and primary or secondary status.',
-    'Smart Bidding learns from primary conversions only, so a wrong setup does not just spoil the report, it steers your budget.',
+    'Smart Bidding bids on primary conversions (and on any action in a custom goal), so a wrong setup does not just spoil the report, it steers your budget.',
   ],
   simple:
     'Conversion tracking is the till receipt for your advertising. Without it you know how many people walked past the shop and how many came in. With it you know who bought, what they bought, and which sign outside brought them.',
@@ -89,9 +89,7 @@ const term: GlossaryTerm = {
       [
         'For a website, you ',
         { label: 'add a Google tag or code snippet', href: G.about },
-        ' to your pages. When someone clicks your ad, a temporary cookie is stored in the browser, and when that person completes the action you defined, the tag recognizes it and records a conversion. The click itself is identified by the ',
-        { label: 'GCLID', href: '/glossary/gclid' },
-        ' in the page address.',
+        ' to your pages. When someone clicks your ad, a temporary cookie is stored in the browser, and when that person completes the action you defined, the tag recognizes it and records a conversion.',
       ],
       [
         'Some conversions need no website tag. Calls from call assets are measured with a Google forwarding number, and app installs from Google Play are recorded automatically. Offline sales are imported later. Google lists ',
@@ -103,7 +101,7 @@ const term: GlossaryTerm = {
         { label: 'Google Analytics 4', href: '/glossary/ga4' },
         ', you can import its key events. Google suggests the dedicated Google Ads tag if you do not use Analytics or if you want Ads-only features such as ',
         { label: 'enhanced conversions', href: G.enhanced },
-        ', which add hashed customer data to recover conversions that cookies miss.',
+        ', which send hashed first-party customer data to make conversion measurement more accurate.',
       ],
       [
         'Two columns cause most of the confusion in reports. "Conversions" holds only your primary actions and is what bidding uses. "All conversions" adds secondary actions and cross-device data. People who saw an ad, did not click and bought later are counted as ',
@@ -155,7 +153,7 @@ const term: GlossaryTerm = {
       body: [
         'An "Unverified" or "Inactive" status is ',
         { label: 'normal for a new tag', href: G.about },
-        ' until the first conversion or test arrives. On an action that used to work, the same status means sales are going unrecorded. Our guide on ',
+        ' until the first conversion or test arrives. On an action that used to work, the same status is a reason to check the tag, because conversions may be going unrecorded. Our guide on ',
         { label: 'conversion tracking that stopped working', href: '/blog/google-ads-conversion-tracking-not-working' },
         ' covers the usual causes.',
       ],
@@ -171,7 +169,7 @@ const term: GlossaryTerm = {
     {
       title: 'Create the actions',
       body: [
-        'Open Goals, then Summary, and select Create conversion action. Choose where the conversion happens, add the data source, and create one action per type. If you import from Analytics, you need Admin access in Google Ads, Edit access in the property and a linked account (',
+        'In Goals, open Conversions, then Summary, and create a conversion action. Choose where the conversion happens, add the data source, and create one action per type. If you import from Analytics, you need Admin access in Google Ads, Edit access in the property and a linked account, and the event must be marked as a key event in Analytics (',
         { label: 'requirements', href: G.about },
         ').',
       ],

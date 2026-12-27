@@ -7,6 +7,7 @@ const FAQ = 'https://support.google.com/google-ads/answer/15913066';
 const TEXT_GUIDELINES = 'https://support.google.com/google-ads/answer/16489313';
 const BRAND_SETTINGS = 'https://support.google.com/google-ads/answer/13721847';
 const DSA_BLOG = 'https://blog.google/products/ads-commerce/dsa-upgrade-to-ai-max-2026/';
+const PMAX = 'https://support.google.com/google-ads/answer/2454022';
 const LAUNCH_BLOG = 'https://blog.google/products/ads-commerce/google-ai-max-for-search-campaigns/';
 
 const term: GlossaryTerm = {
@@ -43,7 +44,7 @@ const term: GlossaryTerm = {
       [
         'AI Max has two dependency rules. First, Google says on its ',
         { label: 'setup page', href: SETUP },
-        ' that search term matching, Final URL expansion and text customization require conversion-based Smart Bidding, and the ',
+        ' that search term matching, Final URL expansion and text customization require conversion-based Smart Bidding to function effectively, and the ',
         { label: 'AI Max FAQ', href: FAQ },
         ' adds that search term matching will not work with Manual CPC. Second, Final URL expansion requires text customization, and turning text customization off switches URL expansion off too.',
       ],
@@ -85,17 +86,15 @@ const term: GlossaryTerm = {
       head: ['What you compare', 'AI Max', 'Performance Max'],
       rows: [
         ['What it is', 'Features inside a Search campaign', 'A separate campaign type'],
-        ['Where ads show', 'Google Search', 'All Google channels'],
-        ['Your keywords', 'Stay, Google adds more searches', 'None, only search themes'],
-        ['Negative keywords', 'Yes', 'Yes, for Search and Shopping'],
-        ['Images and video', 'Not needed', 'Part of every asset group'],
+        ['Where ads show', 'Google Search', 'YouTube, Display, Search, Demand Gen, Gmail, Maps'],
+        ['Brand exclusions', 'Yes', 'Yes, for Search and Shopping inventory'],
       ],
       outro: [
         [
           'When one search fits both, ',
           { label: 'the ad with the highest Ad Rank shows', href: FAQ },
           '. If you have a Search campaign that already sells, AI Max is the smaller step. If you want YouTube, Gmail and Display too, you need ',
-          { label: 'Performance Max', href: '/glossary/performance-max' },
+          { label: 'Performance Max', href: PMAX },
           '.',
         ],
       ],
@@ -238,13 +237,14 @@ const term: GlossaryTerm = {
     },
     {
       q: 'Is AI Max on by default?',
-      a: 'Yes, in new Search campaigns it is selected when you create them. In existing campaigns you turn it on yourself, and you can switch it off for each campaign.',
+      a: 'Yes, in new Search campaigns it is selected when you create them. In existing campaigns you usually turn it on yourself, but Google upgrades campaigns with automatically created assets or campaign-level broad match from September 2026, and Dynamic Search Ads from February 2027. You can switch it off for each campaign.',
     },
   ],
   bottomLine:
     'AI Max turns a keyword-based Search campaign into one where Google also picks queries, ad text and landing pages. Put the campaign on conversion-based Smart Bidding, set URL exclusions, brand lists and text guidelines first, and test with an experiment before you roll it out.',
   related: ['performance-max', 'smart-bidding', 'target-cpa', 'target-roas', 'quality-score'],
   sources: [
+    { label: 'Google Ads Help: About Shopping ads (Performance Max channels)', href: PMAX },
     { label: 'Google Ads Help: About AI Max for Search campaigns', href: ABOUT },
     { label: 'Google Ads Help: How AI Max for Search campaigns works', href: HOW },
     { label: 'Google Ads Help: Set up AI Max for Search campaigns', href: SETUP },

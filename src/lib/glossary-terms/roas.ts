@@ -151,7 +151,7 @@ const term: GlossaryTerm = {
         ') into "Conv. value".',
       ],
       [
-        'Google Ads divides total conversion value by the total cost of all ad interactions and shows the result as "Conv. value / cost", the ROAS ratio that bid strategies read too (',
+        'Google Ads divides total conversion value by the total cost of all ad interactions and shows the result as "Conv. value / cost", the ratio a Target ROAS is set against (',
         { label: 'source', href: G.metrics },
         ').',
       ],

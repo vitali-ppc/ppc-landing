@@ -56,7 +56,7 @@ const term: GlossaryTerm = {
         'Example (made-up numbers): a kitchen studio gets 200 ad clicks and 10 quote requests in a month. The form saves the GCLID in a hidden field next to the name and phone number. Three of the ten people sign a contract in the showroom two weeks later.',
       ],
       [
-        'The studio sends those three GCLIDs back to Google Ads with the date and the contract value. Now the account shows that two contracts came from "kitchen renovation cost" and one from a brand search. Without the saved IDs, Google Ads would see ten equal leads and could not tell the three that paid from the seven that did not.',
+        'The studio sends those three GCLIDs back to Google Ads with the type of conversion and the date. Now the account shows that two contracts came from "kitchen renovation cost" and one from a brand search. Without the saved IDs, Google Ads would see ten equal leads and could not tell the three that paid from the seven that did not.',
       ],
     ],
   },
@@ -118,7 +118,7 @@ const term: GlossaryTerm = {
       [
         'For sales that close offline, you store the GCLID with the lead and ',
         { label: 'send it back later', href: G.setup },
-        ' with the time and value of the sale.',
+        ' with the type of conversion and when it happened.',
       ],
     ],
   },
@@ -174,7 +174,7 @@ const term: GlossaryTerm = {
     {
       title: 'Save the GCLID with every lead',
       body: [
-        'Add a hidden field to each form and keep the value next to the contact in your CRM, unchanged. Do it before you need it: the ID cannot be recovered for leads you already have.',
+        'Add a hidden field to each form and keep the value next to the contact in your CRM, unchanged. Google\'s setup asks you to store each GCLID with the prospect\'s information as it is collected.',
       ],
     },
     {

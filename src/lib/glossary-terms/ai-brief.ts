@@ -14,7 +14,7 @@ const term: GlossaryTerm = {
   seoTitle: 'AI Brief in Google Ads: Limits, Setup, Mistakes',
   description: 'What AI Brief in Google Ads is, its limits (25 term exclusions, 40 guidelines), how it replaces text guidelines in 2027, and how to write one that works.',
   definition:
-    'AI Brief is a Google Ads beta, powered by Gemini, where you describe in your own words what your ads should say and which searches they should reach; Google AI turns that brief into campaign-level messaging and matching guidelines for AI Max and eligible Performance Max campaigns. AI Brief replaces text guidelines, and Google targets the first half of 2027 for the automatic upgrade of every remaining account.',
+    'AI Brief is a Google Ads beta, powered by Gemini, where you describe in your own words what your ads should say and which searches they should reach; Google AI turns that brief into campaign-level messaging and matching guidelines for AI Max and eligible Performance Max campaigns. AI Brief replaces text guidelines, and Google targets the first half of 2027 for the automatic upgrade of every remaining account with active text guidelines.',
   takeaways: [
     'AI Brief holds up to 25 term exclusions and up to 40 messaging guidelines per campaign, plus matching guidelines that steer which searches you show for.',
     'Messaging guidelines take up to 4 hours to apply and matching guidelines up to 48 hours, so judge results after that window, not before.',
@@ -39,7 +39,7 @@ const term: GlossaryTerm = {
         'Example with made-up details. A residential cleaning company writes a prompt, and Google interprets it into 18 messaging guidelines. The team adds 4 more by hand (22 in total, 18 below the cap of 40) and fills 12 of the 25 term exclusions with words such as "cheap" and "commercial".',
       ],
       [
-        'The team saves the brief on Monday at 9:00. New ad copy should follow the messaging rules by 13:00 the same day, and the matching rule "avoid searches for office or industrial cleaning" can take until Wednesday at 9:00. A search terms check on Monday afternoon would still show the old matching, so the team reviews it on Wednesday.',
+        'The team saves the brief on Monday at 9:00. New ad copy should follow the messaging rules by 13:00 the same day, and the matching rule "avoid searches for office or industrial cleaning" can take until Wednesday at 9:00. A search terms check on Monday afternoon may still show the old matching, so the team reviews it on Wednesday.',
       ],
     ],
   },
@@ -85,7 +85,7 @@ const term: GlossaryTerm = {
       [
         'You set AI Brief in campaign settings only, not while building a campaign, according to ',
         { label: 'Create or manage an AI brief', href: CREATE },
-        '. Saving guidelines turns AI Brief on and removing them turns it off. In Performance Max without a Merchant Center feed, the guidelines apply only to Search text ads; with a feed, they apply to Shopping ads and text ads.',
+        '. In Performance Max and Shopping campaigns, saving guidelines turns AI Brief on and removing them turns it off. In Performance Max without a Merchant Center feed, the guidelines apply only to Search text ads; with a feed, they apply to Shopping ads and text ads.',
       ],
       [
         'Text guidelines move to AI Brief in 2 stages: a voluntary closed beta requested through your account team, then an automatic upgrade of all remaining accounts targeted for the first half of 2027, with full Editor and API support. After the upgrade, term exclusions and messaging restrictions move into Messaging guidelines, the standalone text guidelines and asset preview tools disappear, and you cannot switch back. Until then, a change to AI Brief or migrated text guidelines sent through Google Ads Editor or the Google Ads API returns an error.',
@@ -94,7 +94,7 @@ const term: GlossaryTerm = {
     bullets: [
       ['You open the settings of an AI Max or Performance Max campaign and find the AI Brief section: the "AI Max settings" panel, or Other settings in Performance Max (', { label: 'Create or manage an AI brief', href: CREATE }, ').'],
       ['You write a prompt in your own words about your business, your ad messages and the searches you want, or you add guidelines by hand (', { label: 'Create or manage an AI brief', href: CREATE }, ').'],
-      ['Google AI, powered by Gemini, turns the prompt into structured messaging guidelines, term exclusions and matching guidelines, listed on the left panel (', { label: 'About AI Brief', href: ABOUT }, ').'],
+      ['Google AI, powered by Gemini, turns the prompt into structured messaging and matching guidelines, listed on the left panel, where you can also add term exclusions yourself (', { label: 'Create or manage an AI brief', href: CREATE }, ').'],
       ['You check sample ads and searches on the right panel, edit anything misread, fix flagged rules and select Save (', { label: 'Create or manage an AI brief', href: CREATE }, ').'],
       ['Google applies messaging guidelines to generated ads when Text customization is on, and matching guidelines when Search term matching is on, weighing them together with your keywords, negative keywords, brand settings and bids (', { label: 'About AI Brief', href: ABOUT }, ').'],
     ],
@@ -111,7 +111,7 @@ const term: GlossaryTerm = {
       body: [
         'A line like "Exclude: A, B, C, D" works poorly, says Google\'s ',
         { label: 'best practices page', href: BEST },
-        '. One rule such as "Exclude searches related to job openings or careers" describes the whole category and the reason behind it.',
+        '. One rule such as "Exclude searches related to job openings or careers" describes the whole category; Google also advises saying why it should not match.',
       ],
     },
     {

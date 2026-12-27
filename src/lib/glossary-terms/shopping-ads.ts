@@ -9,6 +9,7 @@ const G = {
   groups: 'https://support.google.com/google-ads/answer/6275317',
   priority: 'https://support.google.com/google-ads/answer/6275296',
   spec: 'https://support.google.com/merchants/answer/188494',
+  negs: 'https://support.google.com/google-ads/answer/11396330',
 };
 
 const term: GlossaryTerm = {
@@ -102,7 +103,7 @@ const term: GlossaryTerm = {
       [
         "The two campaign types differ in reach and control. According to Google's ",
         { label: 'comparison', href: G.about },
-        ', a Shopping campaign shows on the Shopping tab, Google Search, Google Images and, if you allow it, search partner sites, and you pay per click. Performance Max adds Search text ads, YouTube, Display, Gmail, Discover and Maps, uses automated bidding only, and also needs text, image and video assets to fill those places. Shopping campaigns still allow manual CPC next to ',
+        ', a Shopping campaign shows on the Shopping tab, Google Search, Google Images and, if you allow it, search partner sites, and you pay per click. Performance Max adds Search text ads, YouTube, Display, Gmail, Demand Gen and Maps, uses automated bidding only, and also needs text, image and video assets to fill those places. Shopping campaigns still allow manual CPC next to ',
         { label: 'Target ROAS', href: '/glossary/target-roas' },
         ', Maximize clicks and Maximize conversion value.',
       ],
@@ -188,7 +189,9 @@ const term: GlossaryTerm = {
     {
       title: 'Read the search terms',
       body: [
-        'You cannot add keywords, but you can see what people typed and exclude what does not fit. If results are weak, follow our ',
+        'You cannot add keywords, but ',
+        { label: 'negative keywords also apply to Shopping inventory', href: G.negs },
+        ', so you can exclude searches that do not fit. If results are weak, follow our ',
         { label: 'Google Shopping diagnosis', href: '/blog/google-shopping-optimization' },
         ' before raising bids.',
       ],
@@ -206,7 +209,7 @@ const term: GlossaryTerm = {
     },
     {
       q: 'What is the difference between Shopping ads and Performance Max?',
-      a: 'Shopping ads are an ad format, Performance Max is a campaign type. You can run Shopping ads in a Shopping campaign or in Performance Max, which also shows ads on YouTube, Display, Gmail, Discover and Maps.',
+      a: 'Shopping ads are an ad format, Performance Max is a campaign type. You can run Shopping ads in a Shopping campaign or in Performance Max, which also shows ads on YouTube, Display, Gmail, Demand Gen and Maps.',
     },
     {
       q: 'How do you pay for Shopping ads?',
@@ -221,6 +224,7 @@ const term: GlossaryTerm = {
     'Shopping ads turn your product feed into ads with a photo and a price. The feed is the targeting, so fix titles, prices and disapprovals first, split products into sensible groups second, and only then work on bids.',
   related: ['merchant-center', 'performance-max', 'roas', 'target-roas', 'bid-strategy'],
   sources: [
+    { label: 'Google Ads Help: About account-level negative keywords', href: G.negs },
     { label: 'Google Ads Help: About Shopping ads', href: G.about },
     { label: 'Google Ads Help: What makes up a Shopping ad', href: G.parts },
     { label: 'Google Ads Help: Requirements for Shopping ads', href: G.req },

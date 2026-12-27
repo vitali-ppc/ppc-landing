@@ -56,7 +56,7 @@ const term: GlossaryTerm = {
         'Example with round numbers: a Search campaign on Maximize conversions spends $2,000 in a month and records 40 conversions. CPA = $2,000 ÷ 40 = $50. Forty conversions clears the 30-conversion bar, so the month is a fair period to judge the strategy on.',
       ],
       [
-        'Now say a click takes about 10 days to turn into a sale, so the conversion cycle is 10 days. Two cycles are 20 days, which is longer than 2 weeks, so after switching to Target CPA you wait at least 20 days before calling the result. A single week with 12 conversions is too thin to read on its own.',
+        'Now say a click takes about 10 days to turn into a sale, so the conversion cycle is 10 days. Google expects the strategy to settle within 1 to 2 cycles, 10 to 20 days. After that you judge it over 2 cycles, here 20 days because that is longer than 2 weeks. So the first fair verdict comes 30 to 40 days after switching to Target CPA. A single week with 12 conversions is too thin to read on its own.',
       ],
     ],
   },
@@ -121,7 +121,7 @@ const term: GlossaryTerm = {
         ').',
       ],
       [
-        'Learning status now marks structural change only. Google shows it for up to 7 days after a new or reactivated strategy, a composition change or a significant goal change, while edits to budgets, targets, creatives or targeting take effect in the next auction and never trigger it (',
+        'Learning status now marks structural change only. Google shows it for up to 7 days after a new or reactivated strategy, a composition change or a significant goal change, while edits to budgets, targets or targeting take effect in the next auction and never trigger it, and creative changes do not trigger it either (new ads still pass policy review) (',
         { label: 'About Smart Bidding learning', href: SB_LEARNING },
         '). Ads keep serving as normal during Learning. Step by step, one auction looks like this:',
       ],
@@ -206,7 +206,7 @@ const term: GlossaryTerm = {
     {
       title: 'Set the date you will judge results',
       body: [
-        'Find how long a click takes to convert in your account, then mark 2 conversion cycles or 2 weeks after the change, whichever is later. Make no further target changes before that date.',
+        'Find how long a click takes to convert in your account, allow 1 to 2 conversion cycles for it to settle, then judge it over 2 conversion cycles or 2 weeks, whichever is longer. Avoid more target changes within one conversion cycle.',
       ],
     },
     {

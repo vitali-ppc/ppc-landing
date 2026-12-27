@@ -26,7 +26,7 @@ const term: GlossaryTerm = {
   takeaways: [
     'Choose the strategy from the goal: Maximize conversions or Target CPA for leads and sales, Maximize conversion value or Target ROAS for revenue, Maximize clicks for traffic, Target impression share for visibility.',
     'Budget and target edits apply in the next auction and never trigger "Learning". A new strategy or changed conversion goals do, for up to 7 days.',
-    'The statuses "Limited" and "Misconfigured" tell you that something outside the strategy, such as budget, bid limits or conversion settings, holds it back.',
+    'The statuses "Limited" and "Misconfigured" tell you that something holds the strategy back: search volume, bid limits, budget, the choice of strategy, a shared budget or conversion settings.',
   ],
   simple:
     'A bid strategy is the brief you give to a driver. "Get me there as fast as possible", "stay under $20" and "take the scenic route" lead to three different trips in the same car. Google Ads drives, but only you can say what a good trip is.',
@@ -124,7 +124,7 @@ const term: GlossaryTerm = {
     {
       title: 'Bidding for clicks when you sell something',
       body: [
-        'Maximize clicks does exactly what it says: it finds the most clicks for the budget, and the cheapest clicks are rarely the buyers. Google recommends it for traffic goals and for new campaigns that ',
+        'Maximize clicks does exactly what it says: it finds the most clicks for the budget, and the cheapest clicks are rarely the buyers. Google says it can be useful for traffic goals and for new campaigns that ',
         { label: 'do not have enough conversion data yet', href: G.goals },
         '. Once sales are tracked, move on.',
       ],

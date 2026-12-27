@@ -11,6 +11,7 @@ const G = {
   setup: 'https://support.google.com/google-ads/answer/10893605',
   metrics: 'https://support.google.com/google-ads/answer/6270625',
   pmax: 'https://support.google.com/google-ads/answer/10724817',
+  learning: 'https://support.google.com/google-ads/answer/13020501',
 };
 
 const term: GlossaryTerm = {
@@ -140,7 +141,7 @@ const term: GlossaryTerm = {
       [
         'Google lists minimum conversions per campaign type (',
         { label: 'source', href: G.troas },
-        '): Search and Shopping need at least 15 in the past 30 days, Video action campaigns 30 in 30 days, App campaigns 10 a day or 300 in 30 days, Hotel 50 per week and Travel 50 in the past 7 days. Demand Gen needs 50 in the campaign in the past 35 days (10 of them in the past 7 days) or 100 across all Demand Gen campaigns in the account. Target ROAS runs as a standard strategy for one campaign or a portfolio across several, but portfolios are not available for Performance Max, Hotel or Travel campaigns.',
+        '): Search and Shopping need at least 15 in the past 30 days, Video action campaigns 30 in 30 days, App campaigns 10 a day or 300 in 30 days, Hotel 50 per week and Travel 50 in the past 7 days. Demand Gen needs 50 in the campaign in the past 35 days (10 of them in the past 7 days) or 100 in the past 35 days across all Demand Gen campaigns in the account. Target ROAS runs as a standard strategy for one campaign or a portfolio across several, but portfolios are not available for Performance Max, Hotel or Travel campaigns, and not for Target ROAS in App install, Shopping or Demand Gen campaigns.',
       ],
     ],
     bullets: [
@@ -193,8 +194,8 @@ const term: GlossaryTerm = {
     {
       title: 'Changing the target every few days',
       body: [
-        'Frequent changes to budgets, targets or conversion goals reset the standard 7-14 day learning period, per Google\'s ',
-        { label: 'conversion columns page', href: G.metrics },
+        'Target and budget edits take effect in the next auction and no longer trigger Learning status, per Google\'s ',
+        { label: 'Smart Bidding learning page', href: G.learning },
         '. Google\'s ',
         { label: 'value-based bidding guide', href: G.vbb },
         ' also advises against several ROAS target changes within one conversion cycle, because the bidder gets several goals at once and takes longer to reach your actual goal.',
@@ -265,6 +266,7 @@ const term: GlossaryTerm = {
     'Target ROAS bids for conversion value at the average return you choose, so the target is only as good as your conversion values and your margin math. Start from your actual ROAS, test the change as an experiment, and move the target in small steps with 1-2 conversion cycles between them.',
   related: ['roas', 'smart-bidding', 'target-cpa', 'performance-max', 'shopping-ads'],
   sources: [
+    { label: 'Google Ads Help: About Smart Bidding learning', href: G.learning },
     { label: 'Google Ads Help: About Target ROAS bidding', href: G.troas },
     { label: 'Google Ads Help: Changes to how Smart Bidding strategies are organized for Search campaigns', href: G.labels },
     { label: 'Google Ads Help: Changes to target based bid strategies', href: G.changes },

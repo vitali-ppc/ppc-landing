@@ -7,6 +7,7 @@ const GA_COUNTING = 'https://support.google.com/analytics/answer/13366706?hl=en'
 const GA_RETENTION = 'https://support.google.com/analytics/answer/7667196?hl=en';
 const GA_LINK_ADS = 'https://support.google.com/analytics/answer/9379420?hl=en';
 const ADS_GA_CONV = 'https://support.google.com/google-ads/answer/10632359?hl=en';
+const ADS_PRIMARY = 'https://support.google.com/google-ads/answer/11461796';
 const GA_NEW = 'https://support.google.com/analytics/answer/9164320?hl=en#12112026';
 
 const term: GlossaryTerm = {
@@ -85,7 +86,7 @@ const term: GlossaryTerm = {
         ['Traffic it covers', 'All sources', 'Your Google ads'],
         ['Used for bidding', 'Only after you import it', 'Yes, if it is primary'],
         ['View-through conversions', 'No', 'Yes, with the Google Ads tag'],
-        ['Where you set it up', 'Admin > Events', 'Goals > Summary'],
+        ['Where you mark it', 'Admin > Data display > Events', 'Goals > Conversions > Summary'],
       ],
       outro: [
         [
@@ -140,7 +141,7 @@ const term: GlossaryTerm = {
     {
       title: 'Counting one sale twice for bidding',
       body: [
-        'A purchase tracked by the Google Ads tag and imported again from GA4 is the same sale. Google marks Analytics-based conversions as secondary for exactly this reason, so promoting both to primary inflates the numbers ',
+        'A purchase tracked by the Google Ads tag and imported again from GA4 is the same sale. Google sets Analytics-based conversions to secondary when the account already has goals from an Analytics property, to prevent counting the same event twice for bidding. Promoting both to primary inflates the numbers ',
         { label: 'Smart Bidding', href: '/glossary/smart-bidding' },
         ' learns from.',
       ],
@@ -230,6 +231,7 @@ const term: GlossaryTerm = {
     'GA4 is where the actions behind your ad spend get counted, and Google Ads bids on whatever key events you send it. Set retention to the longest period your property allows, keep one counting method per type of key event, and import each sale into Google Ads only once.',
   related: ['smart-bidding', 'target-cpa', 'roas', 'conversion-tracking', 'gclid'],
   sources: [
+    { label: 'Google Ads Help: About primary and secondary conversion actions', href: ADS_PRIMARY },
     { label: 'Google Analytics Help: Introducing the next generation of Google Analytics', href: GA_INTRO },
     { label: 'Google Analytics Help: Key event', href: GA_KEY_EVENT },
     { label: 'Google Analytics Help: Mark events as key events', href: GA_MARK_KEY },

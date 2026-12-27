@@ -38,7 +38,7 @@ const term: GlossaryTerm = {
         " gives each interaction a share based on your account's own data. The four older models (first click, linear, time decay and position-based) are gone, and conversion actions that used them were moved to data-driven attribution.",
       ],
       [
-        'There is no fixed formula to compute data-driven credit by hand. Google compares the paths of customers who converted with the paths of those who did not, and gives more credit to the steps that raise the chance of a conversion. Whatever the split, the shares of one conversion add up to 1, which is why you see decimals such as 0.4 in your reports.',
+        'There is no fixed formula to compute data-driven credit by hand. Google compares the paths of customers who converted with the paths of those who did not, and gives more credit to the steps that raise the chance of a conversion.',
       ],
     ],
     example: [
@@ -69,7 +69,7 @@ const term: GlossaryTerm = {
       ],
       head: ['What you compare', 'Data-driven', 'Last click'],
       rows: [
-        ['Who gets credit', 'Each click or video view that helped', 'Only the final click'],
+        ['Who gets credit', 'Each click or video engagement that helped', 'Only the final click'],
         ['How it decides', 'From your own account data', 'Fixed rule'],
         ['Data it needs', 'Works at any volume, best from 200 conversions in 30 days', 'None'],
         ['Status', 'Default for most actions', 'You switch to it yourself'],
@@ -99,7 +99,7 @@ const term: GlossaryTerm = {
       [
         'Data-driven attribution looks at ',
         { label: 'clicks and video engagements', href: G.dda },
-        ' on Search (including Shopping), YouTube, Display and Demand Gen ads. It sees only your Google ads. A newsletter, a post on Instagram or a friend who recommended you is outside its view, so Google Ads numbers will never match a report that counts all channels.',
+        ' on Search (including Shopping), YouTube, Display and Demand Gen ads. It looks only at interactions with your Google Ads ads. A newsletter, a post on Instagram or a friend who recommended you is outside its view, so totals usually differ from a report that credits all channels.',
       ],
       [
         'Before you argue about models, find out whether the question matters for you. The ',
@@ -149,7 +149,7 @@ const term: GlossaryTerm = {
     {
       title: 'Comparing Google Ads with GA4 to the last digit',
       body: [
-        'The two tools can give credit to different channels: Google Ads only to its own ads, Analytics also to organic and other paid sources. Different totals are normal, a sudden change in the gap is the signal to look into.',
+        'The two tools can give credit to different channels: Google Ads data-driven attribution only to Google Ads interactions, Analytics also to organic and other paid sources. Different totals are normal, a sudden change in the gap is the signal to look into.',
       ],
     },
   ],
@@ -171,8 +171,8 @@ const term: GlossaryTerm = {
     {
       title: 'Choose, and write down why',
       body: [
-        'Data-driven is the default and fits most accounts. Last click is a fair choice when almost every customer buys after a single click, and Google notes that the two ',
-        { label: 'can then give the same result', href: G.dda },
+        'Data-driven is the default and fits most accounts. Google notes that, depending on data availability, the two ',
+        { label: 'can give the same results in certain situations', href: G.dda },
         '.',
       ],
     },

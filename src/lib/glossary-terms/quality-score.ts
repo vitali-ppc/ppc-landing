@@ -92,7 +92,7 @@ const term: GlossaryTerm = {
         ['Used in the auction', 'No', 'Yes'],
         ['When it is counted', 'From past exact searches', 'Again for every search'],
         ['Includes your bid', 'No', 'Yes'],
-        ['Includes your assets', 'No', 'Yes'],
+        ['Includes your assets', 'May not be captured', 'Yes'],
       ],
       outro: [
         [
