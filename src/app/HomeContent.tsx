@@ -2,7 +2,6 @@
 
 import React from "react";
 import SiteFooter from "../components/Footer";
-import PartnerBadge from "../components/PartnerBadge";
 import MobileMenu from "../components/MobileMenu";
 import { GIFTS } from "../lib/free-list";
 
@@ -432,16 +431,14 @@ const Hero: React.FC = () => (
 
         {/* Facts, each one checkable on the product itself. No customer
             counts, no ratings, no badges we have not earned: an unearned trust
-            row costs more than an empty one. The Google Partner badge below is
-            earned (owner 27.12.2026) and links to the public Partners profile. */}
+            row costs more than an empty one. The Google Partner badge (earned,
+            owner 27.12.2026) sits in the footer, not here: agency sites put it
+            in a footer row, never alone under the hero CTA (checked 27.12.2026). */}
         <ul className="kx-trust" aria-label="What you are agreeing to">
           <li>Sign in with Google. Your accounts stay in your name</li>
           <li>Nothing changes until you confirm it, and every change can be rolled back</li>
           <li>Free during early access, no card needed</li>
         </ul>
-        <div style={{ marginTop: 20 }}>
-          <PartnerBadge />
-        </div>
 
         <div className="kx-wedge" role="group" aria-label="Cost comparison">
           <div className="kx-wcell">
