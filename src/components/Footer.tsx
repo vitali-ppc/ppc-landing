@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo } from 'react'
+import PartnerBadge from './PartnerBadge'
 
 interface FooterProps {
   showTitle?: boolean
@@ -43,6 +44,9 @@ export default function Footer(_props: FooterProps) {
           <a href="/privacy-policy" className="kp-foot-link" style={link}>Privacy</a>
           <a href="/terms-of-service" className="kp-foot-link" style={link}>Terms</a>
         </nav>
+        <div style={{ width: '100%' }}>
+          <PartnerBadge />
+        </div>
         <div style={{ width: '100%', fontSize: '12px', color: '#5B6979' }}>
           © Kampaio, {currentYear} · vitalii@kampaio.com
         </div>
