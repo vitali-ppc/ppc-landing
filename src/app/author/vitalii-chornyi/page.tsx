@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Header from '../../../components/Header';
 import Footer from '../../../components/Footer';
+import PartnerBadge from '../../../components/PartnerBadge';
 import { AUTHOR } from '../../../lib/author';
 import { blogPosts, CATEGORY_LABEL } from '../../../lib/posts';
 
@@ -94,6 +95,7 @@ export default function AuthorPage() {
             <p style={{ fontSize: '16px', lineHeight: 1.6, color: '#475569', margin: '0 0 20px' }}>
               Certified Google Ads specialist (Search, Shopping, Display, Video). Personal certifications of the founder, Vitaly Chornyi, issued by Google through Skillshop.
             </p>
+            <div style={{ marginBottom: '20px' }}><PartnerBadge /></div>
             <ul className="kp-cert-grid" style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: '12px' }}>
               {CERTS.map((c) => (
                 <li key={c.href} style={{ border: '1px solid #e5e7eb', borderRadius: '12px', padding: '16px 18px' }}>
