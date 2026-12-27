@@ -12,6 +12,16 @@ export const metadata: Metadata = {
   openGraph: { title: AUTHOR.name, description: AUTHOR.bio, url: AUTHOR.url, type: 'profile' },
 };
 
+// Google Ads certifications (owner 27.12.2026). Names and expiry dates as shown on each
+// Skillshop credential page, checked logged-out on 27.12.2026. Personal certifications of
+// the founder, issued by Google through Skillshop; the name on them is "Vitaly Chornyi".
+const CERTS = [
+  { name: 'Google Ads Search', issued: '2026-12-26', expires: '2027-12-26', until: 'Dec 26, 2027', href: 'https://skillshop.credential.net/665d31dd-6434-4ffc-9100-d2b9ff121651' },
+  { name: 'AI-Powered Shopping ads', issued: '2026-12-26', expires: '2027-12-26', until: 'Dec 26, 2027', href: 'https://skillshop.credential.net/ed659f24-08e7-4350-a24b-951b6046e8f7' },
+  { name: 'Google Ads Display', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/06fc3007-598a-4f04-b810-42f0865bd632' },
+  { name: 'Google Ads Video', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/5c285f63-ef87-4726-b881-b0cbf58f5af8' },
+];
+
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -21,11 +31,23 @@ const jsonLd = [
       '@type': 'Person',
       '@id': AUTHOR.id,
       name: AUTHOR.name,
+      // owner 27.12.2026: the same person is spelled Vitalii on the sister sites and LinkedIn, Vitaly on the Google certificates.
+      alternateName: ['Vitalii Chornyi', 'Vitaly Chornyi'],
       jobTitle: AUTHOR.jobTitle,
       description: AUTHOR.bio,
       url: AUTHOR.url,
       sameAs: [AUTHOR.linkedin],
       worksFor: { '@id': 'https://www.kampaio.com/#organization' },
+      // owner 27.12.2026: credentials as on the Skillshop pages, no invented data.
+      hasCredential: CERTS.map((c) => ({
+        '@type': 'EducationalOccupationalCredential',
+        name: `${c.name} Certification`,
+        credentialCategory: 'certificate',
+        url: c.href,
+        dateCreated: c.issued,
+        expires: c.expires,
+        recognizedBy: { '@type': 'Organization', name: 'Google' },
+      })),
     },
   },
   {
@@ -37,6 +59,7 @@ const jsonLd = [
     ],
   },
 ];
+
 
 const fmt = (d: string) =>
   new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
@@ -64,6 +87,23 @@ export default function AuthorPage() {
             <p style={{ fontSize: '18px', lineHeight: 1.7, color: '#475569', margin: '0 0 20px' }}>{AUTHOR.bio}</p>
             <a href={AUTHOR.linkedin} target="_blank" rel="noopener me" style={{ color: '#0A8294', fontWeight: 600, textDecoration: 'none' }}>LinkedIn profile →</a>
           </header>
+          <section aria-labelledby="certifications" style={{ marginTop: '40px' }}>
+            <h2 id="certifications" style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: '12px', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#64748b', margin: '0 0 12px' }}>
+              Google Ads certifications
+            </h2>
+            <p style={{ fontSize: '16px', lineHeight: 1.6, color: '#475569', margin: '0 0 20px' }}>
+              Certified Google Ads specialist (Search, Shopping, Display, Video). Personal certifications of the founder, Vitaly Chornyi, issued by Google through Skillshop.
+            </p>
+            <ul className="kp-cert-grid" style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: '12px' }}>
+              {CERTS.map((c) => (
+                <li key={c.href} style={{ border: '1px solid #e5e7eb', borderRadius: '12px', padding: '16px 18px' }}>
+                  <div style={{ fontSize: '16px', fontWeight: 600, color: '#1e293b', lineHeight: 1.35, marginBottom: '6px' }}>{c.name}</div>
+                  <div style={{ fontSize: '14px', color: '#64748b', marginBottom: '10px' }}>Valid until {c.until}</div>
+                  <a href={c.href} target="_blank" rel="noopener" style={{ color: '#0A8294', fontWeight: 600, fontSize: '14px', textDecoration: 'none' }}>Verify &rarr;</a>
+                </li>
+              ))}
+            </ul>
+          </section>
           <section aria-labelledby="by-author" style={{ marginTop: '40px' }}>
             <h2 id="by-author" style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: '12px', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#64748b', fontWeight: 600, margin: '0 0 8px' }}>
               Articles by {AUTHOR.name} ({posts.length})
