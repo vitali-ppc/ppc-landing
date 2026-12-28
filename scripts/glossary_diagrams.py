@@ -953,6 +953,56 @@ D["all-conversions"] = (470, head("All conversions (made up)")
     + box(120, 186, 400, 84, "Conversions: 80", "used for bidding", "on") + arrow(320, 274, 320, 298)
     + box(120, 306, 400, 84, "All conversions: 300", "80 + 220, watch only", "off")
     + note("Bid on Conversions, read All conversions.", 440))
+D["language-targeting"] = (470, head("Language targeting from September 2026")
+    + box(120, 66, 400, 84, "Language the person understands", "searches, settings, history", "off") + down(154, 178)
+    + two(186, 84, ("Search ads", "match by ad language", "full"), ("YouTube, Display, Gmail", "campaign setting applies", "on"))
+    + box(120, 306, 400, 84, "Shopping in Performance Max", "not affected", "off")
+    + note("On Search, the ad language is the targeting.", 440))
+D["responsive-display-ads"] = (470, head("Responsive display ads")
+    + box(120, 66, 400, 84, "Your assets", "images, headlines, logos, text", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Google AI combines them", "best mix for each slot", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Ads for sites, apps, YouTube, Gmail", "any size", "full")
+    + note("Up to 15 images per aspect ratio.", 440))
+D["promotion-assets"] = (470, head("Promotion assets (made up)")
+    + box(120, 66, 400, 84, "Occasion: Black Friday", "Oct 15 to Dec 15", "off") + down(154, 178)
+    + two(186, 84, ("20% off", "item $150", "on"), ("Pays $120", "$30 off", "full"))
+    + box(120, 306, 400, 84, "Not edited for 6 months?", "it stops serving", "bad")
+    + note("A click costs the same as a headline click.", 440))
+D["google-ads-scripts"] = (470, head("Google Ads scripts")
+    + box(120, 66, 400, 84, "JavaScript in your account", "Tools > Bulk actions > Scripts", "off") + down(154, 178)
+    + two(186, 84, ("Preview", "see changes first", "on"), ("Run or schedule", "hourly to monthly", "full"))
+    + box(120, 306, 400, 84, "Max 30 minutes per run", "changes cannot be undone", "bad")
+    + note("Always preview before you run.", 440))
+D["campaign-types"] = (470, head("Google Ads campaign types")
+    + box(120, 66, 400, 84, "Performance Max", "all channels in one campaign", "full")
+    + two(186, 84, ("Search", "text ads on results", "on"), ("Shopping", "product listings", "on"))
+    + two(306, 84, ("Video", "YouTube", "off"), ("App and Display", "Display to Demand Gen", "off"))
+    + note("Choose by goal, not by format.", 440))
+D["structured-snippets"] = (470, head("Structured snippets")
+    + two(66, 84, ("Header", "fixed list, e.g. Brands", "on"), ("3+ values", "Nest, Nexus, Chromebook", "on")) + down(154, 178)
+    + box(120, 186, 400, 84, "Shown under the Search ad", "not clickable", "full") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Header and values mismatch", "top reason for disapproval", "bad")
+    + note("Up to 2 headers on computers, 1 on mobile.", 440))
+D["ad-preview-and-diagnosis"] = (470, head("Ad Preview and Diagnosis")
+    + box(120, 66, 400, 84, "Enter a search term", "set location and device", "off") + down(154, 178)
+    + two(186, 84, ("Ad shows", "see the preview", "full"), ("Ad not showing", "read the diagnosis", "bad"))
+    + box(120, 306, 400, 84, "No impressions added", "unlike searching Google", "on")
+    + note("Tools > Troubleshooting.", 440))
+D["dynamic-keyword-insertion"] = (470, head("Keyword insertion (Google's example)")
+    + box(120, 66, 400, 84, "Buy {KeyWord:Chocolate}", "headline code", "off") + down(154, 178)
+    + two(186, 84, ("Keyword fits", "Buy Dark Chocolate", "full"), ("Too long", "Buy Chocolate", "on"))
+    + box(120, 306, 400, 84, "Inserts the keyword", "not the search term", "off")
+    + note("Default text shows when the keyword does not fit.", 440))
+D["manual-cpc"] = (470, head("Manual CPC (Google's example)")
+    + box(120, 66, 400, 84, "Max CPC: $0.25", "you set it", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "500 views, 23 clicks", "pay only for clicks", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "At most $5.75", "23 x $0.25, often less", "full")
+    + note("You pay the actual CPC, not the max.", 440))
+D["google-ads-policies"] = (470, head("Google Ads policies")
+    + two(66, 84, ("Prohibited content", "cannot advertise", "bad"), ("Prohibited practices", "cannot do", "bad"))
+    + two(186, 84, ("Restricted content", "allowed with limits", "on"), ("Editorial and technical", "quality standards", "off"))
+    + box(120, 306, 400, 84, "Violation: ad disapproved", "fix or appeal", "full")
+    + note("Egregious violations: suspension without warning.", 440))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -1121,6 +1171,16 @@ SHARE = {  # slug: (question, main line, example)
     "google-ads-billing": ("How does Google Ads billing work?", "Threshold, prepay, invoice", "Charged at threshold or on the 1st"),
     "invalid-clicks": ("What are invalid clicks?", "Filtered and not charged", "Credits for late finds"),
     "all-conversions": ("What is All conversions?", "Everything, not only what you bid on", "Conversions + secondary"),
+    "language-targeting": ("What is language targeting?", "Search now reads your ad", "Ad language decides on Search"),
+    "responsive-display-ads": ("What are responsive display ads?", "Your assets, Google builds the ad", "Up to 15 images per ratio"),
+    "promotion-assets": ("What are promotion assets?", "The sale sticker on your ad", "Black Friday: 20% off"),
+    "google-ads-scripts": ("What are Google Ads scripts?", "A robot inside your account", "30 minutes per run"),
+    "campaign-types": ("What are the campaign types?", "Pick the shelf for your ad", "Search, Shopping, Video, PMax"),
+    "structured-snippets": ("What are structured snippets?", "A short menu under your ad", "Header + 3 values"),
+    "ad-preview-and-diagnosis": ("What is Ad Preview and Diagnosis?", "Check your ad without counting", "No impressions added"),
+    "dynamic-keyword-insertion": ("What is keyword insertion?", "A blank filled with your keyword", "Buy {KeyWord:Chocolate}"),
+    "manual-cpc": ("What is Manual CPC?", "You set the price per click", "23 x $0.25 = $5.75 max"),
+    "google-ads-policies": ("What are Google Ads policies?", "The house rules of Google Ads", "4 policy areas"),
 }
 
 

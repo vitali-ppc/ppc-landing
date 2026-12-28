@@ -172,6 +172,16 @@ import changeHistory from './glossary-terms/change-history';
 import googleAdsBilling from './glossary-terms/google-ads-billing';
 import invalidClicks from './glossary-terms/invalid-clicks';
 import allConversions from './glossary-terms/all-conversions';
+import languageTargeting from './glossary-terms/language-targeting';
+import responsiveDisplayAds from './glossary-terms/responsive-display-ads';
+import promotionAssets from './glossary-terms/promotion-assets';
+import googleAdsScripts from './glossary-terms/google-ads-scripts';
+import campaignTypes from './glossary-terms/campaign-types';
+import structuredSnippets from './glossary-terms/structured-snippets';
+import adPreviewAndDiagnosis from './glossary-terms/ad-preview-and-diagnosis';
+import dynamicKeywordInsertion from './glossary-terms/dynamic-keyword-insertion';
+import manualCpc from './glossary-terms/manual-cpc';
+import googleAdsPolicies from './glossary-terms/google-ads-policies';
 
 export type { GlossaryTerm };
 
@@ -212,7 +222,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 28.12.2026, stage 13 of PLAN-glossary-200.md
   travelAds, audienceSegments, costPerAcquisition, storeVisits, productRatings, adGroup, leadFormAssets, performancePlanner, locationAssets, priceAssets,
   // 28.12.2026, stage 14 of PLAN-glossary-200.md
-  brandSafety, youtubeShortsAds, imageAssets, brandLift, dailyBudget, searchNetwork, changeHistory, googleAdsBilling, invalidClicks, allConversions];
+  brandSafety, youtubeShortsAds, imageAssets, brandLift, dailyBudget, searchNetwork, changeHistory, googleAdsBilling, invalidClicks, allConversions,
+  // 28.12.2026, stage 15 of PLAN-glossary-200.md
+  languageTargeting, responsiveDisplayAds, promotionAssets, googleAdsScripts, campaignTypes, structuredSnippets, adPreviewAndDiagnosis, dynamicKeywordInsertion, manualCpc, googleAdsPolicies];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
