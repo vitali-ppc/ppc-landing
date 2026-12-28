@@ -223,7 +223,7 @@ export default function ArticleContent() {
 
             {/* Featured snippet intro */}
             <p style={{ ...paragraphStyle, fontSize: '20px', fontWeight: 500, background: '#f8fafc', borderLeft: '4px solid #0A8294', padding: '20px 24px', borderRadius: '8px' }}>
-              Google Ads strategy fails at scale for eight specific reasons that compound between $30K and $100K per month: auction signal exhaustion, Smart Bidding training dilution, attribution decay, audience saturation, creative fatigue, org silos, KPI misalignment, and vendor stack sprawl. Viral 5-step scaling frameworks miss every single one.
+              Google Ads strategy fails at scale for eight specific reasons that compound between $30K and $100K per month: auction signal exhaustion, Smart Bidding training dilution, attribution decay, audience saturation, <a href="/glossary/creative-fatigue" style={{ color: '#0A8294', textDecoration: 'underline' }}>creative fatigue</a>, org silos, KPI misalignment, and vendor stack sprawl. Viral 5-step scaling frameworks miss every single one.
             </p>
 
             <KeyTakeaways
@@ -351,13 +351,13 @@ export default function ArticleContent() {
             <section id="pattern-4">
               <h2 style={h2Style}>Pattern 4: Audience Signal Saturation</h2>
               <p style={paragraphStyle}>
-                The audience layer saturates differently from the auction layer. In-market segments, custom audiences, customer match lists, all have population ceilings. Once your customer match list is exhausted relative to audience-eligible inventory, expansion stops regardless of budget. In-market segments behave similarly: at scale you compete against every other advertiser bidding the same segment, so CPMs rise and reach plateaus.
+                The audience layer saturates differently from the auction layer. <a href="/glossary/in-market-audiences" style={{ color: '#0A8294', textDecoration: 'underline' }}>In-market segments</a>, custom audiences, customer match lists, all have population ceilings. Once your customer match list is exhausted relative to audience-eligible inventory, expansion stops regardless of budget. In-market segments behave similarly: at scale you compete against every other advertiser bidding the same segment, so CPMs rise and reach plateaus.
               </p>
               <p style={paragraphStyle}>
                 The measurement to watch: match rate plateau alongside declining impressions on matched audiences quarter over quarter, despite increased budget. If you cannot push more impressions through your highest-intent audiences with more money, you have hit the ceiling.
               </p>
               <p style={paragraphStyle}>
-                Remedy: layer outward. Lookalike expansion catches a wider population correlated with your seed. Topic and affinity audiences move further out. Trade-off is precision. Keep high-intent audiences as a known-CTR anchor and treat broader layers as discovery vehicles with their own ROAS targets and budget envelopes.
+                Remedy: layer outward. Lookalike expansion catches a wider population correlated with your seed. Topic and <a href="/glossary/affinity-audiences" style={{ color: '#0A8294', textDecoration: 'underline' }}>affinity audiences</a> move further out. Trade-off is precision. Keep high-intent audiences as a known-CTR anchor and treat broader layers as discovery vehicles with their own ROAS targets and budget envelopes.
               </p>
             </section>
 

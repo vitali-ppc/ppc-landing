@@ -269,7 +269,7 @@ export default function ArticleContent() {
               Responsive Search Ads Best Practices for Senior PPC Managers (2026)
             </h1>
             <p style={{ fontSize: '20px', color: '#64748b', marginBottom: '32px', lineHeight: '1.6', fontWeight: '500' }}>
-              ML signal quality, asset-combination math, ad strength forensics, pinning trade-offs, and variant testing with real statistical significance windows.
+              ML signal quality, asset-combination math, <a href="/glossary/ad-strength" style={{ color: '#0A8294', textDecoration: 'underline' }}>ad strength</a> forensics, pinning trade-offs, and variant testing with real statistical significance windows.
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '0px', paddingBottom: '28px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
@@ -317,7 +317,7 @@ export default function ArticleContent() {
                 Senior PPC managers running RSAs at scale should standardize on five practices: run at least 2 RSAs per ad group with &quot;Good&quot; or &quot;Excellent&quot; ad strength, fill all 15 headlines and 4 descriptions, pin only when compliance forces it (and pin 3+ assets per slot), pair every RSA with Smart Bidding (Target ROAS or Target CPA), and review the combinations report every 14 days. Google&apos;s own data (<a href="https://support.google.com/google-ads/answer/7684791" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, 2024</a>) shows the 2nd RSA per ad group lifts conversions 6.6%, and the 3rd adds another 3.7%.
               </p>
               <p style={pStyle}>
-                Below we walk each one at Sara-level: what the doc says, what the ML actually rewards, and where the official advice quietly breaks under load. If you manage 10+ accounts, the gap between &quot;filling out the form&quot; and &quot;feeding the ML the signal it needs&quot; is where your year-over-year CTR delta lives.
+                Below we walk each one at Sara-level: what the doc says, what the ML actually rewards, and where the official advice quietly breaks under load. If you manage 10+ accounts, the gap between &quot;filling out the form&quot; and &quot;feeding the ML the signal it needs&quot; is where your year-over-year <a href="/glossary/click-through-rate" style={{ color: '#0A8294', textDecoration: 'underline' }}>CTR</a> delta lives.
               </p>
               <p style={pStyle}>
                 RSAs are not a creative format. They are a signal-collection mechanism that Google renders as creative. The mental model matters because it tells you which knobs to turn (asset variety, combination space, significance windows) and which to leave alone (forcing a specific headline order because marketing wants it).
@@ -411,7 +411,7 @@ export default function ArticleContent() {
               </div>
 
               <p style={pStyle}>
-                Character forensics. Headlines 30 chars, descriptions 90, path fields 15. Mobile truncation reality: descriptions clip around 60 characters on small screens, and the truncation is hard. Front-load the value prop in the first 50 chars.
+                Character forensics. Headlines 30 chars, descriptions 90, <a href="/glossary/display-url" style={{ color: '#0A8294', textDecoration: 'underline' }}>path fields</a> 15. Mobile truncation reality: descriptions clip around 60 characters on small screens, and the truncation is hard. Front-load the value prop in the first 50 chars.
               </p>
               <p style={pStyle}>
                 Diminishing returns kick in fast. Google&apos;s data says you hit roughly 90% of ML benefit at 8 headlines. Below 6, the system runs hungry and ad strength caps at &quot;Average&quot;. Most operators stop at 10 because writing 5 more &quot;good&quot; headlines is hard. Generating them is the bottleneck, not the marginal performance.

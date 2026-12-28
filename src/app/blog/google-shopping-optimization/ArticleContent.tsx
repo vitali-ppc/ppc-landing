@@ -564,7 +564,7 @@ export default function ArticleContent() {
               <h2 style={h2Style}>Feed Quality: The Foundation That Bids Cannot Compensate For</h2>
               <p style={pStyle}>
                 Product feed quality is Google&apos;s primary signal for deciding which queries your
-                Shopping ads appear on. Bidding more cannot fix a feed that does not match buyer
+                <a href="/glossary/shopping-ads" style={{ color: '#0A8294', textDecoration: 'underline' }}>Shopping ads</a> appear on. Bidding more cannot fix a feed that does not match buyer
                 intent. Both Standard Shopping and Performance Max draw from the same feed signals as
                 their relevance foundation.
               </p>
@@ -582,7 +582,7 @@ export default function ArticleContent() {
                 >
                   Google Merchant Center Help, 2024
                 </a>
-                ). Product titles get truncated in most ad formats. Think about how one SKU differs
+                ). Product titles get truncated in most <a href="/glossary/ad-formats" style={{ color: '#0A8294', textDecoration: 'underline' }}>ad formats</a>. Think about how one SKU differs
                 from another and name that difference in the title. Specificity is what connects your
                 product to a buyer&apos;s exact search.
               </p>
@@ -626,7 +626,7 @@ export default function ArticleContent() {
                 into relevant auctions.
               </p>
               <p style={pStyle}>
-                Custom labels are for your bid logic, not Google&apos;s relevance algorithm. Custom labels
+                <a href="/glossary/custom-labels" style={{ color: '#0A8294', textDecoration: 'underline' }}>Custom labels</a> are for your bid logic, not Google&apos;s relevance algorithm. Custom labels
                 segment products into tROAS tiers (High/Mid/Low margin, Bestseller, New arrivals).
                 They do not influence which queries trigger your ads. One operational caution: do not
                 change product type, brand, or Google product category without first checking your

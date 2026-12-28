@@ -361,7 +361,7 @@ export default function ArticleContent() {
                 <strong>Economics.</strong> Agencies are profitable on $20K+/month spend. For a $5K spend SMB, a $1.5K fee equals 30% of total ad budget going to management instead of working media. That math leaves zero margin for senior work. Juniors get assigned, templated strategies get applied.
               </p>
               <p style={pStyle}>
-                <strong>Performance Max changed the value-add.</strong> Before pMax launched in 2021, agencies earned fees on bid management, keyword research, and ad copy testing. By 2022, pMax had absorbed most of that into Google&apos;s algorithm. Smart Bidding now handles bid work at a level no human can match when conversion volume is adequate. Agencies that did not pivot to creative and <a href="/blog/google-ads-strategy" style={linkStyle}>strategy</a> are now billing for work the platform automates.
+                <strong>Performance Max changed the value-add.</strong> Before pMax launched in 2021, agencies earned fees on bid management, <a href="/glossary/keyword-research" style={{ color: '#0A8294', textDecoration: 'underline' }}>keyword research</a>, and ad copy testing. By 2022, pMax had absorbed most of that into Google&apos;s algorithm. Smart Bidding now handles bid work at a level no human can match when conversion volume is adequate. Agencies that did not pivot to creative and <a href="/blog/google-ads-strategy" style={linkStyle}>strategy</a> are now billing for work the platform automates.
               </p>
               <p style={pStyle}>
                 <strong>The reporting trap.</strong> Most agency monthly reports are PDF exports of the Google Ads dashboard with brand colors on top. You see the same numbers in the same UI. One older industry survey cited by PPC.co found that only 10% of Google Ads accounts get weekly updates from their manager.
@@ -396,7 +396,7 @@ export default function ArticleContent() {
               <h3 id="sign-2" style={h3Style}>Sign 2: The Change History Is Empty</h3>
               <p style={pStyle}>The smoking gun. Most readers do not know they can audit it.</p>
               <p style={pStyle}>
-                In Google Ads: Tools and settings, then <a href="https://support.google.com/google-ads/answer/2454072" style={linkStyle} target="_blank" rel="noopener noreferrer">Change History</a>. Filter to the last 30 days. For an active account spending $5K or more per month, you should see 20 to 30 changes minimum: bid adjustments, negative keyword adds, asset rotations, audience tweaks. Anything less and the agency is not doing weekly work. They are letting Smart Bidding do everything while billing you for project management overhead.
+                In Google Ads: Tools and settings, then <a href="https://support.google.com/google-ads/answer/2454072" style={linkStyle} target="_blank" rel="noopener noreferrer">Change History</a>. Filter to the last 30 days. For an active account spending $5K or more per month, you should see 20 to 30 changes minimum: <a href="/glossary/bid-adjustments" style={{ color: '#0A8294', textDecoration: 'underline' }}>bid adjustments</a>, negative keyword adds, asset rotations, audience tweaks. Anything less and the agency is not doing weekly work. They are letting Smart Bidding do everything while billing you for project management overhead.
               </p>
 
               {/* VISUAL 2: Inline SVG illustration of an empty change history */}
@@ -627,7 +627,7 @@ export default function ArticleContent() {
                 <strong>Step 2: Download change history, search terms, and conversion data for the last 6 months.</strong> Your baseline. Even if the agency revokes access later, you have the export.
               </p>
               <p style={pStyle}>
-                <strong>Step 3: Set up independent conversion tracking.</strong> Many agencies use their own GA4 property or GTM container. Create yours in parallel. Verify numbers match for 7-14 days before firing. If the numbers don&apos;t match, work the <a href="/blog/google-ads-conversion-tracking-not-working" style={linkStyle}>conversion tracking diagnostic</a> before you sign the cancellation letter - agency-installed tracking is a common home for tag misfires and Consent Mode v2 traps that distort every report you&apos;ve seen for months.
+                <strong>Step 3: Set up independent conversion tracking.</strong> Many agencies use their own <a href="/glossary/ga4" style={{ color: '#0A8294', textDecoration: 'underline' }}>GA4</a> property or GTM container. Create yours in parallel. Verify numbers match for 7-14 days before firing. If the numbers don&apos;t match, work the <a href="/blog/google-ads-conversion-tracking-not-working" style={linkStyle}>conversion tracking diagnostic</a> before you sign the cancellation letter - agency-installed tracking is a common home for tag misfires and Consent Mode v2 traps that distort every report you&apos;ve seen for months.
               </p>
               <p style={pStyle}>
                 <strong>Step 4: Run the agency and a tool in parallel for 30 days.</strong> Connect the Kampaio dashboard, free during early access. Compare what its 14 automatic checks flag vs. what the agency actually does. The gap is visible immediately.

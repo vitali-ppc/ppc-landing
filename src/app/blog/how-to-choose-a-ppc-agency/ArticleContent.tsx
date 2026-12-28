@@ -256,12 +256,12 @@ export default function ArticleContent() {
                 <li style={liStyle}><strong>Account structure</strong>: campaign segmentation, ad group architecture, match type strategy</li>
                 <li style={liStyle}><strong>Keyword and negative keyword strategy</strong>: ongoing search terms review, blocking irrelevant traffic</li>
                 <li style={liStyle}><strong>Bid and budget management</strong>: <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>Smart Bidding adjustments</a>, budget pacing</li>
-                <li style={liStyle}><strong>Ad copy and creative testing</strong>: RSA headline rotation, A/B testing, seasonal updates</li>
+                <li style={liStyle}><strong>Ad copy and creative testing</strong>: RSA headline rotation, <a href="/glossary/ab-testing" style={{ color: '#0A8294', textDecoration: 'underline' }}>A/B testing</a>, seasonal updates</li>
                 <li style={liStyle}><strong>Performance Max budget allocation</strong>: asset group setup, audience signals, PMax vs Search budget split (<a href="https://developers.google.com/google-ads/api/performance-max" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads: About Performance Max</a>)</li>
                 <li style={liStyle}><strong>Reporting</strong>: a weekly or monthly view of spend, conversions, ROAS, and next steps</li>
               </ol>
               <p style={pStyle}>
-                PMax budget allocation and auction insights interpretation require genuine expertise. Basic reporting and copy edits do not. A good agency assigns a named senior strategist to your account, but small accounts ($3-15K spend) tend to get junior managers, because the economics don&apos;t justify senior time at that fee level.
+                PMax budget allocation and <a href="/glossary/auction-insights" style={{ color: '#0A8294', textDecoration: 'underline' }}>auction insights</a> interpretation require genuine expertise. Basic reporting and copy edits do not. A good agency assigns a named senior strategist to your account, but small accounts ($3-15K spend) tend to get junior managers, because the economics don&apos;t justify senior time at that fee level.
               </p>
             </section>
 
@@ -386,7 +386,7 @@ export default function ArticleContent() {
                     <li>They retain your Google Ads account under their MCC and you cannot access it independently</li>
                     <li>12-month lock-in contracts with no exit clause</li>
                     <li>Vague deliverables: &ldquo;We&apos;ll optimize&rdquo; with no monthly list</li>
-                    <li>The sales rep cannot explain Target ROAS vs Target CPA</li>
+                    <li>The sales rep cannot explain Target ROAS vs <a href="/glossary/target-cpa" style={{ color: '#0A8294', textDecoration: 'underline' }}>Target CPA</a></li>
                     <li>White-label reselling: billing for in-house work but outsourcing to a third party</li>
                   </ul>
                 </div>

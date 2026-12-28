@@ -290,7 +290,7 @@ export default function ArticleContent() {
                 Five structural differences separate a B2B paid search agency from a standard e-commerce or lead-gen PPC engagement: longer sales cycles, pipeline and SQL data as the real KPI instead of transactions, low-search-volume high-CPC keywords, multi-stakeholder buying committees, and overlap with account-based marketing (ABM) targeting. Skip any one of these five in your evaluation, and you&apos;re grading the wrong account.
               </p>
               <p style={para}>
-                <strong>What does a B2B agency do?</strong> A B2B paid search agency builds keyword strategy around low-volume, high-intent terms rather than broad transactional ones, aligns landing pages and offers to a longer nurture path instead of an immediate purchase, sets up CRM and offline-conversion tracking so ad spend connects to actual pipeline, and coordinates with sales on what counts as a qualified lead. That work is table stakes, though. Doing it correctly is not, by itself, evidence the agency is generating revenue; it just confirms they&apos;re running a B2B-appropriate program in the first place.
+                <strong>What does a B2B agency do?</strong> A B2B paid search agency builds keyword strategy around low-volume, high-intent terms rather than broad transactional ones, aligns <a href="/glossary/landing-page" style={{ color: '#0A8294', textDecoration: 'underline' }}>landing pages</a> and offers to a longer nurture path instead of an immediate purchase, sets up CRM and offline-conversion tracking so ad spend connects to actual pipeline, and coordinates with sales on what counts as a qualified lead. That work is table stakes, though. Doing it correctly is not, by itself, evidence the agency is generating revenue; it just confirms they&apos;re running a B2B-appropriate program in the first place.
               </p>
               <p style={para}>
                 A general or e-commerce PPC agency optimizes for immediate conversions, metrics that arrive fast and report easily. A B2B engagement produces almost none of that speed. If your agency&apos;s setup and reporting still look like an e-commerce account (conversion volume front and center, sales cycle treated as an afterthought), that&apos;s the first thing to check before you even get to timing and metrics. For the full structural breakdown of channels, account structure, and keyword strategy, <a href="/blog/b2b-ppc-guide" style={linkStyle}>our B2B PPC guide</a> covers the setup layer this article assumes you already have in place.
@@ -429,7 +429,7 @@ export default function ArticleContent() {
               <ol style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '32px' }}>
                 <li style={{ marginBottom: '12px' }}>Can you name your SQL rate for leads this agency generated, not just your MQL count?</li>
                 <li style={{ marginBottom: '12px' }}>Has it been at least as long as your sales cycle since the current strategy launched?</li>
-                <li style={{ marginBottom: '12px' }}>Does the monthly report lead with pipeline or SQL numbers, or with MQL and CTR numbers?</li>
+                <li style={{ marginBottom: '12px' }}>Does the monthly report lead with pipeline or SQL numbers, or with MQL and <a href="/glossary/click-through-rate" style={{ color: '#0A8294', textDecoration: 'underline' }}>CTR</a> numbers?</li>
                 <li style={{ marginBottom: '12px' }}>Can the agency connect a specific click or campaign to an opportunity in your CRM?</li>
                 <li style={{ marginBottom: '12px' }}>Has raw CPL dropped while SQL rate stayed flat or fell?</li>
                 <li style={{ marginBottom: '12px' }}>Is cost per opportunity tracked anywhere, or only cost per lead?</li>
@@ -478,7 +478,7 @@ export default function ArticleContent() {
             {/* CTA */}
             <section id="cta">
               <p style={para}>
-                If your monthly report leads with MQLs and CTR and you can&apos;t answer your SQL rate off the top of your head, fix that before your next renewal conversation, not after. Kampaio is one option for B2B teams whose spend or headcount doesn&apos;t justify a full agency retainer, not the only right answer, but a fast way to see spend, CPA and ROAS for every campaign on one screen without hiring an agency to get there.
+                If your monthly report leads with MQLs and CTR and you can&apos;t answer your SQL rate off the top of your head, fix that before your next renewal conversation, not after. Kampaio is one option for B2B teams whose spend or headcount doesn&apos;t justify a full agency retainer, not the only right answer, but a fast way to see spend, <a href="/glossary/cost-per-acquisition" style={{ color: '#0A8294', textDecoration: 'underline' }}>CPA</a> and ROAS for every campaign on one screen without hiring an agency to get there.
               </p>
 
               <div style={{ background: 'linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%)', borderRadius: '16px', padding: '40px', textAlign: 'center', marginTop: '48px', marginBottom: '40px' }}>

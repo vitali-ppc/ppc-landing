@@ -446,7 +446,7 @@ export default function ArticleContent() {
               <p style={paragraphStyle}>
                 Negative keywords earn their keep when a campaign&apos;s conversion volume is still building, or when a category is clearly
                 off-brand or off-intent regardless of what Smart Bidding is doing with the data. They add diminishing value once a campaign is
-                stable on Target ROAS or Target CPA with strong conversion volume, because Smart Bidding is already discounting most of the
+                stable on Target ROAS or <a href="/glossary/target-cpa" style={{ color: '#0A8294', textDecoration: 'underline' }}>Target CPA</a> with strong conversion volume, because Smart Bidding is already discounting most of the
                 same bad queries the negative list would block.
               </p>
               <p style={paragraphStyle}>
@@ -460,7 +460,7 @@ export default function ArticleContent() {
                 Lolk is less right about campaigns still building signal. Early in a campaign&apos;s life, or after a budget or goal change
                 resets the learning period, Performance Max explores more broadly, and off-intent categories (jobs, free, DIY, competitor
                 brand terms) can burn budget before Smart Bidding has enough conversions to discount them on its own. That is when a short,
-                category-based negative list does real work. AI Max raises the same tension at higher intensity. It broadens match and
+                category-based negative list does real work. <a href="/glossary/ai-max" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI Max</a> raises the same tension at higher intensity. It broadens match and
                 creative automation further, which strengthens the case for letting the algorithm handle it, but does nothing to weaken the
                 case for blocking obviously off-intent categories by hand. For the deeper mechanics, see{' '}
                 <a href="/blog/google-ads-ai-max" style={linkStyle}>Google Ads AI Max</a>.
@@ -524,7 +524,7 @@ export default function ArticleContent() {
                 do nothing for wasted spend on Display, YouTube, or Discovery placements, a real disadvantage relative to channel-specific
                 campaigns where every placement is directly controllable. Second, placement-level transparency stays limited, and Quality
                 Score is not visible at the PMax level the way it is in standard Search campaigns. Third, a negative list cannot repair a
-                misconfigured asset group, weak creative, or broken conversion tracking and attribution. If a campaign underperforms because
+                misconfigured <a href="/glossary/asset-group" style={{ color: '#0A8294', textDecoration: 'underline' }}>asset group</a>, weak creative, or broken conversion tracking and attribution. If a campaign underperforms because
                 tracking fires on the wrong event, no negative list fixes that. For that diagnostic, see{' '}
                 <a href="/blog/performance-max-not-converting" style={linkStyle}>Performance Max not converting</a>.
               </p>

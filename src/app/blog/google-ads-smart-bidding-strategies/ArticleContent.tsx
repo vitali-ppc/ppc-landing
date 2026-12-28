@@ -318,7 +318,7 @@ export default function ArticleContent() {
               <div style={{ background: '#fffbeb', border: '1px solid #fde68a', borderLeft: '4px solid #f59e0b', borderRadius: '8px', padding: '20px 24px', margin: '32px 0' }}>
                 <div style={{ fontWeight: 700, color: '#92400e', marginBottom: '12px', fontSize: '15px', textTransform: 'uppercase', letterSpacing: '0.04em' }}>TL;DR</div>
                 <ul style={{ margin: 0, paddingLeft: '20px', fontSize: '16px', color: '#1e293b', lineHeight: 1.7 }}>
-                  <li style={{ marginBottom: '8px' }}>Smart Bidding = 4 strategies: Target CPA, Target ROAS, Maximize Conversions, Maximize Conversion Value. Maximize Clicks and Target Impression Share are automated bidding but NOT Smart Bidding.</li>
+                  <li style={{ marginBottom: '8px' }}>Smart Bidding = 4 strategies: Target CPA, Target ROAS, Maximize Conversions, Maximize Conversion Value. Maximize Clicks and <a href="/glossary/target-impression-share" style={{ color: '#0A8294', textDecoration: 'underline' }}>Target Impression Share</a> are automated bidding but NOT Smart Bidding.</li>
                   <li style={{ marginBottom: '8px' }}>Choice depends on two questions: what are you optimizing for, and do you have enough conversion data?</li>
                   <li style={{ marginBottom: '8px' }}>Every Smart Bidding strategy has a data floor. Below it, the algorithm guesses.</li>
                   <li style={{ marginBottom: 0 }}>Most common mistake: Maximize Conversions with no CPA cap on a new campaign.</li>
@@ -368,7 +368,7 @@ export default function ArticleContent() {
               </div>
 
               <p style={paragraphStyle}>
-                One legacy note: Enhanced CPC (eCPC) is effectively retired. Google&apos;s dedicated help page for eCPC returns a 404. Do not start new campaigns on it.
+                One legacy note: <a href="/glossary/enhanced-cpc" style={{ color: '#0A8294', textDecoration: 'underline' }}>Enhanced CPC</a> (eCPC) is effectively retired. Google&apos;s dedicated help page for eCPC returns a 404. Do not start new campaigns on it.
               </p>
               <p style={paragraphStyle}>
                 Each strategy is most often chosen in comparison with its nearest neighbor. The next two sections cover those pairs.
@@ -475,7 +475,7 @@ export default function ArticleContent() {
                 Smart Bidding does not learn from nothing. Each strategy needs a minimum conversion volume before its predictions are reliable enough to outperform simpler approaches.
               </p>
               <p style={paragraphStyle}>
-                Google&apos;s official guidance recommends measuring performance over longer time periods that have at least 30 conversions, such as a month or longer (50 conversions for Target ROAS) (<a href="https://support.google.com/google-ads/answer/7065882?hl=en" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help: About Smart Bidding</a>). Practitioners on tightly segmented campaigns set the floor lower: roughly 15 conversions per month before tCPA runs reliably (Matelso). Portfolio bidding across campaigns can hit the 30-conversion floor faster than a single small campaign can.
+                Google&apos;s official guidance recommends measuring performance over longer time periods that have at least 30 conversions, such as a month or longer (50 conversions for Target ROAS) (<a href="https://support.google.com/google-ads/answer/7065882?hl=en" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help: About Smart Bidding</a>). Practitioners on tightly segmented campaigns set the floor lower: roughly 15 conversions per month before tCPA runs reliably (Matelso). <a href="/glossary/portfolio-bid-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>Portfolio bidding</a> across campaigns can hit the 30-conversion floor faster than a single small campaign can.
               </p>
 
               {/* VISUAL 4: Mermaid flowchart, readiness decision (linear, fits TD well) */}

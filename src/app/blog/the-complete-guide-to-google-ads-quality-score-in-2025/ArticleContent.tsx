@@ -280,7 +280,7 @@ export default function ArticleContent() {
                 <li style={{ marginBottom: '16px' }}><strong>Group keywords by theme:</strong> Create tightly themed ad groups for higher relevance.</li>
                 <li style={{ marginBottom: '16px' }}><strong>Write compelling, relevant ads:</strong> Match ad copy to keywords and user intent.</li>
                 <li style={{ marginBottom: '16px' }}><strong>Optimize landing pages:</strong> Ensure fast load times, mobile-friendliness, and clear calls to action.</li>
-                <li style={{ marginBottom: '16px' }}><strong>Use all available assets:</strong> Sitelinks, callouts, and structured snippets can boost CTR and relevance.</li>
+                <li style={{ marginBottom: '16px' }}><strong>Use all available assets:</strong> Sitelinks, <a href="/glossary/callout-assets" style={{ color: '#0A8294', textDecoration: 'underline' }}>callouts</a>, and structured snippets can boost CTR and relevance.</li>
                 <li style={{ marginBottom: '16px' }}><strong>Monitor and test regularly:</strong> Track Quality Score changes and test new ideas to keep improving.</li>
               </ul>
             </section>

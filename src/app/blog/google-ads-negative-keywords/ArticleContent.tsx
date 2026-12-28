@@ -266,7 +266,7 @@ export default function ArticleContent() {
                 Negatives do not raise <a href="/blog/the-complete-guide-to-google-ads-quality-score-in-2025" style={linkStyle}>Quality Score</a> directly. Removing irrelevant queries improves CTR and conversion rate on remaining traffic, which can lift Quality Score as a second-order effect. Negatives are a targeting filter, not a quality signal.
               </p>
               <p style={pStyle}>
-                What negatives cannot do: they do not fix a bidding problem. If a query is relevant but converts poorly, the fix is bid adjustment. Our <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>guide to Google Ads Smart Bidding strategies</a> covers how bid <a href="/blog/google-ads-strategy" style={linkStyle}>strategy</a> interacts with the signal Smart Bidding learns from. They do not work retroactively. And they do not match close variants.
+                What negatives cannot do: they do not fix a bidding problem. If a query is relevant but converts poorly, the fix is bid adjustment. Our <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>guide to Google Ads Smart Bidding strategies</a> covers how bid <a href="/blog/google-ads-strategy" style={linkStyle}>strategy</a> interacts with the signal Smart Bidding learns from. They do not work retroactively. And they do not match <a href="/glossary/close-variants" style={{ color: '#0A8294', textDecoration: 'underline' }}>close variants</a>.
               </p>
               <p style={pStyle}>
                 A practical scale check: a $5K/month account leaking 12% of spend to &quot;free&quot;, &quot;jobs&quot;, &quot;salary&quot;, and &quot;diy&quot; queries is losing $600/month. Smart Bidding cannot fix auction eligibility. Negatives can.
@@ -325,13 +325,13 @@ export default function ArticleContent() {
                 The hierarchy level determines how broadly a negative applies and how hard it is to maintain.
               </p>
               <p style={pStyle}>
-                <strong>Decision rule:</strong> universal junk goes on a shared list, intent nuance goes campaign-level, traffic sculpting goes ad-group-level, brand safety goes account-level.
+                <strong>Decision rule:</strong> universal junk goes on a shared list, intent nuance goes campaign-level, traffic sculpting goes ad-group-level, <a href="/glossary/brand-safety" style={{ color: '#0A8294', textDecoration: 'underline' }}>brand safety</a> goes account-level.
               </p>
 
               <InlineSVG svg={hierarchySvg} caption="Higher in the tree means broader reach; a shared list cuts across campaigns for universal junk terms" ariaLabel="Diagram showing negative keyword scope from account level down to ad group level, plus a shared list that cuts across campaigns" />
 
               <p style={pStyle}>
-                <strong>Account-level negatives</strong> (Tools &gt; Shared library &gt; Exclusion lists): reserve for brand-safety terms and universally irrelevant terms. Account-level lists now apply to Performance Max and Demand Gen. Use sparingly, it is a blunt instrument.
+                <strong>Account-level negatives</strong> (Tools &gt; Shared library &gt; Exclusion lists): reserve for brand-safety terms and universally irrelevant terms. Account-level lists now apply to Performance Max and <a href="/glossary/demand-gen" style={{ color: '#0A8294', textDecoration: 'underline' }}>Demand Gen</a>. Use sparingly, it is a blunt instrument.
               </p>
               <p style={pStyle}>
                 <strong>Shared negative keyword lists:</strong> build once, apply to many campaigns. A &quot;junk terms&quot; list covering &quot;free&quot;, &quot;jobs&quot;, &quot;diy&quot;, &quot;login&quot;, &quot;salary&quot; applied account-wide means updating one place protects everywhere. Six useful named categories: irrelevant searches, competitor brands, brands not sold, generics, own brand, product names. (<a href="https://support.google.com/google-ads/answer/7449003?hl=en" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, Negative keyword lists</a>)

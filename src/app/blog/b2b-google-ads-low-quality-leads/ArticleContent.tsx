@@ -286,7 +286,7 @@ export default function ArticleContent() {
                 The schema does not have to match true economics perfectly. It has to be directionally accurate and consistent. Smart Bidding learns the gradient between stages, not the absolute dollar amounts.
               </p>
               <p style={paraStyle}>
-                Implementation paths by stack: HubSpot has a native Google Ads integration that handles GCLID and stage uploads in a few clicks. Salesforce uses the Marketing Cloud connector or a third-party (Zapier, LeadsBridge). Engineering teams can use the Google Ads API or the modern Conversions API directly.
+                Implementation paths by stack: HubSpot has a native Google Ads integration that handles GCLID and stage uploads in a few clicks. Salesforce uses the Marketing Cloud connector or a third-party (Zapier, LeadsBridge). Engineering teams can use the <a href="/glossary/google-ads-api" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads API</a> or the modern Conversions API directly.
               </p>
               <p style={paraStyle}>
                 Only about 13 percent of businesses send any offline conversion feedback back to Google Ads (<a href="https://pete-bowen.com/how-i-improve-lead-quality-by-telling-google-which-leads-are-good" target="_blank" rel="noopener noreferrer" style={linkStyle}>Pete Bowen, 2025</a>). That gap is most of why so many B2B accounts feel Google Ads does not work for them. Closing it typically reduces average cost-per-lead by around 31 percent (<a href="https://www.themarketingblender.com/google-ads-for-b2b-whats-working-in-2026-and-whats-not/" target="_blank" rel="noopener noreferrer" style={linkStyle}>The Marketing Blender, 2026</a>).
@@ -377,10 +377,10 @@ export default function ArticleContent() {
                 </table>
               </div>
               <p style={paraStyle}>
-                Implementation tactic: stack exclusions at the account level (Tools, Shared library, Audience manager) so they apply to every campaign. Per-campaign exclusion lists drift out of sync quickly. Account-level lists do not.
+                Implementation tactic: stack exclusions at the account level (Tools, Shared library, <a href="/glossary/audience-manager" style={{ color: '#0A8294', textDecoration: 'underline' }}>Audience manager</a>) so they apply to every campaign. Per-campaign exclusion lists drift out of sync quickly. Account-level lists do not.
               </p>
               <p style={paraStyle}>
-                One caveat. Customer Match list size has to hit Google&apos;s match threshold (typically 1,000+ users) before it activates as an exclusion. Smaller B2B accounts may not have list density to use this lever yet. Build the list anyway, it will activate once volume catches up.
+                One caveat. <a href="/glossary/customer-match" style={{ color: '#0A8294', textDecoration: 'underline' }}>Customer Match</a> list size has to hit Google&apos;s match threshold (typically 1,000+ users) before it activates as an exclusion. Smaller B2B accounts may not have list density to use this lever yet. Build the list anyway, it will activate once volume catches up.
               </p>
             </section>
 

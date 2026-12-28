@@ -570,7 +570,7 @@ export default function ArticleContent() {
               </p>
               <ol style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '32px' }}>
                 <li style={{ marginBottom: '20px' }}>
-                  <strong>Offline conversion imports (OCI).</strong> Capture the GCLID at form fill, store it in your CRM, and
+                  <strong>Offline conversion imports (OCI).</strong> Capture the <a href="/glossary/gclid" style={{ color: '#0A8294', textDecoration: 'underline' }}>GCLID</a> at form fill, store it in your CRM, and
                   upload stage updates (MQL, SQL, Won) back to Google. The upload fails silently if GCLID is not stored at
                   submission time - that is the prerequisite to verify first. Before setting up OCI, make sure your conversion
                   tracking foundation is solid: our{' '}
@@ -610,8 +610,8 @@ export default function ArticleContent() {
                 <li style={{ marginBottom: '20px' }}>
                   <strong>Form filtering.</strong> Require a business email and add a company-size or use-case question. Lower
                   raw volume is the tradeoff; for B2B accounts with ACV above $10K it almost always improves pipeline-CAC.
-                  Lead form assets produce more leads at lower CPL than landing page forms, but at lower quality because they
-                  have less friction. Landing page forms allow the qualifying questions that win on pipeline-valued CAC.
+                  <a href="/glossary/lead-form-assets" style={{ color: '#0A8294', textDecoration: 'underline' }}>Lead form assets</a> produce more leads at lower CPL than landing page forms, but at lower quality because they
+                  have less friction. Landing page forms allow the qualifying questions that win on pipeline-valued <a href="/glossary/customer-acquisition-cost" style={{ color: '#0A8294', textDecoration: 'underline' }}>CAC</a>.
                 </li>
                 <li style={{ marginBottom: '20px' }}>
                   <strong>Negative keyword hygiene.</strong> Mine the search terms report weekly and add wrong-intent queries

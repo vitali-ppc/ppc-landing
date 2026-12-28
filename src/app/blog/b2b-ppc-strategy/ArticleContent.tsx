@@ -444,7 +444,7 @@ export default function ArticleContent() {
                 The practitioner-cited threshold is 30+ conversions per campaign before switching to Max Conversion Value or Target ROAS on lead value (<a href="https://www.reddit.com/r/PPC/comments/qakzui/b2b_ppc_strategy/" style={linkStyle} target="_blank" rel="noopener noreferrer">r/PPC, 2026</a>). Below that volume, the algorithm has too little data to distinguish a good lead from a bad one, so it chases whatever converts most easily. An X operator scan in our dataset confirms the same pattern from the other direction: &quot;Smart Bidding isn&apos;t the problem. Using it too early is&quot; (X/PPC operator, 2026), and &quot;most accounts are running Smart Bidding on campaigns that convert 4 or 5 times a month&quot; (X/PPC operator, 2026). Four or five conversions a month is nowhere near the threshold the top-voted r/PPC answer names, which is exactly why so many accounts feel like Smart Bidding &quot;doesn&apos;t work&quot; for B2B.
               </p>
               <p style={para}>
-                The progression is manual or maximize-clicks, then <a href="/blog/target-cpa" style={{ color: '#0A8294', textDecoration: 'underline' }}>Target CPA</a> once volume is real, then <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>value-based bidding</a> once the revenue signal from Rung 2 is flowing. Skipping straight to value-based bidding before the CRM values exist just means the algorithm optimizes on placeholder numbers, which defeats the entire point of wiring the signal in the first place.
+                The progression is manual or maximize-clicks, then <a href="/blog/target-cpa" style={{ color: '#0A8294', textDecoration: 'underline' }}>Target CPA</a> once volume is real, then <a href="/blog/google-ads-smart-bidding-strategies" style={linkStyle}>value-based bidding</a> once the revenue signal from Rung 2 is flowing. Skipping straight to <a href="/glossary/value-based-bidding" style={{ color: '#0A8294', textDecoration: 'underline' }}>value-based bidding</a> before the CRM values exist just means the algorithm optimizes on placeholder numbers, which defeats the entire point of wiring the signal in the first place.
               </p>
 
               {/* VISUAL 5: MascotQuote - Buzz */}
@@ -472,7 +472,7 @@ export default function ArticleContent() {
                 <div className="b2b-ppc-doavoid-card" style={{ borderTopColor: '#10b981' }}>
                   <div style={{ fontSize: '15px', fontWeight: 700, color: '#10b981', marginBottom: '12px', display: 'flex', alignItems: 'center', gap: '6px' }}><span>✓</span> Automate</div>
                   <ul style={{ margin: 0, paddingLeft: '20px', fontSize: '16px', lineHeight: '1.7', color: '#1e293b' }}>
-                    <li style={{ marginBottom: '8px' }}>Bid adjustments on campaigns that already clear the 30+ conversion threshold with clean CRM value data</li>
+                    <li style={{ marginBottom: '8px' }}><a href="/glossary/bid-adjustments" style={{ color: '#0A8294', textDecoration: 'underline' }}>Bid adjustments</a> on campaigns that already clear the 30+ conversion threshold with clean CRM value data</li>
                     <li style={{ marginBottom: '8px' }}>Search-term monitoring and negative-keyword flagging across high-volume campaigns, where daily manual review does not scale past a handful of accounts</li>
                     <li style={{ marginBottom: 0 }}>Budget reallocation across funnel tiers once each tier has enough history to compare fairly</li>
                   </ul>

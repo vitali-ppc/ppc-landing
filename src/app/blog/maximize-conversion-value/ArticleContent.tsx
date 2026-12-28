@@ -356,7 +356,7 @@ export default function ArticleContent() {
                 Value is the one thing this strategy adds over Maximize conversions, so if every conversion is worth the same, there is nothing to optimize (Google Ads Help, 2026).
               </p>
               <p style={paragraphStyle}>
-                Ryan Bowman at Web Eminence reported CPC of $8-10 before the switch and $43 on one day after it. Cost per lead rose from about $45 to $150, overall cost rose 130%, and <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#0A8294', textDecoration: 'underline' }}>ROAS fell</a> 24% after a July test. His rule: if all conversions are worth the same, use Maximize conversions with a target CPA. Those are one account&apos;s numbers, so read them as a mechanism, not a rate.
+                Ryan Bowman at Web Eminence reported CPC of $8-10 before the switch and $43 on one day after it. Cost per lead rose from about $45 to $150, overall cost rose 130%, and <a href="/blog/google-ads-roas-dropped-suddenly" style={{ color: '#0A8294', textDecoration: 'underline' }}>ROAS fell</a> 24% after a July test. His rule: if <a href="/glossary/all-conversions" style={{ color: '#0A8294', textDecoration: 'underline' }}>all conversions</a> are worth the same, use Maximize conversions with a target CPA. Those are one account&apos;s numbers, so read them as a mechanism, not a rate.
               </p>
 
               <h3 id="gate-2" style={h3Style}>Gate 2: Can You Trust the Value Column</h3>
@@ -412,7 +412,7 @@ export default function ArticleContent() {
 
               <h3 id="accounts-to-move" style={h3Style}>Accounts to Move to Maximize Conversion Value</h3>
               <p style={paragraphStyle}>
-                Varied baskets with verified values and no margin target are the cleanest fit. Scorup on r/googleads (2026-08-18, practitioner opinion), answering a store with 1,000+ items and a break-even ROAS of 2.7: &quot;I&apos;d go with Maximize conversion value for now.&quot; Two other commenters recommended Target ROAS: one opinion in a split thread.
+                Varied baskets with verified values and no margin target are the cleanest fit. Scorup on r/googleads (2026-08-18, practitioner opinion), answering a store with 1,000+ items and a <a href="/glossary/break-even-roas" style={{ color: '#0A8294', textDecoration: 'underline' }}>break-even ROAS</a> of 2.7: &quot;I&apos;d go with Maximize conversion value for now.&quot; Two other commenters recommended Target ROAS: one opinion in a split thread.
               </p>
 
               <h3 id="accounts-to-leave" style={h3Style}>Accounts to Leave Where They Are</h3>
@@ -477,7 +477,7 @@ export default function ArticleContent() {
               </Callout>
 
               <p style={paragraphStyle}>
-                Google states its Bid Target Adjustment Tool as available starting on July 6, 2026. If your drop already happened, <Int href="/blog/target-roas-underperforming-after-google-update">diagnose a Target ROAS drop after August 17</Int>; for the status flag, see <Int href="/blog/google-ads-bid-strategy-status-limited">bid strategy status Limited</Int>.
+                Google states its Bid Target Adjustment Tool as available starting on July 6, 2026. If your drop already happened, <Int href="/blog/target-roas-underperforming-after-google-update">diagnose a Target ROAS drop after August 17</Int>; for the status flag, see <Int href="/blog/google-ads-bid-strategy-status-limited"><a href="/glossary/campaign-status" style={{ color: '#0A8294', textDecoration: 'underline' }}>bid strategy status</a> Limited</Int>.
               </p>
             </section>
 

@@ -327,10 +327,10 @@ export default function ArticleContent() {
             <section id="how-lpe-feeds-qs">
               <h2 style={h2Style}>How Landing Page Experience Feeds Quality Score and CPC</h2>
               <p style={pStyle}>
-                Landing Page Experience is one of three Quality Score components, alongside Expected CTR and Ad Relevance. Each component gets a rating: Above average, Average, or Below average.
+                Landing Page Experience is one of three Quality Score components, alongside Expected CTR and <a href="/glossary/ad-relevance" style={{ color: '#0A8294', textDecoration: 'underline' }}>Ad Relevance</a>. Each component gets a rating: Above average, Average, or Below average.
               </p>
               <p style={pStyle}>
-                Google is explicit about what Quality Score actually is: &ldquo;Quality Score is not an input in the ad auction. It&rsquo;s a diagnostic tool to identify how ads that show for certain keywords affect the user experience.&rdquo; (
+                Google is explicit about what Quality Score actually is: &ldquo;Quality Score is not an input in the <a href="/glossary/ad-auction" style={{ color: '#0A8294', textDecoration: 'underline' }}>ad auction</a>. It&rsquo;s a diagnostic tool to identify how ads that show for certain keywords affect the user experience.&rdquo; (
                 <a href="https://support.google.com/google-ads/answer/6167118" style={linkStyle} target="_blank" rel="noopener noreferrer">About Quality Score</a>
                 ). The underlying quality signals, including Landing Page Experience, feed Ad Rank at each impression. Ad Rank factors in bid, quality signals, Ad Rank thresholds, auction competitiveness, and expected impact from ad assets (
                 <a href="https://support.google.com/google-ads/answer/1722122" style={linkStyle} target="_blank" rel="noopener noreferrer">About Ad Rank</a>
@@ -517,7 +517,7 @@ export default function ArticleContent() {
               <ul style={ulStyle}>
                 <li style={{ marginBottom: '12px' }}><strong>Message-match copy fix:</strong> LPE can move in days. Google re-crawls quickly after a copy change.</li>
                 <li style={{ marginBottom: '12px' }}><strong>Speed or structural fix:</strong> 1 to 4 weeks. Googlebot must re-crawl and impressions must accumulate. Do not panic-revert inside that window.</li>
-                <li style={{ marginBottom: '12px' }}><strong>Tracking:</strong> you cannot confirm a conversion lift if conversion tracking is broken. Check the <a href="/blog/google-ads-conversion-tracking-not-working" style={linkStyle}>conversion tracking diagnostic</a> before attributing a conversion change to the page fix.</li>
+                <li style={{ marginBottom: '12px' }}><strong>Tracking:</strong> you cannot confirm a <a href="/glossary/conversion-lift" style={{ color: '#0A8294', textDecoration: 'underline' }}>conversion lift</a> if conversion tracking is broken. Check the <a href="/blog/google-ads-conversion-tracking-not-working" style={linkStyle}>conversion tracking diagnostic</a> before attributing a conversion change to the page fix.</li>
               </ul>
 
               <p style={pStyle}>

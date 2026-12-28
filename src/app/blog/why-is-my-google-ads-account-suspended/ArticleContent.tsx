@@ -426,7 +426,7 @@ export default function ArticleContent() {
                 <li style={{ marginBottom: 0 }}>Two-step verification is active on the Google account</li>
               </ul>
               <p style={paragraphStyle}>
-                That last point is easy to overlook. One Reddit r/PPC user reinstated their own account, without submitting a new appeal, by matching the company name exactly across their website, WHOIS record, and Google Ads billing profile, then enabling two-step verification. The account had been suspended and reinstated the same day once 2-step was active. Small thing, meaningful outcome.
+                That last point is easy to overlook. One Reddit r/PPC user reinstated their own account, without submitting a new appeal, by matching the company name exactly across their website, WHOIS record, and <a href="/glossary/google-ads-billing" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads billing</a> profile, then enabling two-step verification. The account had been suspended and reinstated the same day once 2-step was active. Small thing, meaningful outcome.
               </p>
             </section>
 
@@ -462,7 +462,7 @@ export default function ArticleContent() {
               </p>
               <p style={{ ...paragraphStyle, fontWeight: 600 }}>How to check and decouple:</p>
               <ol style={listStyle}>
-                <li style={{ marginBottom: '10px' }}>Go to your Merchant Center account. Check the Diagnostics tab and the Issues tab.</li>
+                <li style={{ marginBottom: '10px' }}>Go to your Merchant Center account. Check the <a href="/glossary/merchant-center-diagnostics" style={{ color: '#0A8294', textDecoration: 'underline' }}>Diagnostics tab</a> and the Issues tab.</li>
                 <li style={{ marginBottom: '10px' }}>Look for any active suspension notices or product disapprovals that triggered an account-level flag.</li>
                 <li style={{ marginBottom: '10px' }}>Resolve the MC issue first. Then appeal the MC suspension through Merchant Center.</li>
                 <li style={{ marginBottom: 0 }}>Once MC is reinstated, the Google Ads suspension may lift automatically. If it does not, submit a separate Ads appeal citing the resolved MC issue.</li>
@@ -532,7 +532,7 @@ export default function ArticleContent() {
                 <li style={{ marginBottom: '10px' }}>Audit landing pages monthly against Google&apos;s advertising policies. Pay particular attention to health, finance, and claims-heavy verticals.</li>
                 <li style={{ marginBottom: '10px' }}>Match your business name exactly across your website, WHOIS registration, and Google Ads billing profile.</li>
                 <li style={{ marginBottom: '10px' }}>Keep a visible privacy policy and cookie notice on every landing page.</li>
-                <li style={{ marginBottom: '10px' }}>Complete advertiser verification when Google prompts it. Delays increase risk.</li>
+                <li style={{ marginBottom: '10px' }}>Complete <a href="/glossary/advertiser-verification" style={{ color: '#0A8294', textDecoration: 'underline' }}>advertiser verification</a> when Google prompts it. Delays increase risk.</li>
                 <li style={{ marginBottom: '10px' }}>Monitor Merchant Center health weekly if you run Shopping campaigns. An MC issue is easier to fix before it cascades to Ads.</li>
                 <li style={{ marginBottom: 0 }}>Enable two-step verification on every Google account linked to your Ads account.</li>
               </ul>

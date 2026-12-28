@@ -317,7 +317,7 @@ export default function ArticleContent() {
                 paddingLeft: '20px'
               }}>
                 <li style={{ marginBottom: '8px' }}>CEOs care about ROI, not clicks or impressions</li>
-                <li style={{ marginBottom: '8px' }}>Customer Acquisition Cost (CAC) and Customer Lifetime Value (CLV) are crucial metrics</li>
+                <li style={{ marginBottom: '8px' }}>Customer Acquisition Cost (CAC) and <a href="/glossary/customer-lifetime-value" style={{ color: '#0A8294', textDecoration: 'underline' }}>Customer Lifetime Value</a> (CLV) are crucial metrics</li>
                 <li style={{ marginBottom: '8px' }}>Revenue growth and attribution show the full picture</li>
                 <li style={{ marginBottom: '8px' }}>A proper reporting template can secure bigger budgets</li>
                 <li style={{ marginBottom: '8px' }}>Focus on business outcomes, not just marketing metrics</li>
@@ -447,7 +447,7 @@ export default function ArticleContent() {
               color: '#1e293b',
               marginBottom: '24px'
             }}>
-              Before we dive into the reporting template, let's understand what metrics actually matter to executives. Spoiler alert: it's not impressions, clicks, or even conversion rates in isolation.
+              Before we dive into the reporting template, let's understand what metrics actually matter to executives. Spoiler alert: it's not impressions, clicks, or even <a href="/glossary/conversion-rate" style={{ color: '#0A8294', textDecoration: 'underline' }}>conversion rates</a> in isolation.
             </p>
 
             {/* ROI Section */}
@@ -955,7 +955,7 @@ export default function ArticleContent() {
               color: '#1e293b',
               marginBottom: '32px'
             }}>
-              If you want the numbers a CEO asks about in one place, the Kampaio dashboard puts every Google Ads account you manage on one screen: spend, ROAS, CPA, budget, and a daily chart per campaign, with totals across currencies. Pair it with these <a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI-powered PPC</a> strategies to act on what it shows. It is free during early access.
+              If you want the numbers a CEO asks about in one place, the Kampaio dashboard puts every Google Ads account you manage on one screen: spend, <a href="/glossary/roas" style={{ color: '#0A8294', textDecoration: 'underline' }}>ROAS</a>, CPA, budget, and a daily chart per campaign, with totals across currencies. Pair it with these <a href="/blog/10-ai-powered-ppc-optimization-strategies" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI-powered PPC</a> strategies to act on what it shows. It is free during early access.
             </p>
             
             <div style={{

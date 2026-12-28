@@ -651,10 +651,10 @@ export default function ArticleContent() {
                   <strong>At least 80 percent of RSAs at &quot;Good&quot; or &quot;Excellent&quot; Ad Strength.</strong> Anything stuck at &quot;Poor&quot; for over 3 months on a top campaign is audit-worthy.
                 </li>
                 <li style={liStyle}>
-                  <strong>Asset combinations rotating.</strong> Not stuck on one headline/description variant. If the rotation has frozen, ad fatigue is masked.
+                  <strong>Asset combinations rotating.</strong> Not stuck on one headline/description variant. If the rotation has frozen, <a href="/glossary/creative-fatigue" style={{ color: '#0A8294', textDecoration: 'underline' }}>ad fatigue</a> is masked.
                 </li>
                 <li style={liStyle}>
-                  <strong>Assets enabled on every campaign.</strong> Sitelink, callout, structured snippet baseline. Image, lead form, call where eligible. Missing assets are the lowest-effort, highest-impact quick win we find in 90 percent of first-time audits.
+                  <strong>Assets enabled on every campaign.</strong> Sitelink, callout, <a href="/glossary/structured-snippets" style={{ color: '#0A8294', textDecoration: 'underline' }}>structured snippet</a> baseline. Image, lead form, call where eligible. Missing assets are the lowest-effort, highest-impact quick win we find in 90 percent of first-time audits.
                 </li>
                 <li style={liStyle}>
                   <strong>Creative refresh recency under 90 days.</strong> Top campaigns should see new headlines, descriptions, or images at least quarterly.
@@ -791,7 +791,7 @@ flowchart TD
                 covers what to do with the client conversation that follows.
               </p>
               <p style={pStyle}>
-                <strong>Important and Quick.</strong> Add five missing sitelinks. Fix one RSA stuck at Poor <a href="/blog/responsive-search-ads-best-practices" style={linkStyle}>Ad Strength</a>. Tighten geo targeting on one campaign. Batch all of these into a single 30-day fix list and send one client memo at month-end. Streaming 30 micro-updates over a month trains the client to ignore your communications.
+                <strong>Important and Quick.</strong> Add five missing sitelinks. Fix one RSA stuck at Poor <a href="/blog/responsive-search-ads-best-practices" style={linkStyle}>Ad Strength</a>. Tighten <a href="/glossary/location-targeting" style={{ color: '#0A8294', textDecoration: 'underline' }}>geo targeting</a> on one campaign. Batch all of these into a single 30-day fix list and send one client memo at month-end. Streaming 30 micro-updates over a month trains the client to ignore your communications.
               </p>
             </section>
 

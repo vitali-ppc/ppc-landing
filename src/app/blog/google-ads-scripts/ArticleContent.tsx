@@ -404,7 +404,7 @@ export default function ArticleContent() {
 
               <h3 id="what-a-script-can-touch" style={h3Style}>What a script can touch</h3>
               <p style={paragraphStyle}>
-                A script can manage campaigns, ad groups, keywords and ads, adjust bids, budgets and statuses, and run GAQL reports. It can read and write Sheets, call outside APIs with <code style={codeStyle}>UrlFetchApp</code>, and run across child accounts as a manager script.
+                A script can manage campaigns, <a href="/glossary/ad-group" style={{ color: '#0A8294', textDecoration: 'underline' }}>ad groups</a>, keywords and ads, adjust bids, budgets and statuses, and run GAQL reports. It can read and write Sheets, call outside APIs with <code style={codeStyle}>UrlFetchApp</code>, and run across child accounts as a manager script.
               </p>
               <p style={paragraphStyle}>
                 On scheduling, Google&apos;s developer docs say &quot;hourly, daily, weekly, monthly, or on demand&quot;, while the Help Center says &quot;once, daily, weekly or monthly&quot; (<Ext href={HELP}>Google Ads Help, 2026</Ext>). We keep the two lists separate.
@@ -436,7 +436,7 @@ export default function ArticleContent() {
             <section id="which-tool">
               <h2 style={h2Style}>Scripts, automated rules, a dashboard or the API: which to use</h2>
               <p style={paragraphStyle}>
-                The right tool depends on the job, not the technology. Google itself splits the options into scripts, the API, BigQuery transfer, and rules, bulk uploads and Google Ads Editor (<Ext href={START}>Google Ads Scripts, Product overview, 2026</Ext>).
+                The right tool depends on the job, not the technology. Google itself splits the options into scripts, the API, BigQuery transfer, and rules, bulk uploads and <a href="/glossary/google-ads-editor" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Ads Editor</a> (<Ext href={START}>Google Ads Scripts, Product overview, 2026</Ext>).
               </p>
 
               <h3 id="decision-grid" style={h3Style}>The decision grid</h3>
@@ -580,7 +580,7 @@ export default function ArticleContent() {
 
               <h3 id="built-in-feature" style={h3Style}>A built-in feature already does it</h3>
               <p style={paragraphStyle}>
-                Google points people without scripting skills to automated rules (<Ext href={HELP}>Google Ads Help, 2026</Ext>). Do not script what a rule does. A dashboard check covers many standard failures too, as in <Int href="/blog/google-ads-not-spending-full-budget">this budget-not-spending diagnosis</Int>.
+                Google points people without scripting skills to <a href="/glossary/automated-rules" style={{ color: '#0A8294', textDecoration: 'underline' }}>automated rules</a> (<Ext href={HELP}>Google Ads Help, 2026</Ext>). Do not script what a rule does. A dashboard check covers many standard failures too, as in <Int href="/blog/google-ads-not-spending-full-budget">this budget-not-spending diagnosis</Int>.
               </p>
 
               <h3 id="written-by-ai" style={h3Style}>The script was written by AI and nobody read it</h3>

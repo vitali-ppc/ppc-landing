@@ -501,13 +501,13 @@ export default function ArticleContent() {
               />
 
               <p style={paragraphStyle}>
-                Editing a legacy keyword&apos;s text converts it to phrase notation on save, while editing bids or status does not. Duplicates in one ad group are not preferred over each other; the highest Ad Rank typically wins.
+                Editing a legacy keyword&apos;s text converts it to phrase notation on save, while editing bids or status does not. Duplicates in one ad group are not preferred over each other; the highest <a href="/glossary/ad-rank" style={{ color: '#0A8294', textDecoration: 'underline' }}>Ad Rank</a> typically wins.
               </p>
               <p style={paragraphStyle}>
                 Converting has one real cost. A new keyword is created and the old one removed, so &quot;performance statistics from your former BMM keywords will not carry over.&quot; Old stats stay visible by switching the status filter from &quot;All but removed&quot; to &quot;All&quot;.
               </p>
               <p style={paragraphStyle}>
-                There are still reasons to clean up, though none of them is performance: Editor warns next to BMM keywords, match-type reports get cleaner, and the next owner sees no trap. Check partial keywords in the <Int href="/blog/google-ads-search-terms-report">search terms report</Int>.
+                There are still reasons to clean up, though none of them is performance: Editor warns next to BMM keywords, match-type reports get cleaner, and the next owner sees no trap. Check partial keywords in the <Int href="/blog/google-ads-search-terms-report"><a href="/glossary/search-terms-report" style={{ color: '#0A8294', textDecoration: 'underline' }}>search terms report</a></Int>.
               </p>
             </section>
 
@@ -588,7 +588,7 @@ export default function ArticleContent() {
                 To test, run an experiment and compare converting search terms, not just CPA. That is our advice, not a measured result. See <Int href="/blog/google-ads-smart-bidding-strategies">Smart Bidding strategies</Int>.
               </p>
               <p style={paragraphStyle}>
-                As of 2026-12-10, &quot;what replaced BMM&quot; is less a single answer than a spectrum. <Int href="/blog/google-ads-ai-max">AI Max for Search</Int> lets you expand existing keywords &quot;using broad match and keywordless technology,&quot; per Google&apos;s Help page (<Ext href={H_AI_MAX}>Google Ads Help, 2026</Ext>). It builds on broad match.
+                As of 2026-12-10, &quot;what replaced BMM&quot; is less a single answer than a spectrum. <Int href="/blog/google-ads-ai-max"><a href="/glossary/ai-max" style={{ color: '#0A8294', textDecoration: 'underline' }}>AI Max for Search</a></Int> lets you expand existing keywords &quot;using broad match and keywordless technology,&quot; per Google&apos;s Help page (<Ext href={H_AI_MAX}>Google Ads Help, 2026</Ext>). It builds on broad match.
               </p>
             </section>
 

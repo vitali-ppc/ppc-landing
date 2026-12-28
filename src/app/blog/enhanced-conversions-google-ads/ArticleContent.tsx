@@ -313,7 +313,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px 80px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             <p style={paragraphStyle}>
-              Enhanced conversions in Google Ads are worth turning on if you already track purchases or leads with a Google tag and can collect an email at conversion. The feature adds hashed first-party data to a conversion you already measure. It will not repair a tag that does not fire, so if your numbers look wrong today, start there instead.
+              Enhanced conversions in Google Ads are worth turning on if you already track purchases or leads with a <a href="/glossary/google-tag" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google tag</a> and can collect an email at conversion. The feature adds hashed first-party data to a conversion you already measure. It will not repair a tag that does not fire, so if your numbers look wrong today, start there instead.
             </p>
 
             {/* Quick answer */}
@@ -419,7 +419,7 @@ export default function ArticleContent() {
                 Only the conversion action you optimize on benefits, so check it is the primary one (our reasoning, not a Google statement).
               </p>
               <p style={paragraphStyle}>
-                There is a trap if you report to clients. More matched conversions can move reported CPA or ROAS, and that is a measurement change, not a performance change, so say so before the client reads it as a win. See the <Int href="/blog/maximize-conversion-value">maximize conversion value guide</Int> and <Int href="/blog/google-ads-smart-bidding-strategies">Smart Bidding overview</Int>.
+                There is a trap if you report to clients. More matched conversions can move reported CPA or ROAS, and that is a measurement change, not a performance change, so say so before the client reads it as a win. See the <Int href="/blog/maximize-conversion-value"><a href="/glossary/maximize-conversion-value" style={{ color: '#0A8294', textDecoration: 'underline' }}>maximize conversion value</a> guide</Int> and <Int href="/blog/google-ads-smart-bidding-strategies">Smart Bidding overview</Int>.
               </p>
 
               <MascotQuote mascot="buzz">
@@ -501,7 +501,7 @@ export default function ArticleContent() {
               </Steps>
 
               <p style={paragraphStyle}>
-                Server-side GTM or the Google tag gateway can encrypt user data before transmission, for Google Ads tags only (<Ext href={H_ABOUT}>Google Ads Help on the Google tag gateway</Ext>). For leads, store the GCLID and a hashed identifier in the CRM and upload outcomes through Data Manager.
+                Server-side GTM or the <a href="/glossary/google-tag-gateway" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google tag gateway</a> can encrypt user data before transmission, for Google Ads tags only (<Ext href={H_ABOUT}>Google Ads Help on the Google tag gateway</Ext>). For leads, store the GCLID and a hashed identifier in the CRM and upload outcomes through Data Manager.
               </p>
             </section>
 

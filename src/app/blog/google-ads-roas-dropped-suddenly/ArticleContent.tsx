@@ -251,9 +251,9 @@ export default function ArticleContent() {
                 Most sudden ROAS drops are not what they look like. In roughly four out of five cases the campaign is fine and the tracking layer broke. Here are the five most likely causes, ranked by how often we see them when we audit an account.
               </p>
               <ol style={olStyle}>
-                <li style={liStyle}><strong>Conversion tracking broke.</strong> Tag misfire, GA4 not syncing, Consent Mode v2 default-denying EU traffic. Most common, fix in 15 minutes.</li>
+                <li style={liStyle}><strong>Conversion tracking broke.</strong> Tag misfire, GA4 not syncing, <a href="/glossary/consent-mode" style={{ color: '#0A8294', textDecoration: 'underline' }}>Consent Mode v2</a> default-denying EU traffic. Most common, fix in 15 minutes.</li>
                 <li style={liStyle}><strong>Smart Bidding got starved by signal loss.</strong> iOS 18 ATT enforcement, cookie deprecation, lower conversion volume. The algorithm gets less confident and stops winning the high-quality auctions.</li>
-                <li style={liStyle}><strong>Performance Max tilted toward junk placements.</strong> Final URL expansion sends paid traffic to /blog, /about, and YouTube remnants. Cheap clicks, no buyers.</li>
+                <li style={liStyle}><strong>Performance Max tilted toward junk placements.</strong> <a href="/glossary/final-url" style={{ color: '#0A8294', textDecoration: 'underline' }}>Final URL</a> expansion sends paid traffic to /blog, /about, and YouTube remnants. Cheap clicks, no buyers.</li>
                 <li style={liStyle}><strong>A new competitor entered the auction.</strong> Auction Insights shows their Impression Share rising and yours falling.</li>
                 <li style={liStyle}><strong>The market genuinely changed.</strong> Seasonality, a competitor promo, a supply hit. Accept the new baseline and recalibrate Target ROAS.</li>
               </ol>
@@ -319,7 +319,7 @@ export default function ArticleContent() {
                 Sort your campaign by conversions over the last 30 days. Below 30 - Smart Bidding is in noise mode. Below 15 - it&apos;s actively harming you, switch to manual CPC or Maximize Conversions with no target. Counterintuitive fix: <em>lower</em> Target ROAS by 20 to 30 percent for 14 days, feed the algorithm volume, then re-tighten once you cross 30 conversions a month.
               </p>
               <p style={pStyle}>
-                If you migrated to Consent Mode v2 last quarter, expect a 15 to 25 percent reported drop with zero real demand change. Don&apos;t paper over it with more budget. Enable enhanced conversions, refresh customer match lists, give the system audience signals to compensate for cookie loss.
+                If you migrated to Consent Mode v2 last quarter, expect a 15 to 25 percent reported drop with zero real demand change. Don&apos;t paper over it with more budget. Enable enhanced conversions, refresh customer match lists, give the system <a href="/glossary/audience-signals" style={{ color: '#0A8294', textDecoration: 'underline' }}>audience signals</a> to compensate for cookie loss.
               </p>
 
               {/* Step 4 */}

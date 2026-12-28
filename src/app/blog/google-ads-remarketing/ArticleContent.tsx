@@ -423,7 +423,7 @@ export default function ArticleContent() {
                 Performance Max treats lists as audience signals, and a signal &quot;isn&apos;t a guarantee that ads will be served to only users within these audiences&quot; (<Ext href={H_2497941}>Google Ads Help, 2026</Ext>).
               </p>
               <p style={paragraphStyle}>
-                The control that remains is suppression. Search Engine Roundtable reported PMax audience exclusions, seen as &quot;Data Exclusions&quot;, on March 27, 2026 (<Ext href={SER}>Search Engine Roundtable</Ext>). Rollout was gradual, so check your account (<a href="/blog/performance-max-optimization" style={linkStyle}>Performance Max optimization</a>).
+                The control that remains is suppression. Search Engine Roundtable reported PMax audience exclusions, seen as &quot;<a href="/glossary/data-exclusions" style={{ color: '#0A8294', textDecoration: 'underline' }}>Data Exclusions</a>&quot;, on March 27, 2026 (<Ext href={SER}>Search Engine Roundtable</Ext>). Rollout was gradual, so check your account (<a href="/blog/performance-max-optimization" style={linkStyle}>Performance Max optimization</a>).
               </p>
 
               <h3 id="demand-gen" style={h3Style}>Demand Gen: lookalikes became suggestions</h3>
@@ -450,7 +450,7 @@ export default function ArticleContent() {
                 Overlap quietly burns budget, and no report flags it. A visitor can sit in several segments, every eligible ad enters the auction, and the highest ad rank wins (<Ext href={H_2472738}>Google Ads Help, 2026</Ext>). Overlapping campaigns therefore compete with each other and with prospecting.
               </p>
               <p style={paragraphStyle}>
-                For Performance Max, new-customer acquisition goals are the non-exclusion route (New Customer Value, High Value New Customer, New Customer Only; value modes need value-based bidding and a Purchase goal), built on first-party customer lists (<Ext href={G_NCA}>Google, Best practices for new customer acquisition goals</Ext>). Treat these as steering, not a guarantee. See also <a href="/blog/performance-max-negative-keywords" style={linkStyle}>Performance Max negative keywords</a>.
+                For Performance Max, new-customer acquisition goals are the non-exclusion route (New Customer Value, High Value New Customer, New Customer Only; value modes need value-based bidding and a Purchase goal), built on first-party customer lists (<Ext href={G_NCA}>Google, Best practices for <a href="/glossary/new-customer-acquisition" style={{ color: '#0A8294', textDecoration: 'underline' }}>new customer acquisition</a> goals</Ext>). Treat these as steering, not a guarantee. See also <a href="/blog/performance-max-negative-keywords" style={linkStyle}>Performance Max negative keywords</a>.
               </p>
 
               <p style={{ ...paragraphStyle, marginBottom: '16px' }}>
@@ -508,7 +508,7 @@ export default function ArticleContent() {
                 </li>
               </ol>
               <p style={paragraphStyle}>
-                For lead gen, submitters are an exclusion and partial form starters a Target. For e-commerce, exclude purchasers for roughly 90-180 days (heuristic, test it). Dynamic remarketing shows viewed products and requires a product feed (<Ext href={H_2453998}>Google Ads Help, 2026</Ext>).
+                For lead gen, submitters are an exclusion and partial form starters a Target. For e-commerce, exclude purchasers for roughly 90-180 days (heuristic, test it). <a href="/glossary/dynamic-remarketing" style={{ color: '#0A8294', textDecoration: 'underline' }}>Dynamic remarketing</a> shows viewed products and requires a product feed (<Ext href={H_2453998}>Google Ads Help, 2026</Ext>).
               </p>
 
               <h3 id="b2b-crm-lists" style={h3Style}>B2B: CRM lists, not just pixels</h3>

@@ -539,7 +539,7 @@ export default function ArticleContent() {
                   and no promotional overlay.
                 </li>
                 <li style={{ marginBottom: '12px' }}>
-                  <strong>Missing GTIN where one exists.</strong> If the product has a valid GTIN,
+                  <strong>Missing GTIN where one exists.</strong> If the product has a valid <a href="/glossary/gtin" style={{ color: '#0A8294', textDecoration: 'underline' }}>GTIN</a>,
                   send it. Beyond the disapproval risk in some categories, correct GTINs averaged a 20
                   percent click lift (
                   <a
@@ -679,7 +679,7 @@ export default function ArticleContent() {
                 <strong>Custom labels.</strong> This is the attribute most teams underuse.
                 custom_label_0 through custom_label_4 carry your own tags into the feed: profit margin
                 band, price tier, seasonality, bestseller flag. They do nothing for shoppers and
-                everything for you, because they let you split products into separate listing groups
+                everything for you, because they let you split products into separate <a href="/glossary/listing-group" style={{ color: '#0A8294', textDecoration: 'underline' }}>listing groups</a>
                 and asset groups and bid them differently. A &quot;high-margin&quot; label is how you
                 stop bidding your hero SKUs and your loss leaders the same way.
               </p>

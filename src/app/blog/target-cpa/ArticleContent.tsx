@@ -291,7 +291,7 @@ export default function ArticleContent() {
             <section id="quick-answer">
               <h2 style={h2Style}>Quick Answer: What Target CPA Means and When to Use It</h2>
               <p style={paragraphStyle}>
-                Use Target CPA when a campaign has stable conversion history, one primary conversion action, and a cost per conversion you can name and afford. If you cannot name that cost yet, the sections below show how to find it. On some surfaces Google still shows the older label &quot;Maximize conversions with a Target CPA&quot;; Google says the bidding behavior is the same (<Ext href={H_LABELS}>Google Ads Help, 2026</Ext>).
+                Use Target CPA when a campaign has stable conversion history, one <a href="/glossary/macro-conversions" style={{ color: '#0A8294', textDecoration: 'underline' }}>primary conversion</a> action, and a cost per conversion you can name and afford. If you cannot name that cost yet, the sections below show how to find it. On some surfaces Google still shows the older label &quot;Maximize conversions with a Target CPA&quot;; Google says the bidding behavior is the same (<Ext href={H_LABELS}>Google Ads Help, 2026</Ext>).
               </p>
 
               {/* VISUAL 1: KeyTakeaways, the four-line short version */}
@@ -306,7 +306,7 @@ export default function ArticleContent() {
 
               <h3 id="what-target-cpa-does" style={h3Style}>What Target CPA actually does with your bids</h3>
               <p style={paragraphStyle}>
-                Google sets each auction bid from the likelihood of a conversion plus real-time signals: device, browser, location, time of day and remarketing list (<Ext href={H_ABOUT}>Google Ads Help, 2026</Ext>). The target is an average, not a cap per conversion. Google states that some conversions will cost more than the target and some less, which is exactly why a single expensive day is not a signal.
+                Google sets each auction bid from the likelihood of a conversion plus real-time signals: device, browser, location, time of day and <a href="/glossary/remarketing-lists" style={{ color: '#0A8294', textDecoration: 'underline' }}>remarketing list</a> (<Ext href={H_ABOUT}>Google Ads Help, 2026</Ext>). The target is an average, not a cap per conversion. Google states that some conversions will cost more than the target and some less, which is exactly why a single expensive day is not a signal.
               </p>
               <p style={paragraphStyle}>
                 A commenter in a r/PPC thread dated 2026-09-10 put it bluntly: &quot;A $400 Target CPA doesn&apos;t mean Google caps clicks at $400.&quot; Illustrative example: with a $30 target, a $42 conversion on Tuesday is normal if Thursday&apos;s costs $20. To see where you stand, put the &quot;Avg. target CPA&quot; column next to &quot;Cost / conv.&quot; in the campaign table.
@@ -458,7 +458,7 @@ export default function ArticleContent() {
                 <li style={liStyle}>Raise the budget.</li>
               </ol>
               <p style={paragraphStyle}>
-                A Bid Target Adjustment Tool has been available since July 6, 2026. For Google&apos;s worked $10/$5 example, week-one data and a reset procedure, read <Int href="/blog/target-roas-underperforming-after-google-update">the Target ROAS diagnostic</Int>. For the status itself, see <Int href="/blog/google-ads-bid-strategy-status-limited">bid strategy status Limited</Int> and <Int href="/blog/google-ads-not-spending-full-budget">campaigns not spending the full budget</Int>.
+                A Bid Target Adjustment Tool has been available since July 6, 2026. For Google&apos;s worked $10/$5 example, week-one data and a reset procedure, read <Int href="/blog/target-roas-underperforming-after-google-update">the Target ROAS diagnostic</Int>. For the status itself, see <Int href="/blog/google-ads-bid-strategy-status-limited"><a href="/glossary/campaign-status" style={{ color: '#0A8294', textDecoration: 'underline' }}>bid strategy status</a> Limited</Int> and <Int href="/blog/google-ads-not-spending-full-budget">campaigns not spending the full budget</Int>.
               </p>
 
               <MascotQuote mascot="buzz">

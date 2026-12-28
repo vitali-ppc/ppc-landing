@@ -401,7 +401,7 @@ export default function ArticleContent() {
                 <strong>Fix paths:</strong>
               </p>
               <ul style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '32px' }}>
-                <li style={{ marginBottom: '12px' }}><strong>GTM users:</strong> open your GTM container, find the Google Ads Conversion Tracking tag, check the trigger. It should fire on Page Path matching your actual confirmation URL (e.g. /thank-you, /order-confirmation) OR on a custom event called &quot;purchase&quot; pushed from the dataLayer. Update the trigger, publish the container version.</li>
+                <li style={{ marginBottom: '12px' }}><strong>GTM users:</strong> open your <a href="/glossary/google-tag-manager" style={{ color: '#0A8294', textDecoration: 'underline' }}>GTM container</a>, find the Google Ads Conversion Tracking tag, check the trigger. It should fire on Page Path matching your actual confirmation URL (e.g. /thank-you, /order-confirmation) OR on a custom event called &quot;purchase&quot; pushed from the dataLayer. Update the trigger, publish the container version.</li>
                 <li style={{ marginBottom: '12px' }}><strong>gtag.js users:</strong> open view-source: on your confirmation page in Chrome. Search for &quot;AW-&quot; in the page source. If absent, the snippet is missing. Add it inside the page template that renders after a successful order.</li>
                 <li style={{ marginBottom: '12px' }}><strong>Shopify users:</strong> the new One-Click checkout (rolled out in 2024) bypasses the legacy &quot;Additional Scripts&quot; location. Use Shopify&apos;s <a href="https://shopify.dev/docs/api/web-pixels-api" style={linkStyle} target="_blank" rel="noopener noreferrer">Customer Events</a> tracking pixel instead. The legacy spot still exists but does not fire on the new checkout.</li>
               </ul>
@@ -549,13 +549,13 @@ export default function ArticleContent() {
                 Not every &quot;missing conversion&quot; is a tracking bug. Sometimes the tracking is correct and the gap is real, for reasons that have nothing to do with your tag setup.
               </p>
               <p style={pStyle}>
-                <strong>Cross-device delay.</strong> Google Ads cross-device conversions can take up to 7 days to appear. Daily reports under-count on the most recent days. Open the &quot;Days to conversion&quot; report in Google Ads. If you see meaningful conversion volume in the 1 to 7 day bucket, your daily numbers are always behind reality.
+                <strong>Cross-device delay.</strong> Google Ads <a href="/glossary/cross-device-conversions" style={{ color: '#0A8294', textDecoration: 'underline' }}>cross-device conversions</a> can take up to 7 days to appear. Daily reports under-count on the most recent days. Open the &quot;Days to conversion&quot; report in Google Ads. If you see meaningful conversion volume in the 1 to 7 day bucket, your daily numbers are always behind reality.
               </p>
               <p style={pStyle}>
                 <strong>Modeled conversions.</strong> Since iOS 14.5 and increasingly restrictive cookie policies, Google models a percentage of conversions where direct measurement is blocked. These appear with a small delay and are aggregated. If you compare ad-platform numbers to CRM line-by-line, you will always see a gap of roughly 5 to 15%.
               </p>
               <p style={pStyle}>
-                <strong>View-through conversion window.</strong> Default is 30 days for view-through. If set to 1 day (a common over-conservative setting after the 2023 attribution updates), you lose view-through conversions where the user saw the ad on Display or YouTube and converted days later via direct or organic.
+                <strong>View-through conversion window.</strong> Default is 30 days for view-through. If set to 1 day (a common over-conservative setting after the 2023 attribution updates), you lose <a href="/glossary/view-through-conversions" style={{ color: '#0A8294', textDecoration: 'underline' }}>view-through conversions</a> where the user saw the ad on Display or YouTube and converted days later via direct or organic.
               </p>
               <p style={pStyle}>
                 <strong>Cross-channel cannibalization.</strong> A conversion attributed to &quot;Direct&quot; in GA4 may have been driven by a Google Ads click. This is an attribution model question, not a tracking bug. Switching to data-driven attribution in Google Ads (already the default for most accounts since 2023) usually surfaces 10 to 20% more credit than last-click.

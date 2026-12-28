@@ -363,7 +363,7 @@ export default function ArticleContent() {
                 Three changes broke the way most guides talk about match types.
               </p>
               <p style={pStyle}>
-                2018 and 2019: Google expanded close variants to same-meaning queries, first for exact match and then for phrase. Before that, &quot;exact&quot; meant the keyword or a misspelling, plural, or reordering. Now &quot;exact&quot; includes paraphrases (&quot;lawn mowing service&quot; matching &quot;grass cutting service&quot;) the system reads as identical intent. The official notes live in the <a href="https://support.google.com/google-ads/answer/2497836" style={linkStyle} target="_blank" rel="noopener noreferrer">close variants documentation</a>.
+                2018 and 2019: Google expanded <a href="/glossary/close-variants" style={{ color: '#0A8294', textDecoration: 'underline' }}>close variants</a> to same-meaning queries, first for exact match and then for phrase. Before that, &quot;exact&quot; meant the keyword or a misspelling, plural, or reordering. Now &quot;exact&quot; includes paraphrases (&quot;lawn mowing service&quot; matching &quot;grass cutting service&quot;) the system reads as identical intent. The official notes live in the <a href="https://support.google.com/google-ads/answer/2497836" style={linkStyle} target="_blank" rel="noopener noreferrer">close variants documentation</a>.
               </p>
               <p style={pStyle}>
                 February 2021: Google announced that broad match modifier (BMM, the +keyword syntax) would fold into phrase match, and from July 2021 new BMM keywords could not be created. Legacy +keywords still run, exactly as phrase match. The full timeline is in our <a href="/blog/broad-match-modifier" style={linkStyle}>broad match modifier guide</a>.
@@ -435,7 +435,7 @@ export default function ArticleContent() {
                   Why it fails. Volume is much lower than broad on the same keyword. The query stream is too narrow for Smart Bidding to learn much, and bids get competitive because everyone else wants exact match on the same proven query.
                 </p>
                 <p style={pStyle}>
-                  Exact match also decides who wins between your Search campaign and Performance Max. Google&apos;s help page says that when a search is identical to an eligible exact match keyword, the Search campaign is prioritized over Performance Max. Phrase and broad keywords only share priority with an identical Performance Max search theme.
+                  Exact match also decides who wins between your Search campaign and Performance Max. Google&apos;s help page says that when a search is identical to an eligible exact match keyword, the Search campaign is prioritized over Performance Max. Phrase and broad keywords only share priority with an identical Performance Max <a href="/glossary/search-themes" style={{ color: '#0A8294', textDecoration: 'underline' }}>search theme</a>.
                 </p>
               </section>
             </section>
@@ -709,7 +709,7 @@ export default function ArticleContent() {
             <section id="cta">
               <h2 style={h2Style}>Stop Guessing on Match Types</h2>
               <p style={pStyle}>
-                Three things to take away. Match type is signal width, not a literal instruction. Bid strategy is what actually does the deciding. Negatives are the seatbelt that lets you ride either one safely.
+                Three things to take away. Match type is signal width, not a literal instruction. <a href="/glossary/bid-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>Bid strategy</a> is what actually does the deciding. Negatives are the seatbelt that lets you ride either one safely.
               </p>
               <p style={pStyle}>
                 If you want your search terms reports for every account in one place, <a href="https://dashboard.kampaio.com/" style={linkStyle}>open the Kampaio dashboard</a>: connect your Google Ads accounts, review search terms, and add negatives after a preview. Free during early access, no card.

@@ -210,7 +210,7 @@ export default function ArticleContent() {
             {/* Intro / featured snippet */}
             <section id="intro">
               <p style={pStyle}>
-                B2B PPC lead generation is paid search built to buy qualified pipeline, not raw lead count. It treats a form fill as a cost, not a win, and judges every campaign on whether the leads it produces close. The job is not cheaper leads. The job is leads a sales team can actually sell to.
+                B2B PPC lead generation is <a href="/glossary/search-engine-marketing" style={{ color: '#0A8294', textDecoration: 'underline' }}>paid search</a> built to buy qualified pipeline, not raw lead count. It treats a form fill as a cost, not a win, and judges every campaign on whether the leads it produces close. The job is not cheaper leads. The job is leads a sales team can actually sell to.
               </p>
             </section>
 
@@ -408,7 +408,7 @@ export default function ArticleContent() {
                 The right lever to pull depends on spend, because the binding constraint moves as budget grows. At $10K a month the constraint is intent: you cannot afford waste, so the win is tighter keywords, harder negatives, and disciplined match types. Fix lever one first and most small accounts get materially healthier.
               </p>
               <p style={pStyle}>
-                At $50K a month the constraint shifts to the feedback loop. The account already has enough volume that Smart Bidding will run, so the question becomes what you are training it on. This is the tier where offline conversion import stops being optional and becomes the single highest-return project on the roadmap, because every dollar after this point is allocated by a bidder optimizing toward whatever signal you gave it.
+                At $50K a month the constraint shifts to the feedback loop. The account already has enough volume that Smart Bidding will run, so the question becomes what you are training it on. This is the tier where <a href="/glossary/offline-conversion-imports" style={{ color: '#0A8294', textDecoration: 'underline' }}>offline conversion import</a> stops being optional and becomes the single highest-return project on the roadmap, because every dollar after this point is allocated by a bidder optimizing toward whatever signal you gave it.
               </p>
               <p style={pStyle}>
                 At $100K and above the constraint is organizational. The levers are known; the issue is whether anyone has the time and the operating cadence to run them weekly. This is where the build-versus-buy decision gets real, and where automating the operational layer earns its keep. Tools like Optmyzr and Madgicx start at $499 a month, which is itself a meaningful line item; the Kampaio dashboard is free during early access. The broader strategic framing of how a paid program should evolve as it scales is the subject of the sibling pillar, <a href="/blog/google-ads-strategy" style={linkStyle}>Google Ads strategy: a strategic operator&apos;s framework</a>.
@@ -478,7 +478,7 @@ export default function ArticleContent() {
             <section id="sources">
               <h3 style={{ fontSize: '20px', fontWeight: 700, color: '#1e293b', marginBottom: '16px', marginTop: '24px' }}>Sources</h3>
               <ul style={{ fontSize: '15px', color: '#64748b', lineHeight: '1.7', paddingLeft: '20px' }}>
-                <li><a href="https://searchengineland.com/improve-ppc-lead-quality-b2b-campaigns-448840" style={linkStyle} target="_blank" rel="noopener noreferrer">Search Engine Land (2024)</a> - How to improve PPC lead quality for B2B campaigns; the 30% high-quality-lead improvement and the PMax / Search Partners quality caution.</li>
+                <li><a href="https://searchengineland.com/improve-ppc-lead-quality-b2b-campaigns-448840" style={linkStyle} target="_blank" rel="noopener noreferrer">Search Engine Land (2024)</a> - How to improve PPC lead quality for B2B campaigns; the 30% high-quality-lead improvement and the PMax / <a href="/glossary/search-partners" style={{ color: '#0A8294', textDecoration: 'underline' }}>Search Partners</a> quality caution.</li>
                 <li><a href="https://support.google.com/google-ads/answer/9888656" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help</a> - About enhanced conversions, including Enhanced Conversions for Leads and offline conversion import.</li>
                 <li><a href="https://blog.hubspot.com/marketing/9-strategies-to-improve-lead-quality-b2b-ppc-campaigns" style={linkStyle} target="_blank" rel="noopener noreferrer">HubSpot</a> - Strategies to improve lead quality in B2B PPC campaigns; UTM tracking, opportunity attribution, and ad-copy pre-qualification.</li>
               </ul>

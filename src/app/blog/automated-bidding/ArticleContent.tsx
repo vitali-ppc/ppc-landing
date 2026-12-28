@@ -359,7 +359,7 @@ export default function ArticleContent() {
                 Automated bidding means Google Ads sets your bids for you, based on each ad&apos;s likelihood to result in a click or conversion that helps you reach a specific goal (<Ext href={H_ABOUT}>Google Ads Help, answer/2979071</Ext>). Smart Bidding is the subset that optimizes for conversions or conversion value in every auction.
               </p>
               <p style={paragraphStyle}>
-                Maximize clicks and Target impression share are automated but not Smart Bidding (<Ext href={H_ABOUT}>Google Ads Help, answer/2979071</Ext>). That shifts your job: you set the goal, the budget and the data, and the bidder sets the per-auction bid. Netmark puts it as &quot;setting goals, supplying good data, and checking results.&quot;
+                Maximize clicks and <a href="/glossary/target-impression-share" style={{ color: '#0A8294', textDecoration: 'underline' }}>Target impression share</a> are automated but not Smart Bidding (<Ext href={H_ABOUT}>Google Ads Help, answer/2979071</Ext>). That shifts your job: you set the goal, the budget and the data, and the bidder sets the per-auction bid. Netmark puts it as &quot;setting goals, supplying good data, and checking results.&quot;
               </p>
               <p style={paragraphStyle}>
                 That leaves three questions: is your account ready, what can the bidder not see, and what do you still control. The wider system lives in our <Int href="/blog/google-ads-optimization">Google Ads optimization guide</Int>.
@@ -604,7 +604,7 @@ export default function ArticleContent() {
 
               <h3 id="data-exclusions" style={h3Style}>Data exclusions</h3>
               <p style={paragraphStyle}>
-                For tagging problems, site outages or import failures, a data exclusion removes the affected clicks, and their conversions, from Smart Bidding&apos;s learning, but not from reporting. Google says exclude at least 90% of affected clicks, and wait a minimum of 5 days before backfilling (<Ext href={H_EXCL}>answer/10276486</Ext>, <Ext href={H_EXCL2}>answer/10370710</Ext>).
+                For tagging problems, site outages or import failures, a <a href="/glossary/data-exclusions" style={{ color: '#0A8294', textDecoration: 'underline' }}>data exclusion</a> removes the affected clicks, and their conversions, from Smart Bidding&apos;s learning, but not from reporting. Google says exclude at least 90% of affected clicks, and wait a minimum of 5 days before backfilling (<Ext href={H_EXCL}>answer/10276486</Ext>, <Ext href={H_EXCL2}>answer/10370710</Ext>).
               </p>
               <Check>name who tells you when your tag breaks.</Check>
 
@@ -613,7 +613,7 @@ export default function ArticleContent() {
                 Avoid multiple target changes inside one conversion cycle. Budget changes take effect immediately without triggering Learning (<Ext href={H_LEARNING}>answer/13020501</Ext>). Microsoft&apos;s rule is 15% steps.
               </p>
               <p style={paragraphStyle}>
-                One opt-in lever: Smart Bidding Exploration. Google&apos;s page advises against it with heavy budget constraints or rigid Target ROAS, and says to start at least 6 weeks before major holiday sales (<Ext href={H_EXPLORE}>answer/15489627</Ext>). Its own uplift figures come from Google internal data, so we do not repeat them.
+                One opt-in lever: <a href="/glossary/smart-bidding-exploration" style={{ color: '#0A8294', textDecoration: 'underline' }}>Smart Bidding Exploration</a>. Google&apos;s page advises against it with heavy budget constraints or rigid Target ROAS, and says to start at least 6 weeks before major holiday sales (<Ext href={H_EXPLORE}>answer/15489627</Ext>). Its own uplift figures come from Google internal data, so we do not repeat them.
               </p>
               <Check>log every target change with its date, so you can see two changes inside one cycle.</Check>
             </section>

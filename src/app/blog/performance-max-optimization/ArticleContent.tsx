@@ -181,7 +181,7 @@ export default function ArticleContent() {
               Performance Max Optimization: The 7-Lever Playbook (In the Right Order)
             </h1>
             <p style={{ fontSize: '20px', color: '#64748b', marginBottom: '32px', lineHeight: '1.6', fontWeight: '500' }}>
-              Fix conversion signals first, then asset groups, audiences, search themes, exclusions, bids, and the feed. One lever, then wait. Random tweaking during learning almost always makes results worse.
+              Fix conversion signals first, then asset groups, audiences, <a href="/glossary/search-themes" style={{ color: '#0A8294', textDecoration: 'underline' }}>search themes</a>, exclusions, bids, and the feed. One lever, then wait. Random tweaking during learning almost always makes results worse.
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '0px', paddingBottom: '28px', borderBottom: '1px solid #e5e7eb' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
@@ -309,7 +309,7 @@ export default function ArticleContent() {
             <section id="lever-1-2">
               <h2 style={H2}>Lever 1-2: Fix Conversion Signals, Then Rebuild Asset Groups</h2>
               <p style={P}>
-                Clean conversion signals are the foundation every downstream lever depends on. Before touching anything else, confirm conversions are importing correctly, values are set accurately, and value rules reflect actual margins. A Reddit r/PPC audit of 31 accounts found 4 of 31 imported conversions from GA4, which reports significantly fewer conversions than GTAG (<a href="https://www.reddit.com/r/PPC/comments/1mdhpxt/insights_from_31_google_ads_accounts_audited_14/" style={LINK} target="_blank" rel="noopener noreferrer">Reddit r/PPC, 2025</a>). If tracking is broken, fix it first, see <a href="/blog/google-ads-conversion-tracking-not-working" style={LINK}>Google Ads Conversion Tracking Not Working</a>.
+                Clean conversion signals are the foundation every downstream lever depends on. Before touching anything else, confirm conversions are importing correctly, values are set accurately, and <a href="/glossary/conversion-value-rules" style={{ color: '#0A8294', textDecoration: 'underline' }}>value rules</a> reflect actual margins. A Reddit r/PPC audit of 31 accounts found 4 of 31 imported conversions from GA4, which reports significantly fewer conversions than GTAG (<a href="https://www.reddit.com/r/PPC/comments/1mdhpxt/insights_from_31_google_ads_accounts_audited_14/" style={LINK} target="_blank" rel="noopener noreferrer">Reddit r/PPC, 2025</a>). If tracking is broken, fix it first, see <a href="/blog/google-ads-conversion-tracking-not-working" style={LINK}>Google Ads Conversion Tracking Not Working</a>.
               </p>
               <p style={P}>
                 With signals confirmed clean, turn to asset groups. One theme per asset group is the structural rule. Max out the asset minimum: 15 headlines, 5 descriptions, 3 landscape images, 3 square images, 1 portrait image, and 1 video (<a href="https://support.google.com/google-ads/answer/11385582" style={LINK} target="_blank" rel="noopener noreferrer">Google Ads Help, 2026</a>). Skip the video and PMax auto-generates one, nearly always weaker than what you'd supply. Replace any "Low"-rated asset before moving on. Also review Text customization (formerly Automatically created assets) and confirm it is set intentionally.

@@ -520,7 +520,7 @@ export default function ArticleContent() {
               <div style={{ background: '#f8fafc', border: '1px solid #e5e7eb', borderLeft: '4px solid #10b981', borderRadius: '10px', padding: '20px 24px', marginBottom: '28px' }}>
                 <p style={{ fontSize: '15px', fontWeight: '700', color: '#10b981', marginBottom: '10px' }}>What counts as top-quartile?</p>
                 <p style={{ fontSize: '16px', lineHeight: '1.7', color: '#1e293b', margin: 0 }}>
-                  Involve Digital cites a 3:1 LTV:CAC ratio as the SaaS industry standard. Top-quartile companies achieve 5:1 or better. CAC payback period for private SaaS in 2026 sits at 23 months median. If your Search ROAS is above 700% and your CPL is below the segment median above, you are in top-quartile territory. If your CPL is on target but your pipeline quality is low, that is a separate problem - our guide to{' '}
+                  Involve Digital cites a 3:1 LTV:<a href="/glossary/customer-acquisition-cost" style={{ color: '#0A8294', textDecoration: 'underline' }}>CAC</a> ratio as the SaaS industry standard. Top-quartile companies achieve 5:1 or better. CAC payback period for private SaaS in 2026 sits at 23 months median. If your Search ROAS is above 700% and your CPL is below the segment median above, you are in top-quartile territory. If your CPL is on target but your pipeline quality is low, that is a separate problem - our guide to{' '}
                   <a href="/blog/b2b-google-ads-low-quality-leads" style={{ color: '#0A8294', textDecoration: 'underline' }}>B2B Google Ads low-quality leads</a>{' '}
                   covers how to filter and score leads upstream.
                 </p>
@@ -673,7 +673,7 @@ export default function ArticleContent() {
                 <strong>Asset group performance.</strong> Text assets in PMax perform above average for B2B SaaS when they mirror the Search campaign's top-performing RSA headlines. Image and video assets underperform in B2B because buyers are not visual-led in the evaluation phase.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '28px' }}>
-                On the Demand Gen side: Involve Digital reports Demand Gen CPM is 58% lower than LinkedIn, and Demand Gen CTR is 2.8x higher than standard display. For SaaS teams that rely on LinkedIn Ads for top-of-funnel, Demand Gen now offers a credible lower-cost alternative worth benchmarking against your LinkedIn CPL.
+                On the Demand Gen side: Involve Digital reports Demand Gen <a href="/glossary/cpm" style={{ color: '#0A8294', textDecoration: 'underline' }}>CPM</a> is 58% lower than LinkedIn, and Demand Gen CTR is 2.8x higher than standard display. For SaaS teams that rely on LinkedIn Ads for top-of-funnel, Demand Gen now offers a credible lower-cost alternative worth benchmarking against your LinkedIn CPL.
               </p>
 
               {/* VISUAL 5: PMax decision 2-column grid */}
@@ -765,7 +765,7 @@ export default function ArticleContent() {
               <ol style={{ margin: 0, padding: '0 0 24px 22px', color: '#1e293b', fontSize: '18px', lineHeight: '1.9' }}>
                 <li style={{ marginBottom: '14px' }}><strong>Compare your metric to the segment median.</strong> Find your SaaS segment (SMB, mid-market, enterprise) in the table above. Compare your CPC, CVR, and CPL to the range for your segment, not the flat average.</li>
                 <li style={{ marginBottom: '14px' }}><strong>Calculate whether your current CPA supports a 3:1 LTV:CAC ratio.</strong> Take your average ARR, multiply by expected customer lifetime in years, and set 33% of that number as your maximum CAC. If your CPL is below that ceiling, your account is mathematically profitable regardless of what the benchmark median shows.</li>
-                <li><strong>Identify the single biggest gap.</strong> CPC above benchmark: the problem is keyword mix or Quality Score - not market conditions. CVR below benchmark: the problem is landing page relevance or offer mismatch. CPL above benchmark with CVR at benchmark: the problem is lead quality (your demo-bookers are not converting to SQL).</li>
+                <li><strong>Identify the single biggest gap.</strong> CPC above benchmark: the problem is keyword mix or <a href="/glossary/quality-score" style={{ color: '#0A8294', textDecoration: 'underline' }}>Quality Score</a> - not market conditions. CVR below benchmark: the problem is landing page relevance or offer mismatch. CPL above benchmark with CVR at benchmark: the problem is lead quality (your demo-bookers are not converting to SQL).</li>
               </ol>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '24px' }}>
                 Benchmarks-as-excuses is a common pattern in quarterly reviews. Some SaaS advertisers use high-CPC benchmarks as justification for underperformance rather than as a diagnosis prompt. If your CPC matches the market but your CVR is half the benchmark, the market is not your problem.

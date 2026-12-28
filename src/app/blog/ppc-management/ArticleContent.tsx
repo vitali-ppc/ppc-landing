@@ -424,7 +424,7 @@ export default function ArticleContent() {
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px 80px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
             <p style={pStyle}>
-              PPC management is the ongoing process of planning, running, and optimizing pay-per-click campaigns across channels (Google, Microsoft, Meta, Amazon) to hit a target cost-per-result. It covers keyword and audience research, ad creative, bidding, budget pacing, and reporting. It can be done in-house or by an agency.
+              PPC management is the ongoing process of planning, running, and optimizing pay-per-click campaigns across channels (Google, Microsoft, Meta, Amazon) to hit a target cost-per-result. It covers keyword and audience research, ad creative, bidding, <a href="/glossary/budget-pacing" style={{ color: '#0A8294', textDecoration: 'underline' }}>budget pacing</a>, and reporting. It can be done in-house or by an agency.
             </p>
 
             {/* 1. What is PPC management */}
@@ -686,7 +686,7 @@ export default function ArticleContent() {
                 The audit checks six areas: Foundation, Structure, Tracking, Bidding, Creative, and Landing. Quarterly is the right cadence for most accounts. Monthly audits make sense only when spend exceeds roughly $50K per month or the account is in active crisis (ROAS down more than 25 percent or CPA up more than 40 percent).
               </p>
               <p style={pStyle}>
-                The five most common first-time audit findings: missing enhanced conversions, broad-match keyword waste above $500 per month, RSA Ad Strength stuck at Poor, missing ad extensions on most campaigns, and Smart Bidding active on campaigns with fewer than 15 conversions per month. None of these are exotic. All of them quietly cost money every week they go unchecked.
+                The five most common first-time audit findings: missing enhanced conversions, broad-match keyword waste above $500 per month, RSA Ad Strength stuck at Poor, missing <a href="/glossary/ad-assets" style={{ color: '#0A8294', textDecoration: 'underline' }}>ad extensions</a> on most campaigns, and Smart Bidding active on campaigns with fewer than 15 conversions per month. None of these are exotic. All of them quietly cost money every week they go unchecked.
               </p>
               <p style={pStyle}>
                 We maintain a 25-point checklist for this. The{' '}
@@ -726,7 +726,7 @@ export default function ArticleContent() {
                   maps the current behavior of broad, phrase, and exact.
                 </li>
                 <li style={liStyle}>
-                  <strong>Legacy conversion chaos:</strong> pre-2024 conversion actions still active alongside newer ones, Quality Score below 5 on more than 30 percent of keywords, or Impression Share lost to budget above 30 percent on top campaigns. These are patterns of a structure that grew organically and was never rationalized.
+                  <strong>Legacy conversion chaos:</strong> pre-2024 conversion actions still active alongside newer ones, Quality Score below 5 on more than 30 percent of keywords, or <a href="/glossary/impression-share" style={{ color: '#0A8294', textDecoration: 'underline' }}>Impression Share</a> lost to budget above 30 percent on top campaigns. These are patterns of a structure that grew organically and was never rationalized.
                 </li>
                 <li style={liStyle}>
                   <strong>Channel sprawl with overlapping audiences:</strong> running Google, Microsoft, and Meta with overlapping audience definitions managed as separate silos, with no cross-channel budget reallocation logic.

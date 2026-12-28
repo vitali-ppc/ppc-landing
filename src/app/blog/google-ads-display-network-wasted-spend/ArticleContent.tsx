@@ -456,7 +456,7 @@ export default function ArticleContent() {
                 ).
               </p>
               <p style={pStyle}>
-                <strong>Step 3: Read Performance Insights, but do not trust it fully.</strong> Google added partial Display-waste callouts to the Performance Insights tab in late 2025. Read what is there, but expect under-reporting. The native flag tends to surface the most egregious cases and miss the slow-bleed accounts.
+                <strong>Step 3: Read Performance Insights, but do not trust it fully.</strong> Google added partial Display-waste callouts to the <a href="/glossary/insights-page" style={{ color: '#0A8294', textDecoration: 'underline' }}>Performance Insights</a> tab in late 2025. Read what is there, but expect under-reporting. The native flag tends to surface the most egregious cases and miss the slow-bleed accounts.
               </p>
               <p style={pStyle}>
                 <strong>Step 4: Check Performance Max channel breakdown.</strong> Open the pMax campaign, go to <strong>Asset Group reports</strong>, view the channel breakdown. Performance Max leaks heavily into Display: 30 to 50 percent of pMax spend hits Display placements by default. That is a separate budget conversation from the Search-campaign fix, but the audit reveals it in the same scan. For the deeper pMax diagnosis when conversions also collapse, the{' '}
@@ -551,7 +551,7 @@ export default function ArticleContent() {
             <section id="partners-vs-display">
               <h2 style={h2Style}>Search Partners is Not Display Network (Don&apos;t Confuse Them)</h2>
               <p style={pStyle}>
-                Search Partners and Display Network are two separate checkboxes that look adjacent in the campaign settings but behave very differently. Search Partners shows your text ads on the Google search box embedded in third-party sites and on YouTube search. Display Network shows visual banner ads across 2 million-plus websites and apps. Different inventory, different intent, different audit treatment.
+                Search Partners and Display Network are two separate checkboxes that look adjacent in the campaign settings but behave very differently. Search Partners shows your <a href="/glossary/text-ad" style={{ color: '#0A8294', textDecoration: 'underline' }}>text ads</a> on the Google search box embedded in third-party sites and on YouTube search. Display Network shows visual banner ads across 2 million-plus websites and apps. Different inventory, different intent, different audit treatment.
               </p>
 
               <ComparisonTable
@@ -634,7 +634,7 @@ export default function ArticleContent() {
                 <li style={liStyle}>YouTube channels with zero conversion history after $50+ in spend</li>
               </ul>
               <p style={pStyle}>
-                Common lists worth loading: the AdWords Robot MFA exclusion list (publicly maintained), app categories you do not serve, and a Subreddit exclusion list if you market a B2B product. Set frequency caps at 3 impressions per user per day during the first month to suppress ad fatigue.
+                Common lists worth loading: the AdWords Robot MFA exclusion list (publicly maintained), app categories you do not serve, and a Subreddit exclusion list if you market a B2B product. Set <a href="/glossary/frequency-capping" style={{ color: '#0A8294', textDecoration: 'underline' }}>frequency caps</a> at 3 impressions per user per day during the first month to suppress ad fatigue.
               </p>
               <p style={pStyle}>
                 Review the placement report weekly for the first month, then monthly. Buzz, our bidding agent (in development), will propose MFA placement exclusions from that report; today the review is manual.

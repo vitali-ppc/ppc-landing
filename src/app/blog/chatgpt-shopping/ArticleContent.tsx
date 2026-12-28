@@ -368,7 +368,7 @@ export default function ArticleContent() {
               />
 
               <p style={paragraphStyle}>
-                UCP is Google&apos;s open standard for agentic commerce: shoppers can buy from eligible businesses in AI Mode and the Gemini app, if the business has an active Merchant Center account and checkout-eligible products (<Ext href={GOOGLE_UCP_DEV}>Google Developers Blog, 2026</Ext>).
+                UCP is Google&apos;s open standard for agentic commerce: shoppers can buy from eligible businesses in AI Mode and the Gemini app, if the business has an active <a href="/glossary/merchant-center" style={{ color: '#0A8294', textDecoration: 'underline' }}>Merchant Center</a> account and checkout-eligible products (<Ext href={GOOGLE_UCP_DEV}>Google Developers Blog, 2026</Ext>).
               </p>
 
               <MascotQuote mascot="sage">
@@ -419,7 +419,7 @@ export default function ArticleContent() {
             <section id="fix-the-feed">
               <h2 style={h2Style}>Fix the feed first: what to change in Merchant Center and your Shopify catalog</h2>
               <p style={paragraphStyle}>
-                Fixing the feed means cleaning the product data both paths read. OpenAI says richer feed data helps products surface with more accurate information when shoppers compare options (<Ext href={OPENAI_MERCHANTS}>OpenAI, 2026</Ext>). We found no verified data on how much, so treat the fixes as an experiment. Steps 1, 8 and 9 carry the AI-specific parts; the rest is ordinary Shopping hygiene, covered in <Int href="/blog/google-shopping-feed-optimization">Google Shopping feed optimization</Int> and <Int href="/blog/google-shopping-optimization">Google Shopping optimization</Int>.
+                Fixing the feed means cleaning the product data both paths read. OpenAI says richer feed data helps products surface with more accurate information when shoppers compare options (<Ext href={OPENAI_MERCHANTS}>OpenAI, 2026</Ext>). We found no verified data on how much, so treat the fixes as an experiment. Steps 1, 8 and 9 carry the AI-specific parts; the rest is ordinary Shopping hygiene, covered in <Int href="/blog/google-shopping-feed-optimization"><a href="/glossary/product-feed" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Shopping feed</a> optimization</Int> and <Int href="/blog/google-shopping-optimization">Google Shopping optimization</Int>.
               </p>
 
               {/* VISUAL 5: Steps: the 10-step feed-fix list */}
@@ -510,7 +510,7 @@ export default function ArticleContent() {
             <section id="shopping-budget">
               <h2 style={h2Style}>What this changes for your Shopping budget</h2>
               <p style={paragraphStyle}>
-                Nothing moves out of your Shopping budget because of this. Organic results are separate from Shopping ads, and feed work pays twice, because the same Merchant Center feed drives your Shopping and Performance Max campaigns (<Int href="/blog/performance-max-optimization">Performance Max optimization</Int>, <Int href="/blog/performance-max-not-converting">Performance Max not converting</Int>).
+                Nothing moves out of your Shopping budget because of this. Organic results are separate from <a href="/glossary/shopping-ads" style={{ color: '#0A8294', textDecoration: 'underline' }}>Shopping ads</a>, and feed work pays twice, because the same Merchant Center feed drives your Shopping and Performance Max campaigns (<Int href="/blog/performance-max-optimization">Performance Max optimization</Int>, <Int href="/blog/performance-max-not-converting">Performance Max not converting</Int>).
               </p>
               <p style={paragraphStyle}>
                 We do not recommend shifting ad budget into AI surfaces, since there is no verified data. Walmart&apos;s gap is the caution: appearing in an AI answer and buying on your site are different funnels, so judge this on orders.

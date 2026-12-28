@@ -344,12 +344,12 @@ export default function ArticleContent() {
             <section id="what-it-does">
               <h2 style={h2Style}>What a Google Ads Agency Actually Does</h2>
               <p style={paragraphStyle}>
-                A Google Ads agency is a company you pay to plan, launch, manage, and optimize paid campaigns on Search, Shopping, Display, YouTube, and Performance Max, Google&apos;s cross-inventory campaign type, on your behalf.
+                A Google Ads agency is a company you pay to plan, launch, manage, and optimize paid campaigns on Search, Shopping, Display, YouTube, and Performance Max, Google&apos;s cross-inventory <a href="/glossary/campaign-types" style={{ color: '#0A8294', textDecoration: 'underline' }}>campaign type</a>, on your behalf.
               </p>
               <p style={{ ...paragraphStyle, marginBottom: '16px' }}>Concrete scope:</p>
               <ul style={listStyle}>
                 <li style={{ marginBottom: '14px' }}><strong>Account structure:</strong> campaigns and ad groups organized around your product or service lines.</li>
-                <li style={{ marginBottom: '14px' }}><strong>Keyword and audience research:</strong> finding the search terms and audience segments worth targeting.</li>
+                <li style={{ marginBottom: '14px' }}><strong>Keyword and audience research:</strong> finding the search terms and <a href="/glossary/audience-segments" style={{ color: '#0A8294', textDecoration: 'underline' }}>audience segments</a> worth targeting.</li>
                 <li style={{ marginBottom: '14px' }}><strong>Ad copy and creative:</strong> writing Responsive Search Ads and building assets for Performance Max.</li>
                 <li style={{ marginBottom: '14px' }}><strong>Bid and budget management:</strong> setting Target ROAS or Target CPA inside Smart Bidding, Google&apos;s automated bidding system.</li>
                 <li style={{ marginBottom: '14px' }}><strong>Conversion tracking setup:</strong> wiring up the conversion actions and offline data imports Smart Bidding learns from.</li>
@@ -553,7 +553,7 @@ export default function ArticleContent() {
                 To leave: reclaim account ownership first, export historical data, line up coverage so there is no gap in management, and know your notice period before you announce anything.
               </p>
               <p style={paragraphStyle}>
-                Leaving is sometimes right, sometimes premature: Smart Bidding needs weeks to relearn after a major change, and one soft month during a learning phase is not a genuine stall. Judge the trend over 6-8 weeks. For the deeper version, read <a href="/blog/signs-you-need-to-fire-your-ppc-agency" style={linkStyle}>the signs it is time to fire your PPC agency</a> and <a href="/blog/how-to-switch-google-ads-agencies" style={linkStyle}>how to switch Google Ads agencies without losing data</a>.
+                Leaving is sometimes right, sometimes premature: Smart Bidding needs weeks to relearn after a major change, and one soft month during a <a href="/glossary/learning-phase" style={{ color: '#0A8294', textDecoration: 'underline' }}>learning phase</a> is not a genuine stall. Judge the trend over 6-8 weeks. For the deeper version, read <a href="/blog/signs-you-need-to-fire-your-ppc-agency" style={linkStyle}>the signs it is time to fire your PPC agency</a> and <a href="/blog/how-to-switch-google-ads-agencies" style={linkStyle}>how to switch Google Ads agencies without losing data</a>.
               </p>
               <p style={paragraphStyle}>
                 Firing an agency does not have to mean going back to spreadsheets and guesswork. For a lot of owners in the $3-20K/mo band, the next stop is software, not another retainer.

@@ -351,11 +351,11 @@ export default function ArticleContent() {
 
               <Callout variant="warning" title="Red flags: walk away">
                 <ol style={{ margin: 0, paddingLeft: 22, lineHeight: 1.7 }}>
-                  <li style={{ marginBottom: 10 }}><strong>Results guarantees.</strong> Any promise of specific ROAS, conversion volume, or cost-per-lead. PPC performance depends on the client&apos;s product, landing page, and budget.</li>
+                  <li style={{ marginBottom: 10 }}><strong>Results guarantees.</strong> Any promise of specific <a href="/glossary/roas" style={{ color: '#0A8294', textDecoration: 'underline' }}>ROAS</a>, conversion volume, or cost-per-lead. PPC performance depends on the client&apos;s product, <a href="/glossary/landing-page" style={{ color: '#0A8294', textDecoration: 'underline' }}>landing page</a>, and budget.</li>
                   <li style={{ marginBottom: 10 }}><strong>Pricing evasiveness.</strong> No public pricing, no ballpark range, &quot;book a call&quot; as the only path to a number. Evasiveness in sales predicts evasiveness in account management.</li>
                   <li style={{ marginBottom: 10 }}><strong>Long contracts with IP-ownership clauses.</strong> Any contract claiming ownership of campaign structure, ad copy, or keyword lists. You should own all client assets when you leave.</li>
                   <li style={{ marginBottom: 10 }}><strong>Slow sales response.</strong> 48+ hours to respond to a sales inquiry means expect the same on live campaign issues.</li>
-                  <li style={{ marginBottom: 10 }}><strong>Outdated tactics in case studies.</strong> Single-keyword ad groups, no Performance Max or Smart Bidding in 2024 to 2026 work, broad match without negative keyword discipline.</li>
+                  <li style={{ marginBottom: 10 }}><strong>Outdated tactics in case studies.</strong> Single-keyword ad groups, no Performance Max or Smart Bidding in 2024 to 2026 work, broad match without <a href="/glossary/negative-keywords" style={{ color: '#0A8294', textDecoration: 'underline' }}>negative keyword</a> discipline.</li>
                   <li style={{ marginBottom: 10 }}><strong>No named account manager.</strong> If you cannot reach a dedicated contact, your account is in a queue.</li>
                   <li style={{ marginBottom: 10 }}><strong>No written SLA.</strong> No stated response time for campaign issues, no defined optimization cadence.</li>
                   <li style={{ marginBottom: 10 }}><strong>Generic case studies.</strong> &quot;Agency X grew revenue 300%&quot; with no industry, no spend level, no time period.</li>

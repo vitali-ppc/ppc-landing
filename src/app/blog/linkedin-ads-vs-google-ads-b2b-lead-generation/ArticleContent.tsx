@@ -458,7 +458,7 @@ export default function ArticleContent() {
               <h3 style={h3Style}>Google targeting strengths</h3>
               <ul style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '24px' }}>
                 <li style={{ marginBottom: '8px' }}>Search intent (the strongest buying signal available in digital advertising)</li>
-                <li style={{ marginBottom: '8px' }}>Custom intent audiences built from URL patterns and search behavior</li>
+                <li style={{ marginBottom: '8px' }}><a href="/glossary/custom-segments" style={{ color: '#0A8294', textDecoration: 'underline' }}>Custom intent</a> audiences built from URL patterns and search behavior</li>
                 <li style={{ marginBottom: '8px' }}>Customer Match for retargeting known contacts and lookalikes</li>
                 <li style={{ marginBottom: '8px' }}>Massive reach across Search, YouTube, Display, Shopping, and PMax</li>
               </ul>
@@ -495,7 +495,7 @@ export default function ArticleContent() {
                 LinkedIn systematically under-credits itself in short attribution windows. The average B2B buyer journey runs 272 days in 2026, with 81% of that time happening outside the CRM (Dreamdata 2026 LinkedIn Benchmarks Report). A 30-day click window captures roughly 11% of the actual journey.
               </p>
               <p style={paraStyle}>
-                Google over-credits itself through attribution model defaults. Last-click attribution assigns credit to branded search queries that were driven by LinkedIn impressions weeks earlier. A buyer sees a LinkedIn sponsored post, does not click, searches the brand name on Google 45 days later -- and that Google click gets 100% of the credit. This is a known artifact of Google&apos;s last-click default, not an accurate picture of channel contribution.
+                Google over-credits itself through <a href="/glossary/attribution-modeling" style={{ color: '#0A8294', textDecoration: 'underline' }}>attribution model</a> defaults. Last-click attribution assigns credit to branded search queries that were driven by LinkedIn impressions weeks earlier. A buyer sees a LinkedIn sponsored post, does not click, searches the brand name on Google 45 days later -- and that Google click gets 100% of the credit. This is a known artifact of Google&apos;s last-click default, not an accurate picture of channel contribution.
               </p>
               <p style={paraStyle}>
                 Multi-touch attribution fixes this. Dreamdata, Bizible (Adobe), HockeyStack, and Cometly all solve it for B2B. For the mechanics of attribution model configuration, see the <a href="/blog/google-ads-attribution-models-guide" style={linkStyle}>Google Ads Attribution Models guide</a>. If you want to measure causal channel contribution rather than correlation, <a href="/blog/incrementality-testing-google-ads" style={linkStyle}>incrementality testing in Google Ads</a> is the next step -- lift <a href="/blog/google-ads-experiments" style={linkStyle}>experiments</a> isolate true contribution independent of attribution window choice. The Dreamdata 2026 data puts 88 touchpoints per deal across 10 stakeholders and 4 channels per journey. Crediting a single channel in that environment is a planning fiction, not measurement.
@@ -582,7 +582,7 @@ export default function ArticleContent() {
                 Channel-level ROAS analysis misses three structural effects that change the answer.
               </p>
               <p style={paraStyle}>
-                Brand lift and dark social are invisible in most attribution setups. LinkedIn impressions drive brand searches on Google 60-90 days later. Sales conversations that start with &quot;I saw your post on LinkedIn last month&quot; rarely appear in any attribution tool -- the buyer did not click anything trackable. Dark social (Slack DMs forwarding your content, Substack newsletters mentioning your brand, conference conversations) is genuinely invisible. Platform-native ROAS captures none of it.
+                <a href="/glossary/brand-lift" style={{ color: '#0A8294', textDecoration: 'underline' }}>Brand lift</a> and dark social are invisible in most attribution setups. LinkedIn impressions drive brand searches on Google 60-90 days later. Sales conversations that start with &quot;I saw your post on LinkedIn last month&quot; rarely appear in any attribution tool -- the buyer did not click anything trackable. Dark social (Slack DMs forwarding your content, Substack newsletters mentioning your brand, conference conversations) is genuinely invisible. Platform-native ROAS captures none of it.
               </p>
               <p style={paraStyle}>
                 Multi-touch attribution is still imperfect even with dedicated tooling. View-through windows are arbitrary: is 30 days right, or 90? Cross-device tracking breaks in privacy-mode browsers. Offline conversations between champions and decision-makers go untracked. Dreamdata and HockeyStack solve the digital portion of this problem. They do not solve the human conversation layer.

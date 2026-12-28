@@ -291,7 +291,7 @@ export default function ArticleContent() {
               {/* Step 1 */}
               <h3 id="verify-tracking" style={h3Style}>1. Verify conversion tracking from the page that actually converts</h3>
               <p style={pStyle}>
-                This is the single most common breakage. Open Google Ads → Goals → Conversions. Your primary conversion action should say &quot;Recording conversions&quot; and &quot;Tag fires correctly&quot;. If it says &quot;No recent conversions&quot; or &quot;Unverified&quot;, stop everything else. Then work through our free <a href="/free/conversion-tracking-checklist" style={linkStyle}>conversion tracking checklist</a> to find where the signal breaks.
+                This is the single most common breakage. Open Google Ads → Goals → Conversions. Your <a href="/glossary/primary-secondary-conversions" style={{ color: '#0A8294', textDecoration: 'underline' }}>primary conversion action</a> should say &quot;Recording conversions&quot; and &quot;Tag fires correctly&quot;. If it says &quot;No recent conversions&quot; or &quot;Unverified&quot;, stop everything else. Then work through our free <a href="/free/conversion-tracking-checklist" style={linkStyle}>conversion tracking checklist</a> to find where the signal breaks.
               </p>
               <p style={pStyle}>
                 Use Google Tag Assistant or Tag Manager Preview to confirm the tag fires only on the thank-you or order-confirmation page, never on &quot;All Pages&quot;. A tag firing on every pageview inflates conversions. A tag firing on /cart instead of /checkout-complete reports false positives. A tag missing entirely reports nothing.
@@ -342,7 +342,7 @@ export default function ArticleContent() {
                 Common SMB mistake: $500/month budget, expecting pMax to perform like a high-spend account. The campaign doesn&apos;t have enough volume to feed the algorithm. It bounces between exploration phases and never settles. You see noise, not performance.
               </p>
               <p style={pStyle}>
-                If your budget can&apos;t support 30 conversions per month, Performance Max is the wrong campaign type. Standard Shopping or Search with manual or eCPC bidding will give you more control on lower volume. If the campaign is actually <em>under</em>spending its budget rather than burning it, the pacing diagnosis is different: see <a href="/blog/google-ads-not-spending-full-budget" style={linkStyle}>why Google Ads isn&apos;t spending the full budget</a> for the auction-eligibility checklist.
+                If your budget can&apos;t support 30 conversions per month, Performance Max is the wrong campaign type. Standard Shopping or Search with manual or <a href="/glossary/enhanced-cpc" style={{ color: '#0A8294', textDecoration: 'underline' }}>eCPC</a> bidding will give you more control on lower volume. If the campaign is actually <em>under</em>spending its budget rather than burning it, the pacing diagnosis is different: see <a href="/blog/google-ads-not-spending-full-budget" style={linkStyle}>why Google Ads isn&apos;t spending the full budget</a> for the auction-eligibility checklist.
               </p>
 
               {/* Step 5 */}
@@ -425,7 +425,7 @@ export default function ArticleContent() {
                 <strong><a href="/blog/google-ads-for-b2b-saas" style={linkStyle}>B2B SaaS</a> with 30-90 day sales cycles.</strong> pMax optimizes on signal density and short feedback loops. B2B conversions are too sparse and too delayed for the algorithm to model accurately. You&apos;ll burn budget chasing signals that arrive months after the click. Use Search plus LinkedIn (or a paid newsletter sponsorship) instead.
               </p>
               <p style={pStyle}>
-                <strong>Single-product, single-page websites.</strong> Performance Max thrives on product feed variety and Final URL expansion. One landing page means nothing to optimize across. The campaign type was built for shopping, not for one-pagers. Use Search with tight match types.
+                <strong>Single-product, single-page websites.</strong> Performance Max thrives on <a href="/glossary/product-feed" style={{ color: '#0A8294', textDecoration: 'underline' }}>product feed</a> variety and Final URL expansion. One landing page means nothing to optimize across. The campaign type was built for shopping, not for one-pagers. Use Search with tight match types.
               </p>
               <p style={pStyle}>
                 If your account fits one of these three, pause pMax, save the budget, and run Standard Shopping or Search until your volume justifies switching back.

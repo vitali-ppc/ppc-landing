@@ -429,7 +429,7 @@ export default function ArticleContent() {
               />
 
               <p style={pStyle}>
-                <strong>1. IP exclusions:</strong> Campaign settings &gt; Advanced settings &gt; IP exclusions. Add specific IPs or CIDR ranges. Works on Search Network. Cap: approximately 500 addresses or ranges per campaign. Effective against static competitor clicks and known IPs. Against rotating proxies, useful but not a complete fix.
+                <strong>1. IP exclusions:</strong> Campaign settings &gt; Advanced settings &gt; IP exclusions. Add specific IPs or CIDR ranges. Works on <a href="/glossary/search-network" style={{ color: '#0A8294', textDecoration: 'underline' }}>Search Network</a>. Cap: approximately 500 addresses or ranges per campaign. Effective against static competitor clicks and known IPs. Against rotating proxies, useful but not a complete fix.
               </p>
               <p style={pStyle}>
                 <strong>2. Audience and geo exclusions:</strong> Exclude regions you do not sell to. If clicks come from geos with zero conversion history, exclude those locations. Tightening targeting reduces the attack surface before clicks happen.
@@ -438,7 +438,7 @@ export default function ArticleContent() {
                 <strong>3. Placement exclusions (Display and pMax):</strong> Made-for-advertising (MFA) sites increased 14x year-over-year per Spider Labs&apos; 2026 data. <a href="/blog/google-ads-display-network-wasted-spend" style={linkStyle}>Display Network placement exclusions</a> are among the highest-impact fixes available. Download your placement report, sort by clicks with zero conversions, and exclude the worst offenders. Also exclude mobile app categories if app traffic is generating unqualified clicks.
               </p>
               <p style={pStyle}>
-                <strong>4. Smart Bidding signal hygiene:</strong> Keep micro-conversions (page views, scroll events) out of your primary bid target. <a href="/blog/google-ads-optimization" style={linkStyle}>Optimize</a> against actions that require genuine user intent. If invalid traffic inflates clicks without conversions, Smart Bidding chases the wrong signal.
+                <strong>4. Smart Bidding signal hygiene:</strong> Keep <a href="/glossary/micro-conversions" style={{ color: '#0A8294', textDecoration: 'underline' }}>micro-conversions</a> (page views, scroll events) out of your primary bid target. <a href="/blog/google-ads-optimization" style={linkStyle}>Optimize</a> against actions that require genuine user intent. If invalid traffic inflates clicks without conversions, Smart Bidding chases the wrong signal.
               </p>
 
               {/* VISUAL 7: MascotQuote (Echo) */}
@@ -468,7 +468,7 @@ export default function ArticleContent() {
                 </div>
               </div>
               <p style={pStyle}>
-                Google&apos;s own Help page lists non-fraud causes for click spikes: budget increases, max CPC increases, new broad match keywords, new Display placements, seasonal demand shifts. Work these checks first. If match types are tight, tracking fires, and targeting is clean, treat it as invalid traffic.
+                Google&apos;s own Help page lists non-fraud causes for click spikes: budget increases, <a href="/glossary/manual-cpc" style={{ color: '#0A8294', textDecoration: 'underline' }}>max CPC</a> increases, new broad match keywords, new Display placements, seasonal demand shifts. Work these checks first. If match types are tight, tracking fires, and targeting is clean, treat it as invalid traffic.
               </p>
             </section>
 

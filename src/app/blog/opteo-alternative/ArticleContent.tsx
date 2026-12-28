@@ -439,7 +439,7 @@ export default function ArticleContent() {
                 WordStream has no public self-serve pricing page: its old pricing URL 404s, its current one 403s, confirmed by a full site check (wordstream.com, 2026).
               </p>
               <p style={paragraphStyle}>
-                WordStream, now part of LOCALiQ under Gannett, runs a demo-request, sales-assisted model, leaning on Local Service Ads and Google Business Profile integration, a stronger fit for local-service businesses than DTC sellers.
+                WordStream, now part of LOCALiQ under Gannett, runs a demo-request, sales-assisted model, leaning on Local Service Ads and <a href="/glossary/google-business-profile" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Business Profile</a> integration, a stronger fit for local-service businesses than DTC sellers.
               </p>
               <p style={bestForStyle}>
                 <strong>Best for:</strong> local-service businesses, included here for completeness.

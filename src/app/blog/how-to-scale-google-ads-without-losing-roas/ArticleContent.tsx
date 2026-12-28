@@ -259,7 +259,7 @@ export default function ArticleContent() {
             {/* Intro */}
             <section>
               <p style={pStyle}>
-                You scale Google Ads without losing ROAS by raising the daily budget in 20% increments, waiting 7-14 days for Smart Bidding to re-stabilize between each step, and expanding into new demand rather than buying more of the same clicks. From 250 dollars per day to 1,000 dollars per day, that means roughly 6-8 paced steps over 8-12 weeks, not an overnight double.
+                You scale Google Ads without losing ROAS by raising the <a href="/glossary/daily-budget" style={{ color: '#0A8294', textDecoration: 'underline' }}>daily budget</a> in 20% increments, waiting 7-14 days for Smart Bidding to re-stabilize between each step, and expanding into new demand rather than buying more of the same clicks. From 250 dollars per day to 1,000 dollars per day, that means roughly 6-8 paced steps over 8-12 weeks, not an overnight double.
               </p>
             </section>
 
@@ -275,7 +275,7 @@ export default function ArticleContent() {
                 <li style={liStyle}>Wait 7-14 days between steps for Smart Bidding to re-stabilize.</li>
                 <li style={liStyle}>Never change the budget and the bid strategy in the same week.</li>
                 <li style={liStyle}>Keep Target ROAS loose while scaling. Tighten it only after value data accumulates.</li>
-                <li style={liStyle}>Expand demand (new keywords, segments, Demand Gen) once the same keywords saturate.</li>
+                <li style={liStyle}>Expand demand (new keywords, segments, <a href="/glossary/demand-gen" style={{ color: '#0A8294', textDecoration: 'underline' }}>Demand Gen</a>) once the same keywords saturate.</li>
                 <li style={liStyle}>Watch the conversion-volume floor: below roughly 30 conversions per 30 days, fix volume before scaling spend.</li>
               </ol>
               <p style={pStyle}>
@@ -474,7 +474,7 @@ export default function ArticleContent() {
                 <li style={liStyle}><strong>Mine the Search Terms Report.</strong> Pull converting queries not yet targeted as keywords. It is the fastest source of incremental, proven demand you are not yet buying.</li>
                 <li style={liStyle}><strong>Segment by product group or geography.</strong> One campaign mixing high-margin and low-margin products hides where the headroom actually lives. If the account structure itself is the bottleneck, the <a href="/blog/google-ads-account-restructure" style={linkStyle}>Google Ads account restructure playbook</a> walks through the 4-phase migration without resetting all your conversion history.</li>
                 <li style={liStyle}><strong>Separate brand from non-brand.</strong> Brand ROAS is inflated by users already intending to buy. Mixing the two masks the real headroom and risk in non-brand.</li>
-                <li style={liStyle}><strong>Expand Performance Max and Demand Gen.</strong> PMax captures mid-funnel demand search campaigns miss, but it needs brand exclusions and structured asset groups to prevent budget leaking. See <a href="/blog/performance-max-not-converting" style={linkStyle}>Performance Max not converting</a>.</li>
+                <li style={liStyle}><strong>Expand Performance Max and Demand Gen.</strong> PMax captures mid-funnel demand search campaigns miss, but it needs <a href="/glossary/brand-exclusions" style={{ color: '#0A8294', textDecoration: 'underline' }}>brand exclusions</a> and structured asset groups to prevent budget leaking. See <a href="/blog/performance-max-not-converting" style={linkStyle}>Performance Max not converting</a>.</li>
                 <li style={liStyle}><strong>Build a creative testing loop.</strong> One winning ad creative saturates its audience. More angles feed the algorithm new signals.</li>
               </ol>
 

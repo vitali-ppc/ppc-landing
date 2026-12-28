@@ -218,7 +218,7 @@ export default function ArticleContent() {
 
             {/* Featured snippet intro */}
             <p style={{ ...paragraphStyle, fontSize: '20px', fontWeight: 500, background: '#f8fafc', borderLeft: '4px solid #0A8294', padding: '20px 24px', borderRadius: '8px' }}>
-              The Google Ads account belongs to you, the advertiser, not the agency, as long as it was set up correctly. Switching agencies is a logistics problem, not a legal fight. Run the pre-switch checklist before you give notice, transfer MCC access and billing in order, and the whole thing wraps up in days, not weeks.
+              The Google Ads account belongs to you, the advertiser, not the agency, as long as it was set up correctly. Switching agencies is a logistics problem, not a legal fight. Run the pre-switch checklist before you give notice, transfer <a href="/glossary/manager-account" style={{ color: '#0A8294', textDecoration: 'underline' }}>MCC</a> access and billing in order, and the whole thing wraps up in days, not weeks.
             </p>
 
             <section id="tldr">
@@ -316,7 +316,7 @@ export default function ArticleContent() {
               </Steps>
 
               <p style={paragraphStyle}>
-                Switching agencies does not delete conversion history or reset Smart Bidding. Learning lives in the account, not in the agency relationship. The risk is a rebuild in a new account. Do not allow that. One more thing: do not switch mid-peak season.
+                Switching agencies does not delete conversion history or reset <a href="/glossary/smart-bidding" style={{ color: '#0A8294', textDecoration: 'underline' }}>Smart Bidding</a>. Learning lives in the account, not in the agency relationship. The risk is a rebuild in a new account. Do not allow that. One more thing: do not switch mid-peak season.
               </p>
 
               <MascotQuote mascot="vox">
