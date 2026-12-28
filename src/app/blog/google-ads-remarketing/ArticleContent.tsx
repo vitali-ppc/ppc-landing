@@ -450,7 +450,7 @@ export default function ArticleContent() {
                 Overlap quietly burns budget, and no report flags it. A visitor can sit in several segments, every eligible ad enters the auction, and the highest ad rank wins (<Ext href={H_2472738}>Google Ads Help, 2026</Ext>). Overlapping campaigns therefore compete with each other and with prospecting.
               </p>
               <p style={paragraphStyle}>
-                For Performance Max, new-customer acquisition goals are the non-exclusion route (New Customer Value, High Value New Customer, New Customer Only; value modes need value-based bidding and a Purchase goal), built on first-party customer lists (<Ext href={G_NCA}>Google, Best practices for <a href="/glossary/new-customer-acquisition" style={{ color: '#0A8294', textDecoration: 'underline' }}>new customer acquisition</a> goals</Ext>). Treat these as steering, not a guarantee. See also <a href="/blog/performance-max-negative-keywords" style={linkStyle}>Performance Max negative keywords</a>.
+                For Performance Max, new-customer acquisition goals are the non-exclusion route (New Customer Value, High Value New Customer, New Customer Only; value modes need value-based bidding and a Purchase goal), built on first-party customer lists (<Ext href={G_NCA}>Google, Best practices for new customer acquisition goals</Ext>). Treat these as steering, not a guarantee. See also <a href="/blog/performance-max-negative-keywords" style={linkStyle}>Performance Max negative keywords</a>.
               </p>
 
               <p style={{ ...paragraphStyle, marginBottom: '16px' }}>

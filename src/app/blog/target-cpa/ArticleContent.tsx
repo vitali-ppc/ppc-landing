@@ -458,7 +458,7 @@ export default function ArticleContent() {
                 <li style={liStyle}>Raise the budget.</li>
               </ol>
               <p style={paragraphStyle}>
-                A Bid Target Adjustment Tool has been available since July 6, 2026. For Google&apos;s worked $10/$5 example, week-one data and a reset procedure, read <Int href="/blog/target-roas-underperforming-after-google-update">the Target ROAS diagnostic</Int>. For the status itself, see <Int href="/blog/google-ads-bid-strategy-status-limited"><a href="/glossary/campaign-status" style={{ color: '#0A8294', textDecoration: 'underline' }}>bid strategy status</a> Limited</Int> and <Int href="/blog/google-ads-not-spending-full-budget">campaigns not spending the full budget</Int>.
+                A Bid Target Adjustment Tool has been available since July 6, 2026. For Google&apos;s worked $10/$5 example, week-one data and a reset procedure, read <Int href="/blog/target-roas-underperforming-after-google-update">the Target ROAS diagnostic</Int>. For the status itself, see <Int href="/blog/google-ads-bid-strategy-status-limited">bid strategy status Limited</Int> and <Int href="/blog/google-ads-not-spending-full-budget">campaigns not spending the full budget</Int>.
               </p>
 
               <MascotQuote mascot="buzz">

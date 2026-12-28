@@ -477,7 +477,7 @@ export default function ArticleContent() {
               </Callout>
 
               <p style={paragraphStyle}>
-                Google states its Bid Target Adjustment Tool as available starting on July 6, 2026. If your drop already happened, <Int href="/blog/target-roas-underperforming-after-google-update">diagnose a Target ROAS drop after August 17</Int>; for the status flag, see <Int href="/blog/google-ads-bid-strategy-status-limited"><a href="/glossary/campaign-status" style={{ color: '#0A8294', textDecoration: 'underline' }}>bid strategy status</a> Limited</Int>.
+                Google states its Bid Target Adjustment Tool as available starting on July 6, 2026. If your drop already happened, <Int href="/blog/target-roas-underperforming-after-google-update">diagnose a Target ROAS drop after August 17</Int>; for the status flag, see <Int href="/blog/google-ads-bid-strategy-status-limited">bid strategy status Limited</Int>.
               </p>
             </section>
 

@@ -419,7 +419,7 @@ export default function ArticleContent() {
             <section id="fix-the-feed">
               <h2 style={h2Style}>Fix the feed first: what to change in Merchant Center and your Shopify catalog</h2>
               <p style={paragraphStyle}>
-                Fixing the feed means cleaning the product data both paths read. OpenAI says richer feed data helps products surface with more accurate information when shoppers compare options (<Ext href={OPENAI_MERCHANTS}>OpenAI, 2026</Ext>). We found no verified data on how much, so treat the fixes as an experiment. Steps 1, 8 and 9 carry the AI-specific parts; the rest is ordinary Shopping hygiene, covered in <Int href="/blog/google-shopping-feed-optimization"><a href="/glossary/product-feed" style={{ color: '#0A8294', textDecoration: 'underline' }}>Google Shopping feed</a> optimization</Int> and <Int href="/blog/google-shopping-optimization">Google Shopping optimization</Int>.
+                Fixing the feed means cleaning the product data both paths read. OpenAI says richer feed data helps products surface with more accurate information when shoppers compare options (<Ext href={OPENAI_MERCHANTS}>OpenAI, 2026</Ext>). We found no verified data on how much, so treat the fixes as an experiment. Steps 1, 8 and 9 carry the AI-specific parts; the rest is ordinary Shopping hygiene, covered in <Int href="/blog/google-shopping-feed-optimization">Google Shopping feed optimization</Int> and <Int href="/blog/google-shopping-optimization">Google Shopping optimization</Int>.
               </p>
 
               {/* VISUAL 5: Steps: the 10-step feed-fix list */}

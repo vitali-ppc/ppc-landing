@@ -419,7 +419,7 @@ export default function ArticleContent() {
                 Only the conversion action you optimize on benefits, so check it is the primary one (our reasoning, not a Google statement).
               </p>
               <p style={paragraphStyle}>
-                There is a trap if you report to clients. More matched conversions can move reported CPA or ROAS, and that is a measurement change, not a performance change, so say so before the client reads it as a win. See the <Int href="/blog/maximize-conversion-value"><a href="/glossary/maximize-conversion-value" style={{ color: '#0A8294', textDecoration: 'underline' }}>maximize conversion value</a> guide</Int> and <Int href="/blog/google-ads-smart-bidding-strategies">Smart Bidding overview</Int>.
+                There is a trap if you report to clients. More matched conversions can move reported CPA or ROAS, and that is a measurement change, not a performance change, so say so before the client reads it as a win. See the <Int href="/blog/maximize-conversion-value">maximize conversion value guide</Int> and <Int href="/blog/google-ads-smart-bidding-strategies">Smart Bidding overview</Int>.
               </p>
 
               <MascotQuote mascot="buzz">
