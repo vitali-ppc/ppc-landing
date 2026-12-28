@@ -182,6 +182,16 @@ import adPreviewAndDiagnosis from './glossary-terms/ad-preview-and-diagnosis';
 import dynamicKeywordInsertion from './glossary-terms/dynamic-keyword-insertion';
 import manualCpc from './glossary-terms/manual-cpc';
 import googleAdsPolicies from './glossary-terms/google-ads-policies';
+import freeListings from './glossary-terms/free-listings';
+import callAssets from './glossary-terms/call-assets';
+import calloutAssets from './glossary-terms/callout-assets';
+import advertiserVerification from './glossary-terms/advertiser-verification';
+import viewRate from './glossary-terms/view-rate';
+import productFeed from './glossary-terms/product-feed';
+import displayUrl from './glossary-terms/display-url';
+import automatedRules from './glossary-terms/automated-rules';
+import smartCampaigns from './glossary-terms/smart-campaigns';
+import adScheduling from './glossary-terms/ad-scheduling';
 
 export type { GlossaryTerm };
 
@@ -224,7 +234,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 28.12.2026, stage 14 of PLAN-glossary-200.md
   brandSafety, youtubeShortsAds, imageAssets, brandLift, dailyBudget, searchNetwork, changeHistory, googleAdsBilling, invalidClicks, allConversions,
   // 28.12.2026, stage 15 of PLAN-glossary-200.md
-  languageTargeting, responsiveDisplayAds, promotionAssets, googleAdsScripts, campaignTypes, structuredSnippets, adPreviewAndDiagnosis, dynamicKeywordInsertion, manualCpc, googleAdsPolicies];
+  languageTargeting, responsiveDisplayAds, promotionAssets, googleAdsScripts, campaignTypes, structuredSnippets, adPreviewAndDiagnosis, dynamicKeywordInsertion, manualCpc, googleAdsPolicies,
+  // 28.12.2026, stage 16 of PLAN-glossary-200.md
+  freeListings, callAssets, calloutAssets, advertiserVerification, viewRate, productFeed, displayUrl, automatedRules, smartCampaigns, adScheduling];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));

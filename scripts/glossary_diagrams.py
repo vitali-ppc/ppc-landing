@@ -1003,6 +1003,56 @@ D["google-ads-policies"] = (470, head("Google Ads policies")
     + two(186, 84, ("Restricted content", "allowed with limits", "on"), ("Editorial and technical", "quality standards", "off"))
     + box(120, 306, 400, 84, "Violation: ad disapproved", "fix or appeal", "full")
     + note("Egregious violations: suspension without warning.", 440))
+D["free-listings"] = (470, head("Free listings")
+    + box(120, 66, 400, 84, "Product data in Merchant Center", "file, XML or API", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Free listings on by default", "permission, not a guarantee", "on")
+    + two(306, 84, ("Search, Shopping tab", "Maps, Images, Lens", "full"), ("YouTube, Gemini", "no cost per click", "full"))
+    + note("Paid Shopping ads can run alongside.", 440))
+D["call-assets"] = (470, head("Call assets (Google's example)")
+    + box(120, 66, 400, 84, "Search: Chicago pizza", "on a phone", "off") + down(154, 178)
+    + two(186, 84, ("Tap call button", "ordering line", "full"), ("Click the ad", "read the menu", "on"))
+    + box(120, 306, 400, 84, "Call click = headline click", "standard CPC", "off")
+    + note("Call-only ads end in February 2027.", 440))
+D["callout-assets"] = (470, head("Callout assets (Google's examples)")
+    + two(66, 84, ("Account level", "24/7 phone support", "off"), ("Ad group level", "free gift wrapping", "on"))
+    + box(120, 186, 400, 84, "Ad group level wins", "campaign callouts not eligible", "full")
+    + box(120, 306, 400, 84, "25 characters each", "up to 10 shown", "off")
+    + note("Free to add; ad clicks are charged as usual.", 440))
+D["advertiser-verification"] = (470, head("Advertiser verification")
+    + box(120, 66, 400, 84, "Account selected", "notice with a deadline", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Complete the tasks", "questions, documents", "on") + down(274, 298)
+    + two(306, 84, ("Verified", "name in ad disclosure", "full"), ("Missed deadline", "ads restricted or paused", "bad"))
+    + note("Status can take up to 5 business days.", 440))
+D["view-rate"] = (470, head("View rate (made up)")
+    + box(120, 66, 400, 84, "1,000 impressions", "video ad started", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "120 views", "30 seconds, end or a click", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "12% view rate", "120 / 1,000", "full")
+    + note("Google: about 10-15% is average for in-stream.", 440))
+D["product-feed"] = (470, head("Product feed (data source)")
+    + two(66, 84, ("Text or XML file", "one line = one item", "off"), ("API", "sent by code", "off"))
+    + box(120, 186, 400, 84, "Merchant Center", "checks required attributes", "on")
+    + two(306, 84, ("Shopping ads", "paid", "full"), ("Free listings", "no cost", "full"))
+    + note("Missing required attributes: product cannot serve.", 440))
+D["display-url"] = (470, head("Display URL (made up)")
+    + box(120, 66, 400, 84, "example.com/Shoes/Running", "what people see", "on") + down(154, 178)
+    + two(186, 84, ("Domain", "must match final URL", "full"), ("Path fields", "up to 15 characters", "off"))
+    + box(120, 306, 400, 84, "Domain mismatch", "ad disapproved", "bad")
+    + note("The final URL is where people land.", 440))
+D["automated-rules"] = (470, head("Automated rules")
+    + box(120, 66, 400, 84, "Condition", "ad falls off page one", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Action", "raise bid, change budget, email", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Frequency", "one time, daily or weekly", "full")
+    + note("Two rules on the same items both run.", 440))
+D["smart-campaigns"] = (470, head("Smart campaigns")
+    + box(120, 66, 400, 84, "Ad, keyword themes, budget", "set up by you", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Search, Maps, YouTube, Display", "shown automatically", "on")
+    + box(120, 306, 400, 84, "Upgraded to Performance Max", "new campaigns go there", "full")
+    + note("Existing Smart campaigns can still be managed.", 440))
+D["ad-scheduling"] = (470, head("Ad scheduling (made up)")
+    + box(120, 66, 400, 84, "Daily budget: $50", "weekends turned off", "off") + down(154, 178)
+    + two(186, 84, ("Per month", "up to $1,520", "on"), ("Per day", "never over $100", "on"))
+    + box(120, 306, 400, 84, "Ads only on chosen days", "bids adjustable by hour", "full")
+    + note("Since June 1, 2026: 30.4x daily budget a month.", 440))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -1181,6 +1231,16 @@ SHARE = {  # slug: (question, main line, example)
     "dynamic-keyword-insertion": ("What is keyword insertion?", "A blank filled with your keyword", "Buy {KeyWord:Chocolate}"),
     "manual-cpc": ("What is Manual CPC?", "You set the price per click", "23 x $0.25 = $5.75 max"),
     "google-ads-policies": ("What are Google Ads policies?", "The house rules of Google Ads", "4 policy areas"),
+    "free-listings": ("What are free listings?", "A free shelf in Google's shop window", "Products on Google at no cost"),
+    "call-assets": ("What are call assets?", "A call button on your ad", "Call click = headline click"),
+    "callout-assets": ("What are callout assets?", "Small badges under your ad", "Free shipping, 24/7 support"),
+    "advertiser-verification": ("What is advertiser verification?", "Showing Google who you are", "Name in the ad disclosure"),
+    "view-rate": ("What is view rate?", "Who stayed to watch", "120 / 1,000 = 12%"),
+    "product-feed": ("What is a product feed?", "Your price list for Google", "One line = one item"),
+    "display-url": ("What is a display URL?", "The street sign on your ad", "Paths: 15 characters"),
+    "automated-rules": ("What are automated rules?", "If this, then that", "Raise bid off page one"),
+    "smart-campaigns": ("What are Smart campaigns?", "Google Ads on autopilot", "Now Performance Max"),
+    "ad-scheduling": ("What is ad scheduling?", "Opening hours for your ads", "Up to 30.4x daily a month"),
 }
 
 
