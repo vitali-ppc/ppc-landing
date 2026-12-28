@@ -96,6 +96,7 @@ const term: GlossaryTerm = {
     { title: 'Bigger builds', body: ['See ', { label: 'Google Ads API', href: '/glossary/google-ads-api' }, '.'] },
     { title: 'Many accounts', body: ['See ', { label: 'manager account', href: '/glossary/manager-account' }, '.'] },
     { title: 'Audit trail', body: ['See ', { label: 'change history', href: '/glossary/change-history' }, '.'] },
+    { title: 'Full guide', body: ['Read our ', { label: 'Google Ads scripts: which ones to run', href: '/blog/google-ads-scripts' }, '.'] },
   ],
   faq: [
     { q: 'Do I need to be a developer to use scripts?', a: 'Google says entry-level JavaScript is enough, and you can start from its sample scripts.' },

@@ -92,6 +92,7 @@ const term: GlossaryTerm = {
     { title: 'Ad quality', body: ['See ', { label: 'Ad strength', href: '/glossary/ad-strength' }, '.'] },
     { title: 'Keyword quality', body: ['See ', { label: 'Quality Score', href: '/glossary/quality-score' }, '.'] },
     { title: 'Bid goals', body: ['See ', { label: 'Smart Bidding', href: '/glossary/smart-bidding' }, '.'] },
+    { title: 'Full guide', body: ['Read our ', { label: 'Google Ads optimization score: what\'s a good score', href: '/blog/google-ads-optimization-score' }, '.'] },
   ],
   faq: [
     { q: 'What is a good optimization score?', a: '100% means the account can perform at its full potential by Google\'s estimate. Judge recommendations against your goals rather than chasing the number.' },

@@ -97,6 +97,7 @@ const term: GlossaryTerm = {
     { title: 'Send values', body: ['See ', { label: 'conversion value', href: '/glossary/conversion-value' }, '.'] },
     { title: 'Set a return goal', body: ['See ', { label: 'target ROAS', href: '/glossary/target-roas' }, '.'] },
     { title: 'Count-based option', body: ['See ', { label: 'Maximize conversions', href: '/glossary/maximize-conversions' }, '.'] },
+    { title: 'Full guide', body: ['Read our ', { label: 'Maximize conversion value: which client accounts should use it', href: '/blog/maximize-conversion-value' }, '.'] },
   ],
   check: {
     page: 'check/conversions',

@@ -115,6 +115,7 @@ const term: GlossaryTerm = {
       title: 'Know keywordless reach',
       body: ['See ', { label: 'AI Max', href: '/glossary/ai-max' }, '.'],
     },
+    { title: 'Full guide', body: ['Read our ', { label: 'Google Ads keyword match types explained', href: '/blog/google-ads-keyword-match-types-explained' }, '.'] },
   ],
   check: {
     page: 'check/negatives',
