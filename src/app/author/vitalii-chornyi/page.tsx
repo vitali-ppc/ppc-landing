@@ -22,6 +22,7 @@ const CERTS = [
   { name: 'Google Ads Display', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/06fc3007-598a-4f04-b810-42f0865bd632' },
   { name: 'Google Ads Video', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/5c285f63-ef87-4726-b881-b0cbf58f5af8' },
   { name: 'AI-Powered Performance Ads', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/775611ec-4607-4335-b105-2fc88db8258c' },
+  { name: 'Google Analytics', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/7874b66a-77cf-4347-874a-7ff8799f75da' },
 ];
 
 const jsonLd = [
@@ -38,12 +39,13 @@ const jsonLd = [
       jobTitle: AUTHOR.jobTitle,
       description: AUTHOR.bio,
       url: AUTHOR.url,
-      sameAs: [AUTHOR.linkedin],
+      // owner 28.12.2026: LinkedIn and the public Google Partners profile.
+      sameAs: [AUTHOR.linkedin, 'https://www.google.com/partners/agency?id=8270325116'],
       worksFor: { '@id': 'https://www.kampaio.com/#organization' },
       // owner 27.12.2026: credentials as on the Skillshop pages, no invented data.
       hasCredential: CERTS.map((c) => ({
         '@type': 'EducationalOccupationalCredential',
-        name: `${c.name} Certification`,
+        name: c.name === 'Google Analytics' ? 'Google Analytics Certification (2026)' : `${c.name} Certification`,
         credentialCategory: 'certificate',
         url: c.href,
         dateCreated: c.issued,
@@ -96,7 +98,7 @@ export default function AuthorPage() {
               Google Ads certifications
             </h2>
             <p style={{ fontSize: '16px', lineHeight: 1.6, color: '#475569', margin: 0 }}>
-              Certified Google Ads specialist (Search, Shopping, Display, Video, AI-Powered Performance Ads). Personal certifications of the founder, Vitaly Chornyi, issued by Google through Skillshop.
+              Certified Google Ads specialist (Search, Shopping, Display, Video, AI-Powered Performance Ads) and Google Analytics. Personal certifications of the founder, Vitaly Chornyi, issued by Google through Skillshop.
             </p>
             </div>
             <div style={{ flex: '0 0 auto' }}><PartnerBadge /></div>
