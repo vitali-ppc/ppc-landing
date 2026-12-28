@@ -42,7 +42,7 @@ export default function ArticleContent() {
       },
     },
     datePublished: '2026-08-02T00:00:00.000Z',
-    dateModified: '2026-11-13T00:00:00.000Z',
+    dateModified: '2026-12-28T00:00:00.000Z',
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': 'https://www.kampaio.com/blog/google-ads-search-terms-report',
@@ -229,6 +229,7 @@ export default function ArticleContent() {
     { label: 'Google Ads Help: About search terms insights', href: 'https://support.google.com/google-ads/answer/11386930' },
     { label: 'Google Ads Help: About negative keywords', href: 'https://support.google.com/google-ads/answer/2453972' },
     { label: 'Google Ads Help: How AI Max for Search works', href: 'https://support.google.com/google-ads/answer/15910187' },
+    { label: 'Google Ads Help: About reporting in AI Max for Search campaigns', href: 'https://support.google.com/google-ads/answer/16470459' },
     { label: 'Google: AI Max for Search launch, blog.google, May 6, 2025', href: 'https://blog.google/products/ads-commerce/google-ai-max-for-search-campaigns/' },
     { label: 'Search Engine Land: hidden search terms cost data, Jul 9, 2025', href: 'https://searchengineland.com/google-ads-hidden-search-terms-cost-advertisers-458306' },
     { label: 'Search Engine Land: 5 tips for the search terms report, Nov 26, 2025', href: 'https://searchengineland.com/google-ads-search-terms-report-tips-465174' },
@@ -270,7 +271,7 @@ export default function ArticleContent() {
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
                   <span style={{ color: '#64748b', fontSize: '16px', fontWeight: 600 }}>By <a href="/author/vitalii-chornyi" style={{ color: 'inherit', textDecoration: 'underline' }}>Vitali Chornyi</a></span>
                   <span style={{ color: '#64748b', fontSize: '15px' }}>Kampaio</span>
-                  <span style={{ color: '#64748b', fontSize: '15px' }}>August 2, 2026 &middot; Updated November 13, 2026 &middot; 11 min read</span>
+                  <span style={{ color: '#64748b', fontSize: '15px' }}>August 2, 2026 &middot; Updated December 28, 2026 &middot; 11 min read</span>
                 </div>
               </div>
             </div>
@@ -557,6 +558,10 @@ export default function ArticleContent() {
                 <a href="https://support.google.com/google-ads/answer/15910187" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, 15910187</a>;{' '}
                 <a href="https://searchengineland.com/google-ads-search-terms-report-tips-465174" style={linkStyle} target="_blank" rel="noopener noreferrer">Search Engine Land, Nov 26, 2025, Tip 3</a>). Accounts activating it on Search typically see 14% more conversions or conversion value at a similar CPA or ROAS, 27% for accounts mostly on exact and phrase before (Google internal data, 2025, via{' '}
                 <a href="https://blog.google/products/ads-commerce/google-ai-max-for-search-campaigns/" style={linkStyle} target="_blank" rel="noopener noreferrer">blog.google</a>). Worth setting that view up before you assume your existing search-terms habits still apply.
+              </p>
+              <p style={paragraphStyle}>
+                That view now has a name. At the top of the search terms report, the &quot;Search terms&quot; dropdown offers &quot;Search terms and ad combinations&quot; (formerly &quot;Search terms and landing pages from AI Max&quot;), which lists each query that triggered your ads alongside the headlines, landing pages, campaigns and ad groups that made up the full ad journey. The same dropdown toggles to plain Search terms, Search terms from Dynamic Search Ads, and Search terms and landing pages from Dynamic Search Ads. From that report you can tick a search term and choose &quot;Add as negative keyword,&quot; or tick a landing page and choose &quot;Add as negative URL.&quot; One caveat: starting October 2026, English campaigns targeting the US produce more AI-generated text customization assets, and those assets only appear in reporting once they reach higher impression thresholds, so some Google-written headlines can serve without showing up in this view (
+                <a href="https://support.google.com/google-ads/answer/16470459" style={linkStyle} target="_blank" rel="noopener noreferrer">Google Ads Help, 16470459</a>).
               </p>
               <p style={paragraphStyle}>
                 Opting in is no longer the only way AI Max reaches an account. Search campaigns that used automatically created assets or the campaign-level broad match setting are being auto-upgraded starting in September 2026, and the Dynamic Search Ads auto-upgrade follows in February 2027 (
