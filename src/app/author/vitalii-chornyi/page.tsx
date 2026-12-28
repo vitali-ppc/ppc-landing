@@ -14,15 +14,15 @@ export const metadata: Metadata = {
 };
 
 // Google Ads certifications (owner 27.12.2026). Names and expiry dates as shown on each
-// Skillshop credential page, checked logged-out on 27.12.2026. Personal certifications of
+// Skillshop credential page, checked logged-out on 27.12.2026. Badges downloaded from the same pages 28.12.2026, served locally. Personal certifications of
 // the founder, issued by Google through Skillshop; the name on them is "Vitaly Chornyi".
 const CERTS = [
-  { name: 'Google Ads Search', issued: '2026-12-26', expires: '2027-12-26', until: 'Dec 26, 2027', href: 'https://skillshop.credential.net/665d31dd-6434-4ffc-9100-d2b9ff121651' },
-  { name: 'AI-Powered Shopping ads', issued: '2026-12-26', expires: '2027-12-26', until: 'Dec 26, 2027', href: 'https://skillshop.credential.net/ed659f24-08e7-4350-a24b-951b6046e8f7' },
-  { name: 'Google Ads Display', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/06fc3007-598a-4f04-b810-42f0865bd632' },
-  { name: 'Google Ads Video', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/5c285f63-ef87-4726-b881-b0cbf58f5af8' },
-  { name: 'AI-Powered Performance Ads', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/775611ec-4607-4335-b105-2fc88db8258c' },
-  { name: 'Google Analytics', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/7874b66a-77cf-4347-874a-7ff8799f75da' },
+  { name: 'Google Ads Search', issued: '2026-12-26', expires: '2027-12-26', until: 'Dec 26, 2027', href: 'https://skillshop.credential.net/665d31dd-6434-4ffc-9100-d2b9ff121651' , badge: '/certs/google-ads-search.png'},
+  { name: 'AI-Powered Shopping ads', issued: '2026-12-26', expires: '2027-12-26', until: 'Dec 26, 2027', href: 'https://skillshop.credential.net/ed659f24-08e7-4350-a24b-951b6046e8f7' , badge: '/certs/google-ai-shopping-ads.png'},
+  { name: 'Google Ads Display', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/06fc3007-598a-4f04-b810-42f0865bd632' , badge: '/certs/google-ads-display.png'},
+  { name: 'Google Ads Video', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/5c285f63-ef87-4726-b881-b0cbf58f5af8' , badge: '/certs/google-ads-video.png'},
+  { name: 'AI-Powered Performance Ads', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/775611ec-4607-4335-b105-2fc88db8258c' , badge: '/certs/google-ai-performance-ads.png'},
+  { name: 'Google Analytics', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/7874b66a-77cf-4347-874a-7ff8799f75da' , badge: '/certs/google-analytics.png'},
   // owner 28.12.2026: personal Microsoft Advertising certification, checked on the Credly page 28.12.2026
   // (issued to Vitaly Chornyi, Dec 28, 2026 to Dec 28, 2027). Badge downloaded from Credly, served locally.
   // Personal certificate, not a company status: do not call it a partner or agency status.
@@ -111,7 +111,7 @@ export default function AuthorPage() {
               {CERTS.map((c) => (
                 <li key={c.href} style={{ border: '1px solid #e5e7eb', borderRadius: '12px', padding: '16px 18px' }}>
                   {c.badge && (
-                    <a href={c.href} target="_blank" rel="noopener" aria-label={`Verify ${c.name} certification on Credly`} style={{ display: 'inline-block', marginBottom: '8px' }}>
+                    <a href={c.href} target="_blank" rel="noopener" aria-label={`Verify ${c.name} certification`} style={{ display: 'inline-block', marginBottom: '8px' }}>
                       <img src={c.badge} alt={`${c.name} certification badge`} width={72} height={72} style={{ display: 'block' }} />
                     </a>
                   )}
