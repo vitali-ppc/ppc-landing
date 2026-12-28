@@ -394,7 +394,7 @@ export default function ArticleContent() {
                 The Kampaio dashboard shows the search terms report for every connected account and lets you add negatives after a preview; its automatic checks also flag campaigns spending with no conversions. Sage, our research agent, is in development and will propose the specific negative to add. Nothing is added until you approve it.
               </p>
               <p style={pStyle}>
-                Judgment calls, like whether &quot;cheap&quot; belongs as a negative on a value-positioned campaign, still need you. Pricing: the Kampaio dashboard is free during early access, against $499+/month entry points for Optmyzr and Madgicx.
+                Judgment calls, like whether &quot;cheap&quot; belongs as a negative on a value-positioned campaign, still need you. Pricing: the Kampaio dashboard is free during early access, against entry points of $209/month for Optmyzr (billed annually) and $45/month for Madgicx.
               </p>
             </section>
 

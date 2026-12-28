@@ -624,7 +624,7 @@ export default function ArticleContent() {
                 The Kampaio dashboard sits on top of your Google Ads accounts. It does not replace Smart Bidding at the auction level. Google&apos;s AI still sets individual bids in real time. The dashboard adds the monitoring layer: all your accounts on one screen, and automatic checks that flag ROAS below target, CPA above target, spend that spiked, conversions that stopped and impressions lost to budget or rank. When you decide to change a budget or a target ROAS / CPA, you do it from the dashboard with a preview first and a rollback after. Our agents, Buzz for bidding, Aegis for risk and Vox for strategy, are in development and do not run on live accounts.
               </p>
               <p style={paragraphStyle}>
-                Optmyzr and Madgicx start at $499+. The Kampaio dashboard is free during early access, never changes anything by itself, and records every edit you make in a change log with the numbers before it, so your manual control stays where it is.
+                Optmyzr starts at $209/month billed annually, Madgicx at $45/month. The Kampaio dashboard is free during early access, never changes anything by itself, and records every edit you make in a change log with the numbers before it, so your manual control stays where it is.
               </p>
 
               <MascotQuote mascot="buzz">

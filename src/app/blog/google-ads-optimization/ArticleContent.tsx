@@ -541,7 +541,7 @@ export default function ArticleContent() {
               </MascotQuote>
 
               <p style={paragraphStyle}>
-                The Kampaio dashboard is free during early access, versus the $499+ entry point for Optmyzr or Madgicx. It does not change anything by itself: you make each change from the dashboard with a preview first, and every edit is logged with the numbers before it so you can roll it back.
+                The Kampaio dashboard is free during early access, versus entry points of $209/month for Optmyzr (billed annually) and $45/month for Madgicx. It does not change anything by itself: you make each change from the dashboard with a preview first, and every edit is logged with the numbers before it so you can roll it back.
               </p>
             </section>
 

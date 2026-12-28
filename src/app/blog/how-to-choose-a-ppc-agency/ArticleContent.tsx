@@ -317,7 +317,7 @@ export default function ArticleContent() {
                 rows={[
                   { cells: ['PPC agency', '$1,000-$5,000/mo or 10-20% of spend', 'Agency team (senior + junior)', '$15K+ spend, multi-channel, zero owner time'] },
                   { cells: ['Freelancer', '$500-$2,000/mo', 'Single specialist', '$5K-$25K spend, simpler structure, owner oversight'] },
-                  { cells: ['AI tooling (recommendation: Optmyzr, Madgicx)', '$499+/mo', 'You execute the recommendations', '$5K-$50K, owner with 3-5 hrs/week'] },
+                  { cells: ['AI tooling (recommendation: Optmyzr, Madgicx)', 'From $45–209/mo', 'You execute the recommendations', '$5K-$50K, owner with 3-5 hrs/week'] },
                   { cells: ['Kampaio dashboard', 'Free during early access', 'Dashboard flags issues, owner makes the changes', '$3K-$50K, limited owner time, full change log'], highlight: true },
                 ]}
                 caption="Management options for $3-50K monthly Google Ads spend. Pricing reflects industry benchmarks as of mid-2026 and may vary; verify current rates directly with any provider."
@@ -442,7 +442,7 @@ export default function ArticleContent() {
                 <strong>Two meaningful categories:</strong>
               </p>
               <p style={pStyle}>
-                <strong>Recommendation tools</strong>: Optmyzr (starting at $499/month) and Madgicx (starting at $499/month) analyze your account and tell you what to change. You execute every change manually. At $499+ on a $5K spend, that is 10% of your budget for advice without execution.
+                <strong>Recommendation tools</strong>: Optmyzr (starting at $209/month billed annually) and Madgicx (starting at $45/month) analyze your account and tell you what to change. You execute every change manually. At $209 on a $5K spend, that is about 4% of your budget for advice without execution.
               </p>
               <p style={pStyle}>
                 <strong>Autonomous tools</strong>: these execute changes for you; Synter is one, at $199/month. Kampaio is building in this direction: Buzz for bids, Aegis for risk, Echo for reporting, Vox for cross-campaign <a href="/blog/google-ads-strategy" style={linkStyle}>strategy</a>, Maximus to orchestrate the <a href="/blog/google-ads-optimization" style={linkStyle}>optimization</a> cycle, and Sage for research are all in development and do not run on live accounts yet. What works today is the Kampaio dashboard: 14 automatic campaign checks on every account you connect, and changes you make yourself with a preview first and a rollback after, so you learn the account rather than delegating blindly. Free during early access.

@@ -544,7 +544,7 @@ flowchart TD
                 Kampaio is building agents for this loop, and they are in development, not running on live accounts. Sage, the research agent, will design the lift test and read the result. Vox, the strategy agent, will turn it into a budget reallocation proposal. Buzz, the bidding agent, will propose tROAS and tCPA targets that match causal value.
               </p>
               <p style={pStyle}>
-                For comparison: Optmyzr runs at roughly $499 a month for recommendation-only insights, and the typical agency will quote $4-8K for one custom incrementality study. What Kampaio offers today is the <a href="https://dashboard.kampaio.com/" style={linkStyle}>dashboard</a>, free during early access: all your accounts on one screen, with spend, ROAS and CPA per campaign and a breakdown by device, geo and network, which is the data you need before you pick a campaign to test. Any budget or target change you make there shows a preview first and can be rolled back.
+                For comparison: Optmyzr starts at $209 a month (billed annually) for recommendation-only insights, and the typical agency will quote $4-8K for one custom incrementality study. What Kampaio offers today is the <a href="https://dashboard.kampaio.com/" style={linkStyle}>dashboard</a>, free during early access: all your accounts on one screen, with spend, ROAS and CPA per campaign and a breakdown by device, geo and network, which is the data you need before you pick a campaign to test. Any budget or target change you make there shows a preview first and can be rolled back.
               </p>
             </section>
 

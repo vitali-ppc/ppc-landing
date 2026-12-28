@@ -377,7 +377,7 @@ flowchart TD
                 There&apos;s a middle ground between full DIY and full agency that most SMB owners don&apos;t know exists. The PPC tool landscape splits into two categories: recommendation tools and autonomous tools.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-                <strong>Recommendation tools</strong> (Optmyzr, Adalysis, Madgicx) analyze your account and tell you what to do. &quot;Lower bid on Keyword X by 12%.&quot; &quot;Add these 8 negative keywords.&quot; You still execute every change manually in Google Ads. Pricing: $499-899/month for SMB plans. Value: saves analysis time, but you still do the work. The cognitive load is lighter but the time commitment isn&apos;t.
+                <strong>Recommendation tools</strong> (Optmyzr, Adalysis, Madgicx) analyze your account and tell you what to do. &quot;Lower bid on Keyword X by 12%.&quot; &quot;Add these 8 negative keywords.&quot; You still execute every change manually in Google Ads. Pricing: from $45/month (Madgicx) and $209/month (Optmyzr, billed annually) for entry plans. Value: saves analysis time, but you still do the work. The cognitive load is lighter but the time commitment isn&apos;t.
               </p>
               <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
                 <strong>Autonomous tools</strong> (a small handful of products) execute changes with your approval or fully autonomously. You connect your account, set guardrails (max CPC, daily budget limits, approval requirements), and the AI handles bid updates, budget pacing, negative keyword additions, and anomaly detection. Kampaio&apos;s AI agents are being built for this category; they are in development and do not run on live accounts yet.
@@ -388,7 +388,7 @@ flowchart TD
                 rows={[
                   { cells: ['Full agency', '$1,500–3,000', '0–2 h/week', 'Approve monthly report, sometimes ignored'] },
                   { cells: ['Pure DIY', '$0 (tool cost)', '10–15 h/week', 'Manual bid management in Google Ads UI'] },
-                  { cells: ['Recommendation tool (Optmyzr, Madgicx)', '$499–899', '5–8 h/week', 'Review AI suggestions, execute manually'] },
+                  { cells: ['Recommendation tool (Optmyzr, Madgicx)', 'From $45–209', '5–8 h/week', 'Review AI suggestions, execute manually'] },
                   { cells: ['Kampaio dashboard', 'Free during early access', '3–5 h/week', 'Review 14 automatic checks, make changes with preview and rollback'], highlight: true },
                 ]}
                 caption="Cost vs time for a $10K/month Google Ads spend. The Kampaio dashboard flags problems; you make the changes."

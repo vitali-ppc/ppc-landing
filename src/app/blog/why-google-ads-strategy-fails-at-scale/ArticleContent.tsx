@@ -417,7 +417,7 @@ export default function ArticleContent() {
               />
 
               <p style={paragraphStyle}>
-                Point tools that just recommend (Optmyzr at ~$499/mo, Madgicx at $499+/mo) each solve one part of the workflow. None of them orchestrate. The analyst still actions recommendations manually, reconciles outputs, and explains conflicting suggestions to the client.
+                Point tools that just recommend (Optmyzr from $209/mo, Madgicx from $45/mo) each solve one part of the workflow. None of them orchestrate. The analyst still actions recommendations manually, reconciles outputs, and explains conflicting suggestions to the client.
               </p>
               <p style={paragraphStyle}>
                 Remedy: annual stack review with consolidation as default. Prefer <a href="/blog/google-ads-ai-agent" style={{ color: '#0A8294', textDecoration: 'underline' }}>agents</a> that orchestrate (read the account, decide, execute or queue for approval) over point tools that recommend. That is the model Kampaio is building toward with its agents, which are in development and not live yet. If you are stuck in vendor sprawl, <a href="/blog/signs-you-need-to-fire-your-ppc-agency" style={linkStyle}>our piece on the eight signs it is time to fire your PPC agency</a> covers the decision frame.

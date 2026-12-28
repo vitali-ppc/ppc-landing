@@ -412,7 +412,7 @@ export default function ArticleContent() {
                   See every account and its problems on one screen
                 </h3>
                 <p style={{ fontSize: '17px', color: '#64748b', marginBottom: '28px', lineHeight: '1.6', fontWeight: '500' }}>
-                  The Kampaio dashboard flags spend with no conversions, CPA above target, and impressions lost to budget across your accounts with 14 automatic campaign checks, and every change you make shows a preview first and can be rolled back. Free during early access, against the $499-plus that tools like Optmyzr and Madgicx charge.
+                  The Kampaio dashboard flags spend with no conversions, CPA above target, and impressions lost to budget across your accounts with 14 automatic campaign checks, and every change you make shows a preview first and can be rolled back. Free during early access, against tools like Optmyzr (from $209/month billed annually) and Madgicx (from $45/month).
                 </p>
                 <a
                   href="https://dashboard.kampaio.com/"

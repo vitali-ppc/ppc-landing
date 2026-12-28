@@ -475,7 +475,7 @@ export default function ArticleContent() {
                 Running this 7-lever cadence manually takes 2-3 hours per campaign per week. Kampaio&apos;s <a href="/blog/google-ads-ai-agent" style={{ color: '#0A8294', textDecoration: 'underline' }}>agents</a> for this playbook are in development and not live yet: Buzz will monitor bid strategy and tROAS targets, Sage will propose audience signals and search themes, Mira will flag underperforming assets, and Aegis will enforce the learning guardrail. What works today is the Kampaio dashboard: a Shopping and Performance Max product audit, checks such as ROAS below target, impressions lost to budget and paused asset groups, and target ROAS changes you make yourself with a preview and a rollback.
               </p>
               <p style={P}>
-                Optmyzr and Madgicx start at $499+/month for automated oversight at this level. The Kampaio dashboard is free during early access, no card required.
+                Optmyzr (from $209/month billed annually) and Madgicx (from $45/month) sell automated oversight at this level. The Kampaio dashboard is free during early access, no card required.
               </p>
               <div style={{ background: 'linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%)', borderRadius: '16px', padding: '40px', textAlign: 'center', marginTop: '40px', marginBottom: '40px' }}>
                 <h3 style={{ fontSize: '22px', fontWeight: '700', color: '#1e293b', marginBottom: '18px', lineHeight: '1.3' }}>

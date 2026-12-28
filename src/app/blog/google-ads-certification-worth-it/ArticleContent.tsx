@@ -546,7 +546,7 @@ export default function ArticleContent() {
                 mechanism. It does not ask whether they would trust it unsupervised.
               </p>
               <p style={paragraphStyle}>
-                Recommendation tools like Optmyzr and Madgicx (from $499/month) tell a user what to change. Autonomous tools run the change
+                Recommendation tools like Optmyzr (from $209/month billed annually) and Madgicx (from $45/month) tell a user what to change. Autonomous tools run the change
                 and show the step; Kampaio is building agents for that, and today its dashboard flags problems and lets the user make each
                 change with a preview and a rollback. Neither one tests a candidate before letting them touch a client&apos;s
                 account.

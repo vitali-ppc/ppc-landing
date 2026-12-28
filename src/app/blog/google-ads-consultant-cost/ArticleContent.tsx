@@ -435,7 +435,7 @@ export default function ArticleContent() {
                 Same test applies to software as everything else on this page: it has to recover more than it costs, or it&apos;s just another line item.
               </p>
               <p style={paragraphStyle}>
-                The tools out there split into two camps. Recommendation tools like Optmyzr ($499+), Madgicx ($499+), and Adalysis tell you what to change, but you still have to go execute it yourself. Autonomous software runs the work continuously and shows every step; Synter is a newer entrant worth knowing about too.
+                The tools out there split into two camps. Recommendation tools like Optmyzr (from $209/month), Madgicx (from $45/month), and Adalysis tell you what to change, but you still have to go execute it yourself. Autonomous software runs the work continuously and shows every step; Synter is a newer entrant worth knowing about too.
               </p>
               <p style={paragraphStyle}>
                 Where Kampaio stands today: the <a href="https://dashboard.kampaio.com/" style={linkStyle}>Kampaio dashboard</a> puts all your Google Ads accounts on one screen and runs 14 automatic campaign checks, such as spend with no conversions, impressions lost to budget, ROAS below target and <a href="/glossary/cost-per-acquisition" style={{ color: '#0A8294', textDecoration: 'underline' }}>CPA</a> above target. You make the changes yourself (budget, targets, keywords, geo), each with a preview first and a rollback after. It is free during early access, versus a consultant at $500-5,000/month or an agency at $1,500-10,000/month. Our specialist agents (Maximus, Buzz, Aegis, Echo) are in development and do not run on live accounts.

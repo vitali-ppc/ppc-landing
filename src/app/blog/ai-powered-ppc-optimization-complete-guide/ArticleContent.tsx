@@ -320,7 +320,7 @@ export default function ArticleContent() {
               />
 
               <p style={paragraphStyle}>
-                Recommendation tools work for teams with bandwidth to action suggestions daily. The math fails on under-staffed accounts. A $499/mo Optmyzr subscription on a $5K/mo spend is 10% of media budget paying for analysis, with the actual optimization work still on a human calendar.
+                Recommendation tools work for teams with bandwidth to action suggestions daily. The math fails on under-staffed accounts. A $209/mo Optmyzr subscription (its lowest tier, billed annually) on a $5K/mo spend is about 4% of media budget paying for analysis, with the actual optimization work still on a human calendar.
               </p>
               <p style={paragraphStyle}>
                 Autonomous <a href="/blog/google-ads-ai-agent" style={{ color: '#0A8294', textDecoration: 'underline' }}>agents</a> close that loop by executing within guardrails you set. Kampaio&apos;s agents are in development and do not run on live accounts: Buzz, our bidding agent, will propose changes, Aegis will risk-check each one, and Maximus will orchestrate them. What runs today is the Kampaio dashboard: every Google Ads account on one screen, 14 automatic campaign checks, and changes you make yourself with a preview first and a rollback after. In the agent model, the senior manager keeps <a href="/blog/google-ads-strategy" style={{ color: '#0A8294', textDecoration: 'underline' }}>strategy</a> and oversight. The agent absorbs the high-frequency mechanical work.
@@ -471,7 +471,7 @@ export default function ArticleContent() {
             <section id="cta">
               <h2 style={h2Style}>Try the Kampaio Dashboard</h2>
               <p style={paragraphStyle}>
-                Connect your Google Ads account and see every account you manage on one screen: spend, ROAS, CPA, and 14 automatic campaign checks, such as spend with no conversions or impressions lost to budget. Changes you make from the dashboard show a preview first and can be rolled back. No agency retainer, no $499 recommendation tool sitting between you and the auction. Buzz, Sage, and Vox are in development and do not run on live accounts yet.
+                Connect your Google Ads account and see every account you manage on one screen: spend, ROAS, CPA, and 14 automatic campaign checks, such as spend with no conversions or impressions lost to budget. Changes you make from the dashboard show a preview first and can be rolled back. No agency retainer, no paid recommendation tool sitting between you and the auction. Buzz, Sage, and Vox are in development and do not run on live accounts yet.
               </p>
               <div style={{ background: 'linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%)', borderRadius: '16px', padding: '40px', textAlign: 'center', marginTop: '40px', marginBottom: '40px' }}>
                 <h3 style={{ fontSize: '22px', fontWeight: 700, color: '#1e293b', marginBottom: '14px', lineHeight: 1.3 }}>

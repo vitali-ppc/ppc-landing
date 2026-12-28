@@ -564,13 +564,13 @@ export default function ArticleContent() {
                 <strong>Hire a freelancer.</strong> $500-2,000/month, sometimes excellent expertise, often a single point of failure. Vacation gaps. Skill gaps in one or two domains.
               </p>
               <p style={pStyle}>
-                <strong>Go independent with a tool.</strong> $499-899/month for recommendation tools (Optmyzr, Madgicx); the Kampaio dashboard is free during early access. No retainer minimums. You stay in control of strategy; the tool does the monitoring: budget and bid checks, <a href="/blog/google-ads-anomaly-detection" style={linkStyle}>anomaly detection</a>, and reporting.
+                <strong>Go independent with a tool.</strong> From $45/month (Madgicx) or $209/month (Optmyzr, billed annually) for recommendation tools; the Kampaio dashboard is free during early access. No retainer minimums. You stay in control of strategy; the tool does the monitoring: budget and bid checks, <a href="/blog/google-ads-anomaly-detection" style={linkStyle}>anomaly detection</a>, and reporting.
               </p>
               <p style={pStyle}>
                 Kampaio sits in the third category. Today that is the <a href="https://dashboard.kampaio.com/" style={linkStyle}>Kampaio dashboard</a>: every Google Ads account you manage on one screen, 14 automatic campaign checks (spend with no conversions, impressions lost to budget or rank, ROAS below target, conversions stopped and more), a search terms report, and changes you make yourself (budget, targets, keywords, geo), each with a preview first and a rollback after. Our AI agents, such as Buzz for bidding and Aegis for risk, are in development and do not run on live accounts yet. The dashboard is free during early access.
               </p>
               <p style={pStyle}>
-                The difference vs. Optmyzr ($499) and Madgicx ($499+): the dashboard never changes anything by itself. It flags, you decide, and every edit lands in a change log with the numbers before it.
+                The difference vs. Optmyzr (from $209/month) and Madgicx (from $45/month): the dashboard never changes anything by itself. It flags, you decide, and every edit lands in a change log with the numbers before it.
               </p>
 
               <MascotQuote mascot="buzz">
