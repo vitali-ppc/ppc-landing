@@ -108,6 +108,20 @@ import feedRules from './glossary-terms/feed-rules';
 import conversionValueRules from './glossary-terms/conversion-value-rules';
 import campaignStatus from './glossary-terms/campaign-status';
 import adRotation from './glossary-terms/ad-rotation';
+import seasonalityAdjustments from './glossary-terms/seasonality-adjustments';
+import remarketingLists from './glossary-terms/remarketing-lists';
+import placementTargeting from './glossary-terms/placement-targeting';
+import marginalCpa from './glossary-terms/marginal-cpa';
+import keywordMatchTypes from './glossary-terms/keyword-match-types';
+import engagedViewConversions from './glossary-terms/engaged-view-conversions';
+import dataExclusions from './glossary-terms/data-exclusions';
+import crossDeviceConversions from './glossary-terms/cross-device-conversions';
+import closeVariants from './glossary-terms/close-variants';
+import primarySecondaryConversions from './glossary-terms/primary-secondary-conversions';
+import maximizeClicks from './glossary-terms/maximize-clicks';
+import assetPerformanceRating from './glossary-terms/asset-performance-rating';
+import adEligibility from './glossary-terms/ad-eligibility';
+import abTesting from './glossary-terms/ab-testing';
 
 export type { GlossaryTerm };
 
@@ -136,7 +150,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 26.12.2026, stage 6 of PLAN-glossary-88.md
   locationTargeting, incrementalRoas, adCustomizers, nonSkippableAds, budgetPacing, assistedConversions, uniqueReach, skippableInStreamAds, offlineConversionImports, customSegments,
   // 26.12.2026, stage 7 of PLAN-glossary-88.md
-  topOfPageRate, audienceSignals, adRelevance, videoActionCampaigns, searchPartners, portfolioBidStrategy, feedRules, conversionValueRules, campaignStatus, adRotation];
+  topOfPageRate, audienceSignals, adRelevance, videoActionCampaigns, searchPartners, portfolioBidStrategy, feedRules, conversionValueRules, campaignStatus, adRotation,
+  // 28.12.2026, stages 8 and 9 of PLAN-glossary-88.md
+  seasonalityAdjustments, remarketingLists, placementTargeting, marginalCpa, keywordMatchTypes, engagedViewConversions, dataExclusions, crossDeviceConversions, closeVariants, primarySecondaryConversions, maximizeClicks, assetPerformanceRating, adEligibility, abTesting];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));

@@ -632,6 +632,76 @@ D["ad-rotation"] = (470, head("Two ads in one ad group")
     + two(186, 84, ("Smart Bidding", "always Optimize", "on"), ("Quality still counts", "impressions uneven", "bad")) + down(274, 298)
     + box(120, 306, 400, 84, "Google: Optimize for most", "Do not optimize: not advised", "on")
     + note("Even entry is not even serving.", 440))
+D["seasonality-adjustments"] = (470, head("3-day sale (Google's example)")
+    + two(66, 84, ("Normal days", "usual conversion rate", "off"), ("Sale days 1-3", "conversion rate +50%", "on")) + down(154, 178)
+    + box(120, 186, 400, 84, "Adjustment: up to +50%", "for those 3 days only", "full") + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 84, "Day 4: back to normal", "no reverse adjustment", "on")
+    + note("Best for events of 1 to 7 days.", 440))
+D["data-exclusions"] = (470, head("Uploads broken (Google's example)")
+    + two(66, 84, ("Broken: Oct 15-18", "uploads failed", "bad"), ("Conversion delay", "5 days", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "Exclude clicks Oct 10-18", "9 days, not 4", "full") + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 84, "Smart Bidding skips them", "reports keep the data", "on")
+    + note("Never remove an exclusion once applied.", 440))
+D["remarketing-lists"] = (470, head("Airline (Google's example)")
+    + box(120, 66, 400, 84, "Visits flight-deals.html", "rule: URL ends with it", "off") + arrow(320, 154, 320, 182)
+    + box(120, 190, 400, 84, "Joins \"Flight deals\"", "membership 30 days", "on") + arrow(320, 278, 320, 306)
+    + box(120, 314, 400, 84, "Sees flight deal ads", "a new visit resets 30 days", "full")
+    + note("Needs 100 active users in 30 days.", 440))
+D["placement-targeting"] = (470, head("Travel packages (Google's example)")
+    + two(66, 84, ("Travel website", "added as placement", "on"), ("Other placement", "fewer conversions", "off")) + down(154, 178)
+    + two(186, 84, ("Raise its bid", "more exposure", "full"), ("Lower its bid", "spend less there", "off")) + down(274, 298)
+    + box(120, 306, 400, 84, "YouTube or Display only", "you still compete in the auction", "on")
+    + note("YouTube: add at least 10 channels or videos.", 440))
+D["marginal-cpa"] = (470, head("Made-up numbers")
+    + two(66, 84, ("$1,000: 50 conv.", "average $20", "off"), ("$1,200: 55 conv.", "average $21.82", "on")) + down(154, 178)
+    + box(120, 186, 400, 84, "Extra: $200 for 5 conv.", "$200 / 5", "on") + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 84, "Marginal CPA $40", "twice the old average", "bad")
+    + note("Compare it with what a conversion is worth.", 440))
+D["keyword-match-types"] = (470, head("Google's syntax")
+    + box(120, 66, 400, 84, "Broad: tennis shoes", "related searches, most reach", "on") + arrow(320, 154, 320, 182)
+    + box(120, 190, 400, 84, "Phrase: \"tennis shoes\"", "searches with its meaning", "on") + arrow(320, 278, 320, 306)
+    + box(120, 314, 400, 84, "Exact: [red shoe]", "same meaning, most control", "full")
+    + note("Broad includes phrase and exact searches.", 440))
+D["engaged-view-conversions"] = (470, head("Skippable in-stream ad, no click")
+    + two(66, 84, ("Watched 12 seconds", "bought 2 days later", "on"), ("Skipped at 6 seconds", "bought next day", "off")) + down(154, 178)
+    + two(186, 84, ("10 seconds reached", "inside 3-day window", "full"), ("Under 10 seconds", "no engagement", "bad")) + down(274, 298)
+    + two(306, 84, ("Counts as EVC", "Conversions column", "full"), ("Not an EVC", "", "off"))
+    + note("In-feed and Shorts: 5 seconds.", 440))
+D["cross-device-conversions"] = (470, head("Google's example")
+    + two(66, 84, ("Ad click on mobile", "on the bus", "on"), ("Purchase on desktop", "later, at home", "on")) + down(154, 178)
+    + box(120, 186, 400, 84, "Cross-device conversion", "observed or modeled", "full") + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 84, "By device: counted on mobile", "where the click happened", "on")
+    + note("Also a different browser on one device.", 440))
+D["close-variants"] = (470, head("Exact keywords (Google's examples)")
+    + two(66, 84, ("[bathing suits]", "keyword", "off"), ("swimming suits", "synonym, matches", "on")) + down(154, 178)
+    + two(186, 84, ("[daydream vr headset]", "keyword", "off"), ("daydream headset", "implied word, matches", "on")) + down(274, 298)
+    + box(120, 306, 400, 84, "No way to opt out", "negatives do not match variants", "bad")
+    + note("Every match type matches close variants.", 440))
+D["primary-secondary-conversions"] = (470, head("Made-up month")
+    + two(66, 84, ("40 purchases", "primary", "full"), ("200 sign-ups", "secondary", "off")) + down(154, 178)
+    + two(186, 84, ("Conversions: 40", "Smart Bidding uses it", "full"), ("Not for bidding", "observe only", "off")) + down(274, 298)
+    + box(120, 306, 400, 84, "All conversions: 240", "40 + 200", "on")
+    + note("In a custom goal, secondary actions do bid.", 440))
+D["maximize-clicks"] = (470, head("Made-up settings")
+    + box(120, 66, 400, 84, "Max CPC bid limit $2.00", "caps the bids", "on") + down(154, 178)
+    + two(186, 84, ("Desktop", "bid up to $2.00", "full"), ("Mobile +20%", "$2.00 x 1.2 = $2.40", "on")) + down(274, 298)
+    + box(120, 306, 400, 84, "Goal: most clicks", "not conversions", "bad")
+    + note("Adjustments apply on top of the limit.", 440))
+D["asset-performance-rating"] = (470, head("Five headlines (made up)")
+    + two(66, 84, ("2 rated Best", "add more like them", "full"), ("2 rated Good", "keep them", "on")) + down(154, 178)
+    + box(120, 186, 400, 84, "1 rated Low", "replace it", "bad") + arrow(320, 274, 320, 302)
+    + box(120, 310, 400, 84, "New headline: Learning", "wait for data", "off")
+    + note("Compare only within one asset type.", 440))
+D["ad-eligibility"] = (470, head("New ad, policy review")
+    + box(120, 66, 400, 84, "Under review", "most: one business day", "off") + arrow(320, 154, 320, 182)
+    + two(190, 84, ("Eligible", "runs everywhere", "full"), ("Eligible (limited)", "runs, with limits", "on"))
+    + box(120, 310, 400, 84, "Or Disapproved", "cannot run: fix or appeal", "bad")
+    + note("Any edit restarts the review.", 440))
+D["ab-testing"] = (470, head("Custom experiment (made up)")
+    + box(120, 66, 400, 84, "Campaign: $100 a day", "Search", "off") + down(154, 178)
+    + two(186, 84, ("Original: ~$50", "old bid strategy", "on"), ("Experiment: ~$50", "new bid strategy", "on")) + down(274, 298)
+    + box(120, 306, 400, 84, "After 6 weeks: keep winner", "loser pauses", "full")
+    + note("Change nothing while it runs.", 440))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -736,6 +806,20 @@ SHARE = {  # slug: (question, main line, example)
     "conversion-value-rules": ("What are conversion value rules?", "Adjust value by audience, place, device", "Example: $5 lead x 2 = $10"),
     "campaign-status": ("What is campaign status?", "Can your campaign show ads?", "Eligible, limited, paused, removed"),
     "ad-rotation": ("What is ad rotation?", "Which ad in the group gets shown", "Optimize vs Do not optimize"),
+    "seasonality-adjustments": ("What are seasonality adjustments?", "Tell Smart Bidding about a short sale", "Example: 3 days, conversion rate +50%"),
+    "remarketing-lists": ("What are remarketing lists?", "Past visitors, for a set number of days", "30 days default, 540 max"),
+    "placement-targeting": ("What is placement targeting?", "Pick the sites, apps and channels", "YouTube and Display only"),
+    "marginal-cpa": ("What is marginal CPA?", "Extra cost / extra conversions", "Example: $200 / 5 = $40"),
+    "keyword-match-types": ("What are keyword match types?", "Broad, \"phrase\", [exact]", "More reach or more control"),
+    "engaged-view-conversions": ("What are engaged-view conversions?", "Watched 10 seconds, converted later", "No click needed"),
+    "data-exclusions": ("What are data exclusions?", "Skip clicks from broken tracking days", "Cover the conversion delay"),
+    "cross-device-conversions": ("What are cross-device conversions?", "Click on one device, convert on another", "Credit goes to the click device"),
+    "close-variants": ("What are close variants?", "Similar searches, every match type", "No way to opt out"),
+    "primary-secondary-conversions": ("Primary vs secondary conversions?", "Primary bids, secondary observes", "Example: 40 + 200 = 240 all conv."),
+    "maximize-clicks": ("What is Maximize clicks?", "Most clicks for your budget", "Optional max CPC bid limit"),
+    "asset-performance-rating": ("What is the asset performance rating?", "Best, Good, Low, Learning", "Compared within one asset type"),
+    "ad-eligibility": ("What is ad eligibility?", "Can this ad run after review?", "Most reviews: one business day"),
+    "ab-testing": ("What is A/B testing in Google Ads?", "Split a campaign, keep the winner", "Run 4 to 6 weeks"),
 }
 
 
