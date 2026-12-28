@@ -264,7 +264,7 @@ export default function ArticleContent() {
                 Without offline conversion imports, Google has no way to know which form fills became revenue. Configure this before changing anything else. It is the single highest-leverage fix in the playbook, and it assumes your baseline <a href="/blog/google-ads-conversion-tracking-not-working" style={linkStyle}>Google Ads conversion tracking</a> is already firing correctly. If it is not, fix the basics first.
               </p>
               <p style={paraStyle}>
-                Google now calls the modern version &quot;Enhanced conversions for leads&quot; (<a href="https://support.google.com/google-ads/answer/2998031" target="_blank" rel="noopener noreferrer" style={linkStyle}>Google Ads support, 2026</a>). The legacy term &quot;offline conversion imports&quot; still works in most accounts. Either way, the mechanic is the same:
+                Google now calls the modern version &quot;<a href="/blog/enhanced-conversions-google-ads" style={linkStyle}>Enhanced conversions</a> for leads&quot; (<a href="https://support.google.com/google-ads/answer/2998031" target="_blank" rel="noopener noreferrer" style={linkStyle}>Google Ads support, 2026</a>). The legacy term &quot;offline conversion imports&quot; still works in most accounts. Either way, the mechanic is the same:
               </p>
               <ol style={{ fontSize: '18px', color: '#1e293b', lineHeight: '1.8', paddingLeft: '24px', marginBottom: '24px' }}>
                 <li style={{ marginBottom: '12px' }}>Form captures GCLID (Google Click ID) into a hidden field at submit.</li>

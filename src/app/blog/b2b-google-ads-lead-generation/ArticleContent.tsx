@@ -432,7 +432,7 @@ export default function ArticleContent() {
 
             {/* Intro */}
             <p style={{ fontSize: '18px', lineHeight: '1.8', color: '#1e293b', marginBottom: '32px' }}>
-              B2B Google Ads lead generation starts with the build: what to click, in what order, inside the account. This guide covers conversion actions, enhanced conversions for leads, offline conversion import through Data Manager, conversion windows, campaign settings, keyword match types and bid strategy sequencing, all checked against Google&apos;s help pages as of December 2026. For the strategy side (which levers decide lead quality and how to judge pipeline instead of lead count), read our <a href="/blog/b2b-ppc-lead-generation" style={linkStyle}>B2B PPC lead generation guide</a>.
+              B2B Google Ads lead generation starts with the build: what to click, in what order, inside the account. This guide covers conversion actions, <a href="/blog/enhanced-conversions-google-ads" style={linkStyle}>enhanced conversions</a> for leads, offline conversion import through Data Manager, conversion windows, campaign settings, keyword match types and bid strategy sequencing, all checked against Google&apos;s help pages as of December 2026. For the strategy side (which levers decide lead quality and how to judge pipeline instead of lead count), read our <a href="/blog/b2b-ppc-lead-generation" style={linkStyle}>B2B PPC lead generation guide</a>.
             </p>
 
             {/* TL;DR callout */}
