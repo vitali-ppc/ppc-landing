@@ -903,6 +903,56 @@ D["price-assets"] = (470, head("Search ad with price assets (made up)")
     + two(186, 84, ("Standard clean", "$90", "on"), ("Deep clean", "$180", "on"))
     + box(120, 306, 400, 84, "Each card opens its page", "up to 8 cards", "full")
     + note("Edit prices without losing statistics.", 440))
+D["brand-safety"] = (470, head("Content suitability")
+    + box(120, 66, 400, 84, "Google policies", "unsafe content never monetized", "off") + down(154, 178)
+    + two(186, 84, ("Moderate inventory", "most available content", "full"), ("Limited inventory", "strict, less reach", "on")) + down(274, 298)
+    + box(120, 306, 400, 84, "A few exclusions", "themes, keywords, placements", "off")
+    + note("10+ excluded topics: CPMs 40%+ higher.", 440))
+D["youtube-shorts-ads"] = (470, head("A YouTube Shorts ad")
+    + box(120, 66, 400, 84, "Vertical 9:16, sound on", "under 60 seconds", "full") + down(154, 178)
+    + two(186, 84, ("CTA after 3 s", "PMax, App, Demand Gen", "on"), ("CTA after 10 s", "Video view, Video reach", "on"))
+    + box(120, 306, 400, 84, "TrueView view", "CTA, Like, Comment or Share click", "off")
+    + note("Lead forms do not work on Shorts.", 440))
+D["image-assets"] = (470, head("Image assets in Search")
+    + two(66, 84, ("Square 1:1", "required", "full"), ("Landscape 1.91:1", "recommended", "on")) + down(154, 178)
+    + box(120, 186, 400, 84, "4+ images per ad group", "up to 20 per campaign", "off") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Image click = headline CPC", "same price", "off")
+    + note("No text, logos or overlays on images.", 440))
+D["brand-lift"] = (470, head("Brand Lift (made up)")
+    + two(66, 84, ("Baseline: 30%", "did not see the ad", "off"), ("Exposed: 36%", "saw the ad", "on")) + down(154, 178)
+    + box(120, 186, 400, 84, "Absolute lift: 6 points", "36% - 30%", "full") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Cost per lifted user: $3", "$12,000 / 4,000", "off")
+    + note("Judge by cost per lifted user.", 440))
+D["daily-budget"] = (470, head("Average daily budget (Google's example)")
+    + box(120, 66, 400, 84, "Average daily budget: $10", "what you set", "off") + down(154, 178)
+    + two(186, 84, ("Daily limit: $20", "budget x 2", "on"), ("Monthly limit: $304", "budget x 30.4", "full"))
+    + box(120, 306, 400, 84, "Monthly / 30.4 = daily", "$304 / 30.4 = $10", "off")
+    + note("Billed cost never exceeds the limits.", 440))
+D["search-network"] = (470, head("Google Search Network")
+    + box(120, 66, 400, 84, "Your keywords", "match a search", "off") + down(154, 178)
+    + two(186, 84, ("Google search sites", "Search, Images, Maps, Shopping", "full"), ("Search partners", "on by default", "on"))
+    + box(120, 306, 400, 84, "Google Search only?", "uncheck search partners", "off")
+    + note("Part of the wider Google Network.", 440))
+D["change-history"] = (470, head("Change history")
+    + box(120, 66, 400, 84, "A change", "budget, bid, keyword, ad", "off") + arrow(320, 154, 320, 178)
+    + two(186, 84, ("Who and when", "email, system or tool", "on"), ("Next to results", "clicks, cost, conversions", "on"))
+    + box(120, 306, 400, 84, "Undo", "most changes within 30 days", "full")
+    + note("History kept for 2 years.", 440))
+D["google-ads-billing"] = (470, head("Postpay threshold (Google's example)")
+    + box(120, 66, 400, 84, "Costs reach $50", "October 5", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Card charged, threshold $200", "raised without email", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Reached again: threshold $350", "plus a charge on the 1st", "full")
+    + note("The threshold sets when you pay, not how much.", 440))
+D["invalid-clicks"] = (470, head("Invalid clicks (made up)")
+    + box(120, 66, 400, 84, "1,050 clicks", "all clicks on your ads", "off") + down(154, 178)
+    + two(186, 84, ("50 invalid", "filtered, not charged", "bad"), ("1,000 valid", "you pay for these", "full"))
+    + box(120, 306, 400, 84, "Found after billing?", "credit next cycle", "on")
+    + note("Investigations cover the last 60 days.", 440))
+D["all-conversions"] = (470, head("All conversions (made up)")
+    + two(66, 84, ("80 purchases", "primary", "full"), ("220 sign-ups", "secondary", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "Conversions: 80", "used for bidding", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "All conversions: 300", "80 + 220, watch only", "off")
+    + note("Bid on Conversions, read All conversions.", 440))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -1061,6 +1111,16 @@ SHARE = {  # slug: (question, main line, example)
     "performance-planner": ("What is Performance Planner?", "Forecast before you spend", "Planned vs Existing"),
     "location-assets": ("What are location assets?", "Address and distance in your ad", "Own stores or retail chains"),
     "price-assets": ("What are price assets?", "Prices under your Search ad", "Up to 8 cards"),
+    "brand-safety": ("What is brand safety in Google Ads?", "Where your ads may appear", "Inventory types + exclusions"),
+    "youtube-shorts-ads": ("What are YouTube Shorts ads?", "Vertical ads in the Shorts feed", "Under 60 seconds"),
+    "image-assets": ("What are image assets?", "Pictures in your Search ads", "Square required"),
+    "brand-lift": ("What is Brand Lift?", "Did the video change minds?", "Exposed vs baseline"),
+    "daily-budget": ("What is an average daily budget?", "2x a day, 30.4x a month", "Example: $10, $20, $304"),
+    "search-network": ("What is the Google Search Network?", "Google search plus partners", "Partners on by default"),
+    "change-history": ("What is change history?", "Who changed what and when", "2 years, undo 30 days"),
+    "google-ads-billing": ("How does Google Ads billing work?", "Threshold, prepay, invoice", "Charged at threshold or on the 1st"),
+    "invalid-clicks": ("What are invalid clicks?", "Filtered and not charged", "Credits for late finds"),
+    "all-conversions": ("What is All conversions?", "Everything, not only what you bid on", "Conversions + secondary"),
 }
 
 

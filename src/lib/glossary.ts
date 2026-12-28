@@ -162,6 +162,16 @@ import leadFormAssets from './glossary-terms/lead-form-assets';
 import performancePlanner from './glossary-terms/performance-planner';
 import locationAssets from './glossary-terms/location-assets';
 import priceAssets from './glossary-terms/price-assets';
+import brandSafety from './glossary-terms/brand-safety';
+import youtubeShortsAds from './glossary-terms/youtube-shorts-ads';
+import imageAssets from './glossary-terms/image-assets';
+import brandLift from './glossary-terms/brand-lift';
+import dailyBudget from './glossary-terms/daily-budget';
+import searchNetwork from './glossary-terms/search-network';
+import changeHistory from './glossary-terms/change-history';
+import googleAdsBilling from './glossary-terms/google-ads-billing';
+import invalidClicks from './glossary-terms/invalid-clicks';
+import allConversions from './glossary-terms/all-conversions';
 
 export type { GlossaryTerm };
 
@@ -200,7 +210,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 28.12.2026, stage 12 of PLAN-glossary-200.md
   googleAdGrants, priceCompetitiveness, engagementRate, storeSales, trackingTemplate, callTracking, insightsPage, googleTagGateway, googleDisplayNetwork, maximizeConversionValue,
   // 28.12.2026, stage 13 of PLAN-glossary-200.md
-  travelAds, audienceSegments, costPerAcquisition, storeVisits, productRatings, adGroup, leadFormAssets, performancePlanner, locationAssets, priceAssets];
+  travelAds, audienceSegments, costPerAcquisition, storeVisits, productRatings, adGroup, leadFormAssets, performancePlanner, locationAssets, priceAssets,
+  // 28.12.2026, stage 14 of PLAN-glossary-200.md
+  brandSafety, youtubeShortsAds, imageAssets, brandLift, dailyBudget, searchNetwork, changeHistory, googleAdsBilling, invalidClicks, allConversions];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
