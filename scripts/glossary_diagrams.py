@@ -803,6 +803,56 @@ D["deep-linking"] = (470, head("Ad click on an App Link")
     + two(186, 84, ("Has the app", "opens product in app", "full"), ("No app", "same page on website", "on"))
     + box(120, 306, 400, 84, "No redirects", "Google Ads does not support them", "bad")
     + note("Google: 2.8x conversion rate in app vs mobile web.", 440))
+D["google-ad-grants"] = (470, head("Ad Grants for a nonprofit")
+    + box(120, 66, 400, 84, "Google for Nonprofits", "approved account first", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Up to $329 a day", "in-kind Search budget", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Up to $10,000 a month", "text ads on Google Search", "full")
+    + note("Do not create your own Ads account.", 440))
+D["price-competitiveness"] = (470, head("One product, same GTIN (made up)")
+    + two(66, 84, ("Your price: $55", "what shoppers see", "off"), ("Benchmark: $50", "other sellers, same GTIN", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "Price gap = +10%", "($55 - $50) / $50", "full")
+    + box(120, 306, 400, 84, "Decide on margin", "not on the gap alone", "on")
+    + note("No valid GTIN = no benchmark.", 440))
+D["engagement-rate"] = (470, head("In-stream ad (made up)")
+    + two(66, 84, ("400 engagements", "10 s watched or click", "off"), ("20,000 impr.", "times shown", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "400 / 20,000", "engagements / impressions", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Engagement rate = 2%", "compare within one format", "full")
+    + note("GA4 engagement rate is a different metric.", 440))
+D["store-sales"] = (470, head("Store sales value (made up)")
+    + box(120, 66, 400, 84, "Ad clicks + store visits", "+ surveys, optional uploads", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "1,200 store sales", "modeled estimate", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "$72,000 value", "1,200 x $60 default value", "full")
+    + note("Needs ~300,000 store visits in 90 days.", 440))
+D["tracking-template"] = (470, head("One phone click (made up)")
+    + two(66, 84, ("Final URL", "example.com/shoes", "off"), ("Template", "{lpurl}?device={device}", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "Click from a phone", "Google fills in device = m", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "example.com/shoes?device=m", "landing page URL", "full")
+    + note("No {lpurl} = broken landing page.", 440))
+D["call-tracking"] = (470, head("Calls from ads (made up)")
+    + box(120, 66, 400, 84, "40 calls via forwarding number", "minimum length 60 s", "off") + down(154, 178)
+    + two(186, 84, ("25 calls 60 s+", "conversions", "full"), ("15 short calls", "reported, not counted", "bad"))
+    + box(120, 306, 400, 84, "Call goes to your number", "Google records time and length", "on")
+    + note("Mobile number clicks count clicks only.", 440))
+D["insights-page"] = (470, head("Google Ads Insights page")
+    + two(66, 84, ("Search trends", "rising demand", "off"), ("Demand forecasts", "upcoming demand", "off"))
+    + two(186, 84, ("Budget pacing", "projected spend", "off"), ("Diagnostics", "why not serving", "off"))
+    + two(306, 84, ("Performance", "what changed and why", "on"), ("Audiences", "who converts", "on"))
+    + note("Updates daily, last 7 or 28 days.", 440))
+D["google-tag-gateway"] = (470, head("Google tag gateway")
+    + box(120, 66, 400, 84, "Browser loads the tag", "from your own domain", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Events go to your domain", "CDN or load balancer", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Forwarded to Google", "Ads and Analytics", "full")
+    + note("Guided setup: re-tag every page.", 440))
+D["google-display-network"] = (470, head("One Display campaign")
+    + box(120, 66, 400, 84, "Responsive display ad", "your images, headlines, logos", "on") + down(154, 178)
+    + two(186, 84, ("Websites and apps", "35 million", "off"), ("YouTube and Gmail", "Google properties", "off"))
+    + box(120, 306, 400, 84, "Optimized targeting", "on by default", "full")
+    + note("People browse here; they do not search.", 440))
+D["maximize-conversion-value"] = (470, head("$200 a day, two outcomes (made up)")
+    + two(66, 84, ("10 orders x $40", "= $400 value", "off"), ("6 orders x $90", "= $540 value", "on")) + down(154, 178)
+    + two(186, 84, ("Max conversions", "picks more orders", "off"), ("Max conv. value", "picks more value", "full"))
+    + box(120, 306, 400, 84, "Needs real values", "tries to spend full budget", "bad")
+    + note("Add a target ROAS for a return floor.", 440))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -941,6 +991,16 @@ SHARE = {  # slug: (question, main line, example)
     "google-ads-transparency-center": ("What is the Ads Transparency Center?", "See any advertiser's Google ads", "Search by name or website"),
     "customer-acquisition-cost": ("What is CAC in Google Ads?", "Spend on new customers / new customers", "Example: $2,400 / 60 = $40"),
     "deep-linking": ("What is deep linking?", "Ad click straight into your app", "App Links and Universal Links"),
+    "google-ad-grants": ("What is Google Ad Grants?", "Free Search ads for nonprofits", "Up to $10,000 a month"),
+    "price-competitiveness": ("What is price competitiveness?", "Your price vs the benchmark", "Same GTIN, other sellers"),
+    "engagement-rate": ("What is engagement rate?", "Engagements / impressions", "Example: 400 / 20,000 = 2%"),
+    "store-sales": ("What is store sales in Google Ads?", "In-store purchases driven by ads", "Modeled, needs big volume"),
+    "tracking-template": ("What is a tracking template?", "{lpurl} + ValueTrack parameters", "Click details in the URL"),
+    "call-tracking": ("What is call tracking?", "Calls from ads as conversions", "Minimum call length counts"),
+    "insights-page": ("What is the Insights page?", "Market trends + why numbers moved", "Updates daily"),
+    "google-tag-gateway": ("What is Google tag gateway?", "Your Google tag from your own domain", "Via CDN or load balancer"),
+    "google-display-network": ("What is the Google Display Network?", "Visual ads on sites, apps, YouTube", "35 million sites and apps"),
+    "maximize-conversion-value": ("What is Maximize conversion value?", "Most value from your budget", "Needs real conversion values"),
 }
 
 

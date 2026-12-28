@@ -142,6 +142,16 @@ import keywordPlanner from './glossary-terms/keyword-planner';
 import googleAdsTransparencyCenter from './glossary-terms/google-ads-transparency-center';
 import customerAcquisitionCost from './glossary-terms/customer-acquisition-cost';
 import deepLinking from './glossary-terms/deep-linking';
+import googleAdGrants from './glossary-terms/google-ad-grants';
+import priceCompetitiveness from './glossary-terms/price-competitiveness';
+import engagementRate from './glossary-terms/engagement-rate';
+import storeSales from './glossary-terms/store-sales';
+import trackingTemplate from './glossary-terms/tracking-template';
+import callTracking from './glossary-terms/call-tracking';
+import insightsPage from './glossary-terms/insights-page';
+import googleTagGateway from './glossary-terms/google-tag-gateway';
+import googleDisplayNetwork from './glossary-terms/google-display-network';
+import maximizeConversionValue from './glossary-terms/maximize-conversion-value';
 
 export type { GlossaryTerm };
 
@@ -176,7 +186,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 28.12.2026, stage 10 of PLAN-glossary-200.md
   cpm, roi, impressions, ppc, searchEngineMarketing, googleTag, googleTagManager, googleBusinessProfile, keywordResearch, youtubeAds,
   // 28.12.2026, stage 11 of PLAN-glossary-200.md
-  cpv, watchTime, managerAccount, googleAdsEditor, gtin, serp, keywordPlanner, googleAdsTransparencyCenter, customerAcquisitionCost, deepLinking];
+  cpv, watchTime, managerAccount, googleAdsEditor, gtin, serp, keywordPlanner, googleAdsTransparencyCenter, customerAcquisitionCost, deepLinking,
+  // 28.12.2026, stage 12 of PLAN-glossary-200.md
+  googleAdGrants, priceCompetitiveness, engagementRate, storeSales, trackingTemplate, callTracking, insightsPage, googleTagGateway, googleDisplayNetwork, maximizeConversionValue];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
