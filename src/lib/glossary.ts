@@ -192,6 +192,19 @@ import displayUrl from './glossary-terms/display-url';
 import automatedRules from './glossary-terms/automated-rules';
 import smartCampaigns from './glossary-terms/smart-campaigns';
 import adScheduling from './glossary-terms/ad-scheduling';
+import callAds from './glossary-terms/call-ads';
+import targetCpm from './glossary-terms/target-cpm';
+import dynamicRemarketing from './glossary-terms/dynamic-remarketing';
+import reachPlanner from './glossary-terms/reach-planner';
+import conversionGoals from './glossary-terms/conversion-goals';
+import finalUrl from './glossary-terms/final-url';
+import optimizationScore from './glossary-terms/optimization-score';
+import appCampaigns from './glossary-terms/app-campaigns';
+import sitelinks from './glossary-terms/sitelinks';
+import autoTagging from './glossary-terms/auto-tagging';
+import targetingVsObservation from './glossary-terms/targeting-vs-observation';
+import audienceManager from './glossary-terms/audience-manager';
+import merchantPromotions from './glossary-terms/merchant-promotions';
 
 export type { GlossaryTerm };
 
@@ -236,7 +249,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 28.12.2026, stage 15 of PLAN-glossary-200.md
   languageTargeting, responsiveDisplayAds, promotionAssets, googleAdsScripts, campaignTypes, structuredSnippets, adPreviewAndDiagnosis, dynamicKeywordInsertion, manualCpc, googleAdsPolicies,
   // 28.12.2026, stage 16 of PLAN-glossary-200.md
-  freeListings, callAssets, calloutAssets, advertiserVerification, viewRate, productFeed, displayUrl, automatedRules, smartCampaigns, adScheduling];
+  freeListings, callAssets, calloutAssets, advertiserVerification, viewRate, productFeed, displayUrl, automatedRules, smartCampaigns, adScheduling,
+  // 29.12.2026, stages 17-18 of PLAN-glossary-200.md
+  callAds, targetCpm, dynamicRemarketing, reachPlanner, conversionGoals, finalUrl, optimizationScore, appCampaigns, sitelinks, autoTagging, targetingVsObservation, audienceManager, merchantPromotions];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));

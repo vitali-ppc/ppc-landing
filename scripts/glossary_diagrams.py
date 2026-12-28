@@ -1053,6 +1053,71 @@ D["ad-scheduling"] = (470, head("Ad scheduling (made up)")
     + two(186, 84, ("Per month", "up to $1,520", "on"), ("Per day", "never over $100", "on"))
     + box(120, 306, 400, 84, "Ads only on chosen days", "bids adjustable by hour", "full")
     + note("Since June 1, 2026: 30.4x daily budget a month.", 440))
+D["call-ads"] = (470, head("Call ads: the end")
+    + box(120, 66, 400, 84, "February 2026", "no new call ads", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "February 2027", "existing call ads stop showing", "bad") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Call assets in RSAs", "Google's recommended move", "full")
+    + note("Call ads show only on devices that can call.", 440))
+D["target-cpm"] = (470, head("Target CPM (made up)")
+    + box(120, 66, 400, 84, "tCPM: $8", "average per 1,000 impressions", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "500,000 impressions", "optimized for unique users", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "About $4,000", "average CPM at or below $8", "full")
+    + note("Single impressions can cost more or less.", 440))
+D["dynamic-remarketing"] = (470, head("Dynamic remarketing")
+    + two(66, 84, ("Visitor views products", "tag records item IDs", "off"), ("Product feed", "ID, price, image", "off"))
+    + box(120, 186, 400, 84, "Google picks the mix", "popularity and what they viewed", "on")
+    + box(120, 306, 400, 84, "Ad shows those products", "abandoned cart items first", "full")
+    + note("Remarketing is now called \"your data\".", 440))
+D["reach-planner"] = (470, head("Reach Planner")
+    + box(120, 66, 400, 84, "Budget, audience, formats", "your media plan", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Forecast", "reach, frequency, views, conversions", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "YouTube Media Planner", "new name in early 2027", "full")
+    + note("Data updated weekly.", 440))
+D["conversion-goals"] = (470, head("Conversion goals")
+    + two(66, 84, ("Online purchase", "conversion action", "off"), ("App purchase", "conversion action", "off"))
+    + box(120, 186, 400, 84, "Purchase goal", "actions grouped by category", "on")
+    + two(306, 84, ("Account-default", "all campaigns", "full"), ("Campaign-specific", "chosen campaigns", "full"))
+    + note("Bidding optimizes toward the chosen goals.", 440))
+D["final-url"] = (470, head("Final URL (made up)")
+    + box(120, 66, 400, 84, "Ad shows example.com/Shoes", "display URL", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "example.com/running-shoes", "final URL: where the click lands", "on")
+    + two(306, 84, ("Same domain", "approved", "full"), ("Other domain", "Destination mismatch", "bad"))
+    + note("Tracking goes in the template or suffix.", 440))
+D["optimization-score"] = (470, head("Optimization score")
+    + box(120, 66, 400, 84, "Stats, settings, status", "plus recommendations", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "0-100% estimate", "100% = full potential", "on")
+    + two(306, 84, ("Apply", "score changes", "full"), ("Dismiss", "score changes too", "full"))
+    + note("An estimate of setup, not a result.", 440))
+D["app-campaigns"] = (470, head("App campaigns")
+    + box(120, 66, 400, 84, "Text, bid, budget, assets", "plus your store listing", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Google tests combinations", "serves the best ads", "on")
+    + two(306, 84, ("Search, Google Play", "installs and actions", "full"), ("YouTube, Discover", "and Display", "full"))
+    + note("Types: installs, engagement, pre-registration.", 440))
+D["sitelinks"] = (470, head("Sitelink assets")
+    + box(120, 66, 400, 84, "Ad plus extra links", "25 characters each", "off") + down(154, 178)
+    + two(186, 84, ("Headline click", "standard CPC", "on"), ("Sitelink click", "same cost", "on"))
+    + box(120, 306, 400, 84, "Max 2 charged clicks", "per ad impression", "full")
+    + note("Free to add in Search and Performance Max.", 440))
+D["auto-tagging"] = (470, head("Auto-tagging (Google's example)")
+    + box(120, 66, 400, 84, "Click on an ad", "for www.example.com", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "example.com/?gclid=123xyz", "GCLID added to the URL", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Click tied to conversion", "Ads and Analytics", "full")
+    + note("On by default for new accounts.", 440))
+D["targeting-vs-observation"] = (470, head("Targeting vs Observation")
+    + box(120, 66, 400, 84, "Audience added", "for example in-market", "off") + down(154, 178)
+    + two(186, 84, ("Targeting", "only that audience sees ads", "on"), ("Observation", "everyone still sees ads", "full"))
+    + two(306, 84, ("Use for", "Display", "off"), ("Use for", "all Search campaigns", "off"))
+    + note("Both allow custom bids on the audience.", 440))
+D["audience-manager"] = (470, head("Audience manager")
+    + box(120, 66, 400, 84, "Tools > Shared library", "Audience manager", "off") + down(154, 178)
+    + two(186, 84, ("Your data segments", "former remarketing", "on"), ("Custom, combined", "segments you define", "on"))
+    + box(120, 306, 400, 84, "Your data insights", "who is in your segments", "full")
+    + note("Segments can be reused across campaigns.", 440))
+D["merchant-promotions"] = (470, head("Merchant Center promotions")
+    + two(66, 84, ("Promotions data source", "title max 60 characters", "off"), ("Product data source", "promotion ID mapped", "off"))
+    + box(120, 186, 400, 84, "Google reviews it", "policies and editorial rules", "on")
+    + two(306, 84, ("Shopping ads", "offer on product", "full"), ("Free listings", "offer on product", "full"))
+    + note("Example title: Free mug with purchase.", 440))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -1241,6 +1306,19 @@ SHARE = {  # slug: (question, main line, example)
     "automated-rules": ("What are automated rules?", "If this, then that", "Raise bid off page one"),
     "smart-campaigns": ("What are Smart campaigns?", "Google Ads on autopilot", "Now Performance Max"),
     "ad-scheduling": ("What is ad scheduling?", "Opening hours for your ads", "Up to 30.4x daily a month"),
+    "call-ads": ("What are call ads?", "A Call button as the ad", "Gone from February 2027"),
+    "target-cpm": ("What is Target CPM?", "Average price per 1,000 views", "$8 tCPM, 500k = ~$4,000"),
+    "dynamic-remarketing": ("What is dynamic remarketing?", "Ads with what they viewed", "Abandoned cart, back in ads"),
+    "reach-planner": ("What is Reach Planner?", "A calculator for YouTube ads", "Renamed in 2027"),
+    "conversion-goals": ("What are conversion goals?", "Folders of conversion actions", "Purchase, Lead, Sign-up"),
+    "final-url": ("What is a final URL?", "The door your ad opens", "Same domain as display URL"),
+    "optimization-score": ("What is optimization score?", "Google's checklist grade", "0-100%, not profit"),
+    "app-campaigns": ("What are App campaigns?", "One setup, all Google surfaces", "Installs, engagement, pre-reg"),
+    "sitelinks": ("What are sitelinks?", "Shortcuts under your ad", "Max 2 charged clicks"),
+    "auto-tagging": ("What is auto-tagging?", "A ticket number on every click", "?gclid=123xyz"),
+    "targeting-vs-observation": ("Targeting or Observation?", "Guest list vs name tag", "Observation on Search"),
+    "audience-manager": ("What is Audience manager?", "The address book of Google Ads", "Tools > Shared library"),
+    "merchant-promotions": ("What are Merchant Center promotions?", "A sticker on your product", "Free mug with purchase"),
 }
 
 
