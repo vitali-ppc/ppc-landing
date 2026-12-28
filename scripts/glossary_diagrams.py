@@ -702,6 +702,56 @@ D["ab-testing"] = (470, head("Custom experiment (made up)")
     + two(186, 84, ("Original: ~$50", "old bid strategy", "on"), ("Experiment: ~$50", "new bid strategy", "on")) + down(274, 298)
     + box(120, 306, 400, 84, "After 6 weeks: keep winner", "loser pauses", "full")
     + note("Change nothing while it runs.", 440))
+D["cpm"] = (470, head("Display campaign (made up)")
+    + two(66, 84, ("Cost: $1,500", "this month", "off"), ("250,000 impr.", "ad shown", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "$1,500 / 250,000 x 1,000", "cost / impressions x 1,000", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "CPM = $6", "per 1,000 impressions", "full")
+    + note("vCPM: pay only for viewable impressions.", 440))
+D["roi"] = (470, head("Google's example")
+    + two(66, 84, ("Sales: $1,200", "6 sold at $200", "on"), ("Costs: $800", "$600 goods + $200 ads", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "Profit: $400", "$1,200 - $800", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "ROI = $400 / $800 = 50%", "$1.50 back per $1", "full")
+    + note("ROAS here would be 600%: it ignores goods.", 440))
+D["impressions"] = (470, head("One ad (made up)")
+    + box(120, 66, 400, 84, "2,000 impressions", "ad shown 2,000 times", "off") + down(154, 178)
+    + two(186, 84, ("40 clicks", "CTR = 2%", "on"), ("Cost: $12", "CPM = $6", "on"))
+    + two(306, 84, ("Shown", "counted as impression", "full"), ("Seen?", "viewable impr. separate", "bad"))
+    + note("Shown is not the same as seen.", 440))
+D["ppc"] = (470, head("Pay-per-click (made up)")
+    + box(120, 66, 400, 84, "150 clicks", "max CPC $2.00", "off") + down(154, 178)
+    + two(186, 84, ("Paid: $210", "actual CPC $1.40", "on"), ("Not $300", "max is a ceiling", "bad")) + down(274, 298)
+    + box(120, 306, 400, 84, "6 sales: $35 each", "$210 / 6", "full")
+    + note("You pay for clicks, not for showings.", 440))
+D["search-engine-marketing"] = (470, head("Google's example")
+    + box(120, 66, 400, 84, "Keyword: children face painting", "in your ad group", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Someone searches: face painting", "related to the keyword", "on") + down(274, 298)
+    + two(306, 84, ("Google Search", "Ad label", "full"), ("Search partners", "on by default", "full"))
+    + note("SEM is paid; SEO earns free results.", 440))
+D["google-tag"] = (470, head("Shop with the Google tag")
+    + box(120, 66, 400, 84, "Ad click lands on site", "Google tag reads it", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Google tag on every page", "keeps the click in cookies", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Event snippet: thank-you page", "purchase counted", "full")
+    + note("Tag alone counts no conversions.", 440))
+D["google-tag-manager"] = (470, head("GTM container (example)")
+    + box(120, 66, 400, 84, "Container: one per site", "2 snippets installed once", "off") + down(154, 178)
+    + two(186, 84, ("Tag", "Google Ads conversion", "on"), ("Trigger", "thank-you page viewed", "on")) + down(274, 298)
+    + box(120, 306, 400, 84, "Trigger fires the tag", "conversion recorded", "full")
+    + note("No developer edits the site.", 440))
+D["google-business-profile"] = (470, head("Google's example: a bakery")
+    + box(120, 66, 400, 84, "Business Profile: verified", "address, hours, phone", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Linked to Google Ads", "location assets on", "on") + down(274, 298)
+    + two(306, 84, ("Distance + address", "in the ad", "full"), ("Call button", "on mobile", "full"))
+    + note("Online-only businesses are not eligible.", 440))
+D["keyword-research"] = (470, head("Google's example: shoes")
+    + box(120, 66, 400, 84, "men's sports shoes", "start with a category", "off") + down(154, 178)
+    + two(186, 84, ("men's sneakers", "customer words", "on"), ("men's tennis shoes", "customer words", "on")) + down(274, 298)
+    + two(306, 84, ("Specific", "fewer, closer searches", "full"), ("General: shoes", "more, looser searches", "bad"))
+    + note("Search like your customer, not your catalog.", 440))
+D["youtube-ads"] = (470, head("Skippable ad, CPV (made up)")
+    + box(120, 66, 400, 84, "20,000 impressions", "ad starts playing", "off") + down(154, 178)
+    + two(186, 84, ("1,000 paid views", "30 s or a click", "on"), ("19,000 skipped", "before 30 s: free", "off")) + down(274, 298)
+    + box(120, 306, 400, 84, "1,000 x $0.05 = $50", "average CPV $0.05", "full")
+    + note("Six formats: in-stream to Masthead.", 440))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -820,6 +870,16 @@ SHARE = {  # slug: (question, main line, example)
     "asset-performance-rating": ("What is the asset performance rating?", "Best, Good, Low, Learning", "Compared within one asset type"),
     "ad-eligibility": ("What is ad eligibility?", "Can this ad run after review?", "Most reviews: one business day"),
     "ab-testing": ("What is A/B testing in Google Ads?", "Split a campaign, keep the winner", "Run 4 to 6 weeks"),
+    "cpm": ("What is CPM in Google Ads?", "CPM = cost / impressions x 1,000", "Example: $1,500 / 250,000 x 1,000 = $6"),
+    "roi": ("What is ROI in Google Ads?", "ROI = (revenue - all costs) / all costs", "Google: ($1,200 - $800) / $800 = 50%"),
+    "impressions": ("What are impressions?", "One showing of your ad = one impression", "CTR = clicks / impressions"),
+    "ppc": ("What is PPC?", "You pay when someone clicks", "Actual CPC is often below your max"),
+    "search-engine-marketing": ("What is SEM?", "Paid ads next to search results", "Triggered by your keywords"),
+    "google-tag": ("What is the Google tag?", "One tag, every page, many products", "Add event snippets for conversions"),
+    "google-tag-manager": ("What is Google Tag Manager?", "Manage tags without touching site code", "Tags + triggers in one container"),
+    "google-business-profile": ("What is Google Business Profile?", "Free listing on Google Search and Maps", "Link it to Ads for location assets"),
+    "keyword-research": ("What is keyword research?", "Find the words customers search", "Then check volume and cost"),
+    "youtube-ads": ("What are YouTube ads?", "Video ads bought in Google Ads", "Pay per view or per 1,000"),
 }
 
 

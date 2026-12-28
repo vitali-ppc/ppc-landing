@@ -122,6 +122,16 @@ import maximizeClicks from './glossary-terms/maximize-clicks';
 import assetPerformanceRating from './glossary-terms/asset-performance-rating';
 import adEligibility from './glossary-terms/ad-eligibility';
 import abTesting from './glossary-terms/ab-testing';
+import cpm from './glossary-terms/cpm';
+import roi from './glossary-terms/roi';
+import impressions from './glossary-terms/impressions';
+import ppc from './glossary-terms/ppc';
+import searchEngineMarketing from './glossary-terms/search-engine-marketing';
+import googleTag from './glossary-terms/google-tag';
+import googleTagManager from './glossary-terms/google-tag-manager';
+import googleBusinessProfile from './glossary-terms/google-business-profile';
+import keywordResearch from './glossary-terms/keyword-research';
+import youtubeAds from './glossary-terms/youtube-ads';
 
 export type { GlossaryTerm };
 
@@ -152,7 +162,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 26.12.2026, stage 7 of PLAN-glossary-88.md
   topOfPageRate, audienceSignals, adRelevance, videoActionCampaigns, searchPartners, portfolioBidStrategy, feedRules, conversionValueRules, campaignStatus, adRotation,
   // 28.12.2026, stages 8 and 9 of PLAN-glossary-88.md
-  seasonalityAdjustments, remarketingLists, placementTargeting, marginalCpa, keywordMatchTypes, engagedViewConversions, dataExclusions, crossDeviceConversions, closeVariants, primarySecondaryConversions, maximizeClicks, assetPerformanceRating, adEligibility, abTesting];
+  seasonalityAdjustments, remarketingLists, placementTargeting, marginalCpa, keywordMatchTypes, engagedViewConversions, dataExclusions, crossDeviceConversions, closeVariants, primarySecondaryConversions, maximizeClicks, assetPerformanceRating, adEligibility, abTesting,
+  // 28.12.2026, stage 10 of PLAN-glossary-200.md
+  cpm, roi, impressions, ppc, searchEngineMarketing, googleTag, googleTagManager, googleBusinessProfile, keywordResearch, youtubeAds];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
