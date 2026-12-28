@@ -152,6 +152,16 @@ import insightsPage from './glossary-terms/insights-page';
 import googleTagGateway from './glossary-terms/google-tag-gateway';
 import googleDisplayNetwork from './glossary-terms/google-display-network';
 import maximizeConversionValue from './glossary-terms/maximize-conversion-value';
+import travelAds from './glossary-terms/travel-ads';
+import audienceSegments from './glossary-terms/audience-segments';
+import costPerAcquisition from './glossary-terms/cost-per-acquisition';
+import storeVisits from './glossary-terms/store-visits';
+import productRatings from './glossary-terms/product-ratings';
+import adGroup from './glossary-terms/ad-group';
+import leadFormAssets from './glossary-terms/lead-form-assets';
+import performancePlanner from './glossary-terms/performance-planner';
+import locationAssets from './glossary-terms/location-assets';
+import priceAssets from './glossary-terms/price-assets';
 
 export type { GlossaryTerm };
 
@@ -188,7 +198,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 28.12.2026, stage 11 of PLAN-glossary-200.md
   cpv, watchTime, managerAccount, googleAdsEditor, gtin, serp, keywordPlanner, googleAdsTransparencyCenter, customerAcquisitionCost, deepLinking,
   // 28.12.2026, stage 12 of PLAN-glossary-200.md
-  googleAdGrants, priceCompetitiveness, engagementRate, storeSales, trackingTemplate, callTracking, insightsPage, googleTagGateway, googleDisplayNetwork, maximizeConversionValue];
+  googleAdGrants, priceCompetitiveness, engagementRate, storeSales, trackingTemplate, callTracking, insightsPage, googleTagGateway, googleDisplayNetwork, maximizeConversionValue,
+  // 28.12.2026, stage 13 of PLAN-glossary-200.md
+  travelAds, audienceSegments, costPerAcquisition, storeVisits, productRatings, adGroup, leadFormAssets, performancePlanner, locationAssets, priceAssets];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));

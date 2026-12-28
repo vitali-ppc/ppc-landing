@@ -853,6 +853,56 @@ D["maximize-conversion-value"] = (470, head("$200 a day, two outcomes (made up)"
     + two(186, 84, ("Max conversions", "picks more orders", "off"), ("Max conv. value", "picks more value", "full"))
     + box(120, 306, 400, 84, "Needs real values", "tries to spend full budget", "bad")
     + note("Add a target ROAS for a return floor.", 440))
+D["travel-ads"] = (470, head("Travel ads for a hotel")
+    + box(120, 66, 400, 84, "Hotel Center", "hotels, prices, landing pages", "off") + down(154, 178)
+    + two(186, 84, ("Booking links", "ready to book", "full"), ("Travel Promotion Ads", "city searches", "on"))
+    + box(120, 306, 400, 84, "From Q4 2026", "Search campaigns for Travel", "off")
+    + note("Shows on Google Search and Maps.", 440))
+D["audience-segments"] = (470, head("Audience segment types")
+    + two(66, 84, ("Affinity", "interests, habits", "off"), ("In-market", "buying intent", "off"))
+    + two(186, 84, ("Life events", "milestones", "off"), ("Demographics", "long-term facts", "off"))
+    + two(306, 84, ("Custom", "your keywords, URLs", "on"), ("Your data", "past visitors, customers", "full"))
+    + note("Search: no custom or life events.", 440))
+D["cost-per-acquisition"] = (470, head("CPA (made up)")
+    + two(66, 84, ("Cost: $1,200", "one campaign", "off"), ("40 purchases", "counted actions", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "CPA = $30", "$1,200 / 40", "full")
+    + box(120, 306, 400, 84, "+ 60 sign-ups counted", "CPA drops to $12, hides sale cost", "bad")
+    + note("Count only actions that matter.", 440))
+D["store-visits"] = (470, head("Store visits (made up)")
+    + box(120, 66, 400, 84, "Ad click or view", "location assets on", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "500 modeled store visits", "aggregated, extrapolated", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Cost per visit = $4", "$2,000 / 500", "full")
+    + note("Click window: 30 days default, 7 for bidding.", 440))
+D["product-ratings"] = (470, head("Product ratings (made up)")
+    + box(120, 66, 400, 84, "47 reviews, 3 products", "below 50", "bad") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "+3 reviews = 50", "eligible", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Stars on Shopping ads", "matched by GTIN", "full")
+    + note("Upload all reviews at least monthly.", 440))
+D["ad-group"] = (470, head("Account structure (made up)")
+    + box(120, 66, 400, 84, "Campaign: Cameras", "budget, locations", "off") + down(154, 178)
+    + two(186, 84, ("Ad group", "Digital cameras", "on"), ("Ad group", "Compact cameras", "on")) + down(274, 298)
+    + two(306, 84, ("Keywords + 3 ads", "one theme", "full"), ("Keywords + 3 ads", "one theme", "full"))
+    + note("Budgets live at campaign level.", 440))
+D["lead-form-assets"] = (470, head("Lead form in a Search ad")
+    + box(120, 66, 400, 84, "Search or Performance Max", "one form per campaign", "off") + down(154, 178)
+    + two(186, 84, ("Extension or button", "general rules", "on"), ("Whole ad (creative)", "spend + verification", "full"))
+    + box(120, 306, 400, 84, "$1,800 / 120 leads = $15", "made-up cost per lead", "off")
+    + note("Privacy policy URL is required.", 440))
+D["performance-planner"] = (470, head("Budget plan (made up)")
+    + two(66, 84, ("Existing: $3,000", "110 conversions", "off"), ("Planned: $4,000", "130 conversions", "on")) + down(154, 178)
+    + box(120, 186, 400, 84, "Diff: +20 conversions", "for +$1,000", "full") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "$50 per extra conversion", "$1,000 / 20", "bad")
+    + note("Forecast from the last 7 to 10 days.", 440))
+D["location-assets"] = (470, head("Location assets: two types")
+    + two(66, 84, ("Your own stores", "Business Profile, Maps", "off"), ("Affiliate stores", "retail chains", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "Address, distance, map", "Call button on mobile", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Store visit conversions", "possible when eligible", "full")
+    + note("One type per account.", 440))
+D["price-assets"] = (470, head("Search ad with price assets (made up)")
+    + box(120, 66, 400, 84, "Text ad: cleaning service", "price cards below", "off") + down(154, 178)
+    + two(186, 84, ("Standard clean", "$90", "on"), ("Deep clean", "$180", "on"))
+    + box(120, 306, 400, 84, "Each card opens its page", "up to 8 cards", "full")
+    + note("Edit prices without losing statistics.", 440))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -1001,6 +1051,16 @@ SHARE = {  # slug: (question, main line, example)
     "google-tag-gateway": ("What is Google tag gateway?", "Your Google tag from your own domain", "Via CDN or load balancer"),
     "google-display-network": ("What is the Google Display Network?", "Visual ads on sites, apps, YouTube", "35 million sites and apps"),
     "maximize-conversion-value": ("What is Maximize conversion value?", "Most value from your budget", "Needs real conversion values"),
+    "travel-ads": ("What are travel ads?", "Hotel prices and booking links on Google", "Booking links + promotion ads"),
+    "audience-segments": ("What are audience segments?", "Who sees your ads", "Interests, intent, your data"),
+    "cost-per-acquisition": ("What is CPA?", "Cost / actions", "Example: $1,200 / 40 = $30"),
+    "store-visits": ("What are store visit conversions?", "Ad-driven visits to your stores", "Modeled from aggregated data"),
+    "product-ratings": ("What are product ratings?", "Stars on Shopping ads", "From 50 reviews"),
+    "ad-group": ("What is an ad group?", "One theme: keywords + ads", "Inside a campaign"),
+    "lead-form-assets": ("What are lead form assets?", "A contact form inside your ad", "Search and Performance Max"),
+    "performance-planner": ("What is Performance Planner?", "Forecast before you spend", "Planned vs Existing"),
+    "location-assets": ("What are location assets?", "Address and distance in your ad", "Own stores or retail chains"),
+    "price-assets": ("What are price assets?", "Prices under your Search ad", "Up to 8 cards"),
 }
 
 
