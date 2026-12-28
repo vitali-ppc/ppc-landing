@@ -132,6 +132,16 @@ import googleTagManager from './glossary-terms/google-tag-manager';
 import googleBusinessProfile from './glossary-terms/google-business-profile';
 import keywordResearch from './glossary-terms/keyword-research';
 import youtubeAds from './glossary-terms/youtube-ads';
+import cpv from './glossary-terms/cpv';
+import watchTime from './glossary-terms/watch-time';
+import managerAccount from './glossary-terms/manager-account';
+import googleAdsEditor from './glossary-terms/google-ads-editor';
+import gtin from './glossary-terms/gtin';
+import serp from './glossary-terms/serp';
+import keywordPlanner from './glossary-terms/keyword-planner';
+import googleAdsTransparencyCenter from './glossary-terms/google-ads-transparency-center';
+import customerAcquisitionCost from './glossary-terms/customer-acquisition-cost';
+import deepLinking from './glossary-terms/deep-linking';
 
 export type { GlossaryTerm };
 
@@ -164,7 +174,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 28.12.2026, stages 8 and 9 of PLAN-glossary-88.md
   seasonalityAdjustments, remarketingLists, placementTargeting, marginalCpa, keywordMatchTypes, engagedViewConversions, dataExclusions, crossDeviceConversions, closeVariants, primarySecondaryConversions, maximizeClicks, assetPerformanceRating, adEligibility, abTesting,
   // 28.12.2026, stage 10 of PLAN-glossary-200.md
-  cpm, roi, impressions, ppc, searchEngineMarketing, googleTag, googleTagManager, googleBusinessProfile, keywordResearch, youtubeAds];
+  cpm, roi, impressions, ppc, searchEngineMarketing, googleTag, googleTagManager, googleBusinessProfile, keywordResearch, youtubeAds,
+  // 28.12.2026, stage 11 of PLAN-glossary-200.md
+  cpv, watchTime, managerAccount, googleAdsEditor, gtin, serp, keywordPlanner, googleAdsTransparencyCenter, customerAcquisitionCost, deepLinking];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));

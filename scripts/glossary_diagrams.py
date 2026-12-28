@@ -752,6 +752,57 @@ D["youtube-ads"] = (470, head("Skippable ad, CPV (made up)")
     + two(186, 84, ("1,000 paid views", "30 s or a click", "on"), ("19,000 skipped", "before 30 s: free", "off")) + down(274, 298)
     + box(120, 306, 400, 84, "1,000 x $0.05 = $50", "average CPV $0.05", "full")
     + note("Six formats: in-stream to Masthead.", 440))
+D["cpv"] = (470, head("Skippable ad, CPV (made up)")
+    + box(120, 66, 400, 84, "2,500 paid views", "30 s watched or a click", "off") + down(154, 178)
+    + two(186, 84, ("Cost: $125", "for those views", "on"), ("Skip at 20 s", "no click: not a view", "bad")) + arrow(165, 274, 165, 298)
+    + box(20, 306, 290, 84, "CPV = $0.05", "$125 / 2,500", "full")
+    + note("Bumpers and non-skippable ads earn no views.", 440))
+D["watch-time"] = (470, head("One video ad (made up)")
+    + two(66, 84, ("80,000 seconds", "watch time", "off"), ("10,000 impr.", "ad started", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "80,000 / 10,000", "seconds / impressions", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "8 s per impression", "Avg. watch time/impr.", "full")
+    + note("A skip at 20 s still adds 20 seconds.", 440))
+D["manager-account"] = (470, head("Agency with a manager account")
+    + box(120, 66, 400, 84, "Manager account (MCC)", "one sign-in", "full") + down(154, 178)
+    + two(186, 84, ("Client A", "linked", "on"), ("Client B", "linked", "on")) + down(274, 298)
+    + two(306, 84, ("Own data, own login", "can unlink anytime", "off"), ("Own data, own login", "can unlink anytime", "off"))
+    + note("Clients do not see each other.", 440))
+D["google-ads-editor"] = (470, head("Rename a product in 40 ad groups")
+    + box(120, 66, 400, 84, "1. Download the account", "to your computer", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "2. Search and replace", "40 ad groups, offline", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "3. Review, then post", "changes go live", "full")
+    + note("Download recent changes before editing.", 440))
+D["gtin"] = (470, head("One shirt, three colors")
+    + box(120, 66, 400, 84, "Shirt: blue, red, green", "3 variants", "off") + down(154, 178)
+    + two(186, 84, ("3 GTINs", "one per variant", "full"), ("1 GTIN for all", "wrong", "bad"))
+    + box(120, 306, 400, 84, "Store brand, no GTIN", "submit none, never invent", "on")
+    + note("UPC 12 digits, EAN 13, ITF-14 14.", 440))
+D["serp"] = (470, head("A Google results page")
+    + box(120, 66, 400, 84, "Ads: Ad or Sponsored", "above results", "on")
+    + two(166, 84, ("Text results", "title, snippet, site", "off"), ("Rich results", "stars, extras", "off"))
+    + two(266, 84, ("Image results", "visual queries", "off"), ("Video results", "visual queries", "off"))
+    + box(120, 366, 400, 50, "Ads can also show below", "", "on", 22)
+    + note("Layout changes by device and country.", 450))
+D["keyword-planner"] = (470, head("Keyword Planner: two modes")
+    + two(66, 84, ("Discover new keywords", "from words or a site", "off"), ("Get volume, forecasts", "for your list", "off")) + down(154, 178)
+    + box(120, 186, 400, 84, "Save keywords to a plan", "ideas + monthly searches", "on") + arrow(320, 274, 320, 298)
+    + box(120, 306, 400, 84, "Forecast for your budget", "last 7 to 10 days", "full")
+    + note("Very low-volume keywords show no data.", 440))
+D["google-ads-transparency-center"] = (470, head("Research a competitor")
+    + box(120, 66, 400, 84, "Search: competitor.com", "by name or website", "off") + arrow(320, 154, 320, 178)
+    + box(120, 186, 400, 84, "Filter: region and date", "for example last 30 days", "on") + down(274, 298)
+    + two(306, 84, ("Their ads", "Search, YouTube, Display", "full"), ("Who pays", "verified or unverified", "full"))
+    + note("No spend or results are shown.", 440))
+D["customer-acquisition-cost"] = (470, head("One campaign (made up)")
+    + box(120, 66, 400, 84, "Spend $3,000: 100 orders", "60 new + 40 repeat", "off") + down(154, 178)
+    + two(186, 84, ("CAC = $40", "$2,400 / 60 new", "full"), ("CPA = $30", "$3,000 / 100 orders", "on"))
+    + box(120, 306, 400, 84, "New: no purchase in 540 days", "Google auto-detection", "off")
+    + note("CPA hides what a new customer costs.", 440))
+D["deep-linking"] = (470, head("Ad click on an App Link")
+    + box(120, 66, 400, 84, "Ad: example.com/product_1234", "App Link", "off") + down(154, 178)
+    + two(186, 84, ("Has the app", "opens product in app", "full"), ("No app", "same page on website", "on"))
+    + box(120, 306, 400, 84, "No redirects", "Google Ads does not support them", "bad")
+    + note("Google: 2.8x conversion rate in app vs mobile web.", 440))
 SHARE = {  # slug: (question, main line, example)
     "roas": ("What is ROAS?", "ROAS = conversion value / ad cost", "Example: $4,000 / $1,000 = 400%"),
     "target-roas": ("What is Target ROAS?", "Target ROAS = conversion value / ad cost", "Example: $5 of sales per $1 of ads = 500%"),
@@ -880,6 +931,16 @@ SHARE = {  # slug: (question, main line, example)
     "google-business-profile": ("What is Google Business Profile?", "Free listing on Google Search and Maps", "Link it to Ads for location assets"),
     "keyword-research": ("What is keyword research?", "Find the words customers search", "Then check volume and cost"),
     "youtube-ads": ("What are YouTube ads?", "Video ads bought in Google Ads", "Pay per view or per 1,000"),
+    "cpv": ("What is CPV in Google Ads?", "Pay per view, not per showing", "In-stream view: 30 s or a click"),
+    "watch-time": ("What is watch time?", "Seconds watched, even after a skip", "Compare ads per impression"),
+    "manager-account": ("What is a Google Ads manager account?", "Many accounts, one sign-in", "Clients keep their own data"),
+    "google-ads-editor": ("What is Google Ads Editor?", "Download, edit offline, post", "Free app for bulk changes"),
+    "gtin": ("What is a GTIN?", "The number next to the barcode", "One GTIN per variant"),
+    "serp": ("What is a SERP?", "Paid ads + free results on one page", "Ads are labeled Ad or Sponsored"),
+    "keyword-planner": ("What is Keyword Planner?", "Keyword ideas, volume, forecasts", "Inside Google Ads"),
+    "google-ads-transparency-center": ("What is the Ads Transparency Center?", "See any advertiser's Google ads", "Search by name or website"),
+    "customer-acquisition-cost": ("What is CAC in Google Ads?", "Spend on new customers / new customers", "Example: $2,400 / 60 = $40"),
+    "deep-linking": ("What is deep linking?", "Ad click straight into your app", "App Links and Universal Links"),
 }
 
 
