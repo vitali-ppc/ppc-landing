@@ -23,6 +23,10 @@ const CERTS = [
   { name: 'Google Ads Video', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/5c285f63-ef87-4726-b881-b0cbf58f5af8' },
   { name: 'AI-Powered Performance Ads', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/775611ec-4607-4335-b105-2fc88db8258c' },
   { name: 'Google Analytics', issued: '2026-12-27', expires: '2027-12-27', until: 'Dec 27, 2027', href: 'https://skillshop.credential.net/7874b66a-77cf-4347-874a-7ff8799f75da' },
+  // owner 28.12.2026: personal Microsoft Advertising certification, checked on the Credly page 28.12.2026
+  // (issued to Vitaly Chornyi, Dec 28, 2026 to Dec 28, 2027). Badge downloaded from Credly, served locally.
+  // Personal certificate, not a company status: do not call it a partner or agency status.
+  { name: 'Microsoft Advertising Search', issued: '2026-12-28', expires: '2027-12-28', until: 'Dec 28, 2027', href: 'https://www.credly.com/badges/2753614d-e06f-46f3-b3dd-ed2e2988c773', issuer: 'Microsoft Advertising', badge: '/certs/microsoft-advertising-search.png' },
 ];
 
 const jsonLd = [
@@ -50,7 +54,7 @@ const jsonLd = [
         url: c.href,
         dateCreated: c.issued,
         expires: c.expires,
-        recognizedBy: { '@type': 'Organization', name: 'Google' },
+        recognizedBy: { '@type': 'Organization', name: c.issuer ?? 'Google' },
       })),
     },
   },
@@ -95,10 +99,10 @@ export default function AuthorPage() {
             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '20px 32px', marginBottom: '20px' }}>
             <div style={{ flex: '1 1 320px' }}>
             <h2 id="certifications" style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: '12px', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#64748b', margin: '0 0 12px' }}>
-              Google Ads certifications
+              Certifications
             </h2>
             <p style={{ fontSize: '16px', lineHeight: 1.6, color: '#475569', margin: 0 }}>
-              Certified Google Ads specialist (Search, Shopping, Display, Video, AI-Powered Performance Ads) and Google Analytics. Personal certifications of the founder, Vitaly Chornyi, issued by Google through Skillshop.
+              Certified Google Ads specialist (Search, Shopping, Display, Video, AI-Powered Performance Ads) and Google Analytics. Personal certifications of the founder, Vitaly Chornyi, issued by Google through Skillshop, and Microsoft Advertising Search, issued by Microsoft Advertising through Credly.
             </p>
             </div>
             <div style={{ flex: '0 0 auto' }}><PartnerBadge /></div>
@@ -106,6 +110,11 @@ export default function AuthorPage() {
             <ul className="kp-cert-grid" style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: '12px' }}>
               {CERTS.map((c) => (
                 <li key={c.href} style={{ border: '1px solid #e5e7eb', borderRadius: '12px', padding: '16px 18px' }}>
+                  {c.badge && (
+                    <a href={c.href} target="_blank" rel="noopener" aria-label={`Verify ${c.name} certification on Credly`} style={{ display: 'inline-block', marginBottom: '8px' }}>
+                      <img src={c.badge} alt={`${c.name} certification badge`} width={72} height={72} style={{ display: 'block' }} />
+                    </a>
+                  )}
                   <div style={{ fontSize: '16px', fontWeight: 600, color: '#1e293b', lineHeight: 1.35, marginBottom: '6px' }}>{c.name}</div>
                   <div style={{ fontSize: '14px', color: '#64748b', marginBottom: '10px' }}>Valid until {c.until}</div>
                   <a href={c.href} target="_blank" rel="noopener" style={{ color: '#0A8294', fontWeight: 600, fontSize: '14px', textDecoration: 'none' }}>Verify &rarr;</a>
