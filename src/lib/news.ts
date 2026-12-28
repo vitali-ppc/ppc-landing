@@ -176,6 +176,12 @@ const PPCNF_SMART_PMAX = 'https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-up
 const GA_AI_TRANSLATION = 'https://support.google.com/google-ads/answer/17218209?hl=en';
 const GA_TRANSLATION_TOOL = 'https://ads.google.com/aw/campaignlocalizer/opportunity';
 const SER_AI_TRANSLATION = 'https://www.seroundtable.com/google-ads-expands-ai-campaign-translation-42840.html';
+const GA_GOV_POLICY = 'https://support.google.com/adspolicy/answer/13156083?hl=en';
+const GA_GOV_LIST = 'https://support.google.com/adspolicy/answer/13156083?hl=en#comprehensive_list';
+const GA_GOV_FORM = 'https://support.google.com/adspolicy/contact/godos_certification';
+const GA_ADV_VERIFICATION = 'https://ads.google.com/aw/identity/verification';
+const GA_MISLEADING = 'https://support.google.com/adspolicy/answer/15936666';
+const PPCNF_GOV_LABEL = 'https://ppcnewsfeed.com/ppc-news/2026-12/not-government-website-label-spotted-search-ads/';
 
 export const newsItems: NewsItem[] = [
   {
@@ -1900,6 +1906,126 @@ export const newsItems: NewsItem[] = [
     sources: [
       { label: 'Google Ads Help: About the AI campaign translation tool for Search campaigns (beta)', href: GA_AI_TRANSLATION },
       { label: 'Search Engine Roundtable: Google Ads expands AI campaign translation', href: SER_AI_TRANSLATION },
+    ],
+  },
+  {
+    slug: 'google-ads-not-a-government-website-label',
+    title: 'Google Ads labels government service ads "Not a government website"',
+    seoTitle: 'Google Ads "Not a Government Website" Label Explained',
+    dek: 'Google adds the disclosure automatically when people appear to search for passports, visas, licenses and other government services.',
+    date: '2026-12-28',
+    published: '2026-12-28T11:37:21+02:00',
+    product: 'Google Ads',
+    status: 'official',
+    inEffect: true,
+    action: true,
+    summary: {
+      changed: 'Google automatically adds a "Not a government website" disclosure to Search ads under its Government documents and services policy.',
+      who: 'Paid services for passports, visas, licenses, certificates and other government documents that are not government bodies.',
+      todo: 'Check which ads fall under the policy, apply for the right certification, and watch CTR on these queries.',
+    },
+    lead: [
+      'Google Ads Policy Help says in its ',
+      { label: 'Government documents and services policy', href: GA_GOV_POLICY },
+      ', checked on December 28, 2026, that Search ads in this category get an automatic "Not a government website" disclosure. Authorized, non-government providers are not spared: Google drops the disclosure only for advertisers certified as a government provider.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'The disclosure sits in the Automatic ads disclosures section of the policy. Google generates it when users appear to be searching for government documents and services, for Search ads that promote a category covered by the policy. Google says disclosures will be on all Search ad formats.',
+        ],
+        [
+          'The category stays restricted as before. Only certified governments and authorized providers may run ads that promote direct acquisition of specific government documents and services. An authorized provider needs its domain linked from an official government website that names it as authorized, and its ads must target only the regions that match that authorization.',
+        ],
+        [
+          'PPC News Feed reported the first sighting of the label in live Search results on December 28, 2026. Google lists the categories in scope on the same page:',
+        ],
+      ],
+      bullets: [
+        ['Passports, electronic travel visas and authorizations such as ESTA, and border entrance travel documents.'],
+        ['Birth or death certificates, name or address changes, and regional ID numbers such as the US Social Security Number.'],
+        ['Business identifiers, criminal background checks, driver licenses, vehicle registration and license plate numbers.'],
+        ['Health and welfare benefits, unclaimed tax rebates, public road access fees, hunting or fishing licenses and residency lotteries.'],
+      ],
+    },
+    who: [
+      ['Businesses that help people apply for or renew passports, visas, driver licenses or certificates for a fee, without being a government body.'],
+      ['Authorized providers with a link from a government website, since Google exempts only certified government providers from the disclosure.'],
+      ['Driving schools and advertisers in excluded regions, who do not need government authorization but still have to apply for an exclusion.'],
+    ],
+    steps: [
+      {
+        title: 'Check your services against the list',
+        body: [
+          'Compare each landing page with the ',
+          { label: 'comprehensive list of restricted government documents and services', href: GA_GOV_LIST },
+          '. Note the regional exclusions under each category, for example business identifiers in France or vehicle registration in Germany.',
+        ],
+      },
+      {
+        title: 'Apply for the right certification',
+        body: [
+          'Use the ',
+          { label: 'Government documents and services application form', href: GA_GOV_FORM },
+          ' and pick one option: government provider, authorized non-government provider, regional or business exclusion, or not in scope because you do not promote government documents and services.',
+        ],
+      },
+      {
+        title: 'Finish advertiser verification',
+        open: { href: GA_ADV_VERIFICATION, product: 'Google Ads', from: GA_GOV_POLICY },
+        body: [
+          'Check your status on the Advertiser Verification page in Google Ads. Google says the status can take 5 to 7 business days to update after you submit documents, and the certification email typically arrives within 10 to 12 business days.',
+        ],
+      },
+      {
+        title: 'Watch CTR on government queries',
+        body: [
+          'In the search terms report, filter for passport, visa, license and certificate queries. Compare CTR, conversion rate and cost per lead before and after December 28, so a change from the disclosure is not mistaken for a bidding problem.',
+        ],
+      },
+      {
+        title: 'Say what your service adds',
+        body: [
+          'State clearly in headlines and on the landing page that you are a private service, and what people get for the fee. Google reminds authorized providers that the ',
+          { label: 'Misleading representation policy', href: GA_MISLEADING },
+          ' still applies.',
+        ],
+      },
+    ],
+    cover: { src: '/news/google-ads-not-a-government-website-label/cover.png', of: 'Google documentation' },
+    screenshot: {
+      src: '/news/google-ads-not-a-government-website-label/google-help-government-documents.png',
+      alt: 'Google Ads Policy Help page "Government documents and services": the section on applying to advertise and the Automatic ads disclosures paragraph about the "Not a government website" disclosure on all Search ad formats',
+      caption: 'Screenshot: Google Ads Policy Help, December 28, 2026, cropped to "Apply to advertise" and "Automatic ads disclosures".',
+      width: 780,
+      height: 560,
+    },
+    take: [
+      [
+        'The label appears on exactly the queries where many searchers expect the free official form, so part of your paid clicks can disappear overnight. The clicks that remain come from people who read the warning and still chose a paid service. Lead volume and cost per lead can move in different directions, and a budget set for last month may no longer match demand.',
+      ],
+      [
+        'Review your queries with our ',
+        { label: 'Google Ads search terms report guide', href: '/blog/google-ads-search-terms-report' },
+        ', and if clicks get pricier, see ',
+        { label: 'what to do when cost per click is too high', href: '/blog/google-ads-cost-per-click-too-high' },
+        '.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard flags CPA above your target, sudden spend spikes and campaigns that spend without conversions, so a lead drop on government queries shows up across all your accounts. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    faq: [
+      { q: 'When does Google show "Not a government website" on an ad?', a: 'When users appear to be searching for government documents and services, Google adds the disclosure to Search ads that promote categories covered by its Government documents and services policy.' },
+      { q: 'Do authorized providers get the label?', a: 'Yes. Google removes the disclosure only for advertisers certified as a government provider.' },
+      { q: 'Which ad formats show the disclosure?', a: 'Google says the disclosure will be on all Search ad formats.' },
+    ],
+    credit: ['Spotted by Vojtěch Audy, ', { label: 'PPC News Feed', href: PPCNF_GOV_LABEL }, '.'],
+    sources: [
+      { label: 'Google Ads Policy Help: Government documents and services', href: GA_GOV_POLICY },
+      { label: 'PPC News Feed: "Not a government website" label spotted in Search ads', href: PPCNF_GOV_LABEL },
     ],
   },
 ];
