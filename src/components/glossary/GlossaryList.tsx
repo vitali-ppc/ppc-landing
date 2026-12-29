@@ -39,7 +39,7 @@ export default function GlossaryList({ items }: { items: GlossaryListItem[] }) {
         type="search"
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        placeholder="For example: ROAS, Performance Max"
+        placeholder="For example: Quality Score, Smart Bidding"
         autoComplete="off"
         style={{ width: '100%', maxWidth: '520px', boxSizing: 'border-box', padding: '12px 16px', fontSize: '17px', border: '1px solid #cbd5e1', borderRadius: '10px', outline: 'none', fontFamily: 'inherit', margin: '0 0 20px' }}
       />
