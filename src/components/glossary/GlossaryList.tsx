@@ -23,10 +23,9 @@ export default function GlossaryList({ items }: { items: GlossaryListItem[] }) {
   return (
     <div>
       <style>{`
-        #glossary-letters a, #glossary-letters span { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 8px; font-size: 15px; font-weight: 600; }
+        #glossary-letters a { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 8px; font-size: 15px; font-weight: 600; }
         #glossary-letters a { color: #0A8294; background: #ECF5F6; text-decoration: none; }
         #glossary-letters a:hover { background: #d5ebee; }
-        #glossary-letters span { color: #cbd5e1; }
         .glossary-term:hover .glossary-term-name { text-decoration: underline; }
         /* public/styles.css makes every input placeholder white (old chat style), which hid this hint. Same grey as the /blog search. */
         #glossary-search::placeholder { color: #8A96A6 !important; opacity: 1; }
@@ -44,7 +43,8 @@ export default function GlossaryList({ items }: { items: GlossaryListItem[] }) {
         style={{ width: '100%', maxWidth: '520px', boxSizing: 'border-box', padding: '12px 16px', fontSize: '17px', border: '1px solid #cbd5e1', borderRadius: '10px', outline: 'none', fontFamily: 'inherit', margin: '0 0 20px' }}
       />
       <nav id="glossary-letters" aria-label="Glossary letters" style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', margin: '0 0 32px' }}>
-        {LETTERS.map((l) => (has.has(l) ? <a key={l} href={`#letter-${l}`}>{l}</a> : <span key={l} aria-hidden="true">{l}</span>))}
+        {/* Only letters that have terms, like every leader checked 29.12.2026 (Ahrefs, Rank Math, adriaan-dekker.nl, AdNabu, WebFX). */}
+        {LETTERS.filter((l) => has.has(l)).map((l) => <a key={l} href={`#letter-${l}`}>{l}</a>)}
       </nav>
 
       {groups.length === 0 && (
