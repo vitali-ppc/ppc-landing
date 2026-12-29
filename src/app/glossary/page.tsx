@@ -12,7 +12,8 @@ const DESCRIPTION =
   'Google Ads terms in plain words: ROAS, Target CPA, Performance Max, Merchant Center, GA4 and more. Each term is checked against Google’s own Help pages.';
 
 export const metadata: Metadata = {
-  title: 'Google Ads Glossary: Terms Explained Simply',
+  // Term count in the title like 4 of 6 leaders (Ahrefs, adriaan-dekker.nl, StoreGrowers, AdNabu); counted, so it updates itself. Owner's yes 29.12.2026.
+  title: `Google Ads Glossary: ${termsSorted().length} Terms Explained Simply`,
   description: DESCRIPTION,
   alternates: { canonical: GLOSSARY_URL },
   openGraph: { title: 'Kampaio Google Ads glossary', description: DESCRIPTION, url: GLOSSARY_URL, type: 'website' },
