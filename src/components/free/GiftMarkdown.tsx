@@ -102,7 +102,7 @@ function one(b: Block, k: number, copyLabel?: string): ReactNode {
             </thead>
             <tbody>
               {b.rows.map((r, j) => (
-                <tr key={j}>{r.map((c, x) => <td key={x} style={{ padding: '8px 10px', overflowWrap: 'anywhere', borderBottom: '1px solid #f1f5f9', color: '#334155', verticalAlign: 'top' }}>{inline(c, `td${k}-${j}-${x}`)}</td>)}</tr>
+                <tr key={j}>{r.map((c, x) => <td key={x} style={{ padding: '8px 10px', overflowWrap: 'anywhere', borderBottom: '1px solid #f1f5f9', color: '#334155', verticalAlign: 'top' }}>{/^[A-Z0-9_]+$/.test(c) ? c.split('_').map((part, n, all) => <span key={n}>{part}{n < all.length - 1 ? <>_<wbr /></> : null}</span>) : inline(c, `td${k}-${j}-${x}`)}</td>)}</tr>
               ))}
             </tbody>
           </table>
