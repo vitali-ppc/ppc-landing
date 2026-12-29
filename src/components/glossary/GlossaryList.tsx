@@ -23,6 +23,15 @@ export default function GlossaryList({ items }: { items: GlossaryListItem[] }) {
   return (
     <div>
       <style>{`
+        /* Letter bar stays under the fixed site header while scrolling (as on Ahrefs, adriaan-dekker.nl, WebFX). One row, scrolls sideways on narrow screens. */
+        #glossary-letters { position: sticky; top: 95px; z-index: 50; background: #F9FAFC; padding: 10px 0; overflow-x: auto; scrollbar-width: none; }
+        /* Site CSS sets overflow-x: hidden on html and body, which makes body a scroll container and kills position: sticky. clip cuts sideways overflow the same way without that. Only on this page. */
+        html, body { overflow-x: clip !important; }
+        #glossary-letters::-webkit-scrollbar { display: none; }
+        #glossary-letters a { flex: 0 0 auto; }
+        /* Header height measured 29.12.2026: 95px from 1024px up, 77px from 769 to 1023, 65px up to 768. */
+        @media (max-width: 1023px) { #glossary-letters { top: 77px; } }
+        @media (max-width: 768px) { #glossary-letters { top: 65px; } }
         #glossary-letters a { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 8px; font-size: 15px; font-weight: 600; }
         #glossary-letters a { color: #0A8294; background: #ECF5F6; text-decoration: none; }
         #glossary-letters a:hover { background: #d5ebee; }
@@ -42,7 +51,7 @@ export default function GlossaryList({ items }: { items: GlossaryListItem[] }) {
         autoComplete="off"
         style={{ width: '100%', maxWidth: '520px', boxSizing: 'border-box', padding: '12px 16px', fontSize: '17px', border: '1px solid #cbd5e1', borderRadius: '10px', outline: 'none', fontFamily: 'inherit', margin: '0 0 20px' }}
       />
-      <nav id="glossary-letters" aria-label="Glossary letters" style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', margin: '0 0 32px' }}>
+      <nav id="glossary-letters" aria-label="Glossary letters" style={{ display: 'flex', flexWrap: 'nowrap', gap: '6px', margin: '0 0 32px' }}>
         {/* Only letters that have terms, like every leader checked 29.12.2026 (Ahrefs, Rank Math, adriaan-dekker.nl, AdNabu, WebFX). */}
         {LETTERS.filter((l) => has.has(l)).map((l) => <a key={l} href={`#letter-${l}`}>{l}</a>)}
       </nav>
@@ -53,7 +62,7 @@ export default function GlossaryList({ items }: { items: GlossaryListItem[] }) {
         </p>
       )}
       {groups.map((g) => (
-        <div key={g.l} id={`letter-${g.l}`} style={{ scrollMarginTop: '96px', margin: '0 0 28px' }}>
+        <div key={g.l} id={`letter-${g.l}`} style={{ scrollMarginTop: '160px', margin: '0 0 28px' }}>
           <h2 style={{ fontSize: '28px', fontWeight: 800, color: '#0A8294', margin: '0 0 8px', borderBottom: '1px solid #e5e7eb', paddingBottom: '6px' }}>{g.l}</h2>
           <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
             {g.terms.map((t) => (
