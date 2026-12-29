@@ -1098,6 +1098,11 @@ D["sitelinks"] = (470, head("Sitelink assets")
     + two(186, 84, ("Headline click", "standard CPC", "on"), ("Sitelink click", "same cost", "on"))
     + box(120, 306, 400, 84, "Max 2 charged clicks", "per ad impression", "full")
     + note("Free to add in Search and Performance Max.", 440))
+D["headlines"] = (470, head("Headlines in a responsive search ad")
+    + box(120, 66, 400, 84, "You enter 3 to 15", "up to 30 characters each", "off") + down(154, 178)
+    + box(120, 186, 400, 84, "Google tests combinations", "matched to each search", "on") + down(274, 298)
+    + box(120, 306, 400, 84, "Up to 3 show at a time", "pinned to 1 or 2: always shown", "full")
+    + note("Unused headlines can also show as links.", 440))
 D["auto-tagging"] = (470, head("Auto-tagging (Google's example)")
     + box(120, 66, 400, 84, "Click on an ad", "for www.example.com", "off") + arrow(320, 154, 320, 178)
     + box(120, 186, 400, 84, "example.com/?gclid=123xyz", "GCLID added to the URL", "on") + arrow(320, 274, 320, 298)
@@ -1315,6 +1320,7 @@ SHARE = {  # slug: (question, main line, example)
     "optimization-score": ("What is optimization score?", "Google's checklist grade", "0-100%, not profit"),
     "app-campaigns": ("What are App campaigns?", "One setup, all Google surfaces", "Installs, engagement, pre-reg"),
     "sitelinks": ("What are sitelinks?", "Shortcuts under your ad", "Max 2 charged clicks"),
+    "headlines": ("What are headlines?", "3 to 15 lines, 30 characters", "Up to 3 show at a time"),
     "auto-tagging": ("What is auto-tagging?", "A ticket number on every click", "?gclid=123xyz"),
     "targeting-vs-observation": ("Targeting or Observation?", "Guest list vs name tag", "Observation on Search"),
     "audience-manager": ("What is Audience manager?", "The address book of Google Ads", "Tools > Shared library"),

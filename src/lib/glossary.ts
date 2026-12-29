@@ -205,6 +205,7 @@ import autoTagging from './glossary-terms/auto-tagging';
 import targetingVsObservation from './glossary-terms/targeting-vs-observation';
 import audienceManager from './glossary-terms/audience-manager';
 import merchantPromotions from './glossary-terms/merchant-promotions';
+import headlines from './glossary-terms/headlines';
 
 export type { GlossaryTerm };
 
@@ -251,7 +252,9 @@ export const glossaryTerms: GlossaryTerm[] = [merchantCenter, performanceMax, go
   // 28.12.2026, stage 16 of PLAN-glossary-200.md
   freeListings, callAssets, calloutAssets, advertiserVerification, viewRate, productFeed, displayUrl, automatedRules, smartCampaigns, adScheduling,
   // 29.12.2026, stages 17-18 of PLAN-glossary-200.md
-  callAds, targetCpm, dynamicRemarketing, reachPlanner, conversionGoals, finalUrl, optimizationScore, appCampaigns, sitelinks, autoTagging, targetingVsObservation, audienceManager, merchantPromotions];
+  callAds, targetCpm, dynamicRemarketing, reachPlanner, conversionGoals, finalUrl, optimizationScore, appCampaigns, sitelinks, autoTagging, targetingVsObservation, audienceManager, merchantPromotions,
+  // 29.12.2026, fills the empty H letter (owner's yes)
+  headlines];
 
 /** A to Z by term, ignoring case. */
 export const termsSorted = () => [...glossaryTerms].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
