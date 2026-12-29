@@ -24,7 +24,7 @@ export default function GlossaryList({ items }: { items: GlossaryListItem[] }) {
     <div>
       <style>{`
         /* Letter bar stays under the fixed site header while scrolling (as on Ahrefs, adriaan-dekker.nl, WebFX). One row, scrolls sideways on narrow screens. */
-        #glossary-letters { position: sticky; top: 95px; z-index: 50; background: #F9FAFC; padding: 10px 0; overflow-x: auto; scrollbar-width: none; }
+        #glossary-letters { position: sticky; top: 95px; z-index: 50; background: #fff; padding: 10px 0; border-bottom: 1px solid #e5e7eb; overflow-x: auto; scrollbar-width: none; }
         /* Site CSS sets overflow-x: hidden on html and body, which makes body a scroll container and kills position: sticky. clip cuts sideways overflow the same way without that. Only on this page. */
         html, body { overflow-x: clip !important; }
         #glossary-letters::-webkit-scrollbar { display: none; }
