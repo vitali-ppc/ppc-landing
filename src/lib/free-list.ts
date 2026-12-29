@@ -125,6 +125,67 @@ export const GIFTS: GiftDef[] = [
     code: 'anomaly-alert.js',
   },
   {
+    slug: 'link-checker-script',
+    kind: 'Script',
+    file: 'link-checker-script.md',
+    name: 'Link Checker script',
+    line: 'A Google Ads script that emails you when an ad, keyword or sitelink sends people to a broken page or a redirect that loses your tracking.',
+    seoTitle: 'Free Google Ads Link Checker Script',
+    description:
+      'Link Checker, a free Google Ads script: every day it opens the pages behind your ads, keywords and sitelinks, the most expensive first, and emails you broken pages and bad redirects.',
+    copyLabel: 'Copy code',
+    code: 'link-checker.js',
+  },
+  {
+    slug: 'quality-score-tracker-script',
+    kind: 'Script',
+    file: 'quality-score-tracker-script.md',
+    name: 'Quality Score Tracker script',
+    line: 'A Google Ads script that saves Quality Score and its three parts to a Google Sheet every day and emails you when it drops.',
+    seoTitle: 'Free Google Ads Quality Score Tracker Script',
+    description:
+      'Quality Score Tracker, a free Google Ads script: a daily Google Sheet of Quality Score and its three parts, weighted by impressions, with an email when an expensive keyword drops.',
+    copyLabel: 'Copy code',
+    code: 'quality-score-tracker.js',
+  },
+  {
+    slug: 'high-cpc-alert-script',
+    kind: 'Script',
+    file: 'high-cpc-alert-script.md',
+    name: 'High CPC Alert script',
+    line: 'A Google Ads script that emails you when a keyword or search term suddenly costs much more per click than usual.',
+    seoTitle: 'Free Google Ads High CPC Alert Script',
+    description:
+      'High CPC Alert, a free Google Ads script: every morning it compares each keyword with its own usual CPC and emails you the ones that got expensive, with the extra money spent.',
+    copyLabel: 'Copy code',
+    code: 'high-cpc-alert.js',
+  },
+  {
+    slug: 'merchant-center-health-script',
+    kind: 'Script',
+    file: 'merchant-center-health-script.md',
+    name: 'Merchant Center Health script',
+    line: 'A Google Ads script that lists products that cannot show, ranked by the money they made, and emails you new ones.',
+    seoTitle: 'Free Merchant Center Health Script',
+    description:
+      'Merchant Center Health, a free Google Ads script: products that are disapproved or limited, ranked by clicks and sales of the last 30 days, in a Google Sheet, with an email about new ones.',
+    copyLabel: 'Copy code',
+    code: 'merchant-center-health.js',
+  },
+  {
+    slug: 'change-history-alert-script',
+    kind: 'Script',
+    file: 'change-history-alert-script.md',
+    name: 'Change History Alert script',
+    line: 'A Google Ads script that emails you who changed what in your account, in plain words, with old and new values.',
+    seoTitle: 'Free Google Ads Change History Alert Script',
+    description:
+      'Change History Alert, a free Google Ads script: every day or every hour it emails you budget, status and target changes in plain words, grouped by user, with automatic changes by Google apart.',
+    copyLabel: 'Copy code',
+    code: 'change-history-alert.js',
+    runs: 'Runs daily or hourly',
+  },
+  {
     slug: 'search-terms-negatives-prompt',
     kind: 'Prompt',
     file: 'search-terms-negatives-prompt.md',
@@ -151,6 +212,11 @@ const CHECK_PAGES: Record<string, string> = {
   'ngram-negatives-script': 'check/negatives',
   'pmax-search-terms-script': 'check/pmax',
   'anomaly-alert-script': 'check/anomaly',
+  'link-checker-script': 'check/links',
+  'quality-score-tracker-script': 'check/quality-score',
+  'high-cpc-alert-script': 'check/cpc',
+  'merchant-center-health-script': 'check/merchant',
+  'change-history-alert-script': 'check/changes',
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
@@ -164,7 +230,7 @@ export const ARTICLE_GIFTS: Record<string, string[]> = {
   'google-ads-search-terms-report': ['search-terms-negatives-prompt', 'ngram-negatives-script'],
   'performance-max-negative-keywords': ['search-terms-negatives-prompt', 'pmax-search-terms-script'],
   'google-ads-anomaly-detection': ['anomaly-alert-script'],
-  'google-ads-scripts': ['conversion-watchdog-script', 'budget-pacing-script', 'ngram-negatives-script', 'pmax-search-terms-script', 'anomaly-alert-script'],
+  'google-ads-scripts': ['conversion-watchdog-script', 'budget-pacing-script', 'ngram-negatives-script', 'pmax-search-terms-script', 'anomaly-alert-script', 'link-checker-script', 'quality-score-tracker-script', 'high-cpc-alert-script', 'merchant-center-health-script', 'change-history-alert-script'],
   'google-shopping-feed-optimization': ['merchant-center-shopping-checklist'],
   'google-shopping-optimization': ['merchant-center-shopping-checklist'],
 };
