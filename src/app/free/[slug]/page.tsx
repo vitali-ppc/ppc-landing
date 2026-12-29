@@ -72,7 +72,8 @@ export default async function FreeGiftPage({ params }: { params: Promise<{ slug:
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.kampaio.com' },
       { '@type': 'ListItem', position: 2, name: 'Free', item: FREE_URL },
-      { '@type': 'ListItem', position: 3, name: g.name, item: g.url },
+      ...(g.kind === 'Script' ? [{ '@type': 'ListItem', position: 3, name: 'Google Ads scripts', item: `${FREE_URL}/google-ads-scripts` }] : []),
+      { '@type': 'ListItem', position: g.kind === 'Script' ? 4 : 3, name: g.name, item: g.url },
     ],
   };
 
@@ -85,7 +86,7 @@ export default async function FreeGiftPage({ params }: { params: Promise<{ slug:
         <Header />
         <main id="free-page" style={{ maxWidth: '820px', margin: '0 auto', padding: '112px 20px 40px' }}>
           <nav aria-label="Breadcrumb" className="no-print" style={{ fontSize: '14px', color: '#64748b', margin: '0 0 18px' }}>
-            <a href="/" style={{ color: 'inherit' }}>Home</a> / <a href="/free" style={{ color: 'inherit' }}>Free</a> / <span>{g.name}</span>
+            <a href="/" style={{ color: 'inherit' }}>Home</a> / <a href="/free" style={{ color: 'inherit' }}>Free</a> / {g.kind === 'Script' && (<><a href="/free/google-ads-scripts" style={{ color: 'inherit' }}>Google Ads scripts</a> / </>)}<span>{g.name}</span>
           </nav>
           <div style={{ display: 'inline-block', background: '#ECF5F6', color: '#075E6A', padding: '4px 10px', borderRadius: '6px', fontFamily: 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace', fontSize: '12px', letterSpacing: '.04em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '16px' }}>
             Free {g.kind}

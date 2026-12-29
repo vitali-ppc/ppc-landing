@@ -36,6 +36,7 @@ const STATIC_ROUTES: Array<{
   { path: '/glossary', changeFrequency: 'weekly', priority: 0.7 },
   // Free checklists, script and prompt (chat «Подарки», 13.12.2026); gift pages are added below.
   { path: '/free', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/free/google-ads-scripts', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/tools/roas-calculator', changeFrequency: 'monthly', priority: 0.7 },
   // /b6 removed 2026-11-13: noindex until it has signed-out copy (flag O-3).
   { path: '/pricing', changeFrequency: 'monthly', priority: 0.7 },

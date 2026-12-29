@@ -1,0 +1,154 @@
+import type { Metadata } from 'next';
+import Header from '../../../components/Header';
+import Footer from '../../../components/Footer';
+import { gifts, FREE_URL, FREE_CHECKED } from '../../../lib/free';
+import { AUTHOR } from '../../../lib/author';
+
+// Hub of the free scripts (BRIEF-free-scripts-2912.md, R1; owner "да" 29.12.2026). Demand sits on the
+// general query ("google ads scripts" 210/mo US, KP), not on single scripts (~10 each). Leaders that ship
+// their own scripts (Nils Rooijmans, ads-scripts.com, adsscripts.com) rank a list page for the general
+// query and keep their articles for other queries (SERP check 29.12). The blog article
+// /blog/google-ads-scripts stays the guide; both pages link to each other.
+const URL = `${FREE_URL}/google-ads-scripts`;
+const TITLE = 'Free Google Ads Scripts, Ready to Paste';
+const DESCRIPTION =
+  'Free Google Ads scripts you paste into your own account: conversion and anomaly alerts, budget pacing, n-gram negatives, Performance Max search terms. None of them changes your account.';
+const PUBLISHED = '2026-12-29';
+const HELP = 'https://support.google.com/google-ads/answer/188712?hl=en';
+
+/** What each script hands you. Taken from the scripts' own code. */
+const OUTPUT: Record<string, string> = {
+  'conversion-watchdog-script': 'Email',
+  'budget-pacing-script': 'Email',
+  'anomaly-alert-script': 'Email',
+  'ngram-negatives-script': 'Google Sheet',
+  'pmax-search-terms-script': 'Google Sheet',
+};
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: URL },
+  openGraph: {
+    title: `${TITLE} | Kampaio`,
+    description: DESCRIPTION,
+    url: URL,
+    type: 'website',
+    images: [{ url: '/free/opengraph-image', width: 1200, height: 630, alt: 'Free Google Ads scripts, kampaio.com' }],
+  },
+  twitter: { card: 'summary_large_image', title: `${TITLE} | Kampaio`, description: DESCRIPTION, images: ['/free/opengraph-image'] },
+};
+
+const cell = { padding: '12px 14px', borderBottom: '1px solid #e2e8f0', verticalAlign: 'top' as const, fontSize: '15px', lineHeight: 1.5, color: '#334155' };
+const h2 = { fontSize: '26px', fontWeight: 800, color: '#1e293b', margin: '44px 0 14px', lineHeight: 1.3 };
+const p = { fontSize: '17px', color: '#334155', lineHeight: 1.7, margin: '0 0 14px' };
+
+export default function FreeScriptsPage() {
+  const scripts = gifts().filter((g) => g.kind === 'Script');
+  const runs = (g: (typeof scripts)[number]) => g.stats[2];
+  // Cards say "A Google Ads script that emails you..."; in a table of scripts that prefix only repeats.
+  const what = (line: string) => { const s = line.replace(/^A Google Ads script that /, ''); return s.charAt(0).toUpperCase() + s.slice(1); };
+
+  const pageSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    '@id': `${URL}#page`,
+    name: TITLE,
+    description: DESCRIPTION,
+    url: URL,
+    inLanguage: 'en',
+    datePublished: PUBLISHED,
+    dateModified: PUBLISHED,
+    author: { '@type': 'Person', '@id': AUTHOR.id, name: AUTHOR.name, url: AUTHOR.url },
+    publisher: { '@id': 'https://www.kampaio.com/#organization' },
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: scripts.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: g.name, url: g.url })),
+    },
+  };
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.kampaio.com' },
+      { '@type': 'ListItem', position: 2, name: 'Free', item: FREE_URL },
+      { '@type': 'ListItem', position: 3, name: 'Google Ads scripts', item: URL },
+    ],
+  };
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <div style={{ minHeight: '100vh', background: 'white' }}>
+        <Header />
+        <main style={{ maxWidth: '900px', margin: '0 auto', padding: '112px 20px 72px' }}>
+          <nav aria-label="Breadcrumb" style={{ fontSize: '14px', color: '#64748b', margin: '0 0 18px' }}>
+            <a href="/" style={{ color: 'inherit' }}>Home</a> / <a href="/free" style={{ color: 'inherit' }}>Free</a> / <span>Google Ads scripts</span>
+          </nav>
+          <div style={{ display: 'inline-block', background: '#ECF5F6', color: '#075E6A', padding: '4px 10px', borderRadius: '6px', fontFamily: 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace', fontSize: '12px', letterSpacing: '.04em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '16px' }}>
+            Free scripts
+          </div>
+          <h1 style={{ fontSize: 'clamp(30px, 4.2vw, 44px)', fontWeight: 800, color: '#1e293b', lineHeight: 1.2, margin: '0 0 18px' }}>Free Google Ads scripts</h1>
+          <p style={{ ...p, fontSize: '19px', color: '#475569' }}>
+            {scripts.length} scripts you paste into your own Google Ads account. Each one reads your data and sends you an email or fills a Google Sheet. None of them changes anything in your account. Open, no email needed.
+          </p>
+          <p style={{ fontSize: '14px', color: '#64748b', margin: '0 0 28px' }}>
+            Checked against Google Ads Help: {FREE_CHECKED} · By <a href={`/author/${AUTHOR.slug}`} style={{ color: 'inherit', textDecoration: 'underline' }}>{AUTHOR.name}</a>
+          </p>
+
+          <div style={{ overflowX: 'auto', border: '1px solid #e2e8f0', borderRadius: '12px' }}>
+            <table id="scripts-table" style={{ width: '100%', borderCollapse: 'collapse', minWidth: '640px' }}>
+              <thead>
+                <tr style={{ background: '#F8FAFC', textAlign: 'left' }}>
+                  <th style={{ ...cell, fontWeight: 700, color: '#1e293b' }}>Script</th>
+                  <th style={{ ...cell, fontWeight: 700, color: '#1e293b' }}>What it does</th>
+                  <th style={{ ...cell, fontWeight: 700, color: '#1e293b' }}>You get</th>
+                  <th style={{ ...cell, fontWeight: 700, color: '#1e293b' }}>How often</th>
+                </tr>
+              </thead>
+              <tbody>
+                {scripts.map((g) => (
+                  <tr key={g.slug}>
+                    <td style={{ ...cell, fontWeight: 700 }}>
+                      <a href={`/free/${g.slug}`} style={{ color: '#0A8294' }}>{g.name}</a>
+                    </td>
+                    <td style={cell}>{what(g.line)}</td>
+                    <td style={cell}>{OUTPUT[g.slug] ?? ''}</td>
+                    <td style={cell}>{runs(g).replace('Runs ', '')}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <h2 style={h2}>How to add a script to Google Ads</h2>
+          <ol style={{ ...p, paddingLeft: '22px' }}>
+            <li style={{ marginBottom: '8px' }}>Open the script&apos;s page above and click <strong>Copy code</strong>.</li>
+            <li style={{ marginBottom: '8px' }}>In Google Ads, click <strong>Tools &gt; Bulk actions &gt; Scripts</strong>, then the <strong>+</strong> button.</li>
+            <li style={{ marginBottom: '8px' }}>Paste the code and fill in the settings at the top, for example your email.</li>
+            <li style={{ marginBottom: '8px' }}>Click <strong>Authorize now</strong>, then <strong>Preview</strong>. The Logs show what the script found.</li>
+            <li style={{ marginBottom: '8px' }}>On the Scripts page, set the frequency the table above gives.</li>
+          </ol>
+          <p style={{ ...p, fontSize: '15px', color: '#64748b' }}>
+            Source: <a href={HELP} target="_blank" rel="noopener noreferrer" style={{ color: '#0A8294' }}>Using scripts to make automated changes, Google Ads Help</a>
+          </p>
+
+          <h2 style={h2}>Which script to start with</h2>
+          <ul style={{ ...p, paddingLeft: '22px' }}>
+            <li style={{ marginBottom: '8px' }}><strong>You want to hear about a problem the same day:</strong> <a href="/free/conversion-watchdog-script" style={{ color: '#0A8294' }}>Conversion Watchdog</a> and <a href="/free/anomaly-alert-script" style={{ color: '#0A8294' }}>Anomaly Alert</a>.</li>
+            <li style={{ marginBottom: '8px' }}><strong>You worry about over- or underspending the month:</strong> <a href="/free/budget-pacing-script" style={{ color: '#0A8294' }}>Budget Pacing</a>.</li>
+            <li style={{ marginBottom: '8px' }}><strong>You want to find wasted search spend:</strong> <a href="/free/ngram-negatives-script" style={{ color: '#0A8294' }}>N-gram Negatives</a> for Search and Shopping, <a href="/free/pmax-search-terms-script" style={{ color: '#0A8294' }}>PMax Search Terms</a> for Performance Max.</li>
+          </ul>
+          <p style={p}>
+            Want to know what scripts can and cannot do, and when a rule or a dashboard is the better tool? Read the guide: <a href="/blog/google-ads-scripts" style={{ color: '#0A8294' }}>Google Ads Scripts: Which Ones to Run, and When a Script Is the Wrong Tool</a>.
+          </p>
+          <p style={{ fontSize: '15px', color: '#64748b', margin: '36px 0 0' }}>
+            More free tools: <a href="/free" style={{ color: 'inherit', textDecoration: 'underline' }}>checklists, scripts and prompts</a>.
+          </p>
+        </main>
+        <Footer compact={true} />
+      </div>
+    </>
+  );
+}

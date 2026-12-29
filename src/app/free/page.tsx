@@ -64,7 +64,7 @@ export default function FreePage() {
           </div>
           <h1 style={{ fontSize: 'clamp(32px, 4.4vw, 48px)', fontWeight: 800, color: '#1e293b', marginBottom: '16px', lineHeight: 1.2 }}>Free Google Ads checklists, scripts and prompts</h1>
           <p style={{ fontSize: '20px', color: '#64748b', lineHeight: 1.6, maxWidth: '760px', margin: '0 0 36px' }}>
-            Open, no email needed. Every check links to the Google Ads Help page behind it.
+            Open, no email needed. Every check links to the Google Ads Help page behind it. All scripts on one page: <a href="/free/google-ads-scripts" style={{ color: '#0A8294' }}>free Google Ads scripts</a>.
           </p>
           <div id="free-list" style={{ display: 'grid', gap: '16px', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))' }}>
             {list.map((g) => (

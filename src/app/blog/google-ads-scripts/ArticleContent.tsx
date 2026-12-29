@@ -395,6 +395,9 @@ export default function ArticleContent() {
               <p style={paragraphStyle}>
                 Scripts run on Google&apos;s cloud at no additional cost, and only entry-level JavaScript is needed (<Ext href={START}>Google Ads Scripts, Product overview, 2026</Ext>). So the price tag is not the issue. The cost that matters is upkeep: someone has to own each script after it ships.
               </p>
+              <p style={paragraphStyle}>
+                Want ready-made ones? Our <Int href="/free/google-ads-scripts">free Google Ads scripts</Int> are read-only: they send an email or fill a Google Sheet and change nothing in the account.
+              </p>
             </section>
 
             {/* What scripts can do */}
