@@ -28,6 +28,8 @@ export default function GlossaryList({ items }: { items: GlossaryListItem[] }) {
         #glossary-letters a:hover { background: #d5ebee; }
         #glossary-letters span { color: #cbd5e1; }
         .glossary-term:hover .glossary-term-name { text-decoration: underline; }
+        /* public/styles.css makes every input placeholder white (old chat style), which hid this hint. Same grey as the /blog search. */
+        #glossary-search::placeholder { color: #8A96A6 !important; opacity: 1; }
       `}</style>
       <label htmlFor="glossary-search" style={{ display: 'block', fontSize: '14px', fontWeight: 600, color: '#475569', marginBottom: '8px' }}>
         Search the glossary
