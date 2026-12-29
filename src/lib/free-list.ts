@@ -278,7 +278,11 @@ const CHECK_PAGES: Record<string, string> = {
   'high-cpc-alert-script': 'check/cpc',
   'merchant-center-health-script': 'check/merchant',
   'change-history-alert-script': 'check/changes',
-  // Wave 2 (29.12.2026): their own checks are being built in the dashboard; until then the button opens the dashboard.
+  'zero-impressions-alert-script': 'check/zero-impressions',
+  'budget-overdelivery-alert-script': 'check/overdelivery',
+  'monthly-budget-tracker-script': 'check/monthly-budget',
+  'account-summary-report-script': 'check/summary',
+  'rsa-overview-script': 'check/ads',
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
