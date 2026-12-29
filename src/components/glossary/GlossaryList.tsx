@@ -72,6 +72,7 @@ export default function GlossaryList({ items }: { items: GlossaryListItem[] }) {
         #glossary-letters a { color: #0A8294; background: #ECF5F6; text-decoration: none; }
         #glossary-letters a:hover { background: #d5ebee; }
         #glossary-letters a.active { background: #0A8294; color: #fff; }
+        /* Term names in the link colour, like Ahrefs and Rank Math, so it is clear they open a page (owner's yes 29.12.2026). */
         .glossary-term:hover .glossary-term-name { text-decoration: underline; }
         /* public/styles.css makes every input placeholder white (old chat style), which hid this hint. Same grey as the /blog search. */
         #glossary-search::placeholder { color: #8A96A6 !important; opacity: 1; }
@@ -105,7 +106,7 @@ export default function GlossaryList({ items }: { items: GlossaryListItem[] }) {
             {g.terms.map((t) => (
               <li key={t.slug} style={{ borderBottom: '1px solid #f1f5f9' }}>
                 <a className="glossary-term" href={`/glossary/${t.slug}`} style={{ display: 'block', padding: '14px 0', textDecoration: 'none' }}>
-                  <span className="glossary-term-name" style={{ display: 'block', fontSize: '19px', fontWeight: 700, color: '#1e293b', marginBottom: '4px' }}>
+                  <span className="glossary-term-name" style={{ display: 'block', fontSize: '19px', fontWeight: 700, color: '#0A8294', marginBottom: '4px' }}>
                     {t.term}
                     {t.full && <span style={{ fontWeight: 500, color: '#64748b' }}> ({t.full})</span>}
                   </span>
