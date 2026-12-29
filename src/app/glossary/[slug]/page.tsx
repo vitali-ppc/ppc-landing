@@ -6,7 +6,7 @@ import NewsRich from '../../../components/news/NewsRich';
 import { KeyTakeaways } from '../../../components/blog/primitives';
 import { AUTHOR } from '../../../lib/author';
 import { formatNewsDate } from '../../../lib/news';
-import { glossaryTerms, termBySlug, termUrl, termHeading, termInline, checkUrl, newsForTerm, GLOSSARY_URL, GLOSSARY_NAME, GLOSSARY_PUBLISHED } from '../../../lib/glossary';
+import { glossaryTerms, termsSorted, termBySlug, termUrl, termHeading, termInline, checkUrl, newsForTerm, GLOSSARY_URL, GLOSSARY_NAME, GLOSSARY_PUBLISHED } from '../../../lib/glossary';
 import { assertGlossary } from '../../../lib/glossary-check';
 import type { GlossaryTerm } from '../../../lib/glossary-types';
 
@@ -72,6 +72,12 @@ export default async function GlossaryTermPage({ params }: { params: Promise<{ s
   const heading = termHeading(t);
   const news = newsForTerm(t);
   const related = t.related.map((s) => termBySlug(s)).filter((x): x is GlossaryTerm => !!x);
+  // Previous and next term in A to Z order, like Ahrefs and Rank Math (owner's yes 29.12.2026): lets a reader
+  // page through the glossary and gives every term two links from its neighbours (38 of 201 had none).
+  const sorted = termsSorted();
+  const pos = sorted.findIndex((x) => x.slug === t.slug);
+  const prev = pos > 0 ? sorted[pos - 1] : null;
+  const next = pos >= 0 && pos < sorted.length - 1 ? sorted[pos + 1] : null;
   const inline = termInline(t);
   const check = checkUrl(t);
   const words = wordCount(t);
@@ -137,6 +143,10 @@ export default async function GlossaryTermPage({ params }: { params: Promise<{ s
 
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '40px 24px 20px' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+            <nav aria-label="Previous and next term" style={{ display: 'flex', justifyContent: 'space-between', gap: '16px', margin: '0 0 24px', fontSize: '15px', fontWeight: 600 }}>
+              {prev ? <a href={`/glossary/${prev.slug}`} rel="prev" style={{ color: '#0A8294', textDecoration: 'none' }}>← {prev.term}</a> : <span />}
+              {next ? <a href={`/glossary/${next.slug}`} rel="next" style={{ color: '#0A8294', textDecoration: 'none', textAlign: 'right' }}>{next.term} →</a> : <span />}
+            </nav>
             <div style={{ display: 'inline-block', background: '#ECF5F6', color: '#075E6A', padding: '4px 10px', borderRadius: '6px', fontFamily: 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace', fontSize: '12px', letterSpacing: '.04em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '20px' }}>
               Glossary
             </div>
