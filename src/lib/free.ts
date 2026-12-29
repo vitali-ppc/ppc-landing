@@ -128,7 +128,7 @@ function build(d: GiftDef): Gift {
     d.kind === 'Checklist'
       ? [`${checks} checks`, `${sections} sections`, `${minutes} min read`]
       : d.kind === 'Script'
-        ? ['5 min to set up', 'Changes nothing in your account', 'Runs daily']
+        ? ['5 min to set up', 'Changes nothing in your account', d.runs ?? 'Runs daily']
         : ['3 steps', 'Claude, ChatGPT or Gemini', 'Changes nothing in your account'];
   return { ...d, url: `${FREE_URL}/${d.slug}`, title, markdown, copyText, intro, body, log, logTitle, checks, sections, minutes, stats };
 }

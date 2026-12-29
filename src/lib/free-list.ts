@@ -24,6 +24,8 @@ export type GiftDef = {
   copyLabel: string;
   /** Scripts only: the code file in src/content/free/, shown with a Copy button. */
   code?: string;
+  /** Scripts only: how often it runs, shown in the first screen. Default "Runs daily". */
+  runs?: string;
 };
 
 export const GIFTS: GiftDef[] = [
@@ -85,6 +87,19 @@ export const GIFTS: GiftDef[] = [
     code: 'budget-pacing.js',
   },
   {
+    slug: 'ngram-negatives-script',
+    kind: 'Script',
+    file: 'ngram-negatives-script.md',
+    name: 'N-gram Negatives script',
+    line: 'A Google Ads script that finds the words and word pairs in your search terms that spend with zero conversions.',
+    seoTitle: 'Free Google Ads N-gram Script for Negatives',
+    description:
+      'N-gram Negatives, a free Google Ads script: it splits 30 days of search terms into words and pairs and lists in a Google Sheet the ones that spent with 0 conversions.',
+    copyLabel: 'Copy code',
+    code: 'ngram-negatives.js',
+    runs: 'Runs weekly or monthly',
+  },
+  {
     slug: 'search-terms-negatives-prompt',
     kind: 'Prompt',
     file: 'search-terms-negatives-prompt.md',
@@ -108,6 +123,7 @@ const CHECK_PAGES: Record<string, string> = {
   'search-terms-negatives-prompt': 'check/negatives',
   'conversion-watchdog-script': 'check/watchdog',
   'budget-pacing-script': 'check/budget',
+  'ngram-negatives-script': 'check/negatives',
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
@@ -117,10 +133,10 @@ export const ARTICLE_GIFTS: Record<string, string[]> = {
   'google-ads-conversion-tracking-not-working': ['conversion-tracking-checklist', 'conversion-watchdog-script'],
   'ppc-audit-checklist': ['google-ads-audit-checklist'],
   'google-ads-optimization': ['google-ads-audit-checklist'],
-  'google-ads-negative-keywords': ['search-terms-negatives-prompt'],
-  'google-ads-search-terms-report': ['search-terms-negatives-prompt'],
+  'google-ads-negative-keywords': ['search-terms-negatives-prompt', 'ngram-negatives-script'],
+  'google-ads-search-terms-report': ['search-terms-negatives-prompt', 'ngram-negatives-script'],
   'performance-max-negative-keywords': ['search-terms-negatives-prompt'],
-  'google-ads-scripts': ['conversion-watchdog-script', 'budget-pacing-script'],
+  'google-ads-scripts': ['conversion-watchdog-script', 'budget-pacing-script', 'ngram-negatives-script'],
   'google-shopping-feed-optimization': ['merchant-center-shopping-checklist'],
   'google-shopping-optimization': ['merchant-center-shopping-checklist'],
 };
