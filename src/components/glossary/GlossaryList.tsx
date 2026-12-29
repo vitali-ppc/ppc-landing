@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 
 // Glossary list with search and A to Z letters, like the Ahrefs SEO glossary (owner via Koka,
 // 13.12.2026). Rendered on the server with every term, so the full list is in the HTML; the search
@@ -17,8 +17,44 @@ export default function GlossaryList({ items }: { items: GlossaryListItem[] }) {
     if (!s) return items;
     return items.filter((t) => `${t.term} ${t.full ?? ''} ${t.short}`.toLowerCase().includes(s));
   }, [q, items]);
-  const groups = LETTERS.map((l) => ({ l, terms: shown.filter((t) => letterOf(t) === l) })).filter((g) => g.terms.length);
+  const groups = useMemo(() => LETTERS.map((l) => ({ l, terms: shown.filter((t) => letterOf(t) === l) })).filter((g) => g.terms.length), [shown]);
   const has = new Set(items.map(letterOf));
+  // Letter of the section under the sticky bar is highlighted, like Ahrefs (owner, 29.12.2026). Updates on scroll and on click.
+  const [active, setActive] = useState('');
+  // After a click the page glides to the letter; hold the clicked letter until the scrolling stops.
+  const lock = useRef<{ l: string; t: number } | null>(null);
+  useEffect(() => {
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const bar = document.getElementById('glossary-letters');
+      if (!bar) return;
+      const line = bar.getBoundingClientRect().bottom + 20;
+      let cur = '';
+      for (const g of groups) {
+        const el = document.getElementById(`letter-${g.l}`);
+        if (el && el.getBoundingClientRect().top <= line) cur = g.l;
+      }
+      // The last letters cannot reach the bar at the very end of the page.
+      if (groups.length && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) cur = groups[groups.length - 1].l;
+      if (lock.current) {
+        if (cur === lock.current.l) lock.current = null;
+        else cur = lock.current.l;
+      }
+      setActive(cur);
+      // On narrow screens the bar scrolls sideways: keep the active letter in view without moving the page.
+      const a = cur ? bar.querySelector<HTMLAnchorElement>(`a[href="#letter-${cur}"]`) : null;
+      if (a && (a.offsetLeft < bar.scrollLeft || a.offsetLeft + a.offsetWidth > bar.scrollLeft + bar.clientWidth)) {
+        bar.scrollLeft = a.offsetLeft - bar.clientWidth / 2 + a.offsetWidth / 2;
+      }
+    };
+    // A pause of 300 ms means the glide is over: the next scroll is the reader's own.
+    const onScroll = () => { const now = Date.now(); if (lock.current) { if (now - lock.current.t > 300) lock.current = null; else lock.current.t = now; } if (!raf) raf = requestAnimationFrame(update); };
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); if (raf) cancelAnimationFrame(raf); };
+  }, [groups]);
 
   return (
     <div>
@@ -35,6 +71,7 @@ export default function GlossaryList({ items }: { items: GlossaryListItem[] }) {
         #glossary-letters a { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 8px; font-size: 15px; font-weight: 600; }
         #glossary-letters a { color: #0A8294; background: #ECF5F6; text-decoration: none; }
         #glossary-letters a:hover { background: #d5ebee; }
+        #glossary-letters a.active { background: #0A8294; color: #fff; }
         .glossary-term:hover .glossary-term-name { text-decoration: underline; }
         /* public/styles.css makes every input placeholder white (old chat style), which hid this hint. Same grey as the /blog search. */
         #glossary-search::placeholder { color: #8A96A6 !important; opacity: 1; }
@@ -53,7 +90,7 @@ export default function GlossaryList({ items }: { items: GlossaryListItem[] }) {
       />
       <nav id="glossary-letters" aria-label="Glossary letters" style={{ display: 'flex', flexWrap: 'nowrap', gap: '6px', margin: '0 0 32px' }}>
         {/* Only letters that have terms, like every leader checked 29.12.2026 (Ahrefs, Rank Math, adriaan-dekker.nl, AdNabu, WebFX). */}
-        {LETTERS.filter((l) => has.has(l)).map((l) => <a key={l} href={`#letter-${l}`}>{l}</a>)}
+        {LETTERS.filter((l) => has.has(l)).map((l) => <a key={l} href={`#letter-${l}`} onClick={() => { lock.current = { l, t: Date.now() }; setActive(l); }} className={l === active ? 'active' : undefined} aria-current={l === active ? 'true' : undefined}>{l}</a>)}
       </nav>
 
       {groups.length === 0 && (
