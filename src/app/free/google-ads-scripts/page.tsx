@@ -12,7 +12,7 @@ import { AUTHOR } from '../../../lib/author';
 const URL = `${FREE_URL}/google-ads-scripts`;
 const TITLE = 'Free Google Ads Scripts, Ready to Paste';
 const DESCRIPTION =
-  'Free Google Ads scripts you paste into your own account: alerts for conversions, anomalies, expensive clicks, broken links and account changes, budget pacing, Quality Score history, Merchant Center problems, n-gram negatives, Performance Max search terms. None of them changes your account.';
+  'Free Google Ads scripts you paste into your own account: alerts for conversions, anomalies, expensive clicks, broken links and account changes, budget pacing, Quality Score history, Merchant Center problems, campaigns that stopped showing, budget overspend, a monthly budget forecast, a daily account summary, a responsive search ad overview, n-gram negatives, Performance Max search terms. None of them changes your account.';
 const PUBLISHED = '2026-12-29';
 const HELP = 'https://support.google.com/google-ads/answer/188712?hl=en';
 
@@ -28,6 +28,11 @@ const OUTPUT: Record<string, string> = {
   'high-cpc-alert-script': 'Email',
   'merchant-center-health-script': 'Google Sheet and email',
   'change-history-alert-script': 'Email',
+  'zero-impressions-alert-script': 'Email',
+  'budget-overdelivery-alert-script': 'Email',
+  'monthly-budget-tracker-script': 'Email',
+  'account-summary-report-script': 'Email and Google Sheet',
+  'rsa-overview-script': 'Google Sheet',
 };
 
 export const metadata: Metadata = {
@@ -141,11 +146,12 @@ export default function FreeScriptsPage() {
 
           <h2 style={h2}>Which script to start with</h2>
           <ul style={{ ...p, paddingLeft: '22px' }}>
-            <li style={{ marginBottom: '8px' }}><strong>You want to hear about a problem the same day:</strong> <a href="/free/conversion-watchdog-script" style={{ color: '#0A8294' }}>Conversion Watchdog</a> and <a href="/free/anomaly-alert-script" style={{ color: '#0A8294' }}>Anomaly Alert</a>, plus <a href="/free/high-cpc-alert-script" style={{ color: '#0A8294' }}>High CPC Alert</a> for clicks that suddenly got expensive.</li>
+            <li style={{ marginBottom: '8px' }}><strong>You want to hear about a problem the same day:</strong> <a href="/free/conversion-watchdog-script" style={{ color: '#0A8294' }}>Conversion Watchdog</a> and <a href="/free/anomaly-alert-script" style={{ color: '#0A8294' }}>Anomaly Alert</a>, plus <a href="/free/high-cpc-alert-script" style={{ color: '#0A8294' }}>High CPC Alert</a> for clicks that suddenly got expensive and <a href="/free/zero-impressions-alert-script" style={{ color: '#0A8294' }}>Zero Impressions Alert</a> for campaigns that stopped showing.</li>
             <li style={{ marginBottom: '8px' }}><strong>You want to know your ads land where they should:</strong> <a href="/free/link-checker-script" style={{ color: '#0A8294' }}>Link Checker</a> for broken pages and redirects, <a href="/free/merchant-center-health-script" style={{ color: '#0A8294' }}>Merchant Center Health</a> for products that cannot show.</li>
             <li style={{ marginBottom: '8px' }}><strong>Several people or an agency work in the account:</strong> <a href="/free/change-history-alert-script" style={{ color: '#0A8294' }}>Change History Alert</a>.</li>
-            <li style={{ marginBottom: '8px' }}><strong>You want to see Quality Score move over time:</strong> <a href="/free/quality-score-tracker-script" style={{ color: '#0A8294' }}>Quality Score Tracker</a>.</li>
-            <li style={{ marginBottom: '8px' }}><strong>You worry about over- or underspending the month:</strong> <a href="/free/budget-pacing-script" style={{ color: '#0A8294' }}>Budget Pacing</a>.</li>
+            <li style={{ marginBottom: '8px' }}><strong>You want to see Quality Score move over time:</strong> <a href="/free/quality-score-tracker-script" style={{ color: '#0A8294' }}>Quality Score Tracker</a>, and <a href="/free/rsa-overview-script" style={{ color: '#0A8294' }}>RSA Overview</a> for weak ads.</li>
+            <li style={{ marginBottom: '8px' }}><strong>You want yesterday's numbers without opening Google Ads:</strong> <a href="/free/account-summary-report-script" style={{ color: '#0A8294' }}>Account Summary Report</a>.</li>
+            <li style={{ marginBottom: '8px' }}><strong>You worry about over- or underspending the month:</strong> <a href="/free/budget-pacing-script" style={{ color: '#0A8294' }}>Budget Pacing</a> for each campaign, <a href="/free/monthly-budget-tracker-script" style={{ color: '#0A8294' }}>Monthly Budget Tracker</a> for the whole account, <a href="/free/budget-overdelivery-alert-script" style={{ color: '#0A8294' }}>Budget Overdelivery Alert</a> for days Google spent more than the daily budget.</li>
             <li style={{ marginBottom: '8px' }}><strong>You want to find wasted search spend:</strong> <a href="/free/ngram-negatives-script" style={{ color: '#0A8294' }}>N-gram Negatives</a> for Search and Shopping, <a href="/free/pmax-search-terms-script" style={{ color: '#0A8294' }}>PMax Search Terms</a> for Performance Max.</li>
           </ul>
           <p style={p}>

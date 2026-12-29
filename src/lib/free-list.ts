@@ -186,6 +186,67 @@ export const GIFTS: GiftDef[] = [
     runs: 'Runs daily or hourly',
   },
   {
+    slug: 'zero-impressions-alert-script',
+    kind: 'Script',
+    file: 'zero-impressions-alert-script.md',
+    name: 'Zero Impressions Alert script',
+    line: 'A Google Ads script that emails you when enabled campaigns, ad groups or keywords stop showing, with the reason Google gives.',
+    seoTitle: 'Free Google Ads Zero Impressions Alert Script',
+    description:
+      'Zero Impressions Alert, a free Google Ads script: every day it finds enabled campaigns, ad groups and keywords with no impressions in 7 days, newly stopped ones first, with the status reason.',
+    copyLabel: 'Copy code',
+    code: 'zero-impressions-alert.js',
+  },
+  {
+    slug: 'budget-overdelivery-alert-script',
+    kind: 'Script',
+    file: 'budget-overdelivery-alert-script.md',
+    name: 'Budget Overdelivery Alert script',
+    line: 'A Google Ads script that emails you when a daily budget spent clearly more than set: yesterday, in 7 days or this month.',
+    seoTitle: 'Free Google Ads Budget Overdelivery Alert Script',
+    description:
+      'Budget Overdelivery Alert, a free Google Ads script: every morning it checks what each daily budget spent yesterday, in the last 7 days and this month, shared budgets included, and emails you the overspends.',
+    copyLabel: 'Copy code',
+    code: 'budget-overdelivery-alert.js',
+  },
+  {
+    slug: 'monthly-budget-tracker-script',
+    kind: 'Script',
+    file: 'monthly-budget-tracker-script.md',
+    name: 'Monthly Budget Tracker script',
+    line: 'A Google Ads script that forecasts where the month will end against your monthly budget, every campaign type included.',
+    seoTitle: 'Free Google Ads Monthly Budget Tracker Script',
+    description:
+      'Monthly Budget Tracker, a free Google Ads script: spend this month across all campaign types, Performance Max included, a month-end forecast and an email when it will miss your monthly budget.',
+    copyLabel: 'Copy code',
+    code: 'monthly-budget-tracker.js',
+  },
+  {
+    slug: 'account-summary-report-script',
+    kind: 'Script',
+    file: 'account-summary-report-script.md',
+    name: 'Account Summary Report script',
+    line: 'A Google Ads script that emails yesterday against last week and the usual day, and keeps a daily history in a Google Sheet.',
+    seoTitle: 'Free Google Ads Account Summary Report Script',
+    description:
+      'Account Summary Report, a free Google Ads script: a daily email with yesterday against the same weekday last week, 7 and 30 day averages and top campaigns, plus a Google Sheet history.',
+    copyLabel: 'Copy code',
+    code: 'account-summary-report.js',
+  },
+  {
+    slug: 'rsa-overview-script',
+    kind: 'Script',
+    file: 'rsa-overview-script.md',
+    name: 'RSA Overview script',
+    line: 'A Google Ads script that lists weak responsive search ads and ad groups without enough of them in one Google Sheet.',
+    seoTitle: 'Free Google Ads RSA Overview Script',
+    description:
+      'RSA Overview, a free Google Ads script: ad groups with no or only one responsive search ad, and every RSA with Ad Strength, headline and description counts and pins, in one Google Sheet.',
+    copyLabel: 'Copy code',
+    code: 'rsa-overview.js',
+    runs: 'Runs weekly',
+  },
+  {
     slug: 'search-terms-negatives-prompt',
     kind: 'Prompt',
     file: 'search-terms-negatives-prompt.md',
@@ -217,6 +278,7 @@ const CHECK_PAGES: Record<string, string> = {
   'high-cpc-alert-script': 'check/cpc',
   'merchant-center-health-script': 'check/merchant',
   'change-history-alert-script': 'check/changes',
+  // Wave 2 (29.12.2026): their own checks are being built in the dashboard; until then the button opens the dashboard.
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
@@ -230,7 +292,7 @@ export const ARTICLE_GIFTS: Record<string, string[]> = {
   'google-ads-search-terms-report': ['search-terms-negatives-prompt', 'ngram-negatives-script'],
   'performance-max-negative-keywords': ['search-terms-negatives-prompt', 'pmax-search-terms-script'],
   'google-ads-anomaly-detection': ['anomaly-alert-script'],
-  'google-ads-scripts': ['conversion-watchdog-script', 'budget-pacing-script', 'ngram-negatives-script', 'pmax-search-terms-script', 'anomaly-alert-script', 'link-checker-script', 'quality-score-tracker-script', 'high-cpc-alert-script', 'merchant-center-health-script', 'change-history-alert-script'],
+  'google-ads-scripts': ['conversion-watchdog-script', 'budget-pacing-script', 'ngram-negatives-script', 'pmax-search-terms-script', 'anomaly-alert-script', 'link-checker-script', 'quality-score-tracker-script', 'high-cpc-alert-script', 'merchant-center-health-script', 'change-history-alert-script', 'zero-impressions-alert-script', 'budget-overdelivery-alert-script', 'monthly-budget-tracker-script', 'account-summary-report-script', 'rsa-overview-script'],
   'google-shopping-feed-optimization': ['merchant-center-shopping-checklist'],
   'google-shopping-optimization': ['merchant-center-shopping-checklist'],
 };
