@@ -4,7 +4,8 @@ import CopyButton from './CopyButton';
 
 // Renders the parsed gift markdown (src/lib/free.ts). In checklists every "### check" with its
 // Check / Where / Why it matters / Pass if / Source list becomes one card. Links to other sites open
-// in a new tab. The script code scrolls sideways on a phone and never wraps (task, point 9).
+// in a new tab. Long code lines and table cells wrap, so nothing is cut off on the right (owner 29.12.2026:
+// the code and Settings table were clipped on desktop). The Copy button still copies the code unchanged.
 
 const link: React.CSSProperties = { color: '#0A8294', textDecoration: 'underline', overflowWrap: 'anywhere' };
 const codeInline: React.CSSProperties = { fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace', fontSize: '0.9em', background: '#f1f5f9', padding: '1px 5px', borderRadius: '4px', overflowWrap: 'anywhere' };
@@ -86,7 +87,7 @@ function one(b: Block, k: number, copyLabel?: string): ReactNode {
             <span>{isCode ? 'JavaScript (Google Ads scripts)' : 'Prompt'}</span>
             <CopyButton text={b.text} label={copyLabel ?? 'Copy'} dark />
           </div>
-          <pre style={{ margin: 0, padding: '16px', overflowX: 'auto', whiteSpace: isCode ? 'pre' : 'pre-wrap', wordBreak: isCode ? 'normal' : 'break-word', color: '#e2e8f0', fontSize: '13.5px', lineHeight: 1.6, fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' }}>
+          <pre style={{ margin: 0, padding: '16px', whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', color: '#e2e8f0', fontSize: '13.5px', lineHeight: 1.6, fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' }}>
             <code>{b.text}</code>
           </pre>
         </div>
@@ -95,13 +96,13 @@ function one(b: Block, k: number, copyLabel?: string): ReactNode {
     case 'table':
       return (
         <div key={k} style={{ overflowX: 'auto', margin: '0 0 20px' }}>
-          <table style={{ borderCollapse: 'collapse', width: '100%', minWidth: '560px', fontSize: '14px', lineHeight: 1.5 }}>
+          <table style={{ borderCollapse: 'collapse', width: '100%', fontSize: '14px', lineHeight: 1.5 }}>
             <thead>
-              <tr>{b.head.map((h, j) => <th key={j} style={{ textAlign: 'left', padding: '8px 10px', borderBottom: '2px solid #e2e8f0', color: '#1e293b' }}>{inline(h, `th${k}-${j}`)}</th>)}</tr>
+              <tr>{b.head.map((h, j) => <th key={j} style={{ textAlign: 'left', padding: '8px 10px', overflowWrap: 'anywhere', width: j === b.head.length - 1 && b.head.length > 2 ? '40%' : undefined, borderBottom: '2px solid #e2e8f0', color: '#1e293b' }}>{inline(h, `th${k}-${j}`)}</th>)}</tr>
             </thead>
             <tbody>
               {b.rows.map((r, j) => (
-                <tr key={j}>{r.map((c, x) => <td key={x} style={{ padding: '8px 10px', borderBottom: '1px solid #f1f5f9', color: '#334155', verticalAlign: 'top' }}>{inline(c, `td${k}-${j}-${x}`)}</td>)}</tr>
+                <tr key={j}>{r.map((c, x) => <td key={x} style={{ padding: '8px 10px', overflowWrap: 'anywhere', borderBottom: '1px solid #f1f5f9', color: '#334155', verticalAlign: 'top' }}>{inline(c, `td${k}-${j}-${x}`)}</td>)}</tr>
               ))}
             </tbody>
           </table>
