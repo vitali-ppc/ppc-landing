@@ -22,6 +22,8 @@ export type GiftDef = {
   description: string;
   /** Label of the Copy button. */
   copyLabel: string;
+  /** Scripts only: the code file in src/content/free/, shown with a Copy button. */
+  code?: string;
 };
 
 export const GIFTS: GiftDef[] = [
@@ -68,6 +70,19 @@ export const GIFTS: GiftDef[] = [
     description:
       'Conversion Watchdog, a free Google Ads script: it emails you when a campaign that used to convert keeps spending with 0 conversions. Changes nothing.',
     copyLabel: 'Copy code',
+    code: 'conversion-watchdog.js',
+  },
+  {
+    slug: 'budget-pacing-script',
+    kind: 'Script',
+    file: 'budget-pacing-script.md',
+    name: 'Budget Pacing script',
+    line: 'A Google Ads script that emails you when a daily budget spends too fast or too slow for the month.',
+    seoTitle: 'Free Google Ads Budget Pacing Script',
+    description:
+      'Budget Pacing, a free Google Ads script: every day it compares spend to date with an even pace to the monthly limit and emails you the budgets that drift.',
+    copyLabel: 'Copy code',
+    code: 'budget-pacing.js',
   },
   {
     slug: 'search-terms-negatives-prompt',
@@ -92,6 +107,7 @@ const CHECK_PAGES: Record<string, string> = {
   'merchant-center-shopping-checklist': 'check/merchant',
   'search-terms-negatives-prompt': 'check/negatives',
   'conversion-watchdog-script': 'check/watchdog',
+  'budget-pacing-script': 'check',
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
@@ -104,7 +120,7 @@ export const ARTICLE_GIFTS: Record<string, string[]> = {
   'google-ads-negative-keywords': ['search-terms-negatives-prompt'],
   'google-ads-search-terms-report': ['search-terms-negatives-prompt'],
   'performance-max-negative-keywords': ['search-terms-negatives-prompt'],
-  'google-ads-scripts': ['conversion-watchdog-script'],
+  'google-ads-scripts': ['conversion-watchdog-script', 'budget-pacing-script'],
   'google-shopping-feed-optimization': ['merchant-center-shopping-checklist'],
   'google-shopping-optimization': ['merchant-center-shopping-checklist'],
 };

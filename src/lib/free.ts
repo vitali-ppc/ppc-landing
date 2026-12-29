@@ -67,7 +67,8 @@ export function parseMarkdown(md: string): Block[] {
 
 // ---------- Gifts ----------
 
-const SCRIPT_PLACEHOLDER = 'See `conversion-watchdog.js` (the page shows it with a Copy button).';
+// Line in a script's markdown that the code replaces, e.g. "See `budget-pacing.js` (the page shows it with a Copy button)."
+const SCRIPT_PLACEHOLDER = /See `[\w.-]+\.js` \(the page shows it with a Copy button\)\./;
 
 const read = (file: string) => readFileSync(path.join(process.cwd(), 'src', 'content', 'free', file), 'utf8');
 
@@ -97,8 +98,10 @@ function build(d: GiftDef): Gift {
   let markdown = read(d.file);
   let code = '';
   if (d.kind === 'Script') {
-    code = read('conversion-watchdog.js').replace(/\n+$/, '');
-    markdown = markdown.replace(SCRIPT_PLACEHOLDER, '```javascript\n' + code + '\n```');
+    if (!d.code) throw new Error(`free gift ${d.slug}: a Script needs a code file`);
+    code = read(d.code).replace(/\n+$/, '');
+    if (!SCRIPT_PLACEHOLDER.test(markdown)) throw new Error(`free gift ${d.slug}: no code placeholder in ${d.file}`);
+    markdown = markdown.replace(SCRIPT_PLACEHOLDER, () => '```javascript\n' + code + '\n```');
   }
   const blocks = parseMarkdown(markdown);
   const title = (blocks.find((b) => b.t === 'h1') as { text: string } | undefined)?.text ?? d.name;
