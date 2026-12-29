@@ -10,6 +10,8 @@ import MascotQuote from '../../../components/blog/MascotQuote';
 import ComparisonTable from '../../../components/blog/ComparisonTable';
 import MermaidDiagram from '../../../components/blog/MermaidDiagram';
 import InlineSVG from '../../../components/blog/InlineSVG';
+import FreeGiftBlock from '../../../components/free/FreeGiftBlock';
+import { ARTICLE_GIFTS } from '../../../lib/free-list';
 
 export default function ArticleContent() {
   const [isTableOfContentsOpen, setIsTableOfContentsOpen] = useState(false);
@@ -649,6 +651,7 @@ flowchart TD
 
           </div>
         </div>
+        <FreeGiftBlock slugs={ARTICLE_GIFTS['google-ads-anomaly-detection']} />
         <KeepReading slug="google-ads-anomaly-detection" category="google-ads" />
       <Footer />
       </div>

@@ -113,6 +113,18 @@ export const GIFTS: GiftDef[] = [
     runs: 'Runs weekly or monthly',
   },
   {
+    slug: 'anomaly-alert-script',
+    kind: 'Script',
+    file: 'anomaly-alert-script.md',
+    name: 'Anomaly Alert script',
+    line: 'A Google Ads script that emails you when a campaign\'s cost, clicks or conversions suddenly change.',
+    seoTitle: 'Free Google Ads Anomaly Alert Script',
+    description:
+      'Anomaly Alert, a free Google Ads script: every morning it compares yesterday with the same weekday of the 4 weeks before and emails you the campaigns that moved.',
+    copyLabel: 'Copy code',
+    code: 'anomaly-alert.js',
+  },
+  {
     slug: 'search-terms-negatives-prompt',
     kind: 'Prompt',
     file: 'search-terms-negatives-prompt.md',
@@ -138,6 +150,7 @@ const CHECK_PAGES: Record<string, string> = {
   'budget-pacing-script': 'check/budget',
   'ngram-negatives-script': 'check/negatives',
   'pmax-search-terms-script': 'check/pmax',
+  'anomaly-alert-script': 'check/anomaly',
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
@@ -150,7 +163,8 @@ export const ARTICLE_GIFTS: Record<string, string[]> = {
   'google-ads-negative-keywords': ['search-terms-negatives-prompt', 'ngram-negatives-script'],
   'google-ads-search-terms-report': ['search-terms-negatives-prompt', 'ngram-negatives-script'],
   'performance-max-negative-keywords': ['search-terms-negatives-prompt', 'pmax-search-terms-script'],
-  'google-ads-scripts': ['conversion-watchdog-script', 'budget-pacing-script', 'ngram-negatives-script', 'pmax-search-terms-script'],
+  'google-ads-anomaly-detection': ['anomaly-alert-script'],
+  'google-ads-scripts': ['conversion-watchdog-script', 'budget-pacing-script', 'ngram-negatives-script', 'pmax-search-terms-script', 'anomaly-alert-script'],
   'google-shopping-feed-optimization': ['merchant-center-shopping-checklist'],
   'google-shopping-optimization': ['merchant-center-shopping-checklist'],
 };
