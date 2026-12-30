@@ -416,6 +416,11 @@ const CHECK_PAGES: Record<string, string> = {
   'pmax-placements-script': 'check/placements',
   'target-deviation-script': 'check/targets',
   'hour-day-heatmap-script': 'check/heatmap',
+  'negative-keyword-conflicts-script': 'check/negative-conflicts',
+  'disapproved-ads-alert-script': 'check/disapproved',
+  'device-performance-script': 'check/devices',
+  'close-variants-monitor-script': 'check/close-variants',
+  'high-cpa-search-terms-script': 'check/high-cpa-terms',
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
