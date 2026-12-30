@@ -247,6 +247,70 @@ export const GIFTS: GiftDef[] = [
     runs: 'Runs weekly',
   },
   {
+    slug: 'unexpected-search-terms-script',
+    kind: 'Script',
+    file: 'unexpected-search-terms-script.md',
+    name: 'Unexpected Search Terms script',
+    line: 'A Google Ads script that lists search terms with no word of the keyword they matched, sorted by cost, in one Google Sheet.',
+    seoTitle: 'Free Google Ads Unexpected Search Terms Script',
+    description:
+      'Unexpected Search Terms, a free Google Ads script: search terms that share no word with their keyword, plus Shopping and Performance Max terms without your required words, sorted by cost in a Google Sheet.',
+    copyLabel: 'Copy code',
+    code: 'unexpected-search-terms.js',
+    runs: 'Runs weekly',
+  },
+  {
+    slug: 'pmax-asset-groups-script',
+    kind: 'Script',
+    file: 'pmax-asset-groups-script.md',
+    name: 'PMax Asset Groups script',
+    line: 'A Google Ads script that shows cost, conversions and value for every Performance Max asset group and asset in one Google Sheet.',
+    seoTitle: 'Free Google Ads PMax Asset Groups Script',
+    description:
+      'PMax Asset Groups, a free Google Ads script: every Performance Max asset group and asset with cost, conversions, value, ad strength and missing assets, against the period before, in a Google Sheet.',
+    copyLabel: 'Copy code',
+    code: 'pmax-asset-groups.js',
+    runs: 'Runs weekly',
+  },
+  {
+    slug: 'pmax-placements-script',
+    kind: 'Script',
+    file: 'pmax-placements-script.md',
+    name: 'PMax Placements script',
+    line: 'A Google Ads script that lists where Performance Max showed your ads and picks out placements worth excluding.',
+    seoTitle: 'Free Google Ads PMax Placements Script',
+    description:
+      'PMax Placements, a free Google Ads script: the websites, apps and YouTube videos where Performance Max showed your ads, with a list of placements worth checking for exclusion, in a Google Sheet.',
+    copyLabel: 'Copy code',
+    code: 'pmax-placements.js',
+    runs: 'Runs weekly',
+  },
+  {
+    slug: 'target-deviation-script',
+    kind: 'Script',
+    file: 'target-deviation-script.md',
+    name: 'Target Deviation script',
+    line: "A Google Ads script that emails you when a campaign's real CPA or ROAS is far from its target.",
+    seoTitle: 'Free Google Ads Target Deviation Script',
+    description:
+      "Target Deviation, a free Google Ads script: every day it compares each campaign's real CPA or ROAS with its target, portfolio strategies included, and emails you the ones that miss it by more than 20%.",
+    copyLabel: 'Copy code',
+    code: 'target-deviation.js',
+  },
+  {
+    slug: 'hour-day-heatmap-script',
+    kind: 'Script',
+    file: 'hour-day-heatmap-script.md',
+    name: 'Hour and Day Heatmap script',
+    line: 'A Google Ads script that shows cost, conversions, CPA and ROAS by day of the week and hour as a heatmap in a Google Sheet.',
+    seoTitle: 'Free Google Ads Hour and Day Heatmap Script',
+    description:
+      'Hour and Day Heatmap, a free Google Ads script: a 7 by 24 heatmap of cost, conversions, CPA and ROAS by day of the week and hour, with suggested schedule bid adjustments, in a Google Sheet.',
+    copyLabel: 'Copy code',
+    code: 'hour-day-heatmap.js',
+    runs: 'Runs weekly or monthly',
+  },
+  {
     slug: 'search-terms-negatives-prompt',
     kind: 'Prompt',
     file: 'search-terms-negatives-prompt.md',
@@ -283,6 +347,7 @@ const CHECK_PAGES: Record<string, string> = {
   'monthly-budget-tracker-script': 'check/monthly-budget',
   'account-summary-report-script': 'check/summary',
   'rsa-overview-script': 'check/ads',
+  // Wave 3 (30.12.2026): their own checks are being built in the dashboard; until then the button opens the dashboard.
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
@@ -296,7 +361,7 @@ export const ARTICLE_GIFTS: Record<string, string[]> = {
   'google-ads-search-terms-report': ['search-terms-negatives-prompt', 'ngram-negatives-script'],
   'performance-max-negative-keywords': ['search-terms-negatives-prompt', 'pmax-search-terms-script'],
   'google-ads-anomaly-detection': ['anomaly-alert-script'],
-  'google-ads-scripts': ['conversion-watchdog-script', 'budget-pacing-script', 'ngram-negatives-script', 'pmax-search-terms-script', 'anomaly-alert-script', 'link-checker-script', 'quality-score-tracker-script', 'high-cpc-alert-script', 'merchant-center-health-script', 'change-history-alert-script', 'zero-impressions-alert-script', 'budget-overdelivery-alert-script', 'monthly-budget-tracker-script', 'account-summary-report-script', 'rsa-overview-script'],
+  'google-ads-scripts': ['conversion-watchdog-script', 'budget-pacing-script', 'ngram-negatives-script', 'pmax-search-terms-script', 'anomaly-alert-script', 'link-checker-script', 'quality-score-tracker-script', 'high-cpc-alert-script', 'merchant-center-health-script', 'change-history-alert-script', 'zero-impressions-alert-script', 'budget-overdelivery-alert-script', 'monthly-budget-tracker-script', 'account-summary-report-script', 'rsa-overview-script', 'unexpected-search-terms-script', 'pmax-asset-groups-script', 'pmax-placements-script', 'target-deviation-script', 'hour-day-heatmap-script'],
   'google-shopping-feed-optimization': ['merchant-center-shopping-checklist'],
   'google-shopping-optimization': ['merchant-center-shopping-checklist'],
 };

@@ -12,7 +12,7 @@ import { AUTHOR } from '../../../lib/author';
 const URL = `${FREE_URL}/google-ads-scripts`;
 const TITLE = 'Free Google Ads Scripts, Ready to Paste';
 const DESCRIPTION =
-  'Free Google Ads scripts you paste into your own account: alerts for conversions, anomalies, expensive clicks, broken links and account changes, budget pacing, Quality Score history, Merchant Center problems, campaigns that stopped showing, budget overspend, a monthly budget forecast, a daily account summary, a responsive search ad overview, n-gram negatives, Performance Max search terms. None of them changes your account.';
+  'Free Google Ads scripts you paste into your own account: alerts for conversions, anomalies, expensive clicks, broken links and account changes, budget pacing, Quality Score history, Merchant Center problems, campaigns that stopped showing, budget overspend, a monthly budget forecast, a daily account summary, a responsive search ad overview, n-gram negatives, unexpected search terms, Performance Max search terms, asset groups and placements, target CPA and ROAS deviation, an hour and day heatmap. None of them changes your account.';
 const PUBLISHED = '2026-12-29';
 const HELP = 'https://support.google.com/google-ads/answer/188712?hl=en';
 
@@ -33,6 +33,11 @@ const OUTPUT: Record<string, string> = {
   'monthly-budget-tracker-script': 'Email',
   'account-summary-report-script': 'Email and Google Sheet',
   'rsa-overview-script': 'Google Sheet',
+  'unexpected-search-terms-script': 'Google Sheet',
+  'pmax-asset-groups-script': 'Google Sheet',
+  'pmax-placements-script': 'Google Sheet',
+  'target-deviation-script': 'Email',
+  'hour-day-heatmap-script': 'Google Sheet',
 };
 
 export const metadata: Metadata = {
@@ -152,7 +157,10 @@ export default function FreeScriptsPage() {
             <li style={{ marginBottom: '8px' }}><strong>You want to see Quality Score move over time:</strong> <a href="/free/quality-score-tracker-script" style={{ color: '#0A8294' }}>Quality Score Tracker</a>, and <a href="/free/rsa-overview-script" style={{ color: '#0A8294' }}>RSA Overview</a> for weak ads.</li>
             <li style={{ marginBottom: '8px' }}><strong>You want yesterday's numbers without opening Google Ads:</strong> <a href="/free/account-summary-report-script" style={{ color: '#0A8294' }}>Account Summary Report</a>.</li>
             <li style={{ marginBottom: '8px' }}><strong>You worry about over- or underspending the month:</strong> <a href="/free/budget-pacing-script" style={{ color: '#0A8294' }}>Budget Pacing</a> for each campaign, <a href="/free/monthly-budget-tracker-script" style={{ color: '#0A8294' }}>Monthly Budget Tracker</a> for the whole account, <a href="/free/budget-overdelivery-alert-script" style={{ color: '#0A8294' }}>Budget Overdelivery Alert</a> for days Google spent more than the daily budget.</li>
-            <li style={{ marginBottom: '8px' }}><strong>You want to find wasted search spend:</strong> <a href="/free/ngram-negatives-script" style={{ color: '#0A8294' }}>N-gram Negatives</a> for Search and Shopping, <a href="/free/pmax-search-terms-script" style={{ color: '#0A8294' }}>PMax Search Terms</a> for Performance Max.</li>
+            <li style={{ marginBottom: '8px' }}><strong>You want to find wasted search spend:</strong> <a href="/free/ngram-negatives-script" style={{ color: '#0A8294' }}>N-gram Negatives</a> for Search and Shopping, <a href="/free/pmax-search-terms-script" style={{ color: '#0A8294' }}>PMax Search Terms</a> for Performance Max, <a href="/free/unexpected-search-terms-script" style={{ color: '#0A8294' }}>Unexpected Search Terms</a> for searches that have nothing to do with the keyword.</li>
+            <li style={{ marginBottom: '8px' }}><strong>You run Performance Max:</strong> <a href="/free/pmax-asset-groups-script" style={{ color: '#0A8294' }}>PMax Asset Groups</a> for what each asset group earns, <a href="/free/pmax-placements-script" style={{ color: '#0A8294' }}>PMax Placements</a> for where your ads showed.</li>
+            <li style={{ marginBottom: '8px' }}><strong>You use target CPA or target ROAS:</strong> <a href="/free/target-deviation-script" style={{ color: '#0A8294' }}>Target Deviation</a>.</li>
+            <li style={{ marginBottom: '8px' }}><strong>You want to know which hours and days convert:</strong> <a href="/free/hour-day-heatmap-script" style={{ color: '#0A8294' }}>Hour and Day Heatmap</a>.</li>
           </ul>
           <p style={p}>
             Want to know what scripts can and cannot do, and when a rule or a dashboard is the better tool? Read the guide: <a href="/blog/google-ads-scripts" style={{ color: '#0A8294' }}>Google Ads Scripts: Which Ones to Run, and When a Script Is the Wrong Tool</a>.
