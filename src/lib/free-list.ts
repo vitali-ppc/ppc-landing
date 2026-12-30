@@ -553,6 +553,11 @@ const CHECK_PAGES: Record<string, string> = {
   'optimization-score-tracker-script': 'check/optimization-score',
   'auto-applied-recommendations-script': 'check/auto-applied',
   'out-of-stock-ads-script': 'check/out-of-stock',
+  'converting-terms-not-keywords-script': 'check/converting-terms',
+  'trending-search-terms-script': 'check/trending-terms',
+  'duplicate-keywords-script': 'check/duplicate-keywords',
+  'negative-list-cleaner-script': 'check/negative-cleanup',
+  'shopping-brand-split-script': 'check/brand-split',
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
