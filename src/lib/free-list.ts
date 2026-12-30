@@ -347,7 +347,11 @@ const CHECK_PAGES: Record<string, string> = {
   'monthly-budget-tracker-script': 'check/monthly-budget',
   'account-summary-report-script': 'check/summary',
   'rsa-overview-script': 'check/ads',
-  // Wave 3 (30.12.2026): their own checks are being built in the dashboard; until then the button opens the dashboard.
+  'unexpected-search-terms-script': 'check/unexpected-terms',
+  'pmax-asset-groups-script': 'check/asset-groups',
+  'pmax-placements-script': 'check/placements',
+  'target-deviation-script': 'check/targets',
+  'hour-day-heatmap-script': 'check/heatmap',
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
