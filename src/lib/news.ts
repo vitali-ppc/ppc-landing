@@ -182,6 +182,10 @@ const GA_GOV_FORM = 'https://support.google.com/adspolicy/contact/godos_certific
 const GA_ADV_VERIFICATION = 'https://ads.google.com/aw/identity/verification';
 const GA_MISLEADING = 'https://support.google.com/adspolicy/answer/15936666';
 const PPCNF_GOV_LABEL = 'https://ppcnewsfeed.com/ppc-news/2026-12/not-government-website-label-spotted-search-ads/';
+const MC_SHIPPING_ATTR = 'https://support.google.com/merchants/answer/6324484?hl=en';
+const MC_MOV_ATTR = 'https://support.google.com/merchants/answer/16989009?hl=en';
+const MC_MOV_ACCOUNT = 'https://support.google.com/merchants/answer/14955659?hl=en';
+const MC_SHIPPING_SERVICES = 'https://merchants.google.com/mc/shipping/services';
 
 export const newsItems: NewsItem[] = [
   {
@@ -2026,6 +2030,120 @@ export const newsItems: NewsItem[] = [
     sources: [
       { label: 'Google Ads Policy Help: Government documents and services', href: GA_GOV_POLICY },
       { label: 'PPC News Feed: "Not a government website" label spotted in Search ads', href: PPCNF_GOV_LABEL },
+    ],
+  },
+  {
+    slug: 'merchant-center-shipping-minimum-order-value',
+    title: 'Feed shipping attributes override your Merchant Center minimum order value',
+    seoTitle: 'Merchant Center Shipping Overrides Minimum Order Value',
+    dek: 'Products that send shipping or carrier_shipping in the feed skip the minimum order value set in your shipping settings, so they need their own minimum_order_value.',
+    date: '2026-12-30',
+    published: '2026-12-30T11:37:57+02:00',
+    product: 'Merchant Center',
+    status: 'official',
+    inEffect: true,
+    action: true,
+    summary: {
+      changed: 'Google says shipping and carrier_shipping attributes override account shipping settings, including the account minimum order value.',
+      who: 'Stores with a minimum order value in Merchant Center shipping settings that also send shipping costs in the feed.',
+      todo: 'Find products with shipping or carrier_shipping and add minimum_order_value to them where a minimum spend applies.',
+    },
+    lead: [
+      'Google Merchant Center Help added a note to its ',
+      { label: 'Shipping [shipping] attribute page', href: MC_SHIPPING_ATTR },
+      ', checked on December 30, 2026. Feed shipping costs now cancel the account minimum order value for those products. The page gives no edit date; our earlier copy from around December 27 did not have the note.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'The new note sits under Additional guidelines. If you use the shipping or carrier shipping attribute to specify shipping costs, Google says this overrides your account-level settings, including the minimum order value set in your shipping settings. Google asks you to set the minimum order value attribute on those products when you need a minimum spend.',
+        ],
+        [
+          'Earlier wording on the same page tied the minimum order value attribute only to products that submit the price sub-attribute of shipping. The note now names both attributes, so products that send carrier_shipping are covered too. Google repeats the rule on the ',
+          { label: 'Minimum order value [minimum_order_value] page', href: MC_MOV_ATTR },
+          ', in its minimum requirements: provide the attribute even if a minimum order is defined in your account settings.',
+        ],
+        [
+          'Google\'s older guide, ',
+          { label: 'Add a minimum order value', href: MC_MOV_ACCOUNT },
+          ', still gives the earlier advice: set shipping costs at account level if you need a minimum order value. Google lists the attribute details on the attribute page:',
+        ],
+      ],
+      bullets: [
+        ['Country (required) and price (required), the minimum spend for orders shipped to that country.'],
+        ['Service (optional), matched against the service sub-attribute of shipping, for example Standard and Express.'],
+        ['Surface (optional): online, local or both. Without it, the value applies to all destinations.'],
+        ['Up to 100 values per product. A value set on a product overrides the account minimum order value.'],
+      ],
+    },
+    who: [
+      ['Stores that set "No shipping below a specific order value" in Merchant Center shipping settings.'],
+      ['Feeds that send shipping costs per product, which Google suggests for bulky or fragile items.'],
+      ['Merchants using carrier_shipping for carrier-calculated rates alongside an account minimum spend.'],
+    ],
+    steps: [
+      {
+        title: 'Confirm your account minimum order value',
+        open: { href: MC_SHIPPING_SERVICES, product: 'Merchant Center', from: MC_MOV_ACCOUNT },
+        body: [
+          'In Merchant Center open Shipping and returns and note each shipping service with a minimum order value, and the country it covers. Google says to set one only if you do not ship orders below that amount.',
+        ],
+      },
+      {
+        title: 'Find products that send their own shipping',
+        body: [
+          'Filter your feed or product list for products with a shipping or carrier_shipping value. Google says submitting the price sub-attribute of shipping makes Merchant Center ignore your account shipping services for that product.',
+        ],
+      },
+      {
+        title: 'Add minimum_order_value to those products',
+        body: [
+          'In a text feed use a header such as minimum_order_value(country:service:price) and a value such as US:standard:20 USD, following the format on the ',
+          { label: 'attribute page', href: MC_MOV_ATTR },
+          '. Keep the same number of sub-attributes as the header names, or Merchant Center shows an invalid format warning.',
+        ],
+      },
+      {
+        title: 'Match currency, price and website',
+        body: [
+          'Use the currency of the product price attribute. Only add the value when the product price is equal to or lower than the minimum spend, and keep it the same as your checkout, since Google checks it against your website.',
+        ],
+      },
+    ],
+    cover: { src: '/news/merchant-center-shipping-minimum-order-value/cover.png', of: 'Google documentation' },
+    screenshot: {
+      src: '/news/merchant-center-shipping-minimum-order-value/google-help-shipping-minimum-order-value.png',
+      alt: 'Google Merchant Center Help page "Shipping [shipping]", section Additional guidelines: a note that the shipping and carrier_shipping attributes override account-level settings, including the minimum order value, and that the minimum order value attribute should be set',
+      caption: 'Screenshot: Google Merchant Center Help, December 30, 2026, cropped to "Additional guidelines".',
+      width: 830,
+      height: 250,
+    },
+    take: [
+      [
+        'Google shows the minimum order value on ads and free listings so shoppers know about it before they click. When the value silently drops off a product, a shopper can click a cheap item, find a minimum spend at checkout and leave. You pay for that click, and Google notes the minimum order value exists to prevent exactly that.',
+      ],
+      [
+        'Shopping and Performance Max campaigns can then show weaker conversion rates on low-priced products with no change in bids. Before you cut those products, rule out feed causes with our ',
+        { label: 'Google Shopping feed optimization guide', href: '/blog/google-shopping-feed-optimization' },
+        ' and the ',
+        { label: 'Performance Max not converting checklist', href: '/blog/performance-max-not-converting' },
+        '.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard audits Shopping and Performance Max products and flags campaigns that spend without conversions, so low-priced items losing sales at checkout show up across all your accounts. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    faq: [
+      { q: 'Does the shipping attribute override the Merchant Center minimum order value?', a: 'Yes. Google says the shipping and carrier_shipping attributes override account-level settings, including the minimum order value set in your shipping settings.' },
+      { q: 'How do I keep a minimum order value for products with feed shipping?', a: 'Add the minimum_order_value attribute to those products, with at least the country and price sub-attributes.' },
+      { q: 'When should I set minimum_order_value on a product?', a: 'Only when the product price is equal to or lower than the minimum spend, in the same currency as the product price.' },
+    ],
+    sources: [
+      { label: 'Google Merchant Center Help: Shipping [shipping]', href: MC_SHIPPING_ATTR },
+      { label: 'Google Merchant Center Help: Minimum order value [minimum_order_value]', href: MC_MOV_ATTR },
+      { label: 'Google Merchant Center Help: Add a minimum order value', href: MC_MOV_ACCOUNT },
     ],
   },
 ];
