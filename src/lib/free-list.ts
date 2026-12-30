@@ -623,6 +623,11 @@ const CHECK_PAGES: Record<string, string> = {
   'duplicate-keywords-script': 'check/duplicate-keywords',
   'negative-list-cleaner-script': 'check/negative-cleanup',
   'shopping-brand-split-script': 'check/brand-split',
+  'location-performance-script': 'check/locations',
+  'audience-performance-script': 'check/audiences',
+  'gender-age-performance-script': 'check/demographics',
+  'ad-performance-script': 'check/ad-performance',
+  'lin-rodnitzky-ratio-script': 'check/lin-rodnitzky',
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
