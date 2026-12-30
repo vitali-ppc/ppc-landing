@@ -38,7 +38,7 @@ var WEEK = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 
 var DAY_NAME = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 // Bid strategies whose ad schedule bid adjustments Google says are not used (Help: About bid adjustments).
 var IGNORES_SCHEDULE = { TARGET_CPA: 1, TARGET_ROAS: 1, MAXIMIZE_CONVERSIONS: 1, MAXIMIZE_CONVERSION_VALUE: 1,
-  TARGET_IMPRESSION_SHARE: 1, TARGET_SPEND: 1 };
+  TARGET_IMPRESSION_SHARE: 1 };
 var GREEN = '#57bb8a', WHITE = '#ffffff', RED = '#e67c73';
 
 function main() {
