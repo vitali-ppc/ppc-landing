@@ -693,6 +693,11 @@ const CHECK_PAGES: Record<string, string> = {
   'gender-age-performance-script': 'check/demographics',
   'ad-performance-script': 'check/ad-performance',
   'lin-rodnitzky-ratio-script': 'check/lin-rodnitzky',
+  'zero-sale-products-script': 'check/zero-sale-products',
+  'unknown-search-terms-share-script': 'check/unknown-terms',
+  'asset-performance-script': 'check/assets',
+  'conversion-lag-script': 'check/conversion-lag',
+  'new-vs-returning-customers-script': 'check/new-customers',
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
