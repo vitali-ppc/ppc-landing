@@ -4,6 +4,7 @@ import path from 'path';
 import { newsItems, newsModified } from '../lib/news';
 import { glossaryTerms } from '../lib/glossary';
 import { GIFTS, FREE_PUBLISHED } from '../lib/free-list';
+import { PRO_SCRIPTS, PRO_PUBLISHED } from '../lib/paid';
 
 /**
  * Dynamic sitemap for kampaio.com
@@ -141,5 +142,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticEntries, ...blogEntries, ...newsEntries, ...glossaryEntries, ...freeEntries];
+  // Pro scripts (31.12.2026): description and price, no code.
+  const proEntries = PRO_SCRIPTS.map((p) => ({
+    url: `${BASE_URL}/pro/${p.slug}`,
+    lastModified: new Date(PRO_PUBLISHED),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }));
+
+  return [...staticEntries, ...blogEntries, ...newsEntries, ...glossaryEntries, ...freeEntries, ...proEntries];
 }

@@ -50,3 +50,6 @@ build/
 
 # TypeScript build cache
 tsconfig.tsbuildinfo
+
+# Pro script code is sold, not published (repo is public). 31.12.2026
+src/content/paid/*.js

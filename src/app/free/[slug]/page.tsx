@@ -7,6 +7,7 @@ import GiftActions from '../../../components/free/GiftActions';
 import FreeEmailForm from '../../../components/free/FreeEmailForm';
 import { gifts, giftBySlug, startFreeUrl, FREE_URL, FREE_PUBLISHED, FREE_CHECKED } from '../../../lib/free';
 import { AUTHOR } from '../../../lib/author';
+import { PRO_SCRIPTS } from '../../../lib/paid';
 
 // One free gift: checklist, script or prompt (task Кока/adriaan-dekker/подарки/ZADANIE-chat-saita-1312.md,
 // owner "давай" 13.12.2026). The whole gift is open on the page, no form. Order: kind, H1, who it is for,
@@ -125,6 +126,13 @@ export default async function FreeGiftPage({ params }: { params: Promise<{ slug:
               </div>
             </details>
           )}
+
+          {PRO_SCRIPTS.filter((p) => p.basedOn.includes(g.slug)).map((p) => (
+            <section key={p.slug} className="free-pro no-print" style={{ border: '1px solid #f3d9b1', background: '#FFFAF2', borderRadius: '12px', padding: '16px 18px', margin: '32px 0 0' }}>
+              <p style={{ margin: '0 0 4px', fontSize: '16px', fontWeight: 700, color: '#1e293b' }}>Want it to do the work too? <a href={`/pro/${p.slug}`} style={{ color: '#0A8294', textDecoration: 'underline' }}>{p.name}</a> · {p.price}</p>
+              <p style={{ margin: 0, fontSize: '15px', color: '#475569', lineHeight: 1.5 }}>{p.line}</p>
+            </section>
+          ))}
 
           <FreeEmailForm />
 
