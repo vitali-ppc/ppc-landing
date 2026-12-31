@@ -1,17 +1,17 @@
 # PMax Command Center: a Google Ads script that puts every Performance Max report in one Google Sheet
 
-Performance Max shows you one total and hides the rest across a dozen reports: channels in one place, search categories in another, products, placements and asset groups somewhere else, and no week-over-week view at all. This script reads all of them and writes one Google Sheet with seven tabs, for one account or for every client in a manager account. Lines that need a look are red, and a short email lists them.
+Performance Max shows you one total and hides the rest across a dozen reports: channels in one place, search categories in another, products, placements and asset groups somewhere else, and no week-over-week view at all. This script reads all of them and writes one Google Sheet with seven tabs, for one Google Ads account. Lines that need a look are red, and a short email lists them.
 
 - **What it shows:** per Performance Max campaign (enabled or paused): cost, conversions, value, ROAS and CPA for the last 30 days, the last 7 days against the 7 before, and the PMax share of the whole account. Then channels (Shopping, Search, Search partners, Display, YouTube, Discover, Gmail, Maps), search categories against the period before, every product in a bucket (Hero, Sidekick, Zombie, No impressions), placements, asset groups against the period before, and brand against non-brand search terms.
 - **What it highlights:** an enabled campaign whose conversions or ROAS fell 30% or more week over week; a channel or asset group that spent 50 or more with 0 conversions; an asset group with Poor ad strength; a Zombie product (shown, 0 conversions) that spent 20 or more; a placement with a word from your list; a campaign where brand search terms take 20% or more of the search term cost.
-- **Manager accounts:** a separate MCC version (USD 299) runs in your manager account. It writes one tab per client and an Overview tab with one line per client, all clients or only those with an account label or in a list of IDs.
+- **Manager accounts:** this version is for one account and stops if it is run in an MCC. For all your clients there is [PMax Command Center MCC](/pro/pmax-command-center-mcc), USD 299.
 - **Lead generation:** one setting swaps ROAS for CPA everywhere and drops the Products tab.
 - **What it changes:** nothing. It reads reports, writes to a spreadsheet and, if you want, sends one short email.
 - **Time to set up:** 5 minutes, plus one Preview to get the spreadsheet link.
 
 ## Install
 
-1. In Google Ads, click **Tools > Bulk actions > Scripts**, then the **+** button. With the single-account version, do this in that account; with the MCC version, in your manager account. Each version stops with a message in the Logs if it is run in the wrong place.
+1. In Google Ads, open the account, click **Tools > Bulk actions > Scripts**, then the **+** button. In a manager account this version stops with a message in the Logs.
 2. Name it "PMax Command Center" and paste the code below.
 3. At the top, put your email in `EMAIL` and your brand name with its misspellings in `BRAND_TERMS`. If you have a ROAS target, put it in `TARGET_ROAS` (4 = 400%). Leave `SPREADSHEET_URL` empty for now.
 4. Click **Authorize now**, then **Preview**. The Logs show the PMax share of the account, the product buckets and the link of the new spreadsheet. Copy that link into `SPREADSHEET_URL` and save the script, so every run updates the same sheet.
@@ -45,9 +45,6 @@ See `pmax-command-center.js` (the page shows it with a Copy button).
 | MAX_ROWS | 2000 | most rows on the Products, Placements and Search categories tabs, biggest first |
 | CAMPAIGN_NAME_CONTAINS | empty | only campaigns whose name contains this text (not case sensitive); empty = all |
 | CAMPAIGN_NAME_DOES_NOT_CONTAIN | empty | skip campaigns whose name contains this text, for example "Test"; empty = skip none |
-| ACCOUNT_LABEL | empty | manager account only: only client accounts with this account label; empty = all |
-| ACCOUNT_IDS | empty | manager account only: only these client accounts, e.g. `['123-456-7890']`; empty = all (or the label) |
-| MAX_ACCOUNTS | 50 | manager account only: stop after this many client accounts |
 
 Every number in the table above except the dates is a **rule of thumb, not a Google number**. The defaults are set so that a line turns red only when it is worth five minutes of your time: 50 is roughly what one conversion is allowed to cost in many shops, 20 is enough for a product to have had a fair chance, and a 30% fall in one week is more than normal day-to-day noise when the week before had at least 5 conversions. Change them to fit your account.
 
@@ -60,7 +57,6 @@ Every number in the table above except the dates is a **rule of thumb, not a Goo
 - **Placements:** every website, app and YouTube video, most impressions first, with its share and the campaigns. "Google products" (Google's own sites) is one total at the top because Google does not split it.
 - **Asset groups:** every asset group with impressions, grouped by campaign: status, primary status, ad strength, the numbers, share of the campaign's cost, and cost and ROAS of the period before with the change.
 - **Brand:** brand against non-brand search term cost and conversions for all PMax campaigns, then per campaign, then the brand search terms by cost. Matching works like the free Shopping Brand Split script: "good evas" is found by "goodevas" and the other way round.
-- **Manager account:** one tab per client with the same reports stacked (Summary, Channels by account, Asset groups, Products summary with the top 25 red Zombies, Brand, top 10 search categories per campaign, top 25 placements) and an **Overview** tab first: per client the number of PMax campaigns, PMax cost and share of account cost, conversions, value, ROAS, the three week-over-week changes, Zombie product cost, brand share and the number of red lines. A client with red lines, or one that could not be read, is red.
 
 On a real retail account (goodevas.de, 1 to 30 December 2026, 6 Performance Max campaigns: 3 enabled, 3 paused), the script's own queries gave: Performance Max cost 49,929.90 of 61,005.11 USD for the whole account (81.8%), 1,139.12 conversions, ROAS 3.41. Channels: Shopping 70.0% of PMax cost and 77.3% of conversions, Search (text) 26.4%, Discover 1.5%, Shopping on Search partners 1.0%, Display 0.8%, YouTube 0.3%. Products against the account ROAS of 3.41: 9 Hero products took 65.7% of product-level cost at ROAS 4.05, 16 Sidekicks, 16 Zombies with 226.52 USD together, 0 eligible products without impressions; rows without an item ID (7.21 USD) were kept apart. The 10 asset groups had higher cost and about half the ROAS of November (pMax / DE, first group: 16,478.91 USD at ROAS 3.01 against 8,969.03 at 6.45).
 
@@ -83,7 +79,6 @@ The email, when `EMAIL` is set and something is red, lists every red line with i
 - **"No impressions" uses today's product list.** Google returns the products a campaign includes as of now; a product that was not eligible earlier in the period can still show as "No impressions" if it became eligible recently. Only enabled campaigns are checked.
 - **Products cover product ads only.** Product-level cost is the part of PMax spend Google ties to a product (on the test account about 73% of PMax cost); text, video and other ads without a product are not in it.
 - **Channel data starts on 6 June 2025.** With a very large `DAYS` the earliest part is missing.
-- **Manager accounts:** a script can run 30 minutes in a manager account. The script stops reading new clients when less than 2 minutes are left, names the clients it skipped in the Logs, the Overview and the email; split them with `ACCOUNT_LABEL` or `ACCOUNT_IDS` over two scripts. One spreadsheet for all clients; the clients' currencies are not converted.
 - Only enabled and paused campaigns; removed campaigns and removed asset groups are left out.
 - Conversions and value are the "Conversions" columns, the ones Smart Bidding uses.
 - The sheet is rewritten on every run. It does not keep history; make a copy of the file if you want to keep a week.
@@ -95,7 +90,7 @@ It builds on our free Performance Max scripts and reuses their proven queries: [
 - puts all of them in **one sheet** and adds a **Summary** with the PMax share of account cost and **week-over-week** change per campaign, which no free script has;
 - judges **every product** against your target (Hero, Sidekick, Zombie, No impressions), where Zero-Sale Products lists only products without sales, and finds **eligible products that never showed**;
 - compares **asset groups** with the period before;
-- runs in a **manager account** with one tab per client, an Overview, label and ID filters and a time guard, where the free scripts run in one account only;
+- has an **MCC version** ([PMax Command Center MCC](/pro/pmax-command-center-mcc)) with one tab per client and an Overview, where the free scripts run in one account only;
 - has a **lead generation** mode.
 
 How it differs from [Asset Performance](/free/asset-performance): that script is about sitelinks, callouts, snippets and images in all campaigns; this one does not look at single assets.

@@ -17,7 +17,8 @@ export type ProDef = {
   /** One line for cards and the description meta tag. */
   line: string;
   price: string;
-  mccPrice?: string; // only scripts that have a separate MCC version (31.12: PMax Command Center)
+  /** The same script in another version with its own page (31.12: PMax Command Center one account / MCC). */
+  otherVersion?: { slug: string; text: string };
   /** Short facts for the first screen. */
   stats: string[];
   /** Free scripts at /free this one builds on (slugs from free-list.ts). */
@@ -28,11 +29,20 @@ export const PRO_SCRIPTS: ProDef[] = [
   {
     slug: 'pmax-command-center',
     name: 'PMax Command Center',
-    line: 'Every Performance Max report in one Google Sheet, for one account or a whole manager account.',
+    line: 'Every Performance Max report of one Google Ads account in one Google Sheet.',
     price: '$149',
-    mccPrice: '$299',
-    stats: ['7 tabs in one sheet', 'One-account and MCC versions', 'Changes nothing in your account'],
+    otherVersion: { slug: 'pmax-command-center-mcc', text: 'Manage many accounts? PMax Command Center MCC, $299: every client in one sheet.' },
+    stats: ['7 tabs in one sheet', 'One Google Ads account', 'Changes nothing in your account'],
     basedOn: ['pmax-channel-split-script', 'pmax-search-categories-script', 'pmax-asset-groups-script', 'pmax-placements-script', 'pmax-search-terms-script'],
+  },
+  {
+    slug: 'pmax-command-center-mcc',
+    name: 'PMax Command Center MCC',
+    line: 'Every client\'s Performance Max reports in one Google Sheet: a tab per client and an Overview, run from your MCC.',
+    price: '$299',
+    otherVersion: { slug: 'pmax-command-center', text: 'Only one account? PMax Command Center, $149.' },
+    stats: ['A tab per client + Overview', 'Runs in your manager account', 'Changes nothing in your accounts'],
+    basedOn: ['mcc-overview-script', 'pmax-channel-split-script', 'pmax-search-categories-script', 'pmax-asset-groups-script', 'pmax-placements-script'],
   },
   {
     slug: 'product-labelizer',
@@ -103,4 +113,4 @@ let cache: ProScript[] | null = null;
 export const proScripts = (): ProScript[] => (cache ??= PRO_SCRIPTS.map(build));
 export const proBySlug = (slug: string) => proScripts().find((p) => p.slug === slug);
 export const accessMailto = (p: ProDef) =>
-  `mailto:${PRO_CONTACT}?subject=${encodeURIComponent(`Access: ${p.name}`)}&body=${encodeURIComponent(`Hi Vitali,\n\nI would like access to ${p.name}${p.mccPrice ? ' (single account / MCC)' : ''}.\n\nGoogle Ads account${p.mccPrice ? ' or MCC' : ''} ID: \n`)}`;
+  `mailto:${PRO_CONTACT}?subject=${encodeURIComponent(`Access: ${p.name}`)}&body=${encodeURIComponent(`Hi Vitali,\n\nI would like access to ${p.name}.\n\nGoogle Ads account ID${p.slug.endsWith('-mcc') ? ' (MCC)' : ''}: \n`)}`;
