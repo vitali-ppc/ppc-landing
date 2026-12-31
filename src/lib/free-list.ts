@@ -833,6 +833,11 @@ const CHECK_PAGES: Record<string, string> = {
   'ad-grants-policy-checker-script': 'check/ad-grants',
   'smart-bidding-without-target-script': 'check/no-target',
   'experiments-tracker-script': 'check/experiments',
+  'impression-share-report-script': 'check/impression-share',
+  'landing-page-report-script': 'check/landing-pages',
+  'keyword-health-script': 'check/keyword-health',
+  'policy-violations-history-script': 'check/policy-history',
+  'mcc-overview-script': 'check/mcc',
 };
 export const startFreeUrl = (slug: string) =>
   `https://dashboard.kampaio.com/${CHECK_PAGES[slug] ?? ''}?utm_source=website&utm_medium=giveaway&utm_campaign=${slug}`;
