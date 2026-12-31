@@ -17,7 +17,7 @@ export type ProDef = {
   /** One line for cards and the description meta tag. */
   line: string;
   price: string;
-  mccPrice: string;
+  mccPrice?: string; // only scripts that have a separate MCC version (31.12: PMax Command Center)
   /** Short facts for the first screen. */
   stats: string[];
   /** Free scripts at /free this one builds on (slugs from free-list.ts). */
@@ -31,7 +31,7 @@ export const PRO_SCRIPTS: ProDef[] = [
     line: 'Every Performance Max report in one Google Sheet, for one account or a whole manager account.',
     price: '$149',
     mccPrice: '$299',
-    stats: ['7 tabs in one sheet', 'Single account and MCC', 'Changes nothing in your account'],
+    stats: ['7 tabs in one sheet', 'One-account and MCC versions', 'Changes nothing in your account'],
     basedOn: ['pmax-channel-split-script', 'pmax-search-categories-script', 'pmax-asset-groups-script', 'pmax-placements-script', 'pmax-search-terms-script'],
   },
   {
@@ -39,7 +39,6 @@ export const PRO_SCRIPTS: ProDef[] = [
     name: 'Product Labelizer',
     line: 'Labels every product by performance and feeds the labels to Merchant Center as a supplemental feed.',
     price: '$99',
-    mccPrice: '$199',
     stats: ['6 product buckets', 'Runs daily', 'Changes nothing in Google Ads'],
     basedOn: ['zero-sale-products-script', 'out-of-stock-ads-script', 'merchant-center-health-script'],
   },
@@ -48,7 +47,6 @@ export const PRO_SCRIPTS: ProDef[] = [
     name: 'Budget Pacing Autopilot',
     line: 'Keeps a monthly budget on target: resets daily budgets, pauses at the limit, re-enables on the 1st.',
     price: '$149',
-    mccPrice: '$299',
     stats: ['Max 20% budget step a day', 'Preview mode by default', 'Logs every change'],
     basedOn: ['budget-pacing-script', 'monthly-budget-tracker-script', 'budget-overdelivery-alert-script', 'mcc-overview-script'],
   },
@@ -57,7 +55,6 @@ export const PRO_SCRIPTS: ProDef[] = [
     name: 'Negative Keyword Autopilot',
     line: 'Adds negative keywords by your rules, but never a phrase that brought sales in the last 90 days.',
     price: '$99',
-    mccPrice: '$199',
     stats: ['90-day sales check', 'Preview mode by default', 'Logs every change'],
     basedOn: ['ngram-negatives-script', 'high-cpa-search-terms-script', 'unexpected-search-terms-script', 'negative-list-cleaner-script', 'negative-keyword-conflicts-script'],
   },
@@ -66,7 +63,6 @@ export const PRO_SCRIPTS: ProDef[] = [
     name: 'Target Autopilot',
     line: 'Moves tROAS and tCPA targets toward your business goal in small steps, at most once per 14 days.',
     price: '$149',
-    mccPrice: '$299',
     stats: ['Max 10% step', 'Preview mode by default', 'Logs every change'],
     basedOn: ['target-deviation-script', 'smart-bidding-without-target-script', 'conversion-lag-script'],
   },
@@ -107,4 +103,4 @@ let cache: ProScript[] | null = null;
 export const proScripts = (): ProScript[] => (cache ??= PRO_SCRIPTS.map(build));
 export const proBySlug = (slug: string) => proScripts().find((p) => p.slug === slug);
 export const accessMailto = (p: ProDef) =>
-  `mailto:${PRO_CONTACT}?subject=${encodeURIComponent(`Access: ${p.name}`)}&body=${encodeURIComponent(`Hi Vitali,\n\nI would like access to ${p.name} (single account / MCC).\n\nGoogle Ads account or MCC ID: \n`)}`;
+  `mailto:${PRO_CONTACT}?subject=${encodeURIComponent(`Access: ${p.name}`)}&body=${encodeURIComponent(`Hi Vitali,\n\nI would like access to ${p.name}${p.mccPrice ? ' (single account / MCC)' : ''}.\n\nGoogle Ads account${p.mccPrice ? ' or MCC' : ''} ID: \n`)}`;

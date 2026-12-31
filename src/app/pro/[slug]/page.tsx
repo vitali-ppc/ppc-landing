@@ -41,7 +41,9 @@ function PriceBox({ id, p }: { id: string; p: ReturnType<typeof proScripts>[numb
       <p style={{ margin: '0 0 6px', fontSize: '28px', fontWeight: 800, color: '#1e293b' }}>
         {p.price} <span style={{ fontSize: '16px', fontWeight: 600, color: '#475569' }}>one-time, one account</span>
       </p>
-      <p style={{ margin: '0 0 16px', fontSize: '16px', color: '#475569' }}>{p.mccPrice} one-time for a manager account (MCC). Updates included.</p>
+      <p style={{ margin: '0 0 16px', fontSize: '16px', color: '#475569' }}>
+        {p.mccPrice ? `${p.mccPrice} one-time for the MCC version, a separate script for a manager account. ` : ''}Updates included.
+      </p>
       <a className="pro-access" href={accessMailto(p)} style={btn}>Get access</a>
       <p style={{ margin: '12px 0 0', fontSize: '14px', color: '#64748b' }}>Opens an email to {AUTHOR.name}. You get the script and the install help by reply.</p>
     </section>
