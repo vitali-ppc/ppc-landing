@@ -187,6 +187,15 @@ const MC_MOV_ATTR = 'https://support.google.com/merchants/answer/16989009?hl=en'
 const MC_MOV_ACCOUNT = 'https://support.google.com/merchants/answer/14955659?hl=en';
 const MC_SHIPPING_SERVICES = 'https://merchants.google.com/mc/shipping/services';
 
+const GA_PAUSE_UPDATE = 'https://support.google.com/adspolicy/answer/19018884?hl=en';
+const GA_PAUSE_ABOUT = 'https://support.google.com/adspolicy/answer/9872152?hl=en';
+const GA_POLICIES = 'https://support.google.com/adspolicy/answer/6008942?hl=en';
+const GA_POLICIES_RESTRICTED = 'https://support.google.com/adspolicy/answer/6008942?hl=en#res';
+const GA_GAMBLING_ONLINE = 'https://support.google.com/adspolicy/answer/15132179#102';
+const GA_POLICY_MANAGER = 'https://ads.google.com/aw/policymanager/issues';
+const GA_POLICY_ACCOUNT = 'https://ads.google.com/aw/policy/account';
+const SER_ACCOUNT_PAUSE = 'https://www.seroundtable.com/google-ads-pause-without-cert-42879.html';
+
 export const newsItems: NewsItem[] = [
   {
     slug: 'merchant-center-unified-pricing-view',
@@ -2144,6 +2153,139 @@ export const newsItems: NewsItem[] = [
       { label: 'Google Merchant Center Help: Shipping [shipping]', href: MC_SHIPPING_ATTR },
       { label: 'Google Merchant Center Help: Minimum order value [minimum_order_value]', href: MC_MOV_ATTR },
       { label: 'Google Merchant Center Help: Add a minimum order value', href: MC_MOV_ACCOUNT },
+    ],
+  },
+  {
+    slug: 'google-ads-account-pause-restricted-certification',
+    title: 'Google Ads will pause accounts running restricted ads without certification',
+    seoTitle: 'Google Ads Account Pausing for Missing Certification',
+    dek: 'Deleting the ads will not lift the pause, only the certification does, and Google sets a January 30, 2027 deadline.',
+    date: '2027-01-01',
+    published: '2027-01-01T15:31:35+02:00',
+    product: 'Google Ads',
+    status: 'official',
+    effective: '2027-01-30',
+    action: true,
+    summary: {
+      changed: 'Google will pause whole accounts that run ads under any restricted policy without the required certification, not only online gambling.',
+      who: 'Advertisers in gambling, healthcare, cryptocurrency, dating and other restricted categories without the matching certification.',
+      todo: 'Find restricted ads, check which need certification, and apply or remove them by January 30, 2027.',
+    },
+    lead: [
+      'Google Ads Policy Help posted an ',
+      { label: 'Update to Google Ads Account Pausing', href: GA_PAUSE_UPDATE },
+      ' on December 30, 2026. Google will begin enforcing it in January 2027, and full enforcement will roll out gradually over the following weeks, so accounts will not all be checked on the same day.',
+    ],
+    changed: {
+      paragraphs: [
+        [
+          'Until now, Google paused a whole account for a missing certification only under its policy on ',
+          { label: 'online gambling and gambling-promoting content', href: GA_GAMBLING_ONLINE },
+          '. The update extends the same enforcement to every ',
+          { label: 'restricted content and features policy', href: GA_POLICIES_RESTRICTED },
+          ' that requires a certification or verification. Accounts found serving such ads without valid certification will be paused.',
+        ],
+        [
+          'Google also spells out how a pause ends. Advertisers must apply for and receive the certification through the policy page for their industry, and deleting or editing the violating ads will not unpause the account. Once Google approves the certification, the account is unpaused, provided it meets all other policy requirements.',
+        ],
+        [
+          'Google asks advertisers to review the update and either remove those ads or apply for the certification before January 30, 2027. The Google Ads policies overview names several restricted areas where certification is part of the rules:',
+        ],
+      ],
+      bullets: [
+        ['Gambling and games: ads run only after the advertiser receives the proper Google Ads certification.'],
+        ['Healthcare and medicines: for most policies, the domain must be certified to run in allowed locations.'],
+        ['Cryptocurrencies: most advertisers must be certified, for example exchanges, wallets and coin trusts.'],
+        ['Dating and companionship, prediction markets and authorized use of copyrighted content, each with its own certification.'],
+      ],
+    },
+    helpGap: [
+      "As of January 1, 2027, Google's ",
+      { label: 'About Google Ads account pausing', href: GA_PAUSE_ABOUT },
+      ' page does not yet mention this change.',
+    ],
+    watchNext: [
+      [
+        'Google says enforcement begins in January 2027 and full enforcement rolls out gradually over the following weeks (',
+        { label: 'Google Ads Policy Help', href: GA_PAUSE_UPDATE },
+        ').',
+      ],
+    ],
+    who: [
+      ['Advertisers in gambling, healthcare, cryptocurrency, dating and other restricted categories that run ads without the matching Google certification.'],
+      ['Agencies and MCC managers with clients in these categories. Google notes that accounts related to a paused account, for example ones using the same payment method, may be paused too.'],
+      ['Stores with Merchant Center linked to Google Ads, since Google says a linked Merchant Center account may be paused along with a paused Google Ads account.'],
+    ],
+    steps: [
+      {
+        title: 'Review restricted ads in Policy Manager',
+        open: { href: GA_POLICY_MANAGER, product: 'Google Ads', from: GA_POLICIES },
+        body: [
+          'Open Policy Manager in each account and list ads and assets with restricted policy topics. Note the policy name for each one, for example Gambling and games or Healthcare and medicines.',
+        ],
+      },
+      {
+        title: 'Match each policy to its certification',
+        body: [
+          'Open the page for each restricted topic from the ',
+          { label: 'Google Ads policies overview', href: GA_POLICIES },
+          ' and check whether your country and business type need a certification or verification. Google says some cryptocurrency businesses, such as those that only accept payment in crypto, may not need one.',
+        ],
+      },
+      {
+        title: 'Apply through the industry policy page',
+        body: [
+          'Submit the application from that policy page well before January 30, 2027. Google unpauses an account only after it reviews and approves the certification, so start early.',
+        ],
+      },
+      {
+        title: 'Remove ads you cannot certify',
+        body: [
+          'If no certification is available for your country or business, remove those ads before the deadline. Google says editing or deleting them after a pause will not unpause the account.',
+        ],
+      },
+      {
+        title: 'Watch account notifications in January',
+        open: { href: GA_POLICY_ACCOUNT, product: 'Google Ads', from: GA_PAUSE_ABOUT },
+        body: [
+          'Google sends an in-account notification when an account is paused. Check notifications and the Advertiser Verification page in every account you manage while enforcement rolls out.',
+        ],
+      },
+    ],
+    cover: { src: '/news/google-ads-account-pause-restricted-certification/cover.png', of: 'Google documentation' },
+    screenshot: {
+      src: '/news/google-ads-account-pause-restricted-certification/google-help-account-pausing.png',
+      alt: 'Google Advertising Policies Help page "Update to Google Ads Account Pausing": accounts serving restricted content without valid certification will be paused, deleting ads will not unpause them, enforcement begins in January 2027 and the deadline is 30 January 2027',
+      caption: 'Screenshot: Google Advertising Policies Help, January 1, 2027, cropped to the policy update text.',
+      width: 780,
+      height: 730,
+    },
+    take: [
+      [
+        'A paused account cannot run any ads, so every campaign stops, not only the restricted ones. Google notes on its account pausing page that related accounts, new accounts you try to create and linked Merchant Center accounts may be paused as well. For a store or a lead generation business, paid traffic stays at zero until Google approves the certification.',
+      ],
+      [
+        'Pausing and suspension are different enforcement steps, but the policy checks overlap. Our guide ',
+        { label: 'Why is my Google Ads account suspended?', href: '/blog/why-is-my-google-ads-account-suspended' },
+        ' explains how to read policy notices and prepare an appeal.',
+      ],
+    ],
+    cta: [
+      'Kampaio Dashboard flags campaigns that stopped serving and conversions that suddenly disappear, so a paused account shows up across all your accounts. ',
+      { label: 'Open Kampaio Dashboard', href: DASHBOARD },
+      ': free during early access.',
+    ],
+    faq: [
+      { q: 'When will Google Ads start pausing accounts for missing certifications?', a: 'Google says it begins enforcing the update in January 2027, with full enforcement rolling out gradually over the following weeks.' },
+      { q: 'Does deleting the restricted ads unpause the account?', a: 'No. Google says deleting or editing the violating ads will not unpause the account. You must apply for and receive the required certification.' },
+      { q: 'What is the deadline to avoid an account pause?', a: 'Google asks advertisers to remove those ads or apply for the necessary certification before January 30, 2027.' },
+    ],
+    credit: ['Reported by Barry Schwartz, ', { label: 'Search Engine Roundtable', href: SER_ACCOUNT_PAUSE }, '.'],
+    sources: [
+      { label: 'Google Ads Policy Help: Update to Google Ads Account Pausing', href: GA_PAUSE_UPDATE },
+      { label: 'Google Ads Policy Help: About Google Ads account pausing', href: GA_PAUSE_ABOUT },
+      { label: 'Google Ads Policy Help: Google Ads policies', href: GA_POLICIES },
+      { label: 'Search Engine Roundtable: Google Ads to pause accounts without required certification', href: SER_ACCOUNT_PAUSE },
     ],
   },
 ];
