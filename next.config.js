@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // 2027-01-01: /api/pro-request reads the encrypted Pro script code at runtime; bundle it.
+  outputFileTracingIncludes: { '/api/pro-request': ['./src/content/paid/enc/**'] },
   images: {
     domains: ['kampaio.com'],
   },

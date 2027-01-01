@@ -23,6 +23,8 @@ export type ProDef = {
   stats: string[];
   /** Free scripts at /free this one builds on (slugs from free-list.ts). */
   basedOn: string[];
+  /** Free for launch (owner 01.01.2027): price crossed out, the script is emailed on request. */
+  freeLaunch?: boolean;
 };
 
 export const PRO_SCRIPTS: ProDef[] = [
@@ -34,6 +36,7 @@ export const PRO_SCRIPTS: ProDef[] = [
     otherVersion: { slug: 'pmax-command-center-mcc', text: 'Manage many accounts? PMax Command Center MCC, $299: every client in one sheet.' },
     stats: ['7 tabs in one sheet', 'One Google Ads account', 'Changes nothing in your account'],
     basedOn: ['pmax-channel-split-script', 'pmax-search-categories-script', 'pmax-asset-groups-script', 'pmax-placements-script', 'pmax-search-terms-script'],
+    freeLaunch: true,
   },
   {
     slug: 'pmax-command-center-mcc',

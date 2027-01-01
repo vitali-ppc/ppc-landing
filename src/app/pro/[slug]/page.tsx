@@ -6,6 +6,7 @@ import GiftMarkdown, { inline } from '../../../components/free/GiftMarkdown';
 import { giftBySlug } from '../../../lib/free';
 import { proScripts, proBySlug, accessMailto, PRO_PUBLISHED } from '../../../lib/paid';
 import { AUTHOR } from '../../../lib/author';
+import ProRequestForm from '../../../components/pro/ProRequestForm';
 
 // One Pro Google Ads script (owner "давай на сайт" + "да" 31.12.2026, BRIEF-paid-scripts-3112.md R18-R20).
 // Like the leaders' paid pages: description, figures, price, no code. No checkout yet: "Get access" opens
@@ -36,6 +37,20 @@ const btn = {
 } as const;
 
 function PriceBox({ id, p }: { id: string; p: ReturnType<typeof proScripts>[number] }) {
+  if (p.freeLaunch) {
+    return (
+      <section id={id} style={{ border: '1px solid #b9dde2', background: '#F3FAFB', borderRadius: '14px', padding: '22px 20px', margin: '24px 0' }}>
+        <p style={{ margin: '0 0 6px', fontSize: '28px', fontWeight: 800, color: '#1e293b' }}>
+          <s style={{ color: '#94a3b8', fontWeight: 700 }}>{p.price}</s> Free <span style={{ fontSize: '16px', fontWeight: 600, color: '#475569' }}>for the launch</span>
+        </p>
+        <p style={{ margin: '0 0 16px', fontSize: '16px', color: '#475569' }}>
+          Leave your email and get the script with the install steps. Your email goes only to {AUTHOR.name}, no newsletter.
+          {p.otherVersion && (<><br /><a href={`/pro/${p.otherVersion.slug}`} style={{ color: '#0A8294', textDecoration: 'underline' }}>{p.otherVersion.text}</a></>)}
+        </p>
+        <ProRequestForm slug={p.slug} />
+      </section>
+    );
+  }
   return (
     <section id={id} style={{ border: '1px solid #b9dde2', background: '#F3FAFB', borderRadius: '14px', padding: '22px 20px', margin: '24px 0' }}>
       <p style={{ margin: '0 0 6px', fontSize: '28px', fontWeight: 800, color: '#1e293b' }}>
@@ -65,7 +80,7 @@ export default async function ProScriptPage({ params }: { params: Promise<{ slug
     description: p.line,
     url: p.url,
     brand: { '@type': 'Brand', name: 'Kampaio' },
-    offers: { '@type': 'Offer', price: p.price.replace('$', ''), priceCurrency: 'USD', url: p.url },
+    offers: { '@type': 'Offer', price: p.freeLaunch ? '0' : p.price.replace('$', ''), priceCurrency: 'USD', url: p.url },
   };
 
   return (
@@ -126,7 +141,7 @@ export default async function ProScriptPage({ params }: { params: Promise<{ slug
             <div style={{ display: 'grid', gap: '12px', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))' }}>
               {others.map((m) => (
                 <a key={m.slug} href={`/pro/${m.slug}`} style={{ display: 'block', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '16px 18px', textDecoration: 'none' }}>
-                  <span style={{ display: 'block', fontSize: '17px', fontWeight: 700, color: '#1e293b', lineHeight: 1.35, marginBottom: '6px' }}>{m.name} · {m.price}</span>
+                  <span style={{ display: 'block', fontSize: '17px', fontWeight: 700, color: '#1e293b', lineHeight: 1.35, marginBottom: '6px' }}>{m.name} · {m.freeLaunch ? `${m.price} → free for the launch` : m.price}</span>
                   <span style={{ display: 'block', fontSize: '15px', color: '#475569', lineHeight: 1.5 }}>{m.line}</span>
                 </a>
               ))}
